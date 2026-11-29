@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30 06:40",
+ "market_note": "11월 30일 오전 3시 21분(한국시간) 집계에서 전체 코인 시가총액은 약 2.07조 달러(24시간 +1.4%), 비트코인은 약 6만 360달러(7일 -0.5%), 점유율은 58.7%예요. 코인마켓캡 공포·탐욕 지수는 10(극도의 공포)입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "美 비트코인 ETF, 11월 약 55억 달러 순유출… 월간 최대 기록",
+   "title_en": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "summary": [
+    "미국 현물 비트코인 ETF에서 11월에 약 55억 달러가 빠져, 올해 6월의 45억 1,000만 달러를 넘는 출시 이후 최대 월간 순유출을 기록했어요(집계처에 따라 57억 8,000만 달러로도 보도).",
+    "27일(현지시간)에도 3억 8,900만 달러가 나가 8거래일 연속 순유출이었고, 이 기간 유출액은 약 34억 4,000만 달러예요."
+   ],
+   "why": "기관 자금 흐름이 돌아서기 전에는 반등의 힘이 약할 수 있어, 투자 심리에 민감한 사업은 보수적인 계획이 필요해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+   "published": "2026-11-29T17:01:02+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "트럼프 일가 연계 WLFI 50% 넘게 급락, 스테이블코인 USD1도 한때 흔들",
+   "title_en": "WLFI plunges to record low as Trump-backed project shores up Dolomite loan",
+   "summary": [
+    "월드리버티파이낸셜의 WLFI는 28일(현지시간) 50% 넘게 떨어져 사상 최저가를 기록했고, 자체 스테이블코인 USD1은 한때 약 0.94달러까지 밀렸다가 1달러 부근으로 돌아왔어요.",
+    "프로젝트 연계 지갑은 WLFI를 담보로 빌린 대출을 방어하려고 약 2,006만 달러어치 이더리움 1만 2,121개를 팔았고, 초기 투자자 저스틴 선은 상장폐지를 요구했어요."
+   ],
+   "why": "자체 토큰을 담보로 한 차입은 가격 하락 때 위험이 커지므로, 제휴하거나 보유할 코인은 담보 구조까지 확인해야 해요.",
+   "coins": [
+    "WLFI",
+    "USD1",
+    "ETH"
+   ],
+   "source": "Crypto Briefing (TradingView)",
+   "url": "https://www.tradingview.com/news/cryptobriefing:3481c9832094b:0-wlfi-plunges-to-record-low-as-trump-backed-project-shores-up-dolomite-loan/",
+   "published": "",
+   "coverage": 3,
+   "cmc_url": ""
+  },
+  {
+   "rank": 3,
+   "title_ko": "일본은행 간부 “스테이블코인, 준비자산 규율과 중앙은행 화폐 연결 필요”",
+   "title_en": "Bank of Japan official says stablecoins need reserve rules to preserve 'singleness of money'",
+   "summary": [
+    "일본은행의 가미야마 가즈시게 이사는 27일 도쿄 IMF 세미나에서 스테이블코인에는 준비자산과 운영에 대한 엄격한 감독, 중앙은행 화폐와의 연결 장치가 필요하다고 밝혔어요.",
+    "일본은행은 분산원장 실험을 통해 국경 간 결제, 은행 간 결제, 토큰화 국채의 대금 결제를 시험하고 있어요."
+   ],
+   "why": "스테이블코인이 은행 결제망과 이어지는 조건이 구체화되고 있어, 결제·커머스 사업자와 국내 제도 논의에 참고가 돼요.",
+   "coins": [],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
+   "published": "2026-11-27T10:44:00+00:00",
+   "coverage": 0,
+   "cmc_url": ""
+  },
+  {
+   "rank": 4,
+   "title_ko": "“러시아 벤처투자자가 테더 지분 수십억 달러 보유” FT 보도",
+   "title_en": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+   "summary": [
+    "파이낸셜타임스는 러시아 국적 벤처투자자 비탈리 베즈로드니흐(56)가 USDT 발행사 테더의 지분을 수십억 달러 규모로 갖고 있다고 관계자를 인용해 보도했어요.",
+    "그는 2017년 무렵 투자했고 러시아 보안업체 카스퍼스키랩의 임원이자 소수 주주였던 인물로, 외부에 알려지지 않았던 주주예요."
+   ],
+   "why": "가장 큰 스테이블코인 발행사의 지분 구조는 규제 당국의 관심사가 될 수 있어, USDT를 결제·정산에 쓰는 사업자는 후속 보도를 살펴야 해요.",
+   "coins": [
+    "USDT"
+   ],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1171844",
+   "published": "2026-11-28T23:56:31+00:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/tether/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "바이낸스 탈취 자금 6억 달러 이상, THORChain 거쳐 이동",
+   "title_en": "Over $600 Million in Stolen Binance Funds Routed Through THORChain as CoinJoin Transfers Exceed $340 Million",
+   "summary": [
+    "분석업체 체이널리시스와 엘립틱은 10월 29일 바이낸스 해킹 자금 중 6억 달러 넘는 금액이 탈중앙 교환망 THORChain을 거친 것으로 추산했으며, 반복 교환분이 중복 계산됐을 수 있어요.",
+    "엘립틱은 11월 26일까지 최소 6,330 BTC(약 3억 8,900만 달러)가 자금 추적을 어렵게 하는 코인조인에 들어갔다고 봤고, 수사 관계자들은 북한 해커의 소행으로 지목해요."
+   ],
+   "why": "탈취 자금의 통로가 된 탈중앙 서비스에 대한 규제 압박이 커질 수 있어, 거래소와 결제 사업자는 입금 자금 점검을 강화할 필요가 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/over-600-million-in-stolen-binance-funds-routed-through-thorchain-as-coinjoin-transfers-exceed-340-million/",
+   "published": "",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
