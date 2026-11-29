@@ -1,0 +1,235 @@
+{
+ "items": {
+  "라리가": {
+   "q": "라리가",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 29 Nov 2026 09:10:00 -0800",
+   "news": [
+    {
+     "title": "라리가 우승 향방, 12월 3일 갈린다",
+     "url": "https://weekly.donga.com/List/article/all/11/6479596/1",
+     "source": "주간동아"
+    },
+    {
+     "title": "\"음바페 퇴장시킨 그 심판이 권력 과시\" '다이빙 퇴장' 벨링엄 감싼 무리뉴... 레알, 알라베스에 1-2패 '10연승 끝'",
+     "url": "https://www.chosun.com/sports/world-football/2026/11/29/GA2GMNJZGFSGKZTEMEYDONJSMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "레알 마드리드의 굴욕적인 하루, 이강인에게 순위 밀리고 벨링엄은 다이빙하다 퇴장...알라베스에 1-2 충격패→리그 3위 추락 - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/202611290945775293O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "아스날": {
+   "q": "아스날",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sun, 29 Nov 2026 08:40:00 -0800",
+   "news": [
+    {
+     "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
+     "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398",
+     "source": "Manchester City FC"
+    },
+    {
+     "title": "“우리는 아직 그 수준에 도달하지 못했다”…우승도 성에 차지 않는 아르테타, 맨시티의 ‘승점 100’ 기록에 도...",
+     "url": "https://sports.khan.co.kr/article/202611280937003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "5연속 무승→경기장에서 분노 폭발! 부쩍 화 많아진 홀란드 감싼 마레스카 감독, \"지면 화나는 건 당연한 일\"",
+     "url": "https://yourfield.nexon.com/today/view/2025052909553739381?type=all",
+     "source": "Your Field"
+    }
+   ]
+  },
+  "arsenal vs man city": {
+   "q": "arsenal vs man city",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 29 Nov 2026 07:50:00 -0800",
+   "news": [
+    {
+     "title": "Arsenal vs Man City LIVE: Premier League score, commentary, stats & updates",
+     "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t",
+     "source": "BBC"
+    },
+    {
+     "title": "Team news: Raya back, Rice out for Man City game",
+     "url": "https://www.arsenal.com/news/team-news-raya-back-rice-out-for-man-city-game-avJs16B5u48x",
+     "source": "Arsenal.com"
+    },
+    {
+     "title": "Sky Bet free bet offer: 60/1 on a goal to be scored in Arsenal v Man City",
+     "url": "https://sports.yahoo.com/betting/articles/sky-bet-free-bet-offer-120133824.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  "피에르에므리크 오바메양": {
+   "q": "피에르에므리크 오바메양",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 29 Nov 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Pierre-Emerick Aubameyang slots in the goal for Deportivo La Coruña",
+     "url": "https://www.espn.com/video/clip/_/id/50633266/pierre-emerick-aubameyang-slots-goal-deportivo-la-coruna",
+     "source": "ESPN"
+    },
+    {
+     "title": "Aubameyang Sets LaLiga Record Against Former Club Barcelona",
+     "url": "https://cwibc.co.id/en/aubameyang-laliga-record-barcelona",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Aubameyang dances on Barcelona's ruins and breaks a historic record",
+     "url": "https://www.goal.com/en/news/aubameyang-dances-on-barcelona-s-ruins-and-breaks-a-historic-record/bltb373f5714ea4405e",
+     "source": "Goal.com"
+    }
+   ]
+  },
+  "바르셀로나": {
+   "q": "바르셀로나",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Sun, 29 Nov 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
+     "url": "https://www.yna.co.kr/view/AKR20261129007100007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\" - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/202611291445777390O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "손흥민·이강인의 ‘7-7-7’ 마법...축구가 선물한 '행복' [박순규의 창]",
+     "url": "https://news.tf.co.kr/read/soccer/2394685.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  "김재윤": {
+   "q": "김재윤",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 29 Nov 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'세이브왕' 삼성 김재윤, 35세이브 후 \"내년엔 한국시리즈 우승 마운드 지키고 싶다\"",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288842",
+     "source": "톱스타뉴스"
+    },
+    {
+     "title": "'KBO 통산 SV 4위' 초특급 마무리, 36세에 '끝내' 첫 구원왕 타이틀 따내다 \"정말 받고 싶었던 상\" 감격 [잠실 현장] - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/26/2026112613151369658",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "크리스탈 팰리스": {
+   "q": "크리스탈 팰리스",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 29 Nov 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
+     "url": "https://www.yna.co.kr/view/AKR20261129017900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "12경기 1승 27실점 골득실 -13, 이대로라면 최종 승점 고작 25점→95년 전 강등 악몽 재현 위기...맨유 강등, 더 이상 농담 아니다 - 머니투데이",
+     "url": "https://www.mt.co.kr/sports/2026/11/29/202611290436770679O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "\"맨유라는 이름이 강등 막아주지 않아\" 포체티노의 충격 발언...리그 19위 추락에 선수단 겨냥 \"생각부터 바꿔라\" 일갈",
+     "url": "https://www.chosun.com/sports/world-football/2026/11/29/GZSTKMJQGEYDSNDDMVRTQYLGME/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "deportivo vs barcelona": {
+   "q": "deportivo vs barcelona",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 29 Nov 2026 06:30:00 -0800",
+   "news": [
+    {
+     "title": "El calendario de los próximos 5 partidos del Barcelona tras vencer al Deportivo de la Coruña (1-5)",
+     "url": "https://www.si.com/es-us/el-calendario-de-los-proximos-5-partidos-del-barcelona-tras-vencer-al-deportivo-de-la-coruna-1-5",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Raphinha, doblete en Riazor y líder del Pichichi con 16 goles",
+     "url": "https://www.tufutbolero.com/novedades/raphinha-doblete-en-riazor-y-lider-del-pichichi-con-16-goles-1f67fa",
+     "source": "Tu Futbolero"
+    },
+    {
+     "title": "Los regalos se agradecen",
+     "url": "https://as.com/futbol/los-regalos-se-agradecen-f202611-n/",
+     "source": "Diario AS"
+    }
+   ]
+  },
+  "프리미어리그 경기": {
+   "q": "프리미어리그 경기",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 29 Nov 2026 06:30:00 -0800",
+   "news": [
+    {
+     "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
+     "url": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그",
+     "url": "https://www.vietnam.vn/ko/lich-thi-dau-bong-da-hom-nay-29-11-ngoai-hang-anh-la-liga-serie-a-va-v-league",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "유럽 ​​축구 경기 일정: 맨체스터 유나이티드, 레알 마드리드, 파리 생제르맹 경기 개최.",
+     "url": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-man-united-real-madrid-psg-thi-dau",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  "rsa": {
+   "q": "rsa",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 29 Nov 2026 06:30:00 -0800",
+   "news": [
+    {
+     "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+     "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Can AI crack encryption?",
+     "url": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
+     "source": "Financial Times"
+    },
+    {
+     "title": "Claude AI Responds to Chamath Palihapitiya’s Claim That AI Could Break Bitcoin",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/claude-ai-responds-chamath-palihapitiya-154743227.html",
+     "source": "Yahoo Finance"
+    }
+   ]
+  }
+ },
+ "updated": "2026-11-30 03:21"
+}
