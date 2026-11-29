@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 10:42",
+ "updated": "2026-11-29 21:41",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,175 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "‘Very Important 48 Hours’ for Bitcoin: Analysts Map the Make-or-Break Levels",
+   "url": "https://cryptopotato.com/very-important-48-hours-for-bitcoin-analysts-map-the-make-or-break-levels/",
+   "published": "2026-11-29T12:30:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
+   "url": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T11:45:52+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“디지털자산법은 현대판 금난전권” …강형구 교수, 은행 과반 · 거래소 지분 제한 비판",
+   "url": "https://www.blockmedia.co.kr/archives/1171901?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T11:37:20+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms",
+   "url": "https://cryptopotato.com/bitcoin-etfs-see-1-64b-in-weekly-net-outflows-as-negative-record-looms/",
+   "published": "2026-11-29T11:35:02+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "AI agents can already move money — who is accountable when they get it wrong?",
+   "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-29T11:30:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "증안펀드 10조7600억원 가동 초읽기⋯금융사, 출자금 납입키로",
+   "url": "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T11:06:40+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“AI가 비트코인 무력화 할 수학 난제 해결 루머” ⋯ 갤럭시 “근거 없는 추측”",
+   "url": "https://www.blockmedia.co.kr/archives/1171894?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T10:43:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+   "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-29T10:38:00+00:00",
+   "coins": [
+    "BNB",
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[코인 크라임] “몸값은 모네로로” 노르웨이 ‘2000억 자산가’ 아내 납치 미스터리",
+   "url": "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T10:00:27+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "This Week’s Biggest Winners and Losers Revealed as BTC Dips Below $59K: Weekend Watch",
+   "url": "https://cryptopotato.com/this-weeks-biggest-winners-and-losers-revealed-as-btc-dips-below-59k-weekend-watch/",
+   "published": "2026-11-29T09:55:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
+   "url": "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T09:02:13+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Gold Hits Most Oversold Level Since 2013: Here’s Why It Matters for BTC",
+   "url": "https://cryptopotato.com/gold-hits-most-oversold-level-since-2013-heres-why-it-matters-for-btc/",
+   "published": "2026-11-29T08:54:48+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+   "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-29T07:55:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "World Liberty Dumped ETH to Defend WLFI Loan but WLFI Crashes to Another ATL",
+   "url": "https://cryptopotato.com/world-liberty-dumped-eth-to-defend-wlfi-loan-but-wlfi-crashes-to-another-atl/",
+   "published": "2026-11-29T06:51:01+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Which Crypto Will Perform Best in December: 3 AIs Weigh In",
+   "url": "https://cryptopotato.com/which-crypto-will-perform-best-in-december-3-ais-weigh-in/",
+   "published": "2026-11-29T04:55:26+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "블룸버그 “미국 비트코인 보유자 5000만명…ETF 투자자의 2.5배”",
+   "url": "https://www.blockmedia.co.kr/archives/1171880?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T04:03:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "바이낸스, SK하이닉스 주식 토큰 배당금 재투자 지원",
+   "url": "https://www.blockmedia.co.kr/archives/1171873?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T03:30:08+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "바이낸스, 비트코인 7500개 SAFU서 회수…5억달러 USDC 투입",
+   "url": "https://www.blockmedia.co.kr/archives/1171871?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T02:32:44+00:00",
+   "coins": [
+    "BTC",
+    "USDC"
+   ],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "지캐시 한 달 새 반토막…고점 대비 54% 하락",
@@ -139,7 +308,7 @@
    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
    "published": "2026-11-28T20:33:47+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 3
   },
   {
    "source": "CoinDesk",
@@ -211,174 +380,6 @@
    "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
    "url": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
    "published": "2026-11-28T15:16:48+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
-   "url": "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them",
-   "published": "2026-11-28T14:01:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-   "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-   "published": "2026-11-28T14:00:00+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-28T13:55:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "XRP Ledger Just Got Its Missing Piece, but XRP Still Trades Like BTC’s Sidekick: Deaton",
-   "url": "https://cryptopotato.com/xrp-ledger-just-got-its-missing-piece-but-xrp-still-trades-like-btcs-sidekick-deaton/",
-   "published": "2026-11-28T13:31:29+00:00",
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-   "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-28T13:28:00+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-   "published": "2026-11-28T13:02:18+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "WLFI’s Rollercoaster Intensifies as Bitcoin (BTC) Loses $60K Support: Weekend Watch",
-   "url": "https://cryptopotato.com/wlfis-rollercoaster-intensifies-as-bitcoin-btc-loses-60k-support-weekend-watch/",
-   "published": "2026-11-28T12:00:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-   "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-28T10:31:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Whales Are Doing Something They Didn’t Do in the 2018 or 2022 Bear Markets",
-   "url": "https://cryptopotato.com/bitcoin-whales-are-doing-something-they-didnt-do-in-the-2018-or-2022-bear-markets/",
-   "published": "2026-11-28T09:50:56+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "published": "2026-11-28T09:32:51+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "[코생지] 하락장세 속 낙폭 줄인 알트코인⋯매수세 회복 관건은 12월 FOMC",
-   "url": "https://www.blockmedia.co.kr/archives/1169790?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T09:32:18+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Biggest US Bank Failure in Over Two Years: United Fidelity Shut Down With $5.9B in Assets",
-   "url": "https://cryptopotato.com/biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-5-9b-in-assets/",
-   "published": "2026-11-28T08:18:42+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-   "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-28T07:43:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "WLFI Collapses 54% as World Liberty’s ‘Strategic Reserve’ Dumps $20M in ETH",
-   "url": "https://cryptopotato.com/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth/",
-   "published": "2026-11-28T06:53:18+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "This Trader Just Told XRP Holders to Stop Trusting Chart-Only Bears",
-   "url": "https://cryptopotato.com/this-trader-just-told-xrp-holders-to-stop-trusting-chart-only-bears/",
-   "published": "2026-11-28T04:50:35+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-   "published": "2026-11-28T04:11:00+00:00",
-   "coins": [
-    "BTC",
-    "USDT"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인, 6만달러 재돌파…변동성 장세 지속",
-   "url": "https://www.blockmedia.co.kr/archives/1171730?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T04:09:41+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "한·중·일·아세안, 국경 간 디지털결제 실무그룹 꾸린다(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T04:03:30+00:00",
    "coins": [],
    "coverage": 0
   }

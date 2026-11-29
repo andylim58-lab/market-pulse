@@ -336,7 +336,7 @@
    "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
    "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated.",
    "published": "2026-11-27T20:46:02+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -984,7 +984,7 @@
    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
    "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
    "published": "2026-11-28T20:33:47+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/": {
@@ -1121,9 +1121,207 @@
    "published": "2026-11-28T21:45:54+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "AI agents can already move money — who is accountable when they get it wrong?",
+   "url": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create.",
+   "published": "2026-11-29T11:30:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+   "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%.",
+   "published": "2026-11-29T10:38:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BNB",
+    "USDT"
+   ]
+  },
+  "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+   "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
+   "published": "2026-11-29T07:55:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/very-important-48-hours-for-bitcoin-analysts-map-the-make-or-break-levels/": {
+   "source": "CryptoPotato",
+   "title": "‘Very Important 48 Hours’ for Bitcoin: Analysts Map the Make-or-Break Levels",
+   "url": "https://cryptopotato.com/very-important-48-hours-for-bitcoin-analysts-map-the-make-or-break-levels/",
+   "summary": "A monthly close above $58,000 is necessary for BTC to avoid a structural breakdown.",
+   "published": "2026-11-29T12:30:54+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-etfs-see-1-64b-in-weekly-net-outflows-as-negative-record-looms/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms",
+   "url": "https://cryptopotato.com/bitcoin-etfs-see-1-64b-in-weekly-net-outflows-as-negative-record-looms/",
+   "summary": "The Ethereum ETFs we also deep in the red, without a single day with more net inflows.",
+   "published": "2026-11-29T11:35:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/this-weeks-biggest-winners-and-losers-revealed-as-btc-dips-below-59k-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "This Week’s Biggest Winners and Losers Revealed as BTC Dips Below $59K: Weekend Watch",
+   "url": "https://cryptopotato.com/this-weeks-biggest-winners-and-losers-revealed-as-btc-dips-below-59k-weekend-watch/",
+   "summary": "WLFI and RAIN stand in one corner, while BTW is the leader in the other.",
+   "published": "2026-11-29T09:55:29+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/gold-hits-most-oversold-level-since-2013-heres-why-it-matters-for-btc/": {
+   "source": "CryptoPotato",
+   "title": "Gold Hits Most Oversold Level Since 2013: Here’s Why It Matters for BTC",
+   "url": "https://cryptopotato.com/gold-hits-most-oversold-level-since-2013-heres-why-it-matters-for-btc/",
+   "summary": "Bitcoin's $55K dip came days before gold's latest leg down. This is the wrong order for a bottom, according to Benjamin Cowen.",
+   "published": "2026-11-29T08:54:48+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/world-liberty-dumped-eth-to-defend-wlfi-loan-but-wlfi-crashes-to-another-atl/": {
+   "source": "CryptoPotato",
+   "title": "World Liberty Dumped ETH to Defend WLFI Loan but WLFI Crashes to Another ATL",
+   "url": "https://cryptopotato.com/world-liberty-dumped-eth-to-defend-wlfi-loan-but-wlfi-crashes-to-another-atl/",
+   "summary": "The project xlaimed that it sold ETH to cut its loan's liquidation price by nearly 70%, yet WLFI still tanked to another low hours later.",
+   "published": "2026-11-29T06:51:01+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/which-crypto-will-perform-best-in-december-3-ais-weigh-in/": {
+   "source": "CryptoPotato",
+   "title": "Which Crypto Will Perform Best in December: 3 AIs Weigh In",
+   "url": "https://cryptopotato.com/which-crypto-will-perform-best-in-december-3-ais-weigh-in/",
+   "summary": "Gemini and Perplexity shared the same thesis.",
+   "published": "2026-11-29T04:55:26+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso": {
+   "source": "Bitcoin Magazine",
+   "title": "Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso",
+   "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+   "summary": "▶ Bitcoin Magazine Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso Tommaso Mancuso — President & CIO of 3iQ — joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. This post Inside Bhutan’s Bitcoin Strategy w/ 3iQ’s Tommaso Mancuso f",
+   "published": "2026-11-28T15:00:12+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
+   "url": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 엑스알피(XRP)의 기반 블록체인인 XRP레저(XRPL)의 온체인 활동이 11월 들어 급증했다가 월말로 갈수록 둔화하고 있다. 일일 결제 건수가 월초 고점 대비 68% 가까이 감소했다. 신규 계정 생성 건수도 절반 이상 줄었다. 29일 블록체인 데이터 플랫폼 엑스알피스캔(XRPSCAN)과 관련 외신에 따르면 지난 27일 XRP레저의 일일 결제 건수는 52만1986건으로 집계됐다. 지난 3일 기록한 161만9415건 대비 67.8% 감소한 [...]",
+   "published": "2026-11-29T11:45:52+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171901?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“디지털자산법은 현대판 금난전권” …강형구 교수, 은행 과반 · 거래소 지분 제한 비판",
+   "url": "https://www.blockmedia.co.kr/archives/1171901?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 강형구 한양대 교수가 디지털자산기본법에 담긴 스테이블코인 발행사의 은행 과반 지분 요건과 디지털자산 거래소 대주주 지분 제한을 비판했다. 금융안정과 이용자 보호라는 공익적 명분이 기존 금융권의 진입 독점을 정당화하는 수단으로 작용할 수 있다는 지적이다. 강 교수는 29일 자신의 페이스북을 통해 정부가 최근 내놓은 디지털자산법의 문제점을 조목조목 지적하고, 대안을 제시했다. 미국 경제학자 브루스 얀들이 [...]",
+   "published": "2026-11-29T11:37:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "증안펀드 10조7600억원 가동 초읽기⋯금융사, 출자금 납입키로",
+   "url": "https://www.blockmedia.co.kr/archives/1171898?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 금융권이 10조7600억원 규모의 증권시장안정펀드(증안펀드) 가동 준비에 본격 착수했다. 기존 출자 약정액을 납입하기로 뜻을 모은 가운데 펀드 가동 요건을 재정비하고 규모를 최대 20조원대로 확대하는 방안도 검토 중이다. 29일 증안펀드 투자관리위원회는 이날 오후 서울 여의도 한국증권금융 사옥에서 회의를 열고 기존 출자 약정액에 대한 캐피털콜(자금 납입 요청)을 진행하기로 결정한 것으로 전해졌다. 회의에는 5대 금융지주 [...]",
+   "published": "2026-11-29T11:06:40+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171894?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“AI가 비트코인 무력화 할 수학 난제 해결 루머” ⋯ 갤럭시 “근거 없는 추측”",
+   "url": "https://www.blockmedia.co.kr/archives/1171894?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 인공지능(AI)이 기존 암호체계를 무력화할 기술을 확보했다는 소문이 사실일까? 갤럭시 리서치는 이를 뒷받침할 과학적 증거가 없다며 투자자들의 과도한 공포를 경계했다. 알렉스 손(Alex Thorn) 갤럭시 리서치 연구원은 29일(현지시각) X(옛 트위터)를 통해 최근 확산한 AI 암호 해독설의 출처와 전파 과정을 분석했다. 소문이 익명의 제보와 확인되지 않은 게시물을 통해 증폭됐다는 설명이다. 손 연구원은 “실제 증명은 [...]",
+   "published": "2026-11-29T10:43:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인 크라임] “몸값은 모네로로” 노르웨이 ‘2000억 자산가’ 아내 납치 미스터리",
+   "url": "https://www.blockmedia.co.kr/archives/1171457?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 2018년 10월31일. 노르웨이 수도 오슬로 인근 뢰렌스코그(Lørenskog)의 한 저택. 집으로 돌아온 톰 하겐은 아내 안네-엘리사베트(Anne-Elisabeth) 대신 협박 편지 한 통을 발견했다. 편지에는 “아내를 납치했다”는 글과 함께 몸값으로 900만유로(당시 약 116억원)를 요구하는 내용이 담겨 있었다. 톰은 재산이 17억크로네(약 2338억원)에 달하는 백만장자 사업가였다. 사건 발생 8년이 지난 지금까지 안네-엘리사베트의 행방은 묘연하다. 몸값으로 요구된 금액의 [...]",
+   "published": "2026-11-29T10:00:27+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 주말 5만8000달러대로 밀려⋯WLFI 급락 등 투심 위축",
+   "url": "https://www.blockmedia.co.kr/archives/1171889?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 주말 5만8000달러대로 밀려났다. 현물 상장지수펀드(ETF) 자금 이탈과 기관 매도세가 이어지면서 투자심리가 위축된 모습이다. 시장에서는 추가 하락 가능성과 바닥 형성 전망이 엇갈리고 있다. 29일 오후 6시 현재 비트코인은 24시간 전보다 0.86% 하락한 5만8983.40달러에 거래됐다. 최근 한 달간 가파른 하락세를 보인 비트코인은 주말에도 뚜렷한 반등 동력을 확보하지 못했다. 디지털자산 시장의 공포·탐욕 지수는 8로 [...]",
+   "published": "2026-11-29T09:02:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171880?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "블룸버그 “미국 비트코인 보유자 5000만명…ETF 투자자의 2.5배”",
+   "url": "https://www.blockmedia.co.kr/archives/1171880?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이혜연 기자] 미국에서 비트코인을 직접 보유한 투자자 수가 비트코인 상장지수펀드(ETF)를 통해 투자하는 이들보다 2.5배 더 많다는 분석이 나왔다. 블룸버그 선임 ETF 분석가 에릭 발추나스는 지난 28일(현지시각) 미국 내 비트코인 보유자가 약 5000만명에 달하며, 비트코인 ETF 보유자는 약 2000만명 수준이라고 밝혔다. 이는 비트코인에 대한 개인 투자자들의 광범위한 직접 소유 선호를 보여주는 지표로 해석된다. 발추나스는 자신의 [...]",
+   "published": "2026-11-29T04:03:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171873?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "바이낸스, SK하이닉스 주식 토큰 배당금 재투자 지원",
+   "url": "https://www.blockmedia.co.kr/archives/1171873?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이혜연 기자] 세계 최대 디지털자산(가상자산) 거래소 바이낸스가 SK하이닉스와 골드만삭스, 줌 커뮤니케이션즈 주식을 따라가는 토큰화 주식 상품의 현금 배당금을 현금 대신 같은 상품의 추가 수량으로 돌려주기로 했다. 바이낸스는 지난 27일(현지시각) 공식 텔레그램 공지 채널을 통해 자사 토큰화 주식 서비스 bStocks의 SKHYB, GSB, ZMB 상품 보유자를 대상으로 이 같은 방침을 밝혔다. 세 상품은 각각 SK하이닉스(SKHY), 골드만삭스 [...]",
+   "published": "2026-11-29T03:30:08+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171871?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "바이낸스, 비트코인 7500개 SAFU서 회수…5억달러 USDC 투입",
+   "url": "https://www.blockmedia.co.kr/archives/1171871?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이혜연 기자] 세계 최대 디지털자산 거래소 바이낸스가 사용자 보호기금인 SAFU의 자산 구성을 변경한다. 비트코인(BTC) 7500개를 기금에서 회수하고, 대신 5억달러 규모의 유에스디코인(USDC)을 투입한다. 바이낸스는 28일(현지시각) 공지를 통해 SAFU에 보관된 비트코인 7500개를 자체 준비금으로 이동하고, 회사 자금으로 5억달러 상당의 USDC를 추가한다고 밝혔다. 이번 조치는 비트코인을 시장에 매도하는 것이 아니다. 바이낸스 내부 계정 사이에서 자산을 이동하는 방식이다. [...]",
+   "published": "2026-11-29T02:32:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "USDC"
+   ]
   }
  },
- "updated": "2026-11-29 10:42",
+ "updated": "2026-11-29 21:41",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",
