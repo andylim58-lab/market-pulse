@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 02:50",
+ "updated": "2026-11-29 10:42",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,165 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "지캐시 한 달 새 반토막…고점 대비 54% 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1171869?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T01:40:08+00:00",
+   "coins": [
+    "ZEC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "트럼프 WLFI · USD1에 무슨 일? 가격 급락에 상폐 주장까지",
+   "url": "https://www.blockmedia.co.kr/archives/1171863?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T00:53:21+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "고점 대비 90% 빠진 헤데라…2030년 반등 가능성은",
+   "url": "https://www.blockmedia.co.kr/archives/1171845?utm_source=general&utm_medium=rss",
+   "published": "2026-11-29T00:36:12+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "러시아 벤처투자자, 2017년 테더 투자…지분 수십억달러",
+   "url": "https://www.blockmedia.co.kr/archives/1171844?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T23:56:31+00:00",
+   "coins": [
+    "ETH",
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "실물자산 토큰화 400억달러 육박…주식·금·ETF로 영역 확장",
+   "url": "https://www.blockmedia.co.kr/archives/1171843?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T23:32:50+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "클로드 AI, 사용자 작업물 임의 수정 논란…검열 의혹 확산",
+   "url": "https://www.blockmedia.co.kr/archives/1171840?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T23:11:08+00:00",
+   "coins": [
+    "ADA"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
+   "url": "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/",
+   "published": "2026-11-28T22:45:28+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 ETF, 11월 57억달러 유출…월간 최대(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1171838?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T22:36:41+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+   "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+   "published": "2026-11-28T22:09:15+00:00",
+   "coins": [
+    "ETH",
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "머스크 “구글, 스페이스X 컴퓨팅 자원 추가 임대 관심”",
+   "url": "https://www.blockmedia.co.kr/archives/1171836?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T21:54:04+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "저스틴 선 “WLFI·USD1 즉각 상장폐지해야”⋯규제당국 조사 요구(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1171834?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T21:51:11+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "TRX",
+    "USDC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "CZ, 넷플릭스 FTX 드라마에 반발⋯ “명예훼손” 법적 대응 검토",
+   "url": "https://www.blockmedia.co.kr/archives/1171832?utm_source=general&utm_medium=rss",
+   "published": "2026-11-28T21:45:54+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
+   "url": "https://cryptopotato.com/binance-hackers-have-moved-600m-through-thorchain-report/",
+   "published": "2026-11-28T20:37:23+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+   "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+   "published": "2026-11-28T20:33:47+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+   "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+   "published": "2026-11-28T19:06:11+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Hedge Funds Out, Advisors In: Who Really Owns the Bitcoin ETFs?",
+   "url": "https://cryptopotato.com/hedge-funds-out-advisors-in-who-really-owns-the-bitcoin-etfs/",
+   "published": "2026-11-28T18:22:09+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+   "url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+   "published": "2026-11-28T18:01:02+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "Decrypt",
    "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
@@ -98,7 +257,7 @@
    "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-11-28T13:28:00+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CoinDesk",
@@ -146,7 +305,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -222,167 +381,6 @@
    "published": "2026-11-28T04:03:30+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비탈릭, “설계도 공개 가능한 반도체 칩 개발해야”…하드웨어 지갑 해킹에 ‘오픈소스 반도체’ 강조",
-   "url": "https://www.blockmedia.co.kr/archives/1171408?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T03:30:34+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "바이낸스 출금 정상화…일부 네트워크는 ‘점검 중'(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1171720?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T03:25:36+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "S&P500, 추수감사절 주간 5.6% 급등…2008년 이후 최대",
-   "url": "https://www.blockmedia.co.kr/archives/1171710?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T02:19:08+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "러시아 2위 은행 VTB 비트코인 판매…미국 제재 속 거래 확대",
-   "url": "https://www.blockmedia.co.kr/archives/1171703?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T01:28:11+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "바이낸스, 브라질서 외환 인가…현지 세 번째 라이선스",
-   "url": "https://www.blockmedia.co.kr/archives/1171697?utm_source=general&utm_medium=rss",
-   "published": "2026-11-28T00:36:13+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "이더리움 적립식 투자도 손실…5년간 23.5% 마이너스",
-   "url": "https://www.blockmedia.co.kr/archives/1171676?utm_source=general&utm_medium=rss",
-   "published": "2026-11-27T23:42:59+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 지갑 추적 취약점 발견…30회 실험서 모두 식별",
-   "url": "https://www.blockmedia.co.kr/archives/1171675?utm_source=general&utm_medium=rss",
-   "published": "2026-11-27T23:07:43+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Solana (SOL) Suffers Its Worst Year So Far: Is More Pain Ahead?",
-   "url": "https://cryptopotato.com/solana-sol-suffers-its-worst-year-so-far-is-more-pain-ahead/",
-   "published": "2026-11-27T22:44:09+00:00",
-   "coins": [
-    "SOL"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-   "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-   "published": "2026-11-27T21:46:03+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-   "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T21:15:29+00:00",
-   "coins": [
-    "HYPE"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Binance Fully Lifts Withdrawal Suspension Four Weeks After $6.3B Hack",
-   "url": "https://cryptopotato.com/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-3b-hack/",
-   "published": "2026-11-27T21:05:00+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-   "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-   "published": "2026-11-27T20:46:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-   "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-   "published": "2026-11-27T19:46:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "This Is Why Arthur Hayes Expects a Volatile Weekend for Crypto",
-   "url": "https://cryptopotato.com/this-is-why-arthur-hayes-expects-a-volatile-weekend-for-crypto/",
-   "published": "2026-11-27T19:36:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-   "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-27T19:23:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-   "url": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-   "published": "2026-11-27T18:16:03+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-   "url": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560",
-   "published": "2026-11-27T18:13:45+00:00",
-   "coins": [
-    "BTC",
-    "USDT"
-   ],
-   "coverage": 1
   }
  ]
 }

@@ -213,7 +213,237 @@
      "source": "สยามรัฐ"
     }
    ]
+  },
+  "공매도": {
+   "q": "공매도",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sat, 28 Nov 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "금융당국 긴급회의에 쏠린 눈…증안펀드·공매도 불만 고조 [몇층이세요]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202611290900016372",
+     "source": "YTN"
+    },
+    {
+     "title": "증시 변동성 확대에 ‘증안펀드 20조원론’ 부상…공매도 금지는 신중론",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645650640",
+     "source": "마켓인"
+    },
+    {
+     "title": "이형일 부총리, 경제·금융 수장들과 환담",
+     "url": "https://www.news1.kr/photos/8235743",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "연금": {
+   "q": "연금",
+   "traffic": 20000,
+   "traffic_label": "20000+",
+   "pub": "Sat, 28 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645650640",
+     "source": "마켓인"
+    },
+    {
+     "title": "“더 넣은 돈은 0원인데, 노후자금 1.3억 껑충”…은퇴 시 수익률 2%p 격차",
+     "url": "https://stock.mk.co.kr/news/view/1207245",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "체불 사업주 대출 막고 퇴직금은 회사 밖에…'월급 지키기' 어디까지 왔나",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=355823",
+     "source": "녹색경제신문"
+    }
+   ]
+  },
+  "테슬라": {
+   "q": "테슬라",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 28 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "올해 들어 국내 신규 등록된 전동화 차량 80만대 돌파",
+     "url": "https://www.yna.co.kr/view/AKR20261127167600003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "전기차 75% 급성장에도…현대차·기아 안방 점유율 '뚝'",
+     "url": "https://www.fnnews.com/news/202611291014319091",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "전동화 차량 80만대 돌파했지만, 테슬라·BYD 등 수입 전기차 급부상",
+     "url": "https://www.etoday.co.kr/news/view/2654249",
+     "source": "이투데이"
+    }
+   ]
+  },
+  "lpga": {
+   "q": "lpga",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 28 Nov 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
+     "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/",
+     "source": "Breast Cancer Research Foundation | BCRF"
+    },
+    {
+     "title": "‘This Isn’t the Movies’: Former LPGA Star Opens Up on Biggest Career Heartbreak After Cancer Battle",
+     "url": "https://sports.yahoo.com/golf/articles/isn-t-movies-former-lpga-174433957.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Kim Kaufman plays on with perspective: ‘Life and golf don’t owe me anything’",
+     "url": "https://www.golfchannel.com/lpga/news/kim-kaufman-plays-on-with-perspective-after-breast-cancer",
+     "source": "Golf Channel"
+    }
+   ]
+  },
+  "배우": {
+   "q": "배우",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 28 Nov 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "故 박민재, 오늘(29일) 사망 2주기…32세에 멈춘 배우의 꿈",
+     "url": "https://www.mk.co.kr/news/hot-issues/12220841",
+     "source": "매일경제"
+    },
+    {
+     "title": "`고려거란전쟁` 故 박민재, 중국 여행 중 심정지 사망…오늘(29일) 2주기",
+     "url": "https://www.mydaily.co.kr/page/view/2026112910074217660",
+     "source": "마이데일리"
+    },
+    {
+     "title": "\"아주 긴 여행 떠나게 됐다\" 故 박민재, 사망 2주기…'작은 아씨들'·'고려거란전쟁' 남긴 발자취",
+     "url": "http://www.tvdaily.co.kr/read.php3?aid=17959114091811595002",
+     "source": "티브이데일리"
+    }
+   ]
+  },
+  "사랑이 온다": {
+   "q": "사랑이 온다",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 28 Nov 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "‘사랑이 온다’ 하석진♥안희연, “내 아들 돌려줘” 친모 등판 속 빛난 ‘기른 정’",
+     "url": "https://sports.khan.co.kr/article/202611282310003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "'사랑이 온다' 시청률 15.2% 토요일 전체 1위",
+     "url": "https://enter.etoday.co.kr/news/view/305921",
+     "source": "비즈엔터"
+    }
+   ]
+  },
+  "예산": {
+   "q": "예산",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 28 Nov 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "공원은 6배 늘었는데 관리인력은 고작 4명…검단 공원행정 ‘불균형’",
+     "url": "https://www.viva100.com/article/20261129500250",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "양인모 인천시의회 의원 “아라 센트럴파크 활용도 제고·검단권역 공원관리 예산 증액 시급”",
+     "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436036",
+     "source": "데일리스포츠한국"
+    },
+    {
+     "title": "인천시의회 양인모 의원, 아라 센트럴파크 개편·검단 공원 예산 증액 제안",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766061",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  "휴온스 pba 챔피언십": {
+   "q": "휴온스 pba 챔피언십",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 28 Nov 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승째",
+     "url": "https://www.chosun.com/sports/sports_general/2026/11/29/7LRD23XDXFE37CO4SOL3WDAWGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "정수빈, '20승 도전' 김가영 누르고 LPBA 6차투어 우승…시즌 2승",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887376",
+     "source": "뉴시스"
+    },
+    {
+     "title": "“휴온스PBA챔피언십 주인공은?” 김영원-레펀스, 이충복-신정주 4강 대결",
+     "url": "https://mkbn.mk.co.kr/news/sports/12220777",
+     "source": "mkbn.mk.co.kr"
+    }
+   ]
+  },
+  "조선민주주의인민공화국": {
+   "q": "조선민주주의인민공화국",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 28 Nov 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
+     "url": "https://www.yna.co.kr/view/MYH20261128008800038",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "통일부 정례브리핑",
+     "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156791165",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "트럼프, 관세 압박 재개...북, 전술핵 위협 노골화",
+     "url": "https://www.ytn.co.kr/_ln/0104_202611281028306733",
+     "source": "YTN"
+    }
+   ]
+  },
+  "순찰": {
+   "q": "순찰",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 28 Nov 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "근무 도중 순찰차 세워두고 ‘족구’ 시합···“경찰관 중징계는 정당”",
+     "url": "https://www.khan.co.kr/article/202611290900031",
+     "source": "경향신문"
+    },
+    {
+     "title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
+     "url": "https://www.yna.co.kr/view/AKR20261127159400054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "경찰 간부가 순찰 중 총기·무전기 방치하고 '족구'…\"정직 1개월 정당\"",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202611280022",
+     "source": "KBC광주방송"
+    }
+   ]
   }
  },
- "updated": "2026-11-29 02:50"
+ "updated": "2026-11-29 10:42"
 }
