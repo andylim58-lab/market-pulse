@@ -175,7 +175,7 @@
    "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
    "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
    "published": "2026-11-28T17:01:02+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/384126/russia-pigeons-icyborg-drones-you-can-now-hire-them": {
@@ -405,7 +405,7 @@
    "url": "https://cryptopotato.com/biggest-us-bank-failure-in-over-two-years-united-fidelity-shut-down-with-5-9b-in-assets/",
    "summary": "The failure comes with an uncomfortable regulatory history stretching back several years.",
    "published": "2026-11-28T08:18:42+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/wlfi-collapses-54-as-world-libertys-strategic-reserve-dumps-20m-in-eth/": {
@@ -532,9 +532,188 @@
    "coins": [
     "ZEC"
    ]
+  },
+  "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+   "published": "2026-11-29T23:10:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says": {
+   "source": "CoinDesk",
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "summary": "Deputy head Paulis Iļjenkovs said the A7 network hasn't slowed since its U.S. designation and flagged EU task force strain.",
+   "published": "2026-11-29T22:37:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto": {
+   "source": "CoinDesk",
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "summary": "Two states sought to bar Kalshi from their borders, and one succeeded last week.",
+   "published": "2026-11-29T22:22:44+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption": {
+   "source": "CoinDesk",
+   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+   "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+   "summary": "The 21-member group includes researchers from Stanford, MIT and Johns Hopkins. Coinbase says it has found no evidence of an immediate threat to crypto security.",
+   "published": "2026-11-29T18:27:05+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626": {
+   "source": "The Block",
+   "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+   "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
+   "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies.",
+   "published": "2026-11-29T21:21:22+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622": {
+   "source": "The Block",
+   "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+   "url": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622",
+   "summary": "Anthropic engineer Steve Weis, who drew attention to the group, said the group was not formed by the frontier AI lab.",
+   "published": "2026-11-29T19:53:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/novatech-founders-ordered-to-pay-1-37b-in-new-york-crypto-ponzi-case/": {
+   "source": "CryptoPotato",
+   "title": "NovaTech Founders Ordered to Pay $1.37B in New York Crypto Ponzi Case",
+   "url": "https://cryptopotato.com/novatech-founders-ordered-to-pay-1-37b-in-new-york-crypto-ponzi-case/",
+   "summary": "NovaTech's portal showed investor balances above $3 billion in May 2023, the month it collapsed, the complaint says. By then, the Petions had already sold their Florida home and fled to Panama.",
+   "published": "2026-11-29T22:55:08+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/tokenized-stocks-vs-traditional-brokers-is-wall-street-about-to-be-disrupted/": {
+   "source": "CryptoPotato",
+   "title": "Tokenized Stocks vs. Traditional Brokers: Is Wall Street About to Be Disrupted?",
+   "url": "https://cryptopotato.com/tokenized-stocks-vs-traditional-brokers-is-wall-street-about-to-be-disrupted/",
+   "summary": "The combined valued of tokenized stocks and ETFs in circulation has recently surpassed $4 billion, said CryptoRank, which creates a serious alternative for certain investors.",
+   "published": "2026-11-29T20:37:12+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/eu-targets-e50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china/": {
+   "source": "CryptoPotato",
+   "title": "EU Targets €50B Fund for AI and Quantum to Close Gap With US and China",
+   "url": "https://cryptopotato.com/eu-targets-e50b-fund-for-ai-and-quantum-to-close-gap-with-us-and-china/",
+   "summary": "The Quantum Act's own text sets no budget for the fund, and Brussels wants it running by 2028.",
+   "published": "2026-11-29T18:26:09+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171980?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움 고래, 5년 만에 5000ETH 이동…매도 나서나",
+   "url": "https://www.blockmedia.co.kr/archives/1171980?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 5년간 거래가 없었던 이더리움(ETH) 고래 지갑에서 약 830만달러 규모의 자산이 디지털자산 거래소와 연계된 지갑으로 이동했다. 이더리움 가격이 약세를 보이는 가운데 초기 투자자로 추정되는 고래의 움직임에 시장의 경계감이 커지고 있다. 30일 블록체인 데이터 분석업체 온체인렌즈(Onchain Lens)에 따르면 5년간 휴면 상태였던 이더리움 고래 지갑에서 5000ETH가 글로벌 디지털자산 거래소 크라켄과 연계된 지갑으로 이체됐다. 현재 시장 [...]",
+   "published": "2026-11-30T01:51:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171979?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 개미, 엔비디아·앤트로픽에 44억달러 베팅…나머지 주식은 팔았다",
+   "url": "https://www.blockmedia.co.kr/archives/1171979?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 개인투자자들의 자금이 엔비디아와 앤트로픽 등 인공지능(AI) 관련 종목에 집중되고 있다. 이달 들어 두 종목을 44억달러어치 순매수한 반면 나머지 개별 주식에서는 14억달러를 순매도한 것으로 나타났다. 그동안 증시가 하락할 때마다 저가 매수에 나섰던 개인투자자들이 일부 AI 종목을 제외하고는 반등을 매도 기회로 활용하고 있다는 분석이 나온다. 29일(현지시각) 시장조사업체 반다리서치(Vanda Research)에 따르면 미국 개인투자자들은 지난 [...]",
+   "published": "2026-11-30T01:29:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171970?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "한국거래소 상장공시시스템 악성코드 공격…138명 개인정보 유출",
+   "url": "https://www.blockmedia.co.kr/archives/1171970?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 한국거래소의 상장공시시스템이 악성코드 공격을 받아 138명의 개인정보가 외부로 유출됐다. 거래소는 침입 경로를 차단하고 시스템 보안 강화에 나섰다. 30일 한국거래소에 따르면 지난 27일께 상장공시시스템에 악성코드가 삽입되면서 시스템에 저장된 개인정보 일부가 외부로 유출된 것으로 확인됐다. 유출된 개인정보는 이름과 회사 전화번호 등 2개 항목이다. 피해 인원은 총 138명으로 거래소는 해당 정보주체에게 이메일 등을 통해 개인정보 [...]",
+   "published": "2026-11-30T00:43:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171967?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피 3% 급등해 5070선 회복…SK하이닉스 6%대 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1171967?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 코스피가 미국 기술주 반등과 증시안정펀드 확대 기대감에 힘입어 장 초반 3% 넘게 상승했다. 외국인이 3400억원 넘게 순매수한 가운데 SK하이닉스와 삼성전자 등 반도체 대형주가 지수 상승을 이끌고 있다. 30일 오전 9시20분 기준 코스피지수는 전 거래일보다 154.48포인트(3.14%) 오른 5070.16을 기록했다. 코스닥지수는 9.96포인트(1.40%) 상승한 718.95를 나타냈다. 유가증권시장에서는 외국인이 3438억원어치를 순매수하고 있다. 개인과 기관은 각각 2293억원, [...]",
+   "published": "2026-11-30T00:27:29+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171950?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인 8100만원대 회복…美·日 금리 인상 우려에 반등 제한",
+   "url": "https://www.blockmedia.co.kr/archives/1171950?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 간밤 글로벌 시장에서 6만달러선을 회복한 가운데 국내에서도 8100만원대를 되찾았다. 파생상품 시장에서는 숏스퀴즈에 따른 추가 상승 가능성이 거론된다. 다만 미국과 일본의 추가 금리 인상 우려가 위험자산에 부담으로 작용하는 가운데 이번 주 미국 고용지표가 시장의 주요 변수로 떠올랐다. 30일 오전 8시45분 기준(한국시각) 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 0.60% 오른 [...]",
+   "published": "2026-11-29T23:51:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1171938?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "日 기준금리 내년 2.25%까지 오르나…前 BOJ 임원 “12월 인상 가능성 높아”",
+   "url": "https://www.blockmedia.co.kr/archives/1171938?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 일본은행(BOJ)이 오는 12월 기준금리를 인상하고 내년에는 금리를 최대 2.25%까지 끌어올릴 수 있다는 전망이 나왔다. 인공지능(AI) 관련 기술주 급락에도 일본 경제가 침체에 빠질 가능성은 낮은 반면 에너지 가격 상승과 엔화 약세에 따른 물가 상승 압력은 여전히 크다는 분석이다. 30일 로이터통신에 따르면 마에다 에이지 전 일본은행 이사는 최근 인터뷰에서 주식시장의 조정이 크게 심화하지 않는 [...]",
+   "published": "2026-11-29T23:48:40+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171929?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 연준 금리 세 차례 더 올리나…이번 주 美 고용지표가 분수령",
+   "url": "https://www.blockmedia.co.kr/archives/1171929?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방준비제도(Fed·연준)의 12월 기준금리 인상이 기정사실화한 가운데 채권시장의 관심이 이번 주 발표될 고용지표에 쏠리고 있다. 물가 상승률이 시장 예상을 잇달아 웃돈 상황에서 고용시장마저 견조한 흐름을 보일 경우 연준의 긴축 기조가 장기화할 수 있어서다. 29일(현지시각) 블룸버그와 로이터 등 주요 외신에 따르면 미국 채권시장은 연준이 오는 12월9일 연방공개시장위원회(FOMC)에서 기준금리를 0.25%포인트 인상할 것으로 보고 있다. [...]",
+   "published": "2026-11-29T22:58:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 증시 바닥 다졌나…월가 “반등 신호에도 연준 금리 인상이 변수”",
+   "url": "https://www.blockmedia.co.kr/archives/1171927?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 뉴욕 증시가 추수감사절 연휴를 전후로 큰 폭으로 반등하면서 시장이 바닥을 다지고 있다는 분석이 나온다. 투자심리와 기관투자자들의 포지션이 위축된 상황에서 주가가 반등하기 시작했다는 점은 긍정적이다. 다만 미국 연방준비제도(Fed·연준)의 금리 인상 기조가 이어지는 만큼 이번 반등이 추가 하락에 앞선 일시적인 회복에 그칠 가능성도 제기된다. 29일(현지시각) 마켓워치에 따르면 지난주 뉴욕 증시에서 스탠더드앤드푸어스(S&P)500지수와 나스닥지수는 각각 [...]",
+   "published": "2026-11-29T22:30:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171924?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "증시안정펀드 20조원으로 확대 추진…이 대통령 “비정상적 변동성 대응해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1171924?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 국내 증시의 변동성이 확대되면서 금융권이 증시안정펀드(증안펀드) 규모를 기존 10조7600억원에서 20조원으로 확대하는 방안을 검토하고 있다. 이재명 대통령은 최근 증시 변동성이 비정상적으로 높은 수준이라며 적극적인 대응 필요성을 강조했다. 다만 증안펀드가 단기적으로 투자심리를 안정시킬 수는 있지만 근본적으로는 시장의 기초체력(펀더멘털)을 개선하는 것이 중요하다고 밝혔다. 29일(현지시각) 블룸버그통신에 따르면 국내 5대 금융지주는 증안펀드 출자 약정액을 각각 최대 2조원으로 [...]",
+   "published": "2026-11-29T22:11:32+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아담 백 “AI가 비트코인 암호체계 무너뜨린다? AI는 마법이 아니다”",
+   "url": "https://www.blockmedia.co.kr/archives/1171919?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI)의 수학적 난제 해결 능력이 향상되면서 비트코인(BTC)의 암호체계가 위협받을 수 있다는 우려가 제기됐다. 그러나 비트코인 초기 개발에 영향을 미친 암호학자 아담 백 블록스트림 최고경영자(CEO)는 최근 AI의 기술적 성과가 비트코인의 보안 체계를 무력화할 가능성은 낮다고 반박했다. 29일(현지시각) 백 CEO는 소셜미디어 엑스(X)를 통해 최근 AI의 수학적 성과가 비트코인의 핵심 암호 기술인 SHA-256 해시 함수와 [...]",
+   "published": "2026-11-29T21:51:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-11-30 03:21",
+ "updated": "2026-11-30 11:15",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",
