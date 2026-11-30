@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01 06:30",
+ "market_note": "11월 30일 오후 11시 33분(한국시간) 집계에서 전체 코인 시가총액은 약 2.04조 달러(24시간 -0.5%), 비트코인은 약 5만 9,316달러(7일 -7.0%), 점유율은 58.6%예요. 공포·탐욕 지수는 9(극도의 공포)입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "비트코인, 2022년 6월 이후 최악의 달 눈앞… ETF 11월 유출 약 57억 8,000만 달러",
+   "title_en": "Bitcoin ETFs near $6B in outflows before November’s final session",
+   "summary": [
+    "비트코인은 11월 마지막 거래일을 앞두고 월간 약 23% 하락해, 2022년 6월 이후 가장 부진한 달을 기록할 흐름이에요(집계 시점에 따라 약 25%로도 보도).",
+    "미국 현물 비트코인 ETF는 5주 연속 순유출로 11월에만 약 57억 8,000만 달러가 빠졌고, 총 순자산은 713억 4,000만 달러로 줄었어요."
+   ],
+   "why": "기관 자금 이탈과 극도의 공포가 겹친 구간이라, 코인 관련 마케팅과 투자 계획은 변동성을 전제로 잡아야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+   "published": "2026-11-30T09:09:56+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "스트래티지, MSCI 지수 제외 직전 비트코인 1,195개 추가 매수",
+   "title_en": "Strategy Inc Form 8-K (November 30, 2026)",
+   "summary": [
+    "스트래티지는 11월 23~29일 비트코인 1,195개를 약 7,150만 달러(평균 5만 9,842달러)에 사들여 보유량이 85만 2,500개가 됐고, 우선주 STRC도 약 2억 2,710만 달러어치 되샀어요.",
+    "MSCI는 11월 30일 장 마감 후 이 회사 주식을 지수에서 빼며, 지수 연동 펀드의 보유분은 약 1,300만 주(회사 추정, 보통주의 3.1%)로 알려졌어요."
+   ],
+   "why": "비트코인을 대량 보유한 기업의 자금 조달 여건이 나빠지면 시장의 큰 매수 주체가 약해질 수 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "U.S. SEC (Strategy 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526480940/mstr-20261130.htm",
+   "published": "2026-11-30T00:00:00+00:00",
+   "coverage": 5,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "바이낸스, 이용자 보호기금의 비트코인 7,500개 빼고 5억 달러 USDC 투입",
+   "title_en": "Binance Adds $500 Million USDC as SAFU Fund Reaches Halfway Mark",
+   "summary": [
+    "바이낸스는 11월 28일 이용자 보호기금(SAFU)에 5억 달러어치 USDC를 넣고 비트코인 7,500개를 회사 자금으로 옮기며, 구체적으로 밝히지 않은 규제 요건에 따른 내부 재배분이라고 설명했어요.",
+    "공개된 지갑 기준 잔액은 약 5억 달러로, 회사가 복원 목표로 내건 약 10억 달러의 절반 수준이고 완료 시점은 나오지 않았어요."
+   ],
+   "why": "거래소의 보호기금은 규모와 구성이 바뀔 수 있어, 자산을 맡기는 사업자는 공개 지갑과 후속 공지를 확인해야 해요.",
+   "coins": [
+    "BTC",
+    "USDC",
+    "BNB"
+   ],
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/regulation/65033",
+   "published": "2026-11-30T11:37:00+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bnb/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "바이낸스, 홍콩 상장 주식·ETF 1,000종 이상 거래 추가",
+   "title_en": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+   "summary": [
+    "바이낸스가 홍콩 증시에 상장된 주식과 ETF 1,000종 이상의 거래를 추가한다고 알려졌어요.",
+    "일부 종목은 토큰화 주식(bStocks)으로도 제공돼 24시간 거래할 수 있고, 실제 주식으로 전환도 가능해요."
+   ],
+   "why": "코인 거래소가 주식 중개 영역으로 넓어지면서 증권사와 투자 앱의 고객 확보 경쟁 구도가 달라질 수 있어요.",
+   "coins": [
+    "BNB"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+   "published": "2026-11-30T13:07:10+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "“AI가 암호체계 깼다” 주장에 독일 보안당국 검토 착수… 증거는 아직 없어",
+   "title_en": "Germany reviews AI encryption breach claims after Elon Musk's comments",
+   "summary": [
+    "한 AI 연구소가 RSA-2048 암호를 깼을 수 있다는 주장이 퍼지자 독일 연방정보보안청(BSI)이 검토에 들어갔으며, 구체적인 기술 증거는 제시되지 않았어요.",
+    "비트코인은 RSA가 아닌 다른 서명·해시 방식을 쓰고, 코인베이스도 블록체인 서명을 실제로 공격한 사례는 확인되지 않았다고 밝혔어요."
+   ],
+   "why": "확인되지 않은 보안 소문도 투자 심리를 흔들 수 있어, 고객 안내는 검증된 사실을 기준으로 준비하는 것이 좋아요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "crypto.news",
+   "url": "https://crypto.news/germany-reviews-ai-encryption-breach-claims-after-elon-musks-comments",
+   "published": "2026-11-30T15:38:00+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
