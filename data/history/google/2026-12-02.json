@@ -1,0 +1,235 @@
+{
+ "items": {
+  "한국은행 기준금리": {
+   "q": "한국은행 기준금리",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 1 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "title": "AI 거품론에도 금리 올린 한은에 블룸버그 “대담한 베팅, 통할지도”",
+     "url": "https://www.segye.com/newsView/20261201510930",
+     "source": "세계일보"
+    },
+    {
+     "title": "\"반도체만 웃고 골목은 운다\"…지표·체감경기 괴리 키우는 '낙수효과 실종'",
+     "url": "https://www.newsis.com/view/NISX20261201_0003890800",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[경제톡톡] 연간 수출 1조 달러…체감 경기는 왜 춥나?",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8726412",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "삼성중공업": {
+   "q": "삼성중공업",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 12:40:00 -0800",
+   "news": [
+    {
+     "title": "커지는 FLNG 시장…'명가' 삼성중공업, 순풍 달까",
+     "url": "https://www.mt.co.kr/industry/2026/12/02/2026120115484888273",
+     "source": "머니투데이"
+    },
+    {
+     "title": "삼성중공업, LNG운반선·셔틀탱커 5천354억원에 수주",
+     "url": "https://www.yna.co.kr/view/AKR20261201045500003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한기평, 삼성중공업 신용등급 'A'로 상향…실적·재무 개선",
+     "url": "https://marketin.edaily.co.kr/News/Read?newsId=03893366645674256",
+     "source": "마켓인"
+    }
+   ]
+  },
+  "삼성sdi": {
+   "q": "삼성sdi",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 1 Dec 2026 12:30:00 -0800",
+   "news": [
+    {
+     "title": "삼성SDI, 소듐 배터리 수명 연장 기술 개발",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375538",
+     "source": "전기신문"
+    },
+    {
+     "title": "삼성SDI, 나트륨 전지 기술 장벽 넘는다…수명 18배 늘린 독자 기술 확보",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=849068",
+     "source": "제민일보"
+    },
+    {
+     "title": "'드디어 날아가나요'…80만원 간다더니 분위기 심상치 않다",
+     "url": "https://www.hankyung.com/article/2026120108496",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "휴머노이드 로봇": {
+   "q": "휴머노이드 로봇",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 12:30:00 -0800",
+   "news": [
+    {
+     "title": "삼성전자, 내년 CES서 첫 휴머노이드 공개…현대차 ‘아틀라스’와 차이는?",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4048",
+     "source": "동아비즈니스리뷰"
+    },
+    {
+     "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁",
+     "url": "https://www.mt.co.kr/industry/2026/12/02/2026120119561134645",
+     "source": "머니투데이"
+    },
+    {
+     "title": "가정 넘어 호텔·공장으로…두 발로 걷는 ‘클로이드 군단’ 띄운다",
+     "url": "https://www.sedaily.com/article/20121436",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "새만금": {
+   "q": "새만금",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 1 Dec 2026 12:30:00 -0800",
+   "news": [
+    {
+     "title": "새만금 '재생에너지 특별선도단지' 추진…현대차 거점 포함",
+     "url": "https://www.newsis.com/view/NISX20261202_0003891554",
+     "source": "뉴시스"
+    },
+    {
+     "title": "새만금 'RE100 산단' 밑그림…재생에너지 선도단지 지정 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261201165100055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "새만금개발청-전북도 RE100산단 조성 청사진 제시",
+     "url": "https://www.etnews.com/20261201000468",
+     "source": "전자신문"
+    }
+   ]
+  },
+  "코번트리 대 입스위치": {
+   "q": "코번트리 대 입스위치",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 12:10:00 -0800",
+   "news": [
+    {
+     "title": "Coventry City vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
+     "source": "BBC"
+    },
+    {
+     "title": "Coventry vs Ipswich LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "url": "https://www.skysports.com/football/live-blog/13618401/coventry-vs-ipswich-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Coventry City vs Ipswich Town: Brandon Thomas-Asante double gives Sky Blues win",
+     "url": "https://www.bbc.co.uk/sport/football/live/cxm2mv8j8173t",
+     "source": "BBC"
+    }
+   ]
+  },
+  "박항서": {
+   "q": "박항서",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 1 Dec 2026 12:10:00 -0800",
+   "news": [
+    {
+     "title": "박항서 감독, 징계 복귀전서 3-0 완승…칸차나부리 1부 승격 도전 본격화",
+     "url": "https://www.goodmorningvietnam.co.kr/news/article.html?no=84900",
+     "source": "굿모닝베트남미디어"
+    },
+    {
+     "title": "태국 국민들은 박항서 감독에 대한 '혐오'에서 '사랑'으로 마음이 바뀌었다.",
+     "url": "https://www.vietnam.vn/ko/nguoi-thai-lan-chuyen-tu-ghet-sang-yeu-huan-luyen-vien-park-hang-seo",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "박항서 감독이 태국 대표팀에서 징계를 마치고 인상적인 복귀전을 치렀다.",
+     "url": "https://www.vietnam.vn/ko/ong-park-hang-seo-nguoc-dong-an-tuong-sau-an-phat-o-thai-lan",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  "천궁-2": {
+   "q": "천궁-2",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 1 Dec 2026 12:10:00 -0800",
+   "news": [
+    {
+     "title": "세계 방공망 11종 비교에 한국 천궁-II·L-SAM 올랐다…중동 실전 검증 효과",
+     "url": "https://www.g-enews.com/article/Global-Biz/2026/11/202611300703403713fbbec65dfb_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "中 무기 없는데 韓 천궁-Ⅱ·엘샘 나란히…아랍 매체가 주목한 방공체계 11종 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261130601022",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "한화·LIG, UAE ‘L-SAM’ 첫 수출 주도권 경쟁 본격화",
+     "url": "https://www.sentv.co.kr/article/view/sentv202611250164",
+     "source": "서울경제TV"
+    }
+   ]
+  },
+  "상속": {
+   "q": "상속",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 1 Dec 2026 12:00:00 -0800",
+   "news": [
+    {
+     "title": "李 때린 ‘빵집 꼼수상속’…75세 양변기 회장이 폭탄 맞았다",
+     "url": "https://www.joongang.co.kr/article/25481571",
+     "source": "중앙일보"
+    },
+    {
+     "title": "“재산 아닌 기술의 승계”…전기공사업계, 국회에 제도 개선 호소",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=375405",
+     "source": "전기신문"
+    },
+    {
+     "title": "가업상속공제 대상에 필수의료 병원은 유지",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/01/OXVIDX4YSBH7PKC5AGT5OUCTXA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "정책": {
+   "q": "정책",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 1 Dec 2026 11:50:00 -0800",
+   "news": [
+    {
+     "title": "中, 한국 등 49개국 무비자 정책 2028년 말까지 연장",
+     "url": "https://www.yna.co.kr/view/AKR20261201162200083",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "중국 무비자 여행 내년에도 가능하다…한국 등 49개국 대상 연장",
+     "url": "https://www.khan.co.kr/article/202612012011001",
+     "source": "경향신문"
+    },
+    {
+     "title": "내후년까지 상하이·베이징 등 무비자로 중국 여행 간다",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04293526645674256",
+     "source": "마켓인"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-02 07:00"
+}
