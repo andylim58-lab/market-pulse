@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:56",
+ "updated": "2026-12-01 18:38",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,334 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "국회, 디지털자산법 공청회 돌입…‘거래소 대주주 지분 제한’ 놓고 진통 예상",
+   "url": "https://www.blockmedia.co.kr/archives/1172697?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T09:30:47+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
+   "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+   "published": "2026-12-01T09:04:11+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 코스피 3거래일 연속 상승⋯비트코인 6만달러 탈환에도 ETF 5.5억달러 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1172699?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T09:00:32+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+   "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T08:49:40+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 5
+  },
+  {
+   "source": "블록미디어",
+   "title": "정무위, 3일 디지털자산법 공청회…정부안 등 13개 법안 논의",
+   "url": "https://www.blockmedia.co.kr/archives/1172688?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T08:41:20+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "이더파이·카스트 잇단 신뢰 논란…크립토 카드 분석가 “과도한 약속이 마케팅 수단으로”",
+   "url": "https://www.blockmedia.co.kr/archives/1172659?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T08:30:56+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+   "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T08:25:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Just Had Its Worst Month Since June 2022 After 23% November Plunge",
+   "url": "https://cryptopotato.com/bitcoin-just-had-its-worst-month-since-june-2022-after-23-november-plunge/",
+   "published": "2026-12-01T08:22:13+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 5
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 고래들 ‘매도 압력’ 줄었나⋯바이낸스 고래 입금 비중 11개월 만 최저",
+   "url": "https://www.blockmedia.co.kr/archives/1172671?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T08:15:01+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst",
+   "url": "https://cryptopotato.com/why-bitcoins-recovery-is-being-capped-by-recent-buyers-analyst/",
+   "published": "2026-12-01T07:32:21+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인·이더리움 ETF서 하루 5.5억달러 증발⋯블랙록 ‘역대급 엑소더스’",
+   "url": "https://www.blockmedia.co.kr/archives/1172647?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T07:30:57+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "AI에 돈 몰리며 ‘찬밥’됐나⋯ 블랙록 “자본 확보 경쟁, 비트코인 가격에 부담”",
+   "url": "https://www.blockmedia.co.kr/archives/1172640?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T07:00:08+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+   "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+   "published": "2026-12-01T06:53:44+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 5200선 안착…4거래일 연속 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1172652?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T06:52:53+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "‘AI 제왕’ 오픈AI의 굴욕…몸값 낮춰도 자금 조달 난항, 상장도 내년으로",
+   "url": "https://www.blockmedia.co.kr/archives/1172595?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T06:45:14+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "published": "2026-12-01T06:35:42+00:00",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "베리에이셔널, VAR 토큰 출시 임박?…공식 문서 면책 조항 추가",
+   "url": "https://www.blockmedia.co.kr/archives/1172585?utm_source=general&utm_medium=rss",
+   "published": "2026-12-01T06:30:53+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "House Democrats seek broader prediction market ban for top officials",
+   "url": "https://www.theblock.co/news/regulation/2026-12-01-house-democrats-seek-broader-prediction-market-ban-for-top-officials-448189",
+   "published": "2026-12-01T06:21:02+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+   "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
+   "published": "2026-12-01T05:41:39+00:00",
+   "coins": [
+    "ZEC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains",
+   "url": "https://cryptopotato.com/analyst-sees-no-xrp-all-time-high-in-2027-but-expects-gains/",
+   "published": "2026-12-01T05:13:30+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+   "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+   "published": "2026-12-01T05:08:21+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 5
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+   "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T04:30:35+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+   "published": "2026-12-01T04:30:00+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 5
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+   "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+   "published": "2026-12-01T04:24:06+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Binance Swaps SAFU Fund’s Last 7,500 Bitcoin for $500 Million USDC",
+   "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
+   "published": "2026-12-01T02:50:00+00:00",
+   "coins": [
+    "BTC",
+    "USDC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Trump Media Pays Off $883.5 Million Debt With Bitcoin-Backed Loan",
+   "url": "https://bitcoinmagazine.com/news/trump-media-pays-off-debt-bitcoin-loan",
+   "published": "2026-12-01T02:30:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Russia Bars ‘Unfriendly’ Foreigners From Buying Bitcoin and Crypto for Six Months",
+   "url": "https://bitcoinmagazine.com/news/russia-bars-unfriendly-foreigners-bitcoin",
+   "published": "2026-12-01T02:06:47+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
+   "url": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
+   "published": "2026-12-01T02:01:14+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+   "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-01T00:37:27+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-11-30T23:54:05+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+   "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+   "published": "2026-11-30T23:50:40+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "published": "2026-11-30T23:29:27+00:00",
+   "coins": [],
+   "coverage": 3
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+   "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+   "published": "2026-11-30T23:26:02+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CoinDesk",
+   "title": "U.S. Senate committee advances CFTC nominees to final vote",
+   "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+   "published": "2026-11-30T23:14:31+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "These 3 Crypto Founders Landed on Forbes’ 30 Under 30 Hall of Shame",
+   "url": "https://cryptopotato.com/these-3-crypto-founders-landed-on-forbes-30-under-30-hall-of-shame/",
+   "published": "2026-11-30T23:08:15+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "AI 거품론 진짜일까? 빅테크 말 대신 ‘닥터 코퍼’ 가격표를 보라",
@@ -32,7 +360,7 @@
    "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-11-30T22:42:35+00:00",
    "coins": [],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -42,7 +370,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -53,332 +381,6 @@
     "BTC"
    ],
    "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-   "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-   "published": "2026-11-30T22:19:34+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-   "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T22:16:24+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "코스모스, ATOM 인플레이션 10% 환원 추진…과도한 발행량 제동",
-   "url": "https://www.blockmedia.co.kr/archives/1172386?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T22:05:32+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
-   "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
-   "published": "2026-11-30T22:02:28+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "블록미디어",
-   "title": "로빈후드, 내년 1월부터 美 주식 주말 거래 추진…‘24시간·365일’ 시대 성큼",
-   "url": "https://www.blockmedia.co.kr/archives/1172404?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T21:51:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 금·채권·달러] 연준 12월 금리 인상론에 미 국채금리·달러 동반 상승",
-   "url": "https://www.blockmedia.co.kr/archives/1172407?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T21:50:19+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Buda Hack Exposes Customer IDs and Contact Details of Nearly 190,000 Users",
-   "url": "https://cryptopotato.com/buda-hack-exposes-customer-ids-and-contact-details-of-nearly-190000-users/",
-   "published": "2026-11-30T21:36:34+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "리플 스테이블코인 28억달러 돌파…정작 75%는 이더리움서 유통",
-   "url": "https://www.blockmedia.co.kr/archives/1172385?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T21:30:58+00:00",
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case for a Bitcoin Bottom",
-   "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
-   "published": "2026-11-30T21:30:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-   "published": "2026-11-30T21:26:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕증시 마감] AI·기술주 반등에 일제히 상승…앤트로픽 7%↑·합병 기대감",
-   "url": "https://www.blockmedia.co.kr/archives/1172395?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T21:14:42+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-   "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T21:08:37+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황/마감] 증시 훈풍 속 홀로 울컥…비트코인 6만달러 하회",
-   "url": "https://www.blockmedia.co.kr/archives/1172392?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T21:02:42+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "published": "2026-11-30T20:38:01+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 5만8000달러 무너졌는데 채굴주는 14% 급등…AI에 쏠린 매수세",
-   "url": "https://www.blockmedia.co.kr/archives/1172382?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T20:33:41+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Robinhood’s Johann Kerbrat: Private Equity — Tokenization’s Next Frontier",
-   "url": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
-   "published": "2026-11-30T20:30:36+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "AI 쇼핑 에이전트 결제 115배 폭증…구매 비중은 아직 1% 미만",
-   "url": "https://www.blockmedia.co.kr/archives/1172381?utm_source=general&utm_medium=rss",
-   "published": "2026-11-30T20:29:24+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-   "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-   "published": "2026-11-30T20:26:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Is Struggling to Find a Bottom as Billions Flow Out of ETFs",
-   "url": "https://cryptopotato.com/bitcoin-is-struggling-to-find-a-bottom-as-billions-flow-out-of-etfs/",
-   "published": "2026-11-30T20:04:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "Decrypt",
-   "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-   "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
-   "published": "2026-11-30T19:36:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
-   "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
-   "published": "2026-11-30T19:30:11+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-   "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T19:26:45+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
-   "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
-   "published": "2026-11-30T19:15:26+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CoinDesk",
-   "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-   "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
-   "published": "2026-11-30T19:09:31+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-   "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-   "published": "2026-11-30T18:48:50+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Will Bitcoin (BTC) Crash Even More in December? 3 AIs Sound the Alarm",
-   "url": "https://cryptopotato.com/will-bitcoin-btc-crash-even-more-in-december-3-ais-sound-the-alarm/",
-   "published": "2026-11-30T18:46:29+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Matt Dines: Bitcoin and the “Dollar Squeeze” – Bitcoin’s 2027 Outlook",
-   "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
-   "published": "2026-11-30T18:33:13+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
-   "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
-   "published": "2026-11-30T18:03:17+00:00",
-   "coins": [],
-   "coverage": 3
-  },
-  {
-   "source": "Decrypt",
-   "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-   "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
-   "published": "2026-11-30T17:46:02+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Malaysia’s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
-   "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
-   "published": "2026-11-30T17:45:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Important Cardano News and ADA Price Update: November 30",
-   "url": "https://cryptopotato.com/important-cardano-news-and-ada-price-update-november-30/",
-   "published": "2026-11-30T17:23:10+00:00",
-   "coins": [
-    "ADA"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-11-30T17:12:32+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "Decrypt",
-   "title": "House Democrats Plan Bill to Ban President, Lawmakers and Justices From Prediction Markets",
-   "url": "https://decrypt.co/384257/house-democrats-plan-bill-to-ban-president-lawmakers-and-justices-from-prediction-markets",
-   "published": "2026-11-30T17:11:58+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-   "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-   "published": "2026-11-30T17:02:15+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
-   "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
-   "published": "2026-11-30T16:55:00+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 4
   }
  ]
 }
