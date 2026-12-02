@@ -220,7 +220,7 @@
    "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network.",
    "published": "2026-11-30T19:26:45+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "XRP"
    ]
@@ -309,7 +309,7 @@
    "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
    "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
    "published": "2026-12-01T16:17:59+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting": {
@@ -401,7 +401,7 @@
    "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
    "summary": "The ChatGPT maker is seeking up to $20 billion at a $1.25 trillion valuation and has pushed its planned IPO to the first half of 2027.",
    "published": "2026-12-01T12:11:49+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day": {
@@ -550,7 +550,7 @@
    "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
    "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
    "published": "2026-12-01T21:46:03+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy": {
@@ -568,7 +568,7 @@
    "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
    "summary": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
    "published": "2026-12-01T20:36:03+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking": {
@@ -577,7 +577,7 @@
    "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
    "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
    "published": "2026-12-01T20:16:02+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks": {
@@ -595,7 +595,7 @@
    "url": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
    "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents.",
    "published": "2026-12-01T18:06:51+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory": {
@@ -1134,7 +1134,7 @@
    "url": "https://cryptopotato.com/ripple-xrp-suffered-its-worst-november-ever-more-pain-in-december/",
    "summary": "Only one out of seven times was a negative November followed by a green December.",
    "published": "2026-12-01T12:30:13+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "XRP"
    ]
@@ -1517,9 +1517,274 @@
    "published": "2026-12-01T19:17:53+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+   "url": "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The temporary order applies only to future trades by users in New York, and comes a month before the court is set to hear arguments Jan. 8 on whether to impose broader restrictions.",
+   "published": "2026-12-02T04:57:34+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Amazon is entering an open-weight AI market that is being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba.",
+   "published": "2026-12-02T01:42:59+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+   "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buffett was a titan of finance and was dubbed the “Oracle of Omaha” for his decades of business success.",
+   "published": "2026-12-01T23:23:33+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "While the Fed is racing to finalize its stablecoin rules, three other US regulators said they are on track ahead of the GENIUS Act’s Jan. 18 effective date.",
+   "published": "2026-12-01T22:25:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Binance admits delay in firing executive over suspicious transfers",
+   "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+   "published": "2026-12-01T22:13:01+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21": {
+   "source": "CoinDesk",
+   "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+   "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+   "summary": "A New York judge approved the restriction, which Kalshi offered while fighting the state's attempt to shut it down.",
+   "published": "2026-12-02T07:13:47+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments": {
+   "source": "CoinDesk",
+   "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+   "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+   "summary": "CoinDesk traced the 23,444 addresses served with legal notices and found 94% were already empty. Another 19 still held about $1.1 billion in bitcoin stolen in October.",
+   "published": "2026-12-02T07:03:17+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish": {
+   "source": "CoinDesk",
+   "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+   "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+   "summary": "The drop in CME futures shorts looks bullish, but it mostly reflects the unwinding of a popular arbitrage trade that is also draining bitcoin ETFs.",
+   "published": "2026-12-02T05:16:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound": {
+   "source": "CoinDesk",
+   "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+   "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+   "summary": "Bitcoin swung between $59,500 and $61,400 as Asian stocks reversed early gains, and one analyst said November's ETF outflows show institutional demand has dried up.",
+   "published": "2026-12-02T04:49:30+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks": {
+   "source": "CoinDesk",
+   "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+   "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+   "summary": "The planned December launch is on hold after mathematical checks identified issues requiring fixes and independent verification. No funds were affected, and validators can restart the approval process once the work is complete.",
+   "published": "2026-12-02T04:39:13+00:00",
+   "coverage": 2,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation": {
+   "source": "CoinDesk",
+   "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+   "published": "2026-12-01T22:21:42+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans": {
+   "source": "Decrypt",
+   "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+   "url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
+   "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+   "published": "2026-12-01T22:36:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986": {
+   "source": "The Block",
+   "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+   "summary": "USD1's depegging coincided with a sharp decline in WLFI token following concerns surrounding a large WLFI-backed loan on Dolomite.",
+   "published": "2026-12-02T07:05:40+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336": {
+   "source": "The Block",
+   "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+   "summary": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more.",
+   "published": "2026-12-02T05:11:00+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC",
+    "HYPE"
+   ]
+  },
+  "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630": {
+   "source": "The Block",
+   "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+   "url": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
+   "summary": "Paolo Ardoino says the roughly $3 billion Tether has invested is now worth over $20 billion, with AI a priority next year.",
+   "published": "2026-12-02T02:19:17+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/vitalik-buterin-wants-new-cryptography-after-anthropics-lattice-papers/": {
+   "source": "CryptoPotato",
+   "title": "Vitalik Buterin Wants New Cryptography After Anthropic’s Lattice Papers",
+   "url": "https://cryptopotato.com/vitalik-buterin-wants-new-cryptography-after-anthropics-lattice-papers/",
+   "summary": "Anthropic says its new algorithm works only at key sizes far larger than any in real use and is slower than existing methods at normal sizes.",
+   "published": "2026-12-02T05:06:18+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://cryptopotato.com/fdic-chair-rejects-using-deposit-fund-for-stablecoin-bank-failures/": {
+   "source": "CryptoPotato",
+   "title": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures",
+   "url": "https://cryptopotato.com/fdic-chair-rejects-using-deposit-fund-for-stablecoin-bank-failures/",
+   "summary": "USD1 and USDtb are among the stablecoins named in the debate, as their issuing trust banks do not have federal deposit insurance in place.",
+   "published": "2026-12-01T22:44:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173138?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“비트코인 전부를 25달러에 줘도 안 산다”…버핏이 끝내 인정하지 않은 자산",
+   "url": "https://www.blockmedia.co.kr/archives/1173138?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] ‘오마하의 현인’ 워런 버핏 버크셔해서웨이 명예회장이 향년 96세로 별세하면서 생전 그가 남긴 비트코인(BTC) 관련 발언이 재조명되고 있다. ‘신기루’부터 ‘쥐약의 제곱’까지 가치투자의 대가는 비트코인을 향해 줄곧 날 선 비판을 쏟아냈다. 1일(현지시각) 버크셔해서웨이는 성명을 통해 버핏이 평화롭게 세상을 떠났다고 밝혔다. 버핏은 생전 디지털자산 업계 주요 인사들과 비트코인의 내재 가치에 대해 뚜렷한 견해 차이를 보였다. [...]",
+   "published": "2026-12-02T06:00:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1173116?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 디파이 시장 1년여 만에 84% 위축…레이어2 생태계서 자금 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1173116?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 비트코인(BTC)의 활용처를 확대하기 위해 등장한 레이어2(L2) 및 사이드체인 생태계에서 대규모 자금 이탈이 발생하고 있다. 비트코인 기반 디파이(DeFi·탈중앙화 금융) 시장 규모가 1년여 만에 80% 이상 감소한 가운데 관련 기술에 대한 시장의 관심도 빠르게 식고 있다. 1일(현지시각) 비트코인닷컴에 따르면, 디파이 데이터 플랫폼 디파이라마 기준 비트코인 디파이의 총예치자산(TVL)은 지난해 10월8일 85억8600만달러(약 11조3893억원)에서 이날 약 14억달러(1조8571억원)로 [...]",
+   "published": "2026-12-02T05:15:15+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1173126?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 반감기 가격마저 무너졌다…12년간 이어진 ‘상승 공식’ 깨지나",
+   "url": "https://www.blockmedia.co.kr/archives/1173126?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 약세장에서 직전 반감기 가격을 밑도는 이례적인 흐름을 보이고 있다. 과거에는 상승장이 끝나고 대규모 조정이 발생하더라도 직전 반감기 가격을 웃도는 수준에서 저점을 형성했다. 이번 사이클에서는 이러한 패턴이 깨지면서 비트코인의 4년 주기론에도 의문이 제기된다. 2일(현지시각) 디지털자산 시장 분석가 비트코인하이퍼(BitcoinHyper)는 반감기 기준 가격 대비 약세장 저점 월봉 차트에 따르면 비트코인은 2024년 반감기 기준 가격보다 [...]",
+   "published": "2026-12-02T05:11:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1173082?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "보먼 연준 부의장 “1월18일까지 지니어스법 최종 규칙 마련 어려워”",
+   "url": "https://www.blockmedia.co.kr/archives/1173082?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국의 스테이블코인 규제법인 지니어스법(GENIUS Act)의 발효를 앞두고 연방 규제기관별 세부 시행 규칙 마련에 속도 차이가 나타나고 있다. 통화감독청(OCC)이 이미 최종 규칙을 확정한 가운데 미 연방준비제도(Fed·연준)는 법률 발효 전까지 최종 규칙을 마련하기 어려울 것이라는 입장을 밝혔다. 미셸 보먼 연준 금융감독 담당 부의장은 1일(현지시각) 미국 하원 금융서비스위원회 청문회에서 지니어스법 발효일인 내년 1월18일까지 최종 규칙을 [...]",
+   "published": "2026-12-02T03:50:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173065?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "러트닉 미 상무장관, 엔비디아 청문회 출석 번복…공화당도 강제 소환 예고",
+   "url": "https://www.blockmedia.co.kr/archives/1173065?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 하워드 러트닉 미국 상무부 장관이 엔비디아의 대중국 인공지능(AI) 반도체 수출 관련 의혹을 다루는 의회 청문회 출석 결정을 번복했다. 이에 집권당인 공화당 내부에서도 러트닉 장관에 대한 강제 소환 움직임이 나타나고 있다. 팀 스콧 미국 상원 은행위원장(공화당)은 1일(현지시각) 성명을 통해 “내 요청에 따라 러트닉 장관은 은행위원회에서 증언하기로 동의했으나 이후 결정을 번복했다”며 “다음 주 청문회 [...]",
+   "published": "2026-12-02T02:45:38+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173058?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "국힘 박성훈 “디지털자산법 79% 하위법령 위임…당국 재량 과도”",
+   "url": "https://www.blockmedia.co.kr/archives/1173058?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 디지털자산기본법 정부안이 전체 조항의 약 80%를 하위법령에 위임하는 등 금융당국에 과도한 권한을 부여했다는 지적이 나왔다. 국회 정무위원회 소속 박성훈 국민의힘 의원은 2일 디지털자산기본법 제정안을 분석한 결과, 전체 140개 조항 가운데 111개(79.3%)가 세부 사항을 하위법령에 위임하고 있다고 밝혔다. 위임 횟수는 대통령령 361회, 금융위원회 고시 27회 등 총 388회에 달한다. 박 의원은 사업자 인가·지정 [...]",
+   "published": "2026-12-02T02:38:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173037?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 OCC 청장, USD1 디페깅 사태 들여다본다…”발행사 들여다볼 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1173037?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 통화감독청(OCC)이 도널드 트럼프 대통령 일가의 디지털자산 사업체 월드리버티파이낸셜(WLFI)의 스테이블코인 유에스디원(USD1) 디페깅 사태와 관련해 사실관계 파악에 나설 방침이다. 조너선 굴드 OCC 청장은 1일(현지시각) 미국 하원 금융서비스위원회 청문회에 출석해 달러 연동 스테이블코인의 디페깅이 규제 당국의 우려 사안에 해당하느냐는 질문에 “그렇다”며 “특정 스테이블코인이 달러 연동 가치를 상실한 정확한 이유를 파악할 필요가 있다”고 답했다. 이날 [...]",
+   "published": "2026-12-02T02:20:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173023?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "내일 모든 에어드랍이 종료된다면, 어디에서 거래할 것인가? – 071 Labs",
+   "url": "https://www.blockmedia.co.kr/archives/1173023?utm_source=general&utm_medium=rss",
+   "summary": "[071 Labs] 무기한 선물 탈중앙화 거래소(Perp DEX)들은 높은 거래량, 무료 거래 수수료, 다양한 금융자산, 포인트 보상 등 각기 다른 강점을 앞세워 경쟁하고 있다. 그러나 이러한 지표만으로 좋은 거래소를 판단할 수 있을까? 모든 인센티브가 사라진 이후에도 이용할 가치가 있는 거래소는 어떤 거래소일까? 1. 거래량과 수수료만으로 설명할 수 없는 거래소의 경쟁력 금융시장에서 속도는 단순한 편의성이 아닌 경제적 [...]",
+   "published": "2026-12-02T02:15:35+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173044?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "33% 폭등한 트럼프 코인 WLFI…‘청산 폭탄’ 피했지만 위기는 여전",
+   "url": "https://www.blockmedia.co.kr/archives/1173044?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 도널드 트럼프 미국 대통령 일가가 지원하는 월드리버티파이낸셜(WLFI) 토큰이 33% 넘게 급등했다. 자체 토큰을 담보로 받은 대출금을 상환하면서 대규모 강제 청산 우려가 완화된 영향이다. 다만 관계사의 부채와 유동성 문제, 정치적 불확실성은 여전히 남아 있다. 1일(현지시각) 더블록과 코인데스크에 따르면 월드리버티파이낸셜은 이날 탈중앙화 대출 프로토콜 돌로마이트에서 WLFI를 담보로 빌린 자금을 모두 상환하고 담보 토큰을 회수했다. [...]",
+   "published": "2026-12-02T02:00:45+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1173021?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "더 샌드박스, AI 게임 제작 플랫폼 ‘샌드박스 스튜디오’ 출시…SAND 활용처 확대",
+   "url": "https://www.blockmedia.co.kr/archives/1173021?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 최동녘 에디터] 애니모카브랜즈(Animoca Brands)의 자회사이자 탈중앙화 게임 생태계인 더 샌드박스(The Sandbox)가 인공지능(AI) 기반 멀티플레이어 게임 제작 플랫폼 ‘더 샌드박스 스튜디오(The Sandbox Studio)’를 정식 출시했다고 1일(현지시간) 밝혔다. 샌드박스 스튜디오는 게임 개발 경험이 없는 일반 창작자부터 전문 개발자까지 AI를 활용해 게임을 제작하고 배포·수익화할 수 있도록 지원하는 플랫폼이다. 게임 개발에 필요한 서버 운영, 멀티플레이어 인프라, 결제 시스템 [...]",
+   "published": "2026-12-02T02:00:25+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-02 07:00",
+ "updated": "2026-12-02 16:18",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",

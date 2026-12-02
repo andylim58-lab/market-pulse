@@ -229,7 +229,221 @@
      "source": "마켓인"
     }
    ]
+  },
+  "더스쿠프": {
+   "q": "더스쿠프",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 21:50:00 -0800",
+   "news": []
+  },
+  "거점 국립 대학교": {
+   "q": "거점 국립 대학교",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 1 Dec 2026 21:50:00 -0800",
+   "news": [
+    {
+     "title": "[단독]李 “TK 안고 가야”…‘서울대 10개 만들기’에 경북대 추가 지시",
+     "url": "https://www.donga.com/news/Politics/article/all/20261202/135128290/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "민주 대구시당 \"서울대 10개 만들기 경북대 추가에 대통령 긍정\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202069500053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "경북도 \"TK신공항 이전 군 시설 규모·비용, 전담팀 꾸려 협의해야\"",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6373583",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "신세계백화점": {
+   "q": "신세계백화점",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 21:40:00 -0800",
+   "news": [
+    {
+     "title": "이마트는 합치고 롯데는 나누고…'유통 맞수'의 다른 선택",
+     "url": "https://zdnet.co.kr/view/?no=20261201161201",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "신세계몰, 독립법인 출범 기념 12월 할인 행사…\"최대 50% 특가\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202029700030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "7년 만에 독립한 신세계몰…'온라인 백화점' 두 채널의 향방",
+     "url": "https://v.daum.net/v/bEEkKC1yv0",
+     "source": "Daum"
+    }
+   ]
+  },
+  "로스 앤젤레스 fc": {
+   "q": "로스 앤젤레스 fc",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 1 Dec 2026 21:20:00 -0800",
+   "news": [
+    {
+     "title": "‘총력전 예고!’ 손흥민의 대활약이 절실하다, LAFC 감독 “사실상 결승전, 힘든 승부가 될 것” PO 3차전...",
+     "url": "https://sports.khan.co.kr/article/202612020909003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "멀티골 손흥민 부활…MLS \"완벽한 타이밍에 득점 감각 되살려\"",
+     "url": "https://www.newsis.com/view/NISX20261130_0003889281",
+     "source": "뉴시스"
+    },
+    {
+     "title": "69분 8km 뛴 손흥민, '존경'을 받다",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/01/2026120150072.html",
+     "source": "뉴데일리"
+    }
+   ]
+  },
+  "빈곤": {
+   "q": "빈곤",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 21:10:00 -0800",
+   "news": [
+    {
+     "title": "고령층, 지인과 만남 줄고 6.5년은 아픈 채 살아",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612021113581504",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "[2026 고령자의 삶] 연금 늘고 자산 쌓였지만, 고령자 35.9%는 빈곤",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20649",
+     "source": "이투데이"
+    },
+    {
+     "title": "“일주일에 한 번도 지인 안 만나” 노인 40% ‘관계 빈곤’",
+     "url": "https://www.khan.co.kr/article/202612012035045",
+     "source": "경향신문"
+    }
+   ]
+  },
+  "미래에셋": {
+   "q": "미래에셋",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 21:10:00 -0800",
+   "news": [
+    {
+     "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+     "url": "https://www.yna.co.kr/view/AKR20261202071600008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "미래에셋증권, 영국 리테일 ETF 시장 유동성 공급 시작",
+     "url": "https://www.etnews.com/20261202000347",
+     "source": "전자신문"
+    },
+    {
+     "title": "미래에셋증권, 영국 개인투자자 ETF 시장에 유동성 공급",
+     "url": "https://www.mt.co.kr/stock/2026/12/02/2026120210443515009",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "텔레비전": {
+   "q": "텔레비전",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 20:40:00 -0800",
+   "news": [
+    {
+     "title": "싼 맛에 중국산 TV 사는 줄 알았는데…2030 '뜻밖의 선택' [텔레비전(戰)]",
+     "url": "https://www.hankyung.com/article/202612012715g",
+     "source": "한국경제"
+    },
+    {
+     "title": "[디지털 라이프] 115인치 TV로 레이싱 관람…성수에 펼쳐진 TCL '기술 놀이터'",
+     "url": "https://www.etnews.com/20261126000138",
+     "source": "전자신문"
+    },
+    {
+     "title": "내 얼굴·목소리로 영화 만든다…구글, AI 맞춤형 TV 채널 구상",
+     "url": "https://zdnet.co.kr/view/?no=20261125140735",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  "오마이뉴스": {
+   "q": "오마이뉴스",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 20:40:00 -0800",
+   "news": [
+    {
+     "title": "'집사는 누구를 위해 일하나', 데이터저널리즘 어워드 수상",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290611",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "데이터저널리즘 어워드 수상작에 경향신문 선정",
+     "url": "https://www.khan.co.kr/article/202612021430001",
+     "source": "경향신문"
+    },
+    {
+     "title": "데이터저널리즘 어워드, SBS·경향·오마이뉴스 등 7편 선정",
+     "url": "https://sports.donga.com/society/article/all/20261202/135130790/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  "국채": {
+   "q": "국채",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 1 Dec 2026 20:40:00 -0800",
+   "news": [
+    {
+     "title": "[게시판] 예탁원, 국채통합계좌 통합정보 플랫폼 개설",
+     "url": "https://www.yna.co.kr/view/AKR20261202042400008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "예탁결제원, 외국인 국채투자 문턱 낮춘다…정보 플랫폼 구축",
+     "url": "https://www.etnews.com/20261202000039",
+     "source": "전자신문"
+    },
+    {
+     "title": "예탁원, ‘국채통합계좌 통합정보 플랫폼’ 오픈… 외국인 국채투자 편의 제고",
+     "url": "https://www.sedaily.com/article/20121672",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "경기남부광역철도": {
+   "q": "경기남부광역철도",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 1 Dec 2026 20:30:00 -0800",
+   "news": [
+    {
+     "title": "부울경 숙원 ‘동대구~창원~가덕도신공항 고속화철도’ 5차 국가철도망 반영",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.99099000544",
+     "source": "국제신문"
+    },
+    {
+     "title": "인천공항 연결 GTX-D·E, 국가철도망 반영…\"미래성장 기반\"",
+     "url": "https://www.yna.co.kr/view/AKR20261202126500065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천시 \"국가철도망에 5개 핵심 사업 반영\" 막바지 총력",
+     "url": "https://www.newsis.com/view/NISX20261202_0003892535",
+     "source": "뉴시스"
+    }
+   ]
   }
  },
- "updated": "2026-12-02 07:00"
+ "updated": "2026-12-02 16:18"
 }
