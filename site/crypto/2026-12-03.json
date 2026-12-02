@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03 06:30",
+ "market_note": "12월 3일 오전 1시 29분 집계에서 전체 코인 시가총액은 약 2.05조 달러(24시간 -1.7%), 비트코인은 약 5만 9,544달러(24시간 -2.0%), 점유율은 58.5%예요. 공포·탐욕 지수는 11(극도의 공포)입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "미 통화감독청, 트럼프 일가 연계 스테이블코인 USD1 디페깅 들여다본다",
+   "title_en": "US OCC will examine World Liberty Financial's USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+   "summary": [
+    "미 통화감독청(OCC) 조너선 굴드 청장이 의회에서, 월드리버티파이낸셜(WLFI)의 스테이블코인 USD1이 0.94달러까지 밀렸던 일을 살펴보겠다고 밝혔어요. 의원들은 이 회사의 은행 인가 문제도 따져 물었어요.",
+    "USD1 이탈은 WLFI 토큰 급락과 같은 시기에 일어났고, 토큰 담보 대출 우려가 배경으로 거론됐어요. WLFI는 이후 담보 대출 상환을 마쳤다고 밝혔고 토큰은 33% 반등했어요."
+   ],
+   "why": "스테이블코인의 신뢰는 곧 결제·정산 사업의 기반이라, 발행사 감독 강화는 스테이블코인을 쓰는 서비스와 제휴사의 리스크 점검 항목이 돼요.",
+   "coins": ["USD1", "WLFI"],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+   "published": "2026-12-02T16:05:00+00:00",
+   "coverage": 5,
+   "cmc_url": ""
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 ETF 자금 유출 10거래일 누적 41.8억 달러, 보유자 손실 25%",
+   "title_en": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "summary": [
+    "미국 현물 비트코인 ETF에서 10거래일 동안 빠져나간 돈이 41억 8,000만 달러로 집계됐어요. 온체인 분석사 글래스노드는 헤지펀드의 이탈 가능성을 짚었어요.",
+    "비트코인은 11월 월간 낙폭이 2022년 6월 이후 가장 컸지만, 1일에는 6만 1,000달러 선을 되찾으며 2.5% 반등했어요."
+   ],
+   "why": "기관 자금 이탈이 길어질수록 시장의 거래·광고 수요가 위축될 수 있어, 코인 관련 사업은 연말까지 보수적인 계획이 필요해요.",
+   "coins": ["BTC"],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
+   "published": "2026-12-02T17:32:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "미 의회, 채굴업체·데이터센터에 전력망 비용 부담시키는 법안 트럼프에 송부",
+   "title_en": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+   "summary": [
+    "미 의회가 비트코인 채굴업체와 데이터센터가 전력망 비용을 직접 부담하도록 하는 인허가 개혁 법안을 통과시켜 트럼프 대통령에게 보냈어요.",
+    "대통령이 서명하면 대규모 전력 사용 시설의 운영비 구조가 바뀔 수 있어서, 세부 부담 기준과 시행 시점이 다음 관심사예요."
+   ],
+   "why": "채굴·AI 데이터센터의 전기료 부담이 커지면 채굴 수익성과 관련 기업의 비용 구조에 영향을 줄 수 있어요.",
+   "coins": ["BTC"],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
+   "published": "2026-12-02T23:14:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "파이어블록스, 양자내성 비트코인 거래 비용을 60달러에서 3달러로 낮추는 방식 공개",
+   "title_en": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+   "summary": [
+    "파이어블록스 연구자 오렌 요모프가 공개한 오픈소스 기법은 양자컴퓨터에도 견디는 비트코인 거래 한 건의 비용을 약 60달러에서 3달러 수준으로 줄여요.",
+    "비트코인 네트워크를 업그레이드하지 않아도 쓸 수 있고, 미국 표준기술연구소(NIST)의 양자내성 기준을 따른다고 소개됐어요. 스타크웨어가 앞서 선보인 거래 형식을 바탕으로 했어요."
+   ],
+   "why": "양자 위협 대응이 비용 문제에서 실무 단계로 넘어오고 있어, 수탁·결제 서비스를 하는 기업의 보안 홍보 포인트가 될 수 있어요.",
+   "coins": ["BTC"],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+   "published": "2026-12-01T23:01:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "트럼프 미디어, 비트코인 담보 금융으로 전환사채 8억 8,350만 달러 상환",
+   "title_en": "Trump Media Wipes Out $883.5 Million in Debt Using Bitcoin-Backed Financing",
+   "summary": [
+    "트럼프 미디어가 만기 전환사채 8억 8,350만 달러를 갚았어요. 비트코인을 담보로 받은 4억 5,000만 달러 금융과 보유 현금을 썼어요.",
+    "보유 비트코인을 팔지 않고 빚을 정리한 방식이라, 비트코인 약세장에서 기업이 자금을 조달하는 한 사례로 읽혀요."
+   ],
+   "why": "비트코인 담보 대출이 기업 재무 도구로 쓰이는 사례가 늘면, 가격 급락 시 담보 부담이 커질 수 있다는 점도 함께 봐야 해요.",
+   "coins": ["BTC"],
+   "source": "CryptoPotato",
+   "url": "https://cryptopotato.com/trump-media-wipes-out-883-5-million-in-debt-using-bitcoin-backed-financing/",
+   "published": "2026-12-02T06:10:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
