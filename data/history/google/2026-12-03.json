@@ -229,7 +229,237 @@
      "source": "경인방송 뉴스"
     }
    ]
+  },
+  "일본 엔": {
+   "q": "일본 엔",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 2 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
+     "url": "https://www.mk.co.kr/news/economy/12224716",
+     "source": "매일경제"
+    },
+    {
+     "title": "원화 강세에 엔저까지… 100엔당 820원대, 19년 만에 최저",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/03/HYWRUQCQVJEMLLZF6M5CFA4V7M/",
+     "source": "조선일보"
+    },
+    {
+     "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로",
+     "url": "https://www.hankyung.com/article/202612036208i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "보이스 피싱": {
+   "q": "보이스 피싱",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 2 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "말레이시아 국적 보이스피싱 수거책 2명 검거",
+     "url": "https://www.ytn.co.kr/_ln/0115_202612021508385534",
+     "source": "YTN"
+    },
+    {
+     "title": "\"검은 봉투·현금 교환?\" 피싱 덜미 잡은 김제 관제요원 눈썰미",
+     "url": "https://www.newsis.com/view/NISX20261203_0003894101",
+     "source": "뉴시스"
+    },
+    {
+     "title": "보이스피싱 피해금 전달…전북 김제에서 외국인 2명 체포",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8728212",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "아이폰 듀오": {
+   "q": "아이폰 듀오",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 2 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "애플 첫 폴더블폰, 화면 균열·힌지 문제 속출에 수리 부품마저 부족",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/03/KRK6FDZBG5H2XNW36ZRIAQRB5A/",
+     "source": "조선일보"
+    },
+    {
+     "title": "애플 '아이폰 듀오' 화면 균열 속출…수리 부품 동났다",
+     "url": "https://zdnet.co.kr/view/?no=20261203080524",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "'디스플레이 균열'에 아이폰 듀오 수리 부품도 부족",
+     "url": "https://www.yna.co.kr/view/AKR20261203035700009",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "현대 싼타페": {
+   "q": "현대 싼타페",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 2 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "현대차, 더 뉴 싼타페 티저 이미지 최초 공개 | 뉴스 | 현대자동차그룹",
+     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-new-santa-fe-teaser-image-first-reveal",
+     "source": "Hyundai Motor Group"
+    },
+    {
+     "title": "더 선명해진 ‘H’…달라지는 싼타페",
+     "url": "https://economist.co.kr/article/view/ecn202612030002",
+     "source": "이코노미스트"
+    },
+    {
+     "title": "싼타페 앞뒤에 새 ‘H’ 조명…현대차, 부분변경 디자인 공개",
+     "url": "https://biz.chosun.com/industry/car/2026/12/03/PW3JICYL7NHXVIQHUFQX3IN7TM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "뉴올리언스 대 la 레이커스": {
+   "q": "뉴올리언스 대 la 레이커스",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 2 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Lakers Receive 3 Major Injury Updates Just Before Pelicans Game",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-receive-3-major-injury-010800718.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "New Orleans Pelicans vs. Los Angeles Lakers - 1st Quarter Highlights",
+     "url": "https://www.nba.com/watch/video/new-orleans-pelicans-vs-los-angeles-lakers-1st-quarter-highlights-3?plsrc=nba&collection=luka-doncic",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Lakers vs. Pelicans Preview: Closing out the road trip",
+     "url": "https://www.silverscreenandroll.com/lakers-game-previews/129627/lakers-vs-pelicans-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-austin-reaves",
+     "source": "Silver Screen and Roll"
+    }
+   ]
+  },
+  "대기업": {
+   "q": "대기업",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 2 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "삼성전자, 장애인 2146명 고용 ‘최다’…대기업 증가세는 둔화",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02066406645674912",
+     "source": "마켓인"
+    },
+    {
+     "title": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
+     "url": "https://www.hankyung.com/article/202612035912g",
+     "source": "한국경제"
+    },
+    {
+     "title": "주요 대기업 장애인 고용 2년 연속 늘었지만…증가율은 3.1%→1.7% 둔화",
+     "url": "https://www.newsis.com/view/NISX20261202_0003893117",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "세인트루이스 시티 sc 대 엘에이 fc": {
+   "q": "세인트루이스 시티 sc 대 엘에이 fc",
+   "traffic": 50000,
+   "traffic_label": "50000+",
+   "pub": "Wed, 2 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "Match Preview | St. Louis CITY SC Faces LAFC in Decisive Game Three on Wednesday at Energizer Park",
+     "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-faces-lafc-in-decisive-game-three-on-wednesday-at-energizer-park",
+     "source": "St. Louis CITY SC"
+    },
+    {
+     "title": "MLS Player Status Report: Round One Best-of-3 Series (Game 3)",
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-round-one-best-of-3-series-game-3-x4376",
+     "source": "MLSsoccer.com"
+    },
+    {
+     "title": "How to watch LAFC vs. St. Louis MLS Playoffs Game 3 live for free tonight: Streaming service, match preview",
+     "url": "https://www.oregonlive.com/tv/2026/12/how-to-watch-lafc-vs-st-louis-mls-playoffs-game-3-live-for-free-tonight-streaming-service-match-preview.html",
+     "source": "OregonLive.com"
+    }
+   ]
+  },
+  "사관학교": {
+   "q": "사관학교",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 2 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "\"육사 없애면 쿠데타 막나\"…1.5조짜리 사관학교 통합 논란 [전선의 손익계산서]",
+     "url": "https://www.hankyung.com/article/202611308899H",
+     "source": "한국경제"
+    },
+    {
+     "title": "軍, 국군사관학교 생도에 '헌법적·윤리적 판단 능력' 제고 교육 추진",
+     "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6373926",
+     "source": "뉴스1"
+    },
+    {
+     "title": "육사·해사·공사 통폐합…국민 10명 중 6명 이상 유지 원해",
+     "url": "https://www.kyeonggi.com/article/20261201580177",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "삼성": {
+   "q": "삼성",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "pub": "Wed, 2 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "삼성전자·넥슨, 게임 밖 소통 서비스 '플레이커넥트' 공개",
+     "url": "https://www.yna.co.kr/view/AKR20261203071800017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“메이플스토리 채팅을 갤럭시 메시지 앱으로”…넥슨·삼성전자 ‘플레이커넥트’ 공개",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/03/WWRCQOEZVFDS3J7RVEV2IYS54Y/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "갤럭시서 서든·메이플 메신저를?…삼성·넥슨 PlayConnect 공개",
+     "url": "https://www.mt.co.kr/tech/2026/12/03/2026120308585090192",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "피클 ai": {
+   "q": "피클 ai",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 2 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "\"치킨 한 마리 1만3000원에 주문했어요\"…쿠팡이 긴장한 이유 [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612023674i",
+     "source": "한국경제"
+    },
+    {
+     "title": "피클, 국내 AI 앱 신규 설치 3위…제미나이 제쳤다",
+     "url": "https://www.khan.co.kr/article/202612030722001",
+     "source": "경향신문"
+    },
+    {
+     "title": "AI비서가 기차표·경품 싹쓸이… 차단 나선 기업들",
+     "url": "https://www.chosun.com/national/national_general/2026/12/03/KKXA37A27BFSZPGPKUXZ6NXCC4/",
+     "source": "조선일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-03 01:29"
+ "updated": "2026-12-03 12:12"
 }
