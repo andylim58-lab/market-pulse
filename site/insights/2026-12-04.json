@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04 06:30",
+ "items": [
+  {
+   "keyword": "비트코인",
+   "slug": "bitcoin-quantum-ai-crash",
+   "category": "디지털 자산",
+   "title": "하루 만에 12% 급락, 비트코인이 'AI·양자 보안 경고'에 흔들리며 신뢰 비용을 묻고 있어요",
+   "lead": "구글 급상승에 '비트코인'이 올랐어요. 미국 정보기관과 빅테크가 AI 발견으로 기존 암호체계의 약점이 드러났다며 양자내성 암호 전환을 서두르라고 촉구했고, 비트코인이 2024년 이후 최저 수준까지 밀렸기 때문이에요.",
+   "summary": [
+    "NSA 등 미 당국과 빅테크 8곳의 경고가 나오자 비트코인은 24시간 기준 약 12.7% 내려 5만 2천 달러대로 떨어졌고, 공포·탐욕 지수는 7(극도의 공포)이에요.",
+    "당국은 AI가 당장의 위협은 아니라고 밝혔고 업계 인사들도 공황은 이르다는 입장이에요. 그래도 보안 불안이 가격·자금 흐름·기업 재무에 번지고 있어, 코인 관련 사업자는 신뢰와 리스크 설명을 먼저 준비해야 해요."
+   ],
+   "tags": [
+    "#비트코인",
+    "#양자내성암호",
+    "#AI보안",
+    "#공포탐욕지수",
+    "#가상자산",
+    "#리스크관리"
+   ],
+   "signals": {
+    "from": [
+     "구글 급상승 (12/3, 2000+)"
+    ],
+    "period": "2026-12-03",
+    "note": "이데일리·연합뉴스·매일경제 등 국내 기사와 해외 코인 매체 다수가 같은 이슈를 다뤘어요"
+   },
+   "kpis": [
+    {
+     "label": "비트코인 24시간 변동",
+     "value": "-12.7",
+     "unit": "%",
+     "note": "코인마켓캡 집계 기준, 12/4 오전 시점",
+     "tone": "orange"
+    },
+    {
+     "label": "레버리지 청산 규모",
+     "value": "14",
+     "unit": "억 달러 이상",
+     "note": "CoinDesk 보도",
+     "tone": "violet"
+    },
+    {
+     "label": "공포·탐욕 지수",
+     "value": "7",
+     "unit": "(극도의 공포)",
+     "note": "코인마켓캡 집계",
+     "tone": "blue"
+    },
+    {
+     "label": "휴면 지갑 이동",
+     "value": "650",
+     "unit": "BTC",
+     "note": "약 17년 만에 움직임, Cointelegraph 보도",
+     "tone": "teal"
+    }
+   ],
+   "phenomenon": {
+    "title": "보안 경고 하나가 가격·주식·휴면 지갑까지 흔들었어요",
+    "points": [
+     "CoinDesk에 따르면 NSA와 클라우드플레어의 경고 이후 비트코인은 2024년 8월 이후 가장 낮은 수준까지 내렸고, 레버리지 포지션 14억 달러 이상이 청산됐어요.",
+     "빅테크 8곳이 암호체계의 전면 개편을 촉구했다는 보도가 이어졌어요. 클라우드플레어는 양자 대비 목표 시점을 2년 앞당겼다고 해요.",
+     "약 17년 동안 잠들어 있던 초기 채굴자 주소들이 움직였고, 일부 분석가는 양자 위협에 대한 사전 대비일 수 있다고 해석했어요.",
+     "코인 관련 주식도 함께 흔들렸어요. 스트라이브(ASST)는 약 20% 내렸다고 Bitcoin Magazine이 전했어요."
+    ]
+   },
+   "cause": {
+    "title": "AI 연구 결과가 '언젠가'였던 양자 위협을 '지금의 일정'으로 바꿨어요",
+    "points": [
+     "앤스로픽의 암호 관련 연구 결과가 알려진 뒤, NSA가 양자내성 암호로의 전환을 서둘러 달라고 밝히며 불안이 커졌어요.",
+     "거시 환경도 약했어요. 미 10년물 금리가 5%를 넘고 연준의 추가 인상 가능성이 거론되던 중이었고, 현물 ETF는 10거래일 연속 순유출이었어요.",
+     "백악관·NSA·CISA는 최근 AI 발견이 암호체계에 당장의 위협은 아니라고 밝혔어요. 불확실성이 크다 보니 투자자들이 먼저 위험을 줄인 모습이에요."
+    ]
+   },
+   "implication": {
+    "title": "가격보다 '신뢰와 보안 설명'이 영업과 마케팅의 핵심 자산이 돼요",
+    "points": [
+     "거래소·지갑·수탁 사업자는 양자내성 전환 계획과 현재 보안 수준을 고객에게 쉬운 말로 설명하는 콘텐츠를 준비하면 불안한 시기에 신뢰를 얻을 수 있어요.",
+     "사이버보안·인증 솔루션 B2B 영업에는 기회예요. 금융·결제 기업이 암호체계 점검을 검토할 가능성이 커 보이지만, 실제 예산 반영은 확인이 필요해요.",
+     "광고·마케팅 담당자는 극도의 공포 구간에서 투자 유도형 문구가 반감을 살 수 있다는 점을 감안해 톤을 신중히 조정해야 해요.",
+     "비트코인을 재무에 보유한 기업은 가격 급락과 담보·대출 조건 변화를 점검해야 해요. 과장된 공포와 실제 위험을 구분하는 것도 중요해요."
+    ]
+   },
+   "watch": [
+    "NSA·빅테크의 양자내성 전환 일정과 비트코인 개발자 커뮤니티의 대응 제안",
+    "현물 ETF 자금 흐름과 공포·탐욕 지수의 회복 여부",
+    "미 국채 금리와 연준 12월 결정",
+    "휴면 지갑 이동이 추가로 나타나는지 여부"
+   ],
+   "sources": [
+    {
+     "title": "앤스로픽 AI가 '양자내성 암호' 흔들었다…비트코인 '종말론' 확산",
+     "publisher": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02601046645674912&mediaCodeNo=257"
+    },
+    {
+     "title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\"",
+     "publisher": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261203192900009"
+    },
+    {
+     "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+     "publisher": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+    },
+    {
+     "title": "White House and NSA Say AI Isn't an Immediate Threat to Cryptography",
+     "publisher": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat"
+    },
+    {
+     "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+     "publisher": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns"
+    }
+   ]
+  }
+ ]
+}

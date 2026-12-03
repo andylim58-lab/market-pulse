@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04 06:30",
+ "market_note": "12월 4일 오전 5시 47분 집계에서 전체 코인 시가총액은 약 1.86조 달러(24시간 -9.3%), 비트코인은 약 5만 2,088달러(24시간 -12.7%), 점유율은 56.0%예요. 공포·탐욕 지수는 7(극도의 공포)입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "NSA·빅테크의 암호 보안 경고에 비트코인 5만 2천 달러대로 급락, 28개월 최저",
+   "title_en": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+   "summary": [
+    "AI 연구로 기존 암호체계의 약점이 드러났다는 경고가 나오자 비트코인은 하루 낙폭이 12.7%까지 커지며 2024년 중반 이후 최저로 내려갔어요.",
+    "양자내성 암호로의 빠른 전환을 요구하는 목소리가 미 당국과 빅테크에서 동시에 나오며 불안이 번졌어요."
+   ],
+   "why": "보안 신뢰가 가격을 흔든 사례라, 코인 사업자는 보안 대응 계획을 고객에게 먼저 설명해야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk",
+   "published": "2026-12-03T21:02:00+00:00",
+   "coverage": 5,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "레버리지 14억 달러 청산, 미 당국은 'AI가 당장의 위협은 아니다'",
+   "title_en": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+   "summary": [
+    "CoinDesk는 NSA의 경고와 사토시 시대 지갑의 움직임이 겹치며 14억 달러가 넘는 레버리지 베팅이 청산됐다고 전했어요.",
+    "한편 백악관·NSA·CISA는 최근 AI 발견이 암호체계에 즉각적인 위협은 아니라는 입장을 밝혔어요."
+   ],
+   "why": "과도한 공포와 실제 위험을 구분하는 근거가 되어, 투자·마케팅 메시지의 수위를 정할 때 참고할 만해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+   "published": "2026-12-03T19:00:00+00:00",
+   "coverage": 5,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "17년 잠든 초기 채굴자 주소 움직임, 양자 대비 신호인가 우연인가",
+   "title_en": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+   "summary": [
+    "약 17년 동안 움직이지 않던 초기 비트코인 주소들에서 자금 이동이 포착됐고, 규모는 약 650 BTC 안팎으로 전해졌어요.",
+    "분석가들은 양자 위협에 대비한 선제 이동일 수 있다고 보지만, 정확한 의도는 확인되지 않았어요."
+   ],
+   "why": "장기 보유 물량의 움직임은 시장 심리를 크게 흔들 수 있어서, 온체인 모니터링 서비스의 수요와 콘텐츠 소재가 돼요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
+   "published": "2026-12-03T18:55:00+00:00",
+   "coverage": 5,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "미 10년물 금리 5% 돌파에 연준 50bp 인상론까지, 비트코인 압박 키운 거시 변수",
+   "title_en": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+   "summary": [
+    "CoinDesk는 시장이 이달 연준의 50bp 인상 가능성을 다시 조금씩 반영하고 있다고 전했어요. 미 국채 금리는 5%를 웃돌았고요.",
+    "트럼프 미디어의 대출 관련 문제도 투자 심리를 악화시킨 요인으로 언급됐어요."
+   ],
+   "why": "금리와 유동성은 코인 거래·광고 수요의 바탕이라, 연말 사업 계획에서 거시 시나리오를 함께 봐야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+   "published": "2026-12-03T14:45:00+00:00",
+   "coverage": 5,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "트럼프 미디어, 2억 달러 대출 담보 비트코인을 대출사가 팔 수 있게 허용",
+   "title_en": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+   "summary": [
+    "CoinDesk에 따르면 블록체인닷컴은 트럼프 미디어의 동의 없이 담보 코인을 팔거나 빌려줄 수 있어요.",
+    "대출사가 무너지면 트럼프 미디어는 담보 반환에 대해 무담보 채권자 입장이 된다고 해요."
+   ],
+   "why": "기업이 비트코인을 담보로 쓸 때의 계약 조건과 상대방 위험을 점검해야 한다는 교훈을 줘요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+   "published": "2026-12-03T14:14:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
