@@ -195,7 +195,7 @@
    "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "published": "2026-12-02T19:54:42+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -226,7 +226,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia.",
    "published": "2026-12-02T17:10:07+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -248,7 +248,7 @@
    "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
    "published": "2026-12-02T13:30:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC",
     "HYPE"
@@ -577,7 +577,7 @@
    "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
    "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
    "published": "2026-12-03T19:38:02+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -766,7 +766,7 @@
    "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
    "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
    "published": "2026-12-02T17:06:03+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -952,7 +952,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
    "summary": "He also cited the South Korean government's proposal to cap major shareholders' stake in crypto exchanges as another reason for his departure.",
    "published": "2026-12-03T11:03:30+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614": {
@@ -1099,7 +1099,7 @@
    "url": "https://cryptopotato.com/bitcoin-tanks-below-51k-as-liquidations-top-2-2b-is-38k-inevitable-now/",
    "summary": "One analyst warned that BTC could plunge to $38,000 after losing a key support level.",
    "published": "2026-12-03T12:59:00+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1132,7 +1132,7 @@
    "url": "https://cryptopotato.com/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k/",
    "summary": "BTC is down by $8,000 in the past 6-7 hours alone. Doesn't seem to be stopping, though.",
    "published": "2026-12-03T10:03:34+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1259,7 +1259,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-bull-trap-alert-is-a-major-crash-next/",
    "summary": "Can BTC plunge below $45,000?",
    "published": "2026-12-02T16:10:57+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -1270,7 +1270,7 @@
    "url": "https://cryptopotato.com/bitcoin-price-analysis-btcs-4-hour-triangle-nears-a-breakout-as-longs-refuse-to-capitulate/",
    "summary": "Bitcoin is trading around $60K again. That level marked two major lows earlier this year, but the derivatives market looks very different now. Funding rates were deeply negative at previous bottoms. Today, they remain positive, suggesting the leverage flush usually seen near durable lows may not have happened yet. Bitc",
    "published": "2026-12-02T15:14:59+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1545,9 +1545,289 @@
    "published": "2026-12-03T18:05:12+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Trump signs law making data centers pay their own grid costs",
+   "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+   "published": "2026-12-04T00:37:19+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+   "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+   "published": "2026-12-03T22:27:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+   "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation.",
+   "published": "2026-12-03T22:10:02+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+   "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities.",
+   "published": "2026-12-03T21:58:24+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+   "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase is accelerating quantum security upgrades as industry executives warn that security risks could reshape institutional crypto lending.",
+   "published": "2026-12-03T21:09:19+00:00",
+   "coverage": 5,
+   "coins": []
+  },
+  "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target": {
+   "source": "CoinDesk",
+   "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+   "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+   "summary": "Japan's second-largest corporate bitcoin holder may sell up to 6,600 BTC to raise cash, buy back shares or make other investments. The company has also dropped its deadlines for reaching 100,000 and 210,000 BTC, while maintaining its long-term bitcoin ambition.",
+   "published": "2026-12-04T04:16:22+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027": {
+   "source": "CoinDesk",
+   "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+   "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+   "published": "2026-12-03T21:42:27+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption": {
+   "source": "Decrypt",
+   "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+   "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+   "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
+   "published": "2026-12-03T22:06:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum": {
+   "source": "Decrypt",
+   "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+   "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+   "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
+   "published": "2026-12-03T21:16:02+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720": {
+   "source": "The Block",
+   "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+   "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+   "published": "2026-12-03T22:13:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-could-be-near-a-turning-point-as-whale-activity-and-active-addresses-climb/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Could Be Near a Turning Point as Whale Activity and Active Addresses Climb",
+   "url": "https://cryptopotato.com/bitcoin-could-be-near-a-turning-point-as-whale-activity-and-active-addresses-climb/",
+   "summary": "Bitcoin's price remains under pressure, but rising active addresses and whale transactions suggest network participation is holding up well.",
+   "published": "2026-12-03T22:46:36+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/algorand-algo-defies-the-crypto-carnage-with-a-30-explosion-is-a-bigger-rally-next/": {
+   "source": "CryptoPotato",
+   "title": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
+   "url": "https://cryptopotato.com/algorand-algo-defies-the-crypto-carnage-with-a-30-explosion-is-a-bigger-rally-next/",
+   "summary": "Can ALGO skyrocket to $1 in the near future?",
+   "published": "2026-12-03T21:05:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research": {
+   "source": "Bitcoin Magazine",
+   "title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report",
+   "url": "https://bitcoinmagazine.com/news/nsa-openai-anthropic-pause-cryptography-research",
+   "summary": "Bitcoin Magazine NSA Asked OpenAI and Anthropic to Pause Cryptography Research: Report The NSA asked OpenAI and Anthropic to pause cryptography research, The New York Times reported, as the FT said the AI findings behind the agency's warning did not break RSA-2048. This post NSA Asked OpenAI and Anthropic to Pause Cryp",
+   "published": "2026-12-04T03:25:00+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-developers-post-quantum-signatures",
+   "summary": "Bitcoin Magazine Bitcoin Developers Make Post-Quantum Signatures Top Priority, Target January Proposals Nine Bitcoin developers, including Pieter Wuille and Matt Corallo, said post-quantum signatures are now their top priority and plan to draft proposals by the end of January 2027. This post Bitcoin Developers Make Pos",
+   "published": "2026-12-04T02:39:51+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future": {
+   "source": "Bitcoin Magazine",
+   "title": "Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash",
+   "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future",
+   "summary": "Bitcoin Magazine Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despite Crash Elon Musk told Tesla shareholders on Thursday that bitcoin's long-term future is good, calling it \"extremely good engineered scarcity\" on a day the price fell about 15%. This post Elon Musk Says ‘Bitcoin’s Long-Term Future Is Good’ Despi",
+   "published": "2026-12-03T23:10:11+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai": {
+   "source": "Bitcoin Magazine",
+   "title": "Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI",
+   "url": "https://bitcoinmagazine.com/videos/eric-yakes-understanding-bitcoins-quantum-risk-in-the-age-of-ai",
+   "summary": "▶ Bitcoin Magazine Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI Anthropic and other tech giants are pushing a faster shift to post-quantum security. This post Eric Yakes: Understanding Bitcoin’s Quantum Risk in the Age of AI first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-03T21:00:14+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-quantum-crypto-stocks",
+   "summary": "Bitcoin Magazine Bitcoin Price Slips Near $52,000 as Quantum Fears Sink Crypto Stocks The bitcoin price slipped back near $52,000 on Thursday afternoon after a late-morning bounce faded, while Strategy, Coinbase and Strive extended steep losses on quantum encryption fears. This post Bitcoin Price Slips Near $52,000 as ",
+   "published": "2026-12-03T20:58:00+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174447?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[PQC 논란②] 비트코인 무너지면 은행은 안전할까…글로벌 금융망도 ‘양자 위협’ 사정권",
+   "url": "https://www.blockmedia.co.kr/archives/1174447?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 양자컴퓨터와 인공지능(AI) 발전에 따른 암호체계 붕괴 우려가 디지털자산 시장을 넘어 전통 금융권으로 확산하고 있다. 국제결제은행(BIS)과 국제은행간통신협회(SWIFT), 주요국 중앙은행은 양자내성암호(PQC) 전환에 속도를 내고 있다. 3일(현지시각) 로이터 등 외신에 따르면 미국 국가안보국(NSA)의 암호체계 전환 촉구 이후 비트코인 가격이 급락하는 등 금융시장에서 암호 기술의 안전성을 둘러싼 불안감이 커지고 있다. NSA는 전날 국가안보시스템 소유·운영기관과 기술 공급업체에 [...]",
+   "published": "2026-12-04T04:49:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174459?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 5만달러 위협…피델리티 ETF서 하루 2억4500만달러 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1174459?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 대형 자산운용사 피델리티의 비트코인(BTC)과 이더리움(ETH) 현물 상장지수펀드(ETF)에서 하루 만에 2억4510만달러의 자금이 순유출됐다. 지난달 미국 비트코인 현물 ETF 시장에서 출시 이후 최대 규모의 월간 자금 유출이 발생한 가운데 이달 들어서도 투자자들의 자금 회수가 이어지고 있다. 크립토브리핑과 디지털자산 데이터 분석업체 소소밸류(SoSoValue)에 따르면 3일(현지시각) 피델리티의 비트코인 현물 ETF인 FBTC에서 2억355만달러가 순유출됐다. FBTC 출시 이후 [...]",
+   "published": "2026-12-04T04:46:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174417?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "머스크 “테슬라 미래 매출 80%는 로봇”…2027년 옵티머스 대량생산",
+   "url": "https://www.blockmedia.co.kr/archives/1174417?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 일론 머스크 테슬라 최고경영자(CEO)가 장기적으로 휴머노이드 로봇이 테슬라 전체 매출의 80%를 차지할 것이라는 전망을 내놨다. 자율주행 택시까지 포함하면 전체 매출의 95%가 인공지능(AI)과 로봇 관련 사업에서 발생할 것이라는 구상이다. 전기차 제조사에서 AI·로보틱스 기업으로의 전환을 본격화하겠다는 전략으로 풀이된다. 3일(현지시각) 머스크 CEO는 미국 텍사스주 오스틴에서 열린 2026년 테슬라 연례 주주총회에서 장기적으로 휴머노이드 로봇 옵티머스가 전체 [...]",
+   "published": "2026-12-04T04:21:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1174409?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "피터 쉬프 “비트코인은 폭락, 금은 반등…시장이 이제야 합리적으로 움직인다”",
+   "url": "https://www.blockmedia.co.kr/archives/1174409?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI)과 양자컴퓨터의 암호체계 위협으로 비트코인(BTC) 가격이 급락한 가운데 금과 은 가격이 반등했다. 대표적인 비트코인 회의론자이자 금 강세론자인 피터 쉬프는 비트코인과 귀금속의 엇갈린 가격 흐름을 두고 시장이 위험자산과 안전자산의 가치를 제대로 평가하기 시작했다고 주장했다. 4일 스톡트위츠에 따르면 쉬프는 자신의 엑스(X·옛 트위터)를 통해 “시장이 마침내 다시 합리적으로 움직이고 있다”고 밝혔다. 그는 “비트코인은 11.5% 폭락하며 [...]",
+   "published": "2026-12-04T03:51:58+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174406?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "창펑자오 “패닉에 빠질 필요 없다”…AI 위협, 공포 아닌 기술로 대응해야",
+   "url": "https://www.blockmedia.co.kr/archives/1174406?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI)과 양자컴퓨터의 암호체계 위협으로 비트코인(BTC)이 급락하자 디지털자산 업계 주요 인사들이 진화에 나섰다. 창펑자오 바이낸스 창업자와 마이클 세일러 스트래티지 회장 등은 기존 암호체계가 실제로 무력화됐다는 증거가 없다며 시장의 공포가 과도하다고 지적했다. 다만 양자내성암호(PQC) 전환을 위한 업계 차원의 대응은 서둘러야 한다고 강조했다. 3일(현지시각) 더블록에 따르면 창펑자오는 자신의 엑스(X·옛 트위터)를 통해 “공황에 빠질 필요는 없다. 필요한 [...]",
+   "published": "2026-12-04T03:20:45+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174423?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "오픈AI 매출 성장 정체에 코스피 ‘휘청’…SK하이닉스 장중 고점 대비 4.8% 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1174423?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 챗GPT 개발사 오픈AI의 매출 성장세가 정체됐다는 소식에 국내 증시가 출렁였다. 인공지능(AI) 산업의 수익성과 대규모 인프라 투자의 지속 가능성에 대한 우려가 확대되면서 반도체주를 중심으로 상승폭을 반납하는 모습이다. 4일 코스피는 장중 5682선까지 상승했으나 이후 5477선까지 밀렸다. 장중 고점 대비 205포인트(3.61%) 하락한 수치다. SK하이닉스 역시 장중 142만2000원까지 올랐으나 이날 정오 무렵 135만4000원까지 밀리며 고점 대비 [...]",
+   "published": "2026-12-04T03:10:16+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1174396?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "일론 머스크 “비트코인 장기 전망 밝다…희소성 설계 탁월”",
+   "url": "https://www.blockmedia.co.kr/archives/1174396?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 일론 머스크 테슬라 최고경영자(CEO)가 최근 비트코인(BTC) 급락에도 장기 성장 가능성을 긍정적으로 평가했다. 비트코인의 희소성을 구현한 기술적 설계가 뛰어나다는 이유에서다. 3일(현지시각) 월스트리트저널(WSJ)에 따르면 머스크 CEO는 이날 테슬라 연례 주주총회에서 “비트코인의 장기적인 미래는 밝다고 생각한다”며 “비트코인은 매우 훌륭하게 설계된 희소성을 갖고 있다”고 말했다. 이 같은 발언은 비트코인 가격이 급락한 상황에서 저가 매수에 나설 의향이 [...]",
+   "published": "2026-12-04T02:57:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174389?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "SEC, 클라우드플레어 CEO의 시장조작 의혹에 “논평 거부”",
+   "url": "https://www.blockmedia.co.kr/archives/1174389?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 비트코인(BTC) 가격 급락을 촉발한 매튜 프린스 클라우드플레어 최고경영자(CEO)의 발언을 두고 시장조작 의혹이 제기됐다. 인공지능(AI) 발전에 따른 기존 암호체계의 보안 위협을 경고한 뒤 자사 보안 제품을 홍보하고 나섰다는 이유에서다. 3일(현지시각) 디지털자산 전문 기자 엘리노아 테렛에 따르면 미국 증권거래위원회(SEC) 대변인은 프린스 CEO의 발언과 관련한 시장조작 가능성에 대한 질의에 답변을 거부했다. 비트코인 전문 미디어 심플리비트코인(Simply [...]",
+   "published": "2026-12-04T02:30:51+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174382?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“비트코인 급락에 금 다시 주목”…OCBC, 내년 말 금값 4500달러 전망",
+   "url": "https://www.blockmedia.co.kr/archives/1174382?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 양자컴퓨터와 인공지능(AI)의 암호체계 위협으로 비트코인(BTC) 가격이 급락하면서 전통적인 안전자산인 금의 투자 매력이 다시 부각되고 있다는 분석이 나왔다. 4일 월스트리트저널(WSJ)에 따르면 심 모 시옹 OCBC은행 외환 전략가는 보고서를 통해 비트코인이 암호 기술에 대한 보안 우려로 급락한 반면 금 가격은 반등했다며 일부 투자 자금이 전통적인 안전자산인 금으로 이동하고 있다고 분석했다. 다만 금 가격의 추가 [...]",
+   "published": "2026-12-04T02:23:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174373?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘루나 폭락 적중’ GCR, 2년 만에 등장… “비트코인 5만달러는 매력적”",
+   "url": "https://www.blockmedia.co.kr/archives/1174373?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 2022년 루나(LUNA) 폭락을 예측해 이름을 알린 디지털자산 트레이더 GCR(Gigantic Rebirth)이 약 2년 만에 시장에 대한 견해를 밝혔다. 인공지능(AI)의 암호체계 위협으로 촉발된 비트코인(BTC) 급락에 시장이 과도하게 반응하고 있다며 5만달러를 주목할 만한 가격대로 제시했다. 3일(현지시각) 비인크립토에 따르면 GCR은 엑스(X·옛 트위터)를 통해 “1년 뒤 사람들은 AI 때문에 비트코인 가격이 0이 될 것이라고 생각했던 시절을 두고 [...]",
+   "published": "2026-12-04T02:11:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-04 05:47",
+ "updated": "2026-12-04 13:51",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",

@@ -213,7 +213,237 @@
    "traffic_label": "1000+",
    "pub": "Thu, 3 Dec 2026 06:40:00 -0800",
    "news": []
+  },
+  "open ai": {
+   "q": "open ai",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 3 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+     "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+     "source": "WSJ"
+    },
+    {
+     "title": "OpenAI Expects Cash Burn to Surge to $45 Billion This Year, Above Forecasts",
+     "url": "https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts",
+     "source": "The Information"
+    },
+    {
+     "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  "장윤정": {
+   "q": "장윤정",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Thu, 3 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "“네 노래냐?”…장윤정, 선배 곡 ‘자기 노래’처럼 부르는 후배들에 일침",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225848",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"선배 노래가 네 거야?\" 장윤정, 트로트 후배들에 일침",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120407000850582",
+     "source": "머니투데이"
+    },
+    {
+     "title": "장윤정, 제대로 뿔났다..\"후배들 커버곡 부를 때는\" 총대 매고 작심발언 [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2WKOLBHE3TMY3EGZSGCZJYGY/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "강재준": {
+   "q": "강재준",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 3 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "’영포티 금지 목록 돌파’ 강재준...“이렇게 입으면 안 되나“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261203091732ZEY",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "수천만원 들여도 '영포티룩' 왜?…'금지 목록' 연예계까지 불똥",
+     "url": "https://economist.co.kr/article/view/ecn202612030044",
+     "source": "이코노미스트"
+    },
+    {
+     "title": "\"포터는 트럭만 타라?\"...'영포티 룩' 정면 돌파한 44세 강재준",
+     "url": "https://www.fnnews.com/news/202612031055362367",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "과천시": {
+   "q": "과천시",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 3 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "title": "과천시, '2026년 지역여성 화합의 장' 열려… 소통과 화합으로 한 해 마무리",
+     "url": "https://www.koreatimenews.com/news/article.html?no=1337982",
+     "source": "코리아타임뉴스"
+    },
+    {
+     "title": "과천시, 지역여성 화합의 장 열고 유공자 3명 표창",
+     "url": "http://www.ksw-news.com/news/articleView.html?idxno=3072148",
+     "source": "한국사회복지저널"
+    },
+    {
+     "title": "과천시, 지역여성 화합의 장 열어",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1319101",
+     "source": "전국매일신문"
+    }
+   ]
+  },
+  "타이거 우즈": {
+   "q": "타이거 우즈",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 3 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "title": "‘골프 황제’ 우즈, 2년 5개월 만의 복귀전서 20명 중 최하위 머물러",
+     "url": "https://www.chosun.com/international/international_general/2026/12/04/IQFEYCVRNFA3PJWNWLMYTOS7KQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "867일 만에 돌아온 ‘골프 황제’ 우즈, 복귀전 77타 최하위 “하루 종일 경주하는 기분”",
+     "url": "https://www.khan.co.kr/article/202612041303001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+     "source": "경향신문"
+    },
+    {
+     "title": "김주형, 히어로 월드 챌린지 첫날 15위",
+     "url": "https://mobile.newsis.com/photo/NISI20261204_0002310339",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "구속영장": {
+   "q": "구속영장",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Thu, 3 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "'세무사 수석' 구속영장 기각...한양대 커닝 20대 \"사업 목적으로 범행\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612040939057026",
+     "source": "YTN"
+    },
+    {
+     "title": "‘AI 부정행위 자수’ 세무사시험 수석 구속영장 기각…“증거인멸 염려 적어”",
+     "url": "https://www.khan.co.kr/article/202612032034001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[속보] 법원, 세무사 수석 구속영장 기각… “증거인멸 염려 적어”",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3454545",
+     "source": "천지일보"
+    }
+   ]
+  },
+  "토스뱅크": {
+   "q": "토스뱅크",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 3 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "[애플페이 지각변동] 토스뱅크 딜레마 빠진 하나카드",
+     "url": "https://news.dealsitetv.com/articles/179313",
+     "source": "DealSite경제TV"
+    },
+    {
+     "title": "토스뱅크 체크카드, 애플페이로 쓴다…국내외 결제 지원",
+     "url": "https://www.yna.co.kr/view/AKR20261203115700002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
+     "url": "https://v.daum.net/v/bZ8YcrGh8k",
+     "source": "Daum"
+    }
+   ]
+  },
+  "온천": {
+   "q": "온천",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 3 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "\"한일, 1월 초 日 후쿠이 온천마을서 정상회담 조율 중\"-日 언론",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6870932_36925.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "다카이치 총리의 첫 온천 외교 [특파원 칼럼]",
+     "url": "https://www.hani.co.kr/arti/opinion/column/1290460.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "\"1월 한일 정상회담 개최지 '온천 명소' 후쿠이현으로 조율\"",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895347",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "nep vs ita": {
+   "q": "nep vs ita",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 3 Dec 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "Everything you need to know as eight teams chase World Cup lifeline in Kathmandu",
+     "url": "https://kathmandupost.com/cricket/2026/12/03/everything-you-need-to-know-as-eight-teams-chase-world-cup-lifeline-in-kathmandu",
+     "source": "The Kathmandu Post"
+    },
+    {
+     "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
+     "url": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/",
+     "source": "The National"
+    },
+    {
+     "title": "ICC Men's Cricket World Cup Qualifier Playoff - All the squads",
+     "url": "https://www.icc-cricket.com/news/icc-men-s-cricket-world-cup-qualifier-playoff-all-the-squads",
+     "source": "ICC"
+    }
+   ]
+  },
+  "대한노인회": {
+   "q": "대한노인회",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 3 Dec 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "[대한노인회 이중근]⑤ ‘일자리 발굴부터 권익 보호까지’ 대한노인회의 과제",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20522",
+     "source": "이투데이"
+    },
+    {
+     "title": "서민의 주거사다리 역할… 지금까지 1조2200억 기부",
+     "url": "https://www.chosun.com/special/special_section/2026/11/26/N3ACK2ESKBFP3ERZCDIFVBDJAY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이중근 부영그룹 회장, 우정학원 이사장 취임…10월 '이중근 회장' 관심도 전년比 99.9%↑",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=202611291600072521d0a8833aad_23",
+     "source": "빅데이터뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-04 05:47"
+ "updated": "2026-12-04 13:51"
 }
