@@ -443,7 +443,205 @@
      "source": "빅데이터뉴스"
     }
    ]
+  },
+  "김건학": {
+   "q": "김건학",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 4 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 세종 중학교 흉기난동 피의자, 35세 김건학",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261204181008FPu",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인",
+     "url": "https://www.khan.co.kr/article/202612041339011",
+     "source": "경향신문"
+    },
+    {
+     "title": "발언하는 최은옥 교육부 장관 직무대행",
+     "url": "https://mobile.newsis.com/photo/NISI20261204_0021556215",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "굿모닝충청": {
+   "q": "굿모닝충청",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 01:00:00 -0800",
+   "news": []
+  },
+  "주사": {
+   "q": "주사",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 4 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896139",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘주사이모’ 지목 A씨 또 전현무 저격 “SBS ‘연예대상’ MC는 언론 카르텔”",
+     "url": "https://sports.khan.co.kr/article/202612041743003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "주사이모, 전현무 또 저격…연말 시상식 두고 \"언론 카르텔\" 주장 [MD이슈]",
+     "url": "https://www.mydaily.co.kr/page/view/2026120414493559835",
+     "source": "마이데일리"
+    }
+   ]
+  },
+  "김병만": {
+   "q": "김병만",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "\"아들 좀 살려줘라\"…김병만, 13년만에 아내 만났다",
+     "url": "https://www.newsis.com/view/NISX20261201_0003889770",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'재혼' 김병만 \"현 아내, 母 권유로 다시 만나\"",
+     "url": "https://www.segye.com/newsView/20261201501515",
+     "source": "세계일보"
+    },
+    {
+     "title": "김병만 \"아내, 소개팅으로 만났지만 2년 만에 결별\"",
+     "url": "https://www.fnnews.com/news/202611302120572524",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "사이드카": {
+   "q": "사이드카",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 4 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "6거래일간 17% 오른 코스피, 하루 만에 5%↓…증시 부진 이어질까",
+     "url": "https://www.mt.co.kr/stock/2026/12/04/2026120416220724557",
+     "source": "머니투데이"
+    },
+    {
+     "title": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6870993_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "오픈AI 실적 우려에 亞 증시 급락…나스닥 선물 '뚝'(상보)",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448108",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  "황하나": {
+   "q": "황하나",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 3 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "'출산' 황하나, 남편 정체 공개됐다 \"20대·운동선수 아닌 40대 사업가\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100029310001990",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "엄마 된 황하나, ‘마약 사건’ 항소심 출석…“아이 잘 크고 있다”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12224325",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘박유천 前 여친’ 황하나, 엄마 돼 다시 법정에…남편도 동행",
+     "url": "https://sports.donga.com/ent/article/all/20261202/135128518/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  "김용현": {
+   "q": "김용현",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 3 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "[속보] ‘평양 무인기 투입’ 윤석열 2심 징역 23년…1심보다 7년 줄어",
+     "url": "https://www.khan.co.kr/article/202612041554001",
+     "source": "경향신문"
+    },
+    {
+     "title": "尹 ’평양 무인기’ 2심 징역 23년…1심보다 7년 줄어",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261204185500qRP",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형",
+     "url": "https://news.jtbc.co.kr/article/NB12331394",
+     "source": "JTBC"
+    }
+   ]
+  },
+  "조희대 탄핵": {
+   "q": "조희대 탄핵",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Thu, 3 Dec 2026 23:40:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 전국 법원장들 “재판 독립 침해하는 부당한 탄핵, 단호히 반대”",
+     "url": "https://www.hani.co.kr/arti/society/society_general/1290618.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "침묵 깬 조희대 “헌법 책무 다할 것”…전국법원장 “부당탄핵 단호히 반대”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730487",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "전국법원장회의, '사법권 독립' 현안 논의하기로",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871025_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "001440": {
+   "q": "001440",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 3 Dec 2026 23:40:00 -0800",
+   "news": []
+  },
+  "욕망의 덫": {
+   "q": "욕망의 덫",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 3 Dec 2026 23:20:00 -0800",
+   "news": [
+    {
+     "title": "“ 사실은 나도... ” 전혜원에게 입양 사실을 고백하는 윤해영 [욕망의 덫] | KBS 261203 방송",
+     "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026197380-01-000_MFSC1&program_code=T2026-0209&program_id=PS-2026197380-01-000&section_code=03&broadcast_complete_yn=N&section_id=27853",
+     "source": "대한민국 대표 공영미디어 KBS"
+    },
+    {
+     "title": "KBS2 일일드라마 '욕망의 덫' 70회 줄거리·71회 예고",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771710",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "‘욕망의 덫’ 70회 은설 증거 수집…71회 정선 고백",
+     "url": "https://www.jejutwn.com/news/article.html?no=465181",
+     "source": "제주교통복지신문"
+    }
+   ]
   }
  },
- "updated": "2026-12-04 13:51"
+ "updated": "2026-12-04 19:28"
 }

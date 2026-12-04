@@ -108,7 +108,7 @@
    "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Eight tech companies backed a faster rollout of US cryptography standards after federal agencies said AI discoveries affect some systems in use.",
    "published": "2026-12-03T09:13:18+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": []
   },
   "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -195,7 +195,7 @@
    "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Metaplanet’s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings.",
    "published": "2026-12-02T19:54:42+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -577,7 +577,7 @@
    "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
    "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
    "published": "2026-12-03T19:38:02+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -597,7 +597,7 @@
    "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
    "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI.",
    "published": "2026-12-03T18:04:54+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -824,7 +824,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
    "summary": "Major blockchain networks are speeding up efforts to protect their users and assets from AI-driven cryptographic threats.",
    "published": "2026-12-03T20:25:42+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "ETH",
     "SOL"
@@ -1088,7 +1088,7 @@
    "url": "https://cryptopotato.com/ethereum-price-analysis-whats-next-for-eth-after-massive-crash-to-1-5k/",
    "summary": "Ethereum’s recovery has faded, with the price falling toward $1.5K after losing its recent consolidation structure. The decline is now testing a significant historical low, where the reaction could distinguish a temporary liquidity sweep from further bearish continuation. Ethereum Price Analysis: The Daily Chart The da",
    "published": "2026-12-03T14:14:13+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH"
    ]
@@ -1110,7 +1110,7 @@
    "url": "https://cryptopotato.com/ripple-xrp-plunges-below-0-90-but-these-factors-point-to-a-rebound-details/",
    "summary": "Is there any hope left for XRP after its price plummeted to a two-year low?",
    "published": "2026-12-03T12:41:19+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "XRP"
    ]
@@ -1132,7 +1132,7 @@
    "url": "https://cryptopotato.com/960m-liquidated-in-an-hour-as-bitcoin-btc-plummets-to-52k/",
    "summary": "BTC is down by $8,000 in the past 6-7 hours alone. Doesn't seem to be stopping, though.",
    "published": "2026-12-03T10:03:34+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1165,7 +1165,7 @@
    "url": "https://cryptopotato.com/blackrock-puts-hyperliquid-revenue-at-about-3-6-times-ethereums-but-theres-a-catch/",
    "summary": "Hyperliquid's number reigned supreme on BlackRock's paper.",
    "published": "2026-12-03T08:37:13+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH",
     "HYPE"
@@ -1199,7 +1199,7 @@
    "url": "https://cryptopotato.com/ripple-withdraws-xrp-ledger-lending-votes-after-security-review/",
    "summary": "The XRP Ledger plans to make formal verification a standard check for major new features before validators are asked to cast their votes.",
    "published": "2026-12-03T05:02:38+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "XRP"
    ]
@@ -1259,7 +1259,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-bull-trap-alert-is-a-major-crash-next/",
    "summary": "Can BTC plunge below $45,000?",
    "published": "2026-12-02T16:10:57+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1270,7 +1270,7 @@
    "url": "https://cryptopotato.com/bitcoin-price-analysis-btcs-4-hour-triangle-nears-a-breakout-as-longs-refuse-to-capitulate/",
    "summary": "Bitcoin is trading around $60K again. That level marked two major lows earlier this year, but the derivatives market looks very different now. Funding rates were deeply negative at previous bottoms. Today, they remain positive, suggesting the leverage flush usually seen near durable lows may not have happened yet. Bitc",
    "published": "2026-12-02T15:14:59+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1281,7 +1281,7 @@
    "url": "https://cryptopotato.com/ripple-price-analysis-xrps-tightening-range-near-0-94-sets-up-a-massive-move/",
    "summary": "XRP has spent more than two weeks trading in a tightening range around $0.94. The asset has held a support zone that also served as the launchpad for the August rally. As each swing gets smaller, the next breakout matters more than any single level within the range. Ripple Price Analysis: Daily Timeframe On the […]",
    "published": "2026-12-02T14:55:50+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "XRP"
    ]
@@ -1292,7 +1292,7 @@
    "url": "https://cryptopotato.com/warren-buffett-never-believed-in-bitcoin-but-justin-suns-crypto-gift-is-now-worth-over-620k/",
    "summary": "Buffett called Bitcoin rat poison squared, but his untouched crypto wallet now holds assets worth more than $620,000 combined.",
    "published": "2026-12-02T13:40:30+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1387,7 +1387,7 @@
    "url": "https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum",
    "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Declares ‘Code Red’ on Post-Quantum Protections Coinbase CEO Brian Armstrong told staff the exchange is calling a \"Code Red\" to speed up its post-quantum work, while saying there is no immediate threat to bitcoin or customer funds. This post Coinbase CEO Brian Armstrong Dec",
    "published": "2026-12-03T19:09:51+00:00",
-   "coverage": 3,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1431,7 +1431,7 @@
    "url": "https://bitcoinmagazine.com/markets/before-you-sell-bitcoin-consider-more",
    "summary": "Bitcoin Magazine Before You Sell Bitcoin, Consider More Than the Price SALT Lending CRO Hunter Albright explains why taxes are only one of the costs Bitcoin holders take on when they sell. This post Before You Sell Bitcoin, Consider More Than the Price first appeared on Bitcoin Magazine and is written by Josh Plischke ",
    "published": "2026-12-03T15:18:10+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1630,7 +1630,7 @@
    "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
    "summary": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
    "published": "2026-12-03T21:16:02+00:00",
-   "coverage": 3,
+   "coverage": 5,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720": {
@@ -1639,7 +1639,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
    "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
    "published": "2026-12-03T22:13:44+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1825,9 +1825,307 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+   "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Three implant variants share elements that could point to the same attacker or related parties, former Mt. Gox CEO Mark Karpelès said.",
+   "published": "2026-12-04T09:40:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+   "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Metaplanet still aims to hold 210,000 Bitcoin but removed its 2027 deadline and could use proceeds from Bitcoin sales to buy back shares.",
+   "published": "2026-12-04T07:52:32+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+   "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys.",
+   "published": "2026-12-04T07:17:55+00:00",
+   "coverage": 5,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+   "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+   "published": "2026-12-04T04:52:59+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff": {
+   "source": "CoinDesk",
+   "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+   "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+   "summary": "The AI developer's revenue ended November about 20% below an internal target, renewing concerns about whether sales can justify the industry’s spending on chips and data centers.",
+   "published": "2026-12-04T10:27:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum": {
+   "source": "CoinDesk",
+   "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+   "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+   "summary": "The popular perp DEX has joined many other crypto native firms in announcing that a transition to post-quantum cryptography is a top priority.",
+   "published": "2026-12-04T09:41:21+00:00",
+   "coverage": 4,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold": {
+   "source": "CoinDesk",
+   "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+   "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+   "summary": "Bitcoin’s volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk.",
+   "published": "2026-12-04T06:48:07+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning": {
+   "source": "CoinDesk",
+   "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+   "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+   "summary": "CoinDesk reported in April that roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys. Here's how a breakthrough in cryptography could put those holdings at risk without anyone stealing a password or accessing a wallet.",
+   "published": "2026-12-04T06:05:43+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning": {
+   "source": "CoinDesk",
+   "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+   "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+   "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+   "published": "2026-12-04T04:53:55+00:00",
+   "coverage": 3,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130": {
+   "source": "The Block",
+   "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+   "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+   "published": "2026-12-04T07:25:25+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758": {
+   "source": "The Block",
+   "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+   "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+   "published": "2026-12-04T06:00:00+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/important-ripple-news-and-critical-xrp-price-updates-december-4/": {
+   "source": "CryptoPotato",
+   "title": "Important Ripple News and Critical XRP Price Updates: December 4",
+   "url": "https://cryptopotato.com/important-ripple-news-and-critical-xrp-price-updates-december-4/",
+   "summary": "Here's the latest within the Ripple ecosystem, including Garlinghouse's answer to the growing quantum and AI security threat.",
+   "published": "2026-12-04T09:37:48+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/ripple-ceo-brad-garlinghouse-makes-quantum-resistance-top-priority-for-xrp/": {
+   "source": "CryptoPotato",
+   "title": "Ripple CEO Brad Garlinghouse Makes Quantum Resistance Top Priority for XRP",
+   "url": "https://cryptopotato.com/ripple-ceo-brad-garlinghouse-makes-quantum-resistance-top-priority-for-xrp/",
+   "summary": "The Ripple chief says a one-time-key contingency is being fast-tracked to protect XRPL accounts before any move to post-quantum signatures.",
+   "published": "2026-12-04T09:10:44+00:00",
+   "coverage": 3,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-dominance-craters-as-btc-price-tanks-to-50k/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Dominance Craters as BTC Price Tanks to $50K",
+   "url": "https://cryptopotato.com/bitcoin-dominance-craters-as-btc-price-tanks-to-50k/",
+   "summary": "BTC just dipped to $50,000 but it has managed to defend that level... for now.",
+   "published": "2026-12-04T08:41:13+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/heres-what-elon-musk-said-about-bitcoins-security-should-you-be-worried/": {
+   "source": "CryptoPotato",
+   "title": "Here’s What Elon Musk Said About Bitcoin’s Security: Should You Be Worried?",
+   "url": "https://cryptopotato.com/heres-what-elon-musk-said-about-bitcoins-security-should-you-be-worried/",
+   "summary": "Musk made new comments after yesterday's rather interesting \"for now...\"",
+   "published": "2026-12-04T08:07:46+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/mark-cuban-warns-crypto-has-fallen-short-of-its-early-promise/": {
+   "source": "CryptoPotato",
+   "title": "Mark Cuban Warns Crypto Has Fallen Short of Its Early Promise",
+   "url": "https://cryptopotato.com/mark-cuban-warns-crypto-has-fallen-short-of-its-early-promise/",
+   "summary": "The billionaire is keeping a smaller crypto portfolio in case his criticism proves wrong, with tokenized RWAs among his remaining interests.",
+   "published": "2026-12-04T07:21:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks/": {
+   "source": "CryptoPotato",
+   "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
+   "url": "https://cryptopotato.com/arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks/",
+   "summary": "Hayes believes Zcash could benefit from growing demand for private digital cash, particularly as concerns about data privacy increase.",
+   "published": "2026-12-04T05:19:51+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/netherlands-bitcoin": {
+   "source": "Bitcoin Magazine",
+   "title": "Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/netherlands-bitcoin",
+   "summary": "Bitcoin Magazine Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin Three Netherlands Bitcoin friendly spots I sought out in Amsterdam, from a cookie bar to a back clinic. This post Netherlands Bitcoin Scene 3rd in Europe: Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond .",
+   "published": "2026-12-04T08:20:00+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘오픈AI 쇼크’ 코스피 5% 급락⋯비트코인 5만달러 위태·ETF 8.7억달러 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 4일 국내 증시에서 코스피는 오픈AI의 매출 성장 둔화 소식과 외국인의 대규모 순매도에 5% 넘게 급락하며 6거래일 연속 상승세를 마감했다. 디지털자산 시장에서도 인공지능(AI) 발전에 따른 기존 암호체계의 보안 우려가 확산하면서 비트코인(BTC)이 10% 넘게 하락했다. 미국 비트코인·이더리움(ETH) 현물 상장지수펀드(ETF)에서는 8억7090만달러(약 1조1519억원)가 순유출됐다. 국내에서는 기업 대출 증가세와 디지털자산 거래소 지배구조 규제에 관심이 쏠렸다. 한국은행이 발표한 [...]",
+   "published": "2026-12-04T09:00:31+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174553?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 급락에 투심 얼어붙었다…공포·탐욕 지수 ‘6’ 2월 이후 최저",
+   "url": "https://www.blockmedia.co.kr/archives/1174553?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 5만2000달러선까지 밀리면서 디지털자산 시장의 투자심리가 급격히 악화했다. 공포·탐욕 지수는 지난 2월 이후 최저치로 떨어졌으며, 극단적 공포 국면도 22일째 이어지고 있다. 4일(현지시각) 디지털자산 데이터 제공업체 얼터너티브(Alternative.me)에 따르면 이날 공포·탐욕 지수는 전날(13)보다 7포인트 하락한 6을 기록했다. 일주일 전(12)의 절반 수준으로 지난 2월23일 기록한 연중 최저치인 5에 근접했다. 공포·탐욕 지수는 시장 변동성과 거래량, 가격 [...]",
+   "published": "2026-12-04T08:15:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174496?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI 암호체계 위협 속 비트코인 전문 운용사, 양자내성 금고 실증 성공",
+   "url": "https://www.blockmedia.co.kr/archives/1174496?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 인공지능(AI)과 양자컴퓨터의 발전에 따른 암호체계 위협으로 비트코인(BTC) 시장의 불안감이 확산하는 가운데 기존 비트코인 네트워크를 변경하지 않고도 양자컴퓨터의 공격에 대비할 수 있는 기술이 실제 메인넷에서 구현됐다. 비트코인의 양자내성암호(PQC) 전환을 위한 생태계 참여자들의 합의가 지연되더라도 개별 자산 보유자가 선제적으로 대응할 수 있는 가능성이 열린 것이다. 3일(현지시각) 비트코인 전문 자산운용사 ‘UTXO 매니지먼트(UTXO Management)’는 자산운용사 최초로 [...]",
+   "published": "2026-12-04T07:15:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174515?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "’50K 버티기’ 비트코인, 3년9개월 만에 ‘평균 매입가’ 무너졌다…바닥 신호일까",
+   "url": "https://www.blockmedia.co.kr/archives/1174515?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 2023년 3월 이후 약 3년9개월 만에 실현가격(Realized Price)을 밑도는 것으로 나타났다. 시장 전체의 평균 매입단가로 간주되는 가격까지 밀리면서 투자자들의 평균 평가손익도 손실 구간으로 돌아섰다. 과거 약세장에서 실현가격 하회가 사이클 저점 형성 과정과 맞물렸다는 점에서 시장의 관심이 쏠린다. 3일(현지시각) 온체인 데이터 분석업체 글래스노드(Glassnode)는 X(옛 트위터)를 통해 비트코인이 2023년 3월 이후 처음으로 실현가격에 [...]",
+   "published": "2026-12-04T07:00:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174528?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 오픈AI 매출 둔화 우려에 5% 급락…5200선으로 후퇴",
+   "url": "https://www.blockmedia.co.kr/archives/1174528?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 오픈AI의 매출 성장세가 둔화됐다는 소식에 상승분을 모두 반납하고 5% 넘게 하락했다. 외국인 매도세가 커지면서 코스피와 코스닥 시장에는 매도 사이드카가 잇따라 발동됐다. 4일 한국거래소에 따르면 코스피는 전 거래일보다 276.76포인트(5.02%) 내린 5241.51에 거래를 마쳤다. 지수는 5619.51에 상승 출발해 장중 5682.55까지 올랐지만 오전 11시께 하락 전환했다. 이후 낙폭을 키워 5226.87까지 밀렸다. 외국인과 개인은 각각 [...]",
+   "published": "2026-12-04T06:40:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1174476?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘시행령 만능주의’에 갇힌 디지털자산법…규제 해소커녕 새 족쇄 될까",
+   "url": "https://www.blockmedia.co.kr/archives/1174476?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 디지털자산법 제정안이 기업 경영과 영업활동에 직접적 영향을 미치는 핵심 규제를 하위법령에 대거 위임하면서 시행령 마련이 입법의 주요 쟁점으로 떠올랐다. 법률이 제정되더라도 시행령에 따라 규제 강도가 달라질 수 있는 만큼, 금융당국의 권한 행사 범위와 세부 규제 기준을 입법 단계에서 명확히 해야 한다는 지적이 나온다. 4일 정치권에 따르면 전날 국회 정무위원회가 연 디지털자산법 공청회에서는 [...]",
+   "published": "2026-12-04T06:13:45+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1174475?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“비트코인 채굴보다 AI가 돈 된다면?”…마크 큐반·댄 헬드, 채굴 산업 놓고 설전",
+   "url": "https://www.blockmedia.co.kr/archives/1174475?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC) 가격이 급락하는 가운데 인공지능(AI) 산업이 비트코인 채굴 생태계에 또 다른 위협이 될 수 있다는 지적이 나왔다. 막대한 전력을 사용하는 비트코인 채굴업체들이 채굴보다 수익성이 높은 AI 데이터센터 사업으로 전환할 경우 비트코인 네트워크의 보안에도 영향을 미칠 수 있다는 것이다. 억만장자 투자자 마크 큐반과 댄 헬드 디지털자산 투자회사 어시메트릭 제너럴파트너는 이를 놓고 상반된 견해를 [...]",
+   "published": "2026-12-04T06:13:18+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174502?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "인도, 기준금리 0.5%p ‘깜짝 인상’…물가 압력에 글로벌 긴축 확산",
+   "url": "https://www.blockmedia.co.kr/archives/1174502?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인도 중앙은행(RBI)이 시장 예상을 뛰어넘는 기준금리 인상을 단행했다. 소비자물가 상승률이 중앙은행의 관리 목표 상한인 6%를 넘어서자 통화긴축에 속도를 내는 모습이다. 미국과 일본, 인도네시아에 이어 인도까지 금리 인상에 나서면서 글로벌 통화긴축 기조가 강화되고 있다. 4일 로이터통신에 따르면 인도 중앙은행은 이날 통화정책회의에서 기준금리인 레포금리를 5.50%에서 6.00%로 0.50%포인트 인상했다. 앞서 로이터가 경제 전문가 61명을 대상으로 [...]",
+   "published": "2026-12-04T06:01:18+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1174440?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[PQC 논란③] 양자공격에 은행은 계좌를 동결할 수 있다…비트코인은 어떻게 살아남을까",
+   "url": "https://www.blockmedia.co.kr/archives/1174440?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 인공지능(AI)의 발전이 현대 암호체계를 위협하면서 전통 금융시장과 디지털자산 시장의 위기 대응 능력에 관심이 쏠리고 있다. 동일한 암호체계를 사용하더라도 자산 소유권을 증명하고 거래를 승인하는 방식이 근본적으로 다르기 때문이다. 은행은 암호체계가 무력화되더라도 계좌를 동결하거나 고객의 신원을 재확인해 자산을 보호할 수 있다. 반면 개인키를 기반으로 자산 소유권을 증명하는 비트코인(BTC) 등 디지털자산은 기존 암호체계가 무너질 경우 [...]",
+   "published": "2026-12-04T05:23:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174490?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 코스피 4.8% 급락에 매도 사이드카 발동",
+   "url": "https://www.blockmedia.co.kr/archives/1174490?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 4일 오후 2시15분 코스피가 4.8% 급락하면서 매도 사이카가 발동됐다.",
+   "published": "2026-12-04T05:19:13+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-04 13:51",
+ "updated": "2026-12-04 19:28",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",
