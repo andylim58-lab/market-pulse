@@ -229,7 +229,237 @@
      "source": "울산종합일보"
     }
    ]
+  },
+  "이란": {
+   "q": "이란",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 4 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+     "url": "https://www.chosun.com/international/international_general/2026/12/05/KLAXAHGL5FH6PHA4HKRSQOP6RQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "미 F-16 전투기, 이란 인근 호르무즈 해협서 추락…조종사는 무인정으로 구조",
+     "url": "https://www.khan.co.kr/article/202612050828001",
+     "source": "경향신문"
+    },
+    {
+     "title": "미 언론 \"F-16, 이란에 격추 가능성\"‥트럼프 \"격추여부 몰라\"",
+     "url": "https://imnews.imbc.com/news/2026/world/article/6871148_36925.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "학교 폭력": {
+   "q": "학교 폭력",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 4 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원체계 강화",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724576",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "인천광역시교육청, 학교폭력 피해학생 심리치유 지원 성과 공유",
+     "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808585",
+     "source": "일간투데이"
+    },
+    {
+     "title": "인천시교육청, 학교폭력 피해학생 31명 심리치유 지원",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772285",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  "방탄소년단": {
+   "q": "방탄소년단",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "코드 쿤스트, 오늘 정규 6집 ‘프랭크스타’…BTS 정국 피처링",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8729059",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "기안84 \"마감 닥치면 창작 욕구 폭발\"",
+     "url": "https://www.newsis.com/view/NISX20261205_0003896954",
+     "source": "뉴시스"
+    },
+    {
+     "title": "코드 쿤스트, 배우 김고은 지원사격도 받았다…비주얼 아트워크 공개",
+     "url": "https://www.news1.kr/entertain/music/6377071",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "땅집고": {
+   "q": "땅집고",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 4 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "현금 2550억으로 강남 애플 건물 사들인 '20대 자매' 정체 보니…",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402572.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "[초점] 유정현 넥슨 총수 두 딸 김정민·김정윤 소유 회사, ‘애플 강남’ 빌딩 2550억 전액 현금 매입 By 알파경제 alphabiz",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2199044",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "넥슨 계열 와이즈키즈, 강남 역삼동 토지·건물 2550억원에 취득",
+     "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719365",
+     "source": "디지털투데이"
+    }
+   ]
+  },
+  "정동영": {
+   "q": "정동영",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 4 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "강경화 주미대사, 안보라인 교체에 “미국, 긍정적 모멘텀 기대 분위기”",
+     "url": "https://www.khan.co.kr/article/202612041824001",
+     "source": "경향신문"
+    },
+    {
+     "title": "강경화 \"美, 외교안보라인 개편에 새 활력 기대…북미대화 가능성 여전\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/04/2026120417484870154",
+     "source": "머니투데이"
+    },
+    {
+     "title": "기자간담회하는 강경화 주미대사",
+     "url": "https://mobile.newsis.com/photo/NISI20261204_0021556228",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "이혜영": {
+   "q": "이혜영",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "\"오늘 돈 한 푼 안 쓴다더니\"…이혜영, 명품 VIP룸서 즉석 '2천만 원' 플렉스 ('못말려')",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/03/MQ2TOYLGMM2DGZRQG5RDONJUGE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "“돈 한 푼 안 쓸 것”이라더니…이혜영, 루이비통 VIP룸서 ‘2000만 원’ 즉석 플렉스",
+     "url": "https://sports.khan.co.kr/article/202612031953003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "'재혼' 이혜영, 루이비통 VIP룸서 '자산가 남편♥' 언급 \"사주길 잘했다 생각할 것\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100026760001694",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  "영공": {
+   "q": "영공",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "안전지대 사라진 유럽...폴란드 주장에 발끈한 크렘린궁 [자막뉴스]",
+     "url": "https://www.ytn.co.kr/_ln/0134_202612040856421584",
+     "source": "YTN"
+    },
+    {
+     "title": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204005800071",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘마가’ 흔들리자 ‘정통 보수’ 자극?…루비오 “푸틴, 종전에 진지하지 않다”",
+     "url": "https://www.koreadaily.com/article/20261203151239147",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "킨텍스": {
+   "q": "킨텍스",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 4 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "국내 최대 애니메이션·게임 축제 'AGF 2026' 개막",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724583",
+     "source": "뉴스타운"
+    },
+    {
+     "title": "넥슨, '파레이돌리아'·'아주르 프로밀리아'로 AGF 서브컬처 팬덤 확장",
+     "url": "https://www.etnews.com/20261205000045",
+     "source": "전자신문"
+    },
+    {
+     "title": "SOOP \"버추얼 콘텐츠로 성장 돌파구\"…자체 버추얼그룹 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261204151800017",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "비상계엄": {
+   "q": "비상계엄",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 4 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "김선수 전 대법관 긴급 기고 “계엄의 밤 여의도로 달려간 법관이 있었는가”",
+     "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58924",
+     "source": "시사IN"
+    },
+    {
+     "title": "김선수 전 대법관 “법원의 내란 극복 의지 의심케 하는 정황 이어져”",
+     "url": "https://www.gobalnews.com/news/articleView.html?idxno=203223",
+     "source": "고발뉴스닷컴"
+    },
+    {
+     "title": "법관들이 '최상목·이상민·재제청' 결자해지 촉구하라",
+     "url": "https://www.mindlenews.com/news/articleView.html?idxno=23474",
+     "source": "세상을 바꾸는 시민언론 민들레"
+    }
+   ]
+  },
+  "100 일 의 거짓말": {
+   "q": "100 일 의 거짓말",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 4 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "해외서도 “대한독립만세”…‘100일의 거짓말’ 독립 관련 영상만 2626만회",
+     "url": "https://www.mk.co.kr/news/hot-issues/12225241",
+     "source": "매일경제"
+    },
+    {
+     "title": "'100일의 거짓말' 가경이 바라본…조선총독부 청사 철거",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896633",
+     "source": "뉴시스"
+    },
+    {
+     "title": "\"고문 촬영에 울컥\" 몸도 기억한 진선규 '100일의 거짓말'[왓더OTT]",
+     "url": "https://www.nocutnews.co.kr/news/6616264",
+     "source": "노컷뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-05 03:26"
+ "updated": "2026-12-05 11:42"
 }
