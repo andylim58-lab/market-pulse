@@ -873,7 +873,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
    "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
    "published": "2026-12-04T11:31:59+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1675,7 +1675,7 @@
    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
    "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
    "published": "2026-12-05T01:33:03+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1686,7 +1686,7 @@
    "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
    "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
    "published": "2026-12-04T23:59:34+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1697,7 +1697,7 @@
    "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
    "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
    "published": "2026-12-04T23:51:40+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1729,7 +1729,7 @@
    "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
    "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range.",
    "published": "2026-12-04T22:06:02+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1771,7 +1771,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
    "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported.",
    "published": "2026-12-05T01:48:30+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -1922,7 +1922,7 @@
    "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
    "summary": "Bitcoin Magazine Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan, days after borrowing against its BTC. This post Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Ca",
    "published": "2026-12-05T01:50:00+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -2098,9 +2098,148 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+   "published": "2026-12-05T10:23:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+   "published": "2026-12-05T07:46:00+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": {
+   "source": "CoinDesk",
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+   "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+   "published": "2026-12-05T09:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718": {
+   "source": "The Block",
+   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
+   "summary": "In today's newsletter, Standard Chartered cuts bitcoin price targets through 2030; Metaplanet could sell bitcoin worth over $320 million; and more.",
+   "published": "2026-12-05T04:31:00+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/": {
+   "source": "CryptoPotato",
+   "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+   "url": "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/",
+   "summary": "\"If the $0.76-$0.65 zone holds, it could mark the bottom for XRP,\" Ali Martinez claimed.",
+   "published": "2026-12-05T11:25:54+00:00",
+   "coverage": 3,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
+   "summary": "BTC's market cap tumbled below the key $1 trillion psychological threshold.",
+   "published": "2026-12-05T10:23:21+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/": {
+   "source": "CryptoPotato",
+   "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
+   "url": "https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/",
+   "summary": "ADA fell to 11 cents today during a major market crash. Where is the next support? Cardano (ADA) Price Predictions: Analysis Key support levels: $0.10 Key resistance levels: $0.15 ADA Falls to $0.11 Briefly In the past 24 hours, the crypto market experienced one of the worst crashes in recent years, only comparable to ",
+   "published": "2026-12-05T10:05:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "ADA"
+   ]
+  },
+  "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-5th/": {
+   "source": "CryptoPotato",
+   "title": "Ripple (XRP) Price Predictions for This Week (December 5th)",
+   "url": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-5th/",
+   "summary": "XRP crashed to 65 cents in one of the worst days in crypto since 2022. Can bulls save this? Ripple (XRP) Price Predictions: Analysis Key support levels: $0.72 Key resistance levels: $1 Buyers Defend the Key Support This past week, XRP crashed by 33%, with most of the move taking place in the last two […]",
+   "published": "2026-12-05T09:54:50+00:00",
+   "coverage": 2,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/": {
+   "source": "CryptoPotato",
+   "title": "How Bitcoin Developers Are Preparing for Quantum Computers (For Dummies)",
+   "url": "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/",
+   "summary": "Here's how developers plan to tackle the long-term threat of quantum coputers for Bitcoin.",
+   "published": "2026-12-05T07:52:32+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/": {
+   "source": "CryptoPotato",
+   "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
+   "url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
+   "summary": "Trump Media & Technology Group is facing serious financial challenges following the recent decline in Bitcoin's price, related to their crypto holdings.",
+   "published": "2026-12-05T07:17:32+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
+   "url": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 인공지능(AI)이 기존 암호 체계를 무력화할 수 있는 수학적 난제를 해결했다는 미확인 정보가 글로벌 금융시장을 뒤흔들고 있다. 일반 컴퓨터로도 양자컴퓨터처럼 암호학적 난제를 해결할 수 있다는 이른바 ‘P=BQP’ 증명설이 확산하면서 비트코인(BTC)을 비롯한 디지털자산(가상자산) 가격이 급락했다. 기관투자자들의 담보대출 시장에서는 마진콜(추가 담보 요구)이 속출하고 있다. 그러나 정작 논란의 핵심인 P=BQP의 수학적 증명은 공개되지 않았다. 미국 [...]",
+   "published": "2026-12-05T06:13:51+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175027?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 창시자 사토시, “양자컴 나와도 대비 가능” 시사⋯ 2010년 문답 재조명",
+   "url": "https://www.blockmedia.co.kr/archives/1175027?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 인공지능(AI)과 양자컴퓨터의 암호 해독 가능성에 비트코인(BTC) 가격이 급락한 가운데 창시자 사토시 나카모토의 16년 전 발언이 재조명되고 있다. 사토시는 비트코인 개발 초기부터 전자서명 체계가 무력화될 가능성을 인식하고 더 강력한 암호 체계로 전환하는 방안까지 제시했다. 4일(현지시각) 주기영 크립토퀀트 대표는 X(옛 트위터)를 통해 비트코인의 암호 체계가 여전히 안전하다며 사토시가 2010년 비트코인 커뮤니티에서 양자 위협에 [...]",
+   "published": "2026-12-05T03:17:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175016?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "크립토퀀트 주기영 대표 “비트코인 암호체계 안전, 개인키 해독에 10조년 걸려”",
+   "url": "https://www.blockmedia.co.kr/archives/1175016?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 주기영 크립토퀀트 대표가 인공지능(AI)과 양자컴퓨터의 암호 해독 가능성에 따른 비트코인(BTC) 시장의 공포가 과도하다는 견해를 밝혔다. 이론적 돌파구가 곧바로 실제 암호 해독으로 이어지는 것은 아니며 비트코인 역시 기술 발전에 맞춰 진화할 수 있다는 설명이다. 주 대표는 4일(현지시각) X(옛 트위터)를 통해 “비트코인의 암호 체계는 여전히 안전하다”며 “기술적 돌파구가 즉각적인 해킹을 의미하지는 않는다. 양자 시대는 [...]",
+   "published": "2026-12-05T02:51:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-05 11:42",
+ "updated": "2026-12-05 21:41",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",
