@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 10:55",
+ "updated": "2026-12-06 21:41",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,196 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현",
+   "url": "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T12:01:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "published": "2026-12-06T11:37:58+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "WSJ “엔비디아 회계 문제 이제 시작일 수도” …회계 부정 ‘엔론 사태’ 소환",
+   "url": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T11:17:34+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?",
+   "url": "https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/",
+   "published": "2026-12-06T11:15:41+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "“사토시, 양자 패닉에 직접 나서줘요”⋯ NYT 기자 “아담 백이 그렇게 하고 있다”",
+   "url": "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T10:55:19+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T10:40:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "미 하원 소위, 인공지능·암호학 리스크 청문회 연다",
+   "url": "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T10:35:50+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“양자 내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
+   "url": "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T10:25:46+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "양자 내성 비트코인 거래 시작했다⋯앤트풀 등 채굴풀 블록 생성",
+   "url": "https://www.blockmedia.co.kr/archives/1175301?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T10:14:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[코인 크라임] 슈퍼컴으로 핵무기 만들랬더니 비트코인 채굴…’간 큰’ 러시아 엔지니어들",
+   "url": "https://www.blockmedia.co.kr/archives/1174576?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T10:00:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees",
+   "url": "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/",
+   "published": "2026-12-06T09:57:51+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 5
+  },
+  {
+   "source": "블록미디어",
+   "title": "머스크 “비트코인은 극도로 안전” 주장에 동의⋯양자 패닉 진화 동참",
+   "url": "https://www.blockmedia.co.kr/archives/1175297?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T09:04:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/",
+   "published": "2026-12-06T08:22:12+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
+   "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-sustain-its-recovery-or-is-0-50-next/",
+   "published": "2026-12-06T08:12:42+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-can-eth-defend-1-4k-or-is-another-crash-imminent/",
+   "published": "2026-12-06T08:10:18+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T07:40:00+00:00",
+   "coins": [],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 양자내성 실증실험⋯예일대 · 뉴욕대 연구진, 노트북으로 20초면 서명 완료",
+   "url": "https://www.blockmedia.co.kr/archives/1175292?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T07:13:10+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "7년 이상 잠든 비트코인 3만8955개 이동⋯ 주기영 “거래소로 간 것은 2%뿐”",
+   "url": "https://www.blockmedia.co.kr/archives/1175284?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T06:52:30+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Peter Schiff Thrives During the Crisis: Here’s His Doom Scenario for Bitcoin (BTC)",
+   "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
+   "published": "2026-12-06T06:43:37+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "What Jensen Huang Told the Senate: Key Notes on China, Chip Smuggling, and Nvidia",
+   "url": "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/",
+   "published": "2026-12-06T05:25:59+00:00",
+   "coins": [],
+   "coverage": 1
+  },
   {
    "source": "블록미디어",
    "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
@@ -56,7 +246,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "published": "2026-12-05T21:31:28+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 4
   },
   {
    "source": "블록미디어",
@@ -129,7 +319,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 4
   },
   {
    "source": "The Block",
@@ -157,7 +347,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 3
+   "coverage": 5
   },
   {
    "source": "Decrypt",
@@ -182,199 +372,6 @@
    "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
    "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
    "published": "2026-12-05T16:10:48+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
-   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
-   "published": "2026-12-05T16:01:02+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "BTC, ETH, or XRP: We Asked AI Which Crypto Is Ready for the Quantum Threat",
-   "url": "https://cryptopotato.com/btc-eth-or-xrp-we-asked-ai-which-crypto-is-ready-for-the-quantum-threat/",
-   "published": "2026-12-05T15:25:45+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "XRP"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "[PQC 논란⑤] 레저 CTO “개인키 하나 해독에 8600억달러 든다⋯ 패닉 이유 없다”",
-   "url": "https://www.blockmedia.co.kr/archives/1175213?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T15:24:06+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Has Been This Cheap on Fewer Than 40 Days in Its Entire History",
-   "url": "https://cryptopotato.com/bitcoin-has-been-this-cheap-on-fewer-than-40-days-in-its-entire-history/",
-   "published": "2026-12-05T14:57:10+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "사토시 시대 비트코인 6550개 이동⋯양자 위협 대비인가, 패닉 매도 전조인가",
-   "url": "https://www.blockmedia.co.kr/archives/1175201?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T14:42:48+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T14:31:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-   "published": "2026-12-05T14:28:51+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Binance announces post-quantum upgrade for blockchain security",
-   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T14:23:00+00:00",
-   "coins": [],
-   "coverage": 4
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 MVRV 0.86으로 하락⋯ ‘절대 매수 구간’ 진입했나",
-   "url": "https://www.blockmedia.co.kr/archives/1175190?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T14:15:10+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-   "published": "2026-12-05T14:01:04+00:00",
-   "coins": [
-    "BTC",
-    "ZEC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "블록미디어",
-   "title": "아캄 “사토시 비트코인 이동 아닐 가능성 커⋯ 해킹설도 가짜뉴스”",
-   "url": "https://www.blockmedia.co.kr/archives/1175187?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T13:57:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
-   "url": "https://www.blockmedia.co.kr/archives/1175178?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T13:30:25+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 4만1000달러선으로 급락",
-   "url": "https://www.blockmedia.co.kr/archives/1175172?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T13:18:48+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "SlotGPT Featured on Stake’s Homepage With Product Update",
-   "url": "https://cryptopotato.com/slotgpt-featured-on-stakes-homepage-with-product-update/",
-   "published": "2026-12-05T13:15:44+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "3 Reasons Why $42K May Not Be Bitcoin’s (BTC) Ultimate Bottom",
-   "url": "https://cryptopotato.com/3-reasons-why-42k-may-not-be-bitcoins-btc-ultimate-bottom/",
-   "published": "2026-12-05T13:15:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ancient Pentoshi Wallet Awakens, Moves 50 BTC After 17 Years (Report)",
-   "url": "https://cryptopotato.com/breaking-suspected-satoshi-nakamoto-wallet-awakens-moves-50-btc-after-17-years/",
-   "published": "2026-12-05T13:13:42+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-   "published": "2026-12-05T13:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
-   "url": "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/",
-   "published": "2026-12-05T11:25:54+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
-   "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
-   "published": "2026-12-05T10:23:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T10:23:00+00:00",
    "coins": [],
    "coverage": 0
   }
