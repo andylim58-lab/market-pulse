@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07 07:05",
+ "market_note": "비트코인은 4.6만 달러 안팎(24시간 +5.2%, 7일 -23.5%)으로 반등했지만 공포·탐욕 지수는 3(극도의 공포)이고, 전체 시가총액은 약 1.7조 달러예요. 양자·AI 암호 보안 불안이 이번 주 시장의 중심입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "AI가 찾아낸 암호 약점, 오픈AI·앤트로픽 \"당장 위협은 아니다\"… 비트코인 반등",
+   "title_en": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+   "summary": [
+    "오픈AI와 앤트로픽은 자사 AI가 찾아낸 인터넷 암호의 수학적 약점이 새로운 것이 아니며 당장 대중에게 위협이 되지는 않는다고 밝혔어요.",
+    "이 소식에 비트코인은 4만 4,600달러 선으로 반등했고, 두 회사는 미국 정부의 양자내성 표준에는 영향이 없다고 덧붙였어요."
+   ],
+   "why": "이번 주 급락을 부른 '양자·AI 보안 불안'이 시장 전체의 투자 심리를 좌우하고 있어, 코인 관련 광고·영업 일정도 이 이슈의 진정 여부를 보며 짜야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "published": "2026-12-05T17:56:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 공포지수 BVIV, FTX 붕괴 때 고점 넘어 사상 최고",
+   "title_en": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "summary": [
+    "비트코인 변동성 지수(BVIV)가 양자 보안 우려로 번진 공포 매도 속에 역대 최고치를 찍어, FTX 붕괴 당시 정점도 넘어섰다고 코인데스크가 전했어요.",
+    "강제 청산이 겹치며 하락이 깊어졌다는 분석이고, 비트코인은 일요일 아침 4만 6,000달러대를 지켰다는 보도도 나왔어요."
+   ],
+   "why": "옵션 시장의 공포가 극단에 있다는 뜻이라 단기 변동성에 대비한 헤지·수수료 수익 전망 점검이 필요한 구간이에요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "published": "2026-12-06T16:31:23+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "크라켄 운영사 페이워드, 美 연방 신탁은행 조건부 승인",
+   "title_en": "Payward wins conditional OCC approval for US national trust bank",
+   "summary": [
+    "크라켄을 운영하는 페이워드가 미국 통화감독청(OCC)에서 국책 신탁은행 설립에 대한 조건부 승인을 받았어요.",
+    "연방 감독을 받는 은행 수준의 수탁 서비스를 향해 한 걸음 나아간 것이지만, 은행정책연구소(BPI)는 지난 6월 이 신청에 반대 의견을 냈어요."
+   ],
+   "why": "대형 거래소가 연방 인가 수탁 사업에 다가서면서 기관 고객 유치와 규제 준수를 앞세운 마케팅 경쟁이 한층 뜨거워질 수 있어요.",
+   "coins": [],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "published": "2026-12-06T01:46:00+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  },
+  {
+   "rank": 4,
+   "title_ko": "이더리움재단 \"토네이도 캐시 쓰는 곡선 취약\"… 이용자에 출금 권고",
+   "title_en": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "summary": [
+    "이더리움재단은 토네이도 캐시 등 프라이버시 도구가 쓰는 BN254 곡선이 양자컴퓨터가 아니어도 안전하지 않다고 경고하며, 이용자에게 몇 주에 걸쳐 침착하게 자금을 빼라고 권했어요.",
+    "일반 ETH 보유자는 따로 할 일이 없다는 것이 재단의 설명입니다."
+   ],
+   "why": "암호 보안 불안이 비트코인에서 이더리움 생태계로 번지는 신호라, 프라이버시·디파이 서비스를 쓰는 고객 대상 안내와 위험 공지가 필요해요.",
+   "coins": [
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "published": "2026-12-06T17:14:44+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/ethereum/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "리플 CEO \"양자내성 XRP, 2028년은 너무 늦다\"… 2027년 최우선 과제로",
+   "title_en": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "summary": [
+    "리플은 XRP 레저를 미래 양자컴퓨터로부터 지키는 계획을 앞당겨, 2027년 최우선 과제로 삼겠다고 밝혔어요.",
+    "이번 주 양자 보안 경고 이후 주요 코인 프로젝트들이 업그레이드 일정을 서두르는 흐름의 하나입니다."
+   ],
+   "why": "대형 프로젝트의 보안 로드맵 경쟁이 시작돼, 코인 관련 사업 제안 때 양자 대비 계획이 평가 기준이 될 수 있어요.",
+   "coins": [
+    "XRP"
+   ],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "published": "2026-12-05T17:01:02+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/xrp/"
+  }
+ ]
+}
