@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 21:41",
+ "updated": "2026-12-07 03:18",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,138 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "Bitcoin Magazine",
+   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+   "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+   "published": "2026-12-06T18:00:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "published": "2026-12-06T17:14:44+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "published": "2026-12-06T16:31:23+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+   "published": "2026-12-06T16:09:43+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Tom Lee Buys 6,944 BitMine Shares in First Open-Market Purchase Since July 2025",
+   "url": "https://cryptopotato.com/tom-lee-buys-6944-bitmine-shares-in-first-open-market-purchase-since-july-2025/",
+   "published": "2026-12-06T16:03:15+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "published": "2026-12-06T16:01:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Decrypt",
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "published": "2026-12-06T15:18:20+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:20:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Payward wins conditional OCC approval for US national trust bank",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:08:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Decrypt",
+   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+   "published": "2026-12-06T14:01:02+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "France’s DeFi liability proposal could leave platforms paying",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T14:00:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 46K 터치, 양자 패닉셀 벗어나나⋯ 저점 대비 14.7% 반등(상보)",
+   "url": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T13:50:49+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만6000달러선 회복…저가 매수세 유입",
+   "url": "https://www.blockmedia.co.kr/archives/1175329?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T12:44:33+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025",
+   "url": "https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/",
+   "published": "2026-12-06T12:38:17+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현",
@@ -46,7 +178,7 @@
    "coins": [
     "XRP"
    ],
-   "coverage": 3
+   "coverage": 1
   },
   {
    "source": "블록미디어",
@@ -64,7 +196,7 @@
    "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-06T10:40:00+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "블록미디어",
@@ -112,7 +244,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 5
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -132,7 +264,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 4
+   "coverage": 0
   },
   {
    "source": "CryptoPotato",
@@ -142,7 +274,7 @@
    "coins": [
     "XRP"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -163,26 +295,6 @@
    "coverage": 4
   },
   {
-   "source": "블록미디어",
-   "title": "비트코인 양자내성 실증실험⋯예일대 · 뉴욕대 연구진, 노트북으로 20초면 서명 완료",
-   "url": "https://www.blockmedia.co.kr/archives/1175292?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T07:13:10+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "7년 이상 잠든 비트코인 3만8955개 이동⋯ 주기영 “거래소로 간 것은 2%뿐”",
-   "url": "https://www.blockmedia.co.kr/archives/1175284?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T06:52:30+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Peter Schiff Thrives During the Crisis: Here’s His Doom Scenario for Bitcoin (BTC)",
    "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
@@ -190,21 +302,13 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 4
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
    "title": "What Jensen Huang Told the Senate: Key Notes on China, Chip Smuggling, and Nvidia",
    "url": "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/",
    "published": "2026-12-06T05:25:59+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
-   "url": "https://www.blockmedia.co.kr/archives/1175270?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T00:16:56+00:00",
    "coins": [],
    "coverage": 0
   },
@@ -217,71 +321,12 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "8일 국회 정무위 법안소위⋯디지털자산법 논의 주목",
-   "url": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T23:14:10+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "톰 리 “2027년 주식·디지털자산 강장 전망… 20년 만의 6가지 호재 결합”(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1175262?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T21:55:14+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "영국 MI6 수장 “AI 통제 불능 위험…암호체계 위협 가능성 경고”",
-   "url": "https://www.blockmedia.co.kr/archives/1175260?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T21:40:12+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "The Block",
    "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "published": "2026-12-05T21:31:28+00:00",
    "coins": [],
    "coverage": 4
-  },
-  {
-   "source": "블록미디어",
-   "title": "크라켄 모회사 페이워드, 미 신탁은행 조건부 인가 획득",
-   "url": "https://www.blockmedia.co.kr/archives/1175258?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T21:20:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견⋯양자내성암호 전환 앞당긴다",
-   "url": "https://www.blockmedia.co.kr/archives/1175256?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T21:04:57+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "BIS “달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어”",
-   "url": "https://www.blockmedia.co.kr/archives/1175254?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T20:55:01+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황] 암호화 보안 우려·기관 이탈·47억달러 청산…비트코인 4만달러선 위협",
-   "url": "https://www.blockmedia.co.kr/archives/1175251?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T20:39:46+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 0
   },
   {
    "source": "CryptoPotato",
@@ -292,24 +337,6 @@
     "BTC"
    ],
    "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "“인간 해커 수준 넘어섰다”… FBI, AI 활용 데이터 탈취 위험 경고",
-   "url": "https://www.blockmedia.co.kr/archives/1175248?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T20:14:23+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "양자·AI 암호 위협 공포에 엑스알피 장중 0.68달러 하락",
-   "url": "https://www.blockmedia.co.kr/archives/1175243?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T20:00:53+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
   },
   {
    "source": "Bitcoin Magazine",
@@ -329,7 +356,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 4
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -341,13 +368,13 @@
   },
   {
    "source": "CoinDesk",
-   "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "published": "2026-12-05T17:56:00+00:00",
    "coins": [
     "BTC"
    ],
-   "coverage": 5
+   "coverage": 4
   },
   {
    "source": "Decrypt",
@@ -357,23 +384,7 @@
    "coins": [
     "XRP"
    ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-   "published": "2026-12-05T16:46:36+00:00",
-   "coins": [],
    "coverage": 1
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-   "published": "2026-12-05T16:10:48+00:00",
-   "coins": [],
-   "coverage": 0
   }
  ]
 }

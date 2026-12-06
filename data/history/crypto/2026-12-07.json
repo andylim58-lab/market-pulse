@@ -1,0 +1,648 @@
+{
+ "items": {
+  "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-06T14:20:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Payward wins conditional OCC approval for US national trust bank",
+   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+   "published": "2026-12-06T14:08:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "France’s DeFi liability proposal could leave platforms paying",
+   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access.",
+   "published": "2026-12-06T14:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Regulations went into effect last December to address concerns about children’s health.",
+   "published": "2026-12-06T10:40:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+   "published": "2026-12-06T07:40:00+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Binance announces post-quantum upgrade for blockchain security",
+   "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work.",
+   "published": "2026-12-05T14:23:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+   "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said.",
+   "published": "2026-12-05T10:23:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+   "published": "2026-12-05T07:46:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": {
+   "source": "CoinDesk",
+   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+   "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
+   "published": "2026-12-06T16:31:23+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat": {
+   "source": "CoinDesk",
+   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
+   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+   "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
+   "published": "2026-12-05T17:56:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar": {
+   "source": "CoinDesk",
+   "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+   "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+   "summary": "The crackdown comes as annual inflation reaches 80% and the rial weakens past 3 million per dollar.",
+   "published": "2026-12-05T16:10:48+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns": {
+   "source": "CoinDesk",
+   "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+   "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+   "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+   "published": "2026-12-05T14:28:51+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper": {
+   "source": "CoinDesk",
+   "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+   "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+   "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+   "published": "2026-12-05T13:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": {
+   "source": "CoinDesk",
+   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+   "summary": "The Dubai-based Web3 lottery uses smart contracts and Chainlink's Verifiable Random Function (VRF).",
+   "published": "2026-12-05T09:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks": {
+   "source": "Decrypt",
+   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+   "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+   "published": "2026-12-06T16:01:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw": {
+   "source": "Decrypt",
+   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+   "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+   "published": "2026-12-06T15:18:20+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding": {
+   "source": "Decrypt",
+   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+   "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do.",
+   "published": "2026-12-06T14:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai": {
+   "source": "Decrypt",
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+   "published": "2026-12-06T11:37:58+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp": {
+   "source": "Decrypt",
+   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+   "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
+   "published": "2026-12-05T17:01:02+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies": {
+   "source": "Decrypt",
+   "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+   "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+   "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause.",
+   "published": "2026-12-05T16:01:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe": {
+   "source": "Decrypt",
+   "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+   "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+   "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
+   "published": "2026-12-05T14:01:04+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": {
+   "source": "The Block",
+   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+   "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+   "published": "2026-12-06T17:14:44+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786": {
+   "source": "The Block",
+   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+   "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
+   "published": "2026-12-05T21:31:28+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": {
+   "source": "The Block",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
+   "published": "2026-12-05T19:26:21+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777": {
+   "source": "The Block",
+   "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+   "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+   "summary": "The Bank Policy Institute, a nonpartisan research firm that represents leading banks, opposed Payward's application in a June comment letter.",
+   "published": "2026-12-05T16:46:36+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/tom-lee-buys-6944-bitmine-shares-in-first-open-market-purchase-since-july-2025/": {
+   "source": "CryptoPotato",
+   "title": "Tom Lee Buys 6,944 BitMine Shares in First Open-Market Purchase Since July 2025",
+   "url": "https://cryptopotato.com/tom-lee-buys-6944-bitmine-shares-in-first-open-market-purchase-since-july-2025/",
+   "summary": "Lee paid $44 a share on his previous open-market buy, eight days after buying 222,222 shares at the $4.50 private placement price.",
+   "published": "2026-12-06T16:03:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/": {
+   "source": "CryptoPotato",
+   "title": "8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025",
+   "url": "https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/",
+   "summary": "Kairos found that 135 of the 145 addresses used in 2020 to call Craig Wright a liar and a fraud sit on its list for the 2009 miner now moving coins.",
+   "published": "2026-12-06T12:38:17+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/": {
+   "source": "CryptoPotato",
+   "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?",
+   "url": "https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/",
+   "summary": "\"I just bought XRP at .68... This feels like a dream and a nightmare rolled into one,\" one popular X user said.",
+   "published": "2026-12-06T11:15:41+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees",
+   "url": "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/",
+   "summary": "Bitcoin is safe, argues an expert. Elon Musk agrees. What's it all about?",
+   "published": "2026-12-06T09:57:51+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/",
+   "summary": "After the intense price movements throughout the past few days, the market is starting to settle down.",
+   "published": "2026-12-06T08:22:12+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ripple-price-analysis-can-xrp-sustain-its-recovery-or-is-0-50-next/": {
+   "source": "CryptoPotato",
+   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
+   "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-sustain-its-recovery-or-is-0-50-next/",
+   "summary": "Ripple has rebounded toward $0.75 after a sharp selloff briefly pushed the price near $0.65. The demand reaction offers room for a relief rally, but the breakdown of its November consolidation keeps the broader outlook bearish. Ripple Price Analysis: The Daily Chart The daily chart shows Ripple extending its downtrend ",
+   "published": "2026-12-06T08:12:42+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-price-analysis-can-eth-defend-1-4k-or-is-another-crash-imminent/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-can-eth-defend-1-4k-or-is-another-crash-imminent/",
+   "summary": "Ethereum has extended its decline toward $1.4K after breaking its November consolidation and losing the $1.5K region. Buyers are attempting to stabilize price at a lower support zone, but the structure remains bearish, and large spot orders have yet to produce a sustained recovery. Ethereum Price Analysis: The Daily Ch",
+   "published": "2026-12-06T08:10:18+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/": {
+   "source": "CryptoPotato",
+   "title": "Peter Schiff Thrives During the Crisis: Here’s His Doom Scenario for Bitcoin (BTC)",
+   "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
+   "summary": "Can BTC collapse to a six-year low?",
+   "published": "2026-12-06T06:43:37+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/": {
+   "source": "CryptoPotato",
+   "title": "What Jensen Huang Told the Senate: Key Notes on China, Chip Smuggling, and Nvidia",
+   "url": "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/",
+   "summary": "Here's what Huang said after more than three hours of hostile questioning from both Republicans and Democrats.",
+   "published": "2026-12-06T05:25:59+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/this-critic-claims-strategy-could-face-a-cash-shortfall-by-2028/": {
+   "source": "CryptoPotato",
+   "title": "This Critic Claims Strategy Could Face a Cash Shortfall by 2028",
+   "url": "https://cryptopotato.com/this-critic-claims-strategy-could-face-a-cash-shortfall-by-2028/",
+   "summary": "The company faces three major debt obligations between September 2027 and June 2028, with the largest due in March 2028.",
+   "published": "2026-12-05T23:45:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/robert-kiyosaki-says-the-greatest-crash-in-history-has-begun-as-bitcoin-plunges/": {
+   "source": "CryptoPotato",
+   "title": "Robert Kiyosaki Says the ‘Greatest Crash in History’ Has Begun as Bitcoin Plunges",
+   "url": "https://cryptopotato.com/robert-kiyosaki-says-the-greatest-crash-in-history-has-begun-as-bitcoin-plunges/",
+   "summary": "Here's the latest apocalyptic prediction by Kiyosaki.",
+   "published": "2026-12-05T20:15:16+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/expert-names-6-reasons-to-expect-a-better-crypto-market-in-2027/": {
+   "source": "CryptoPotato",
+   "title": "Expert Names 6 Reasons to Expect a Better Crypto Market in 2027",
+   "url": "https://cryptopotato.com/expert-names-6-reasons-to-expect-a-better-crypto-market-in-2027/",
+   "summary": "Lee says no year in two decades has lined up all six of his bullish conditions, and the closest, 2023, delivered a gain of almost 30%.",
+   "published": "2026-12-05T18:37:08+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/btc-eth-or-xrp-we-asked-ai-which-crypto-is-ready-for-the-quantum-threat/": {
+   "source": "CryptoPotato",
+   "title": "BTC, ETH, or XRP: We Asked AI Which Crypto Is Ready for the Quantum Threat",
+   "url": "https://cryptopotato.com/btc-eth-or-xrp-we-asked-ai-which-crypto-is-ready-for-the-quantum-threat/",
+   "summary": "Given the ongoing FUD and latest developments, we decided to ask AI itself about the potential dangers of AI and quantum.",
+   "published": "2026-12-05T15:25:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-has-been-this-cheap-on-fewer-than-40-days-in-its-entire-history/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Has Been This Cheap on Fewer Than 40 Days in Its Entire History",
+   "url": "https://cryptopotato.com/bitcoin-has-been-this-cheap-on-fewer-than-40-days-in-its-entire-history/",
+   "summary": "Bitcoin has entered a historically rare valuation zone, dropping to the 2.7% quantile.",
+   "published": "2026-12-05T14:57:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/slotgpt-featured-on-stakes-homepage-with-product-update/": {
+   "source": "CryptoPotato",
+   "title": "SlotGPT Featured on Stake’s Homepage With Product Update",
+   "url": "https://cryptopotato.com/slotgpt-featured-on-stakes-homepage-with-product-update/",
+   "summary": "Larnaca, Cyprus, 4th December 2026, Chainwire",
+   "published": "2026-12-05T13:15:44+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/3-reasons-why-42k-may-not-be-bitcoins-btc-ultimate-bottom/": {
+   "source": "CryptoPotato",
+   "title": "3 Reasons Why $42K May Not Be Bitcoin’s (BTC) Ultimate Bottom",
+   "url": "https://cryptopotato.com/3-reasons-why-42k-may-not-be-bitcoins-btc-ultimate-bottom/",
+   "summary": "Despite the bloodbath, one analyst claimed the biggest opportunity may be right here.",
+   "published": "2026-12-05T13:15:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/breaking-suspected-satoshi-nakamoto-wallet-awakens-moves-50-btc-after-17-years/": {
+   "source": "CryptoPotato",
+   "title": "Ancient Pentoshi Wallet Awakens, Moves 50 BTC After 17 Years (Report)",
+   "url": "https://cryptopotato.com/breaking-suspected-satoshi-nakamoto-wallet-awakens-moves-50-btc-after-17-years/",
+   "summary": "Did Satoshi really made a BTC transfer?",
+   "published": "2026-12-05T13:13:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/": {
+   "source": "CryptoPotato",
+   "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+   "url": "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/",
+   "summary": "\"If the $0.76-$0.65 zone holds, it could mark the bottom for XRP,\" Ali Martinez claimed.",
+   "published": "2026-12-05T11:25:54+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
+   "summary": "BTC's market cap tumbled below the key $1 trillion psychological threshold.",
+   "published": "2026-12-05T10:23:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/": {
+   "source": "CryptoPotato",
+   "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
+   "url": "https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/",
+   "summary": "ADA fell to 11 cents today during a major market crash. Where is the next support? Cardano (ADA) Price Predictions: Analysis Key support levels: $0.10 Key resistance levels: $0.15 ADA Falls to $0.11 Briefly In the past 24 hours, the crypto market experienced one of the worst crashes in recent years, only comparable to ",
+   "published": "2026-12-05T10:05:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "ADA"
+   ]
+  },
+  "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-5th/": {
+   "source": "CryptoPotato",
+   "title": "Ripple (XRP) Price Predictions for This Week (December 5th)",
+   "url": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-5th/",
+   "summary": "XRP crashed to 65 cents in one of the worst days in crypto since 2022. Can bulls save this? Ripple (XRP) Price Predictions: Analysis Key support levels: $0.72 Key resistance levels: $1 Buyers Defend the Key Support This past week, XRP crashed by 33%, with most of the move taking place in the last two […]",
+   "published": "2026-12-05T09:54:50+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/": {
+   "source": "CryptoPotato",
+   "title": "How Bitcoin Developers Are Preparing for Quantum Computers (For Dummies)",
+   "url": "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/",
+   "summary": "Here's how developers plan to tackle the long-term threat of quantum coputers for Bitcoin.",
+   "published": "2026-12-05T07:52:32+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/": {
+   "source": "CryptoPotato",
+   "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
+   "url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
+   "summary": "Trump Media & Technology Group is facing serious financial challenges following the recent decline in Bitcoin's price, related to their crypto holdings.",
+   "published": "2026-12-05T07:17:32+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai": {
+   "source": "Bitcoin Magazine",
+   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+   "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+   "summary": "Bitcoin Magazine ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears fi",
+   "published": "2026-12-06T18:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+   "summary": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flir",
+   "published": "2026-12-06T16:09:43+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat": {
+   "source": "Bitcoin Magazine",
+   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+   "summary": "Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000. This post Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Thre",
+   "published": "2026-12-05T19:48:22+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 46K 터치, 양자 패닉셀 벗어나나⋯ 저점 대비 14.7% 반등(상보)",
+   "url": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 양자컴퓨터발 보안 공포에 급락했던 비트코인(BTC)이 주말 들어 반등에 나섰다. 공포에 따른 투매(패닉셀)가 잦아들면서 저점 매수세가 유입되는 모습이다. 양자내성 기술을 앞세운 디지털자산이 급등했다. 기관투자자 자금 이탈과 기술적 하락 신호는 여전히 부담으로 남아 있다. 6일 오후 10시45분 현재 비트코인은 직전 저점인 4만782달러에서 4만6769달러까지 반등했다. 저점 대비 14.7% 상승한 수준이다. 24시간 상승률은 약 10%다. 최근 [...]",
+   "published": "2026-12-06T13:50:49+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175329?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만6000달러선 회복…저가 매수세 유입",
+   "url": "https://www.blockmedia.co.kr/archives/1175329?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인이 급락세를 딛고 4만6000달러선을 회복했다. 양자 패닉으로 4만2000달러 아래까지 밀려났던 비트코인은 저가 매수세가 유입되면서 빠르게 낙폭을 만회하는 모습이다. 6일 오후 9시39분 현재 비트코인은 1시간 전보다 3.8% 오른 4만6825달러에 거래되고 있다. 지난주 수요일 AI 비밀연구로 암호체계가 깨질 수 있다는 우려가 나온 이후 주요 지지선이 잇따라 무너졌으나, 저가 매수세가 살아나면서 4만6000달러 선을 되찾았다. 파생상품 [...]",
+   "published": "2026-12-06T12:44:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현",
+   "url": "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 9년 넘게 별다른 움직임이 없던 초기 비트코인 지갑 두 개에서 대규모 자산 이동이 포착됐다. 6일 온체인 분석업체 룩온체인에 따르면 동일한 고래(대규모 투자자)의 소유로 추정되는 이들 지갑은 총 3955개의 비트코인을 일제히 다른 주소로 전송했다. 이동 당시 가치 기준으로 약 1억7585만달러에 달하는 규모다. 9년 전 매입가 4165달러… 10배 불어난 자산 해당 물량은 지금으로부터 9년여 [...]",
+   "published": "2026-12-06T12:01:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "WSJ “엔비디아 회계 문제 이제 시작일 수도” …회계 부정 ‘엔론 사태’ 소환",
+   "url": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 젠슨 황 엔비디아 최고경영자(CEO)의 사생활 논란이 기업 회계 문제로 번지고 있다. 주요 고객사와의 거래가 ‘특수관계자’ 거래에 해당할 가능성이 제기되면서 과거 재무제표를 재작성해야 할 수 있다는 분석이 나왔다. 6일(현지시각) 월스트리트저널(WSJ)은 엔비디아가 지난 4일 분기보고서(10-Q) 제출을 연기한 가운데 재무제표 신뢰성을 둘러싼 우려가 커지고 있다고 분석했다. 과거 월가를 쇼크 상태로 내몰았던 엔론 회계부정의 그림자가 [...]",
+   "published": "2026-12-06T11:17:34+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“사토시, 양자 패닉에 직접 나서줘요”⋯ NYT 기자 “아담 백이 그렇게 하고 있다”",
+   "url": "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 인공지능(AI)과 양자컴퓨터의 암호 해독 가능성에 대한 공포가 비트코인(BTC) 시장을 강타한 가운데 창시자 사토시 나카모토가 직접 나서 투자자들을 안심시켜야 한다는 목소리가 나왔다. 이에 “아담 백 블록스트림 최고경영자(CEO)가 바로 사토시”라고 보도한 뉴욕타임스(NYT) 기자는 “아담 백이 이미 그렇게 하고 있다”고 답했다. 6일 존 캐리루(John Carreyrou) 뉴욕타임스 기자는 X(옛 트위터)에서 사토시 나카모토가 은둔 생활을 끝내고 비트코인의 [...]",
+   "published": "2026-12-06T10:55:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 하원 소위, 인공지능·암호학 리스크 청문회 연다",
+   "url": "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 하원 국토안보위원회 산하 사이버안보·인프라보호 소위원회가 첨단 인공지능(AI)과 암호학 리스크에 대응하기 위한 긴급 청문회를 연다. 최근 전 세계적인 기술 장애와 인공지능 기반 사이버 위협이 고조되는 가운데 국가 핵심 기반시설의 방어 태세를 점검하겠다는 취지다. 첨단 인공지능과 암호학 취약성 집중 점검 미 하원 소위원회 공고에 따르면 이번 청문회는 현지시각 10일 오전 10시부터 오후 1시까지 [...]",
+   "published": "2026-12-06T10:35:50+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“양자 내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
+   "url": "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC) 전체 가치의 99.6%에 해당하는 물량을 약 두 달 만에 양자내성을 갖춘 주소로 이전할 수 있다는 분석이 나왔다. 기존 비트코인 네트워크의 거래 처리 용량 중 25%만 활용한다는 가정에서다. 비트코인 프로토콜을 변경하지 않고도 당장 이전을 시작할 수 있다는 주장이다. 6일 벤 피시(Ben Fisch) 에스프레소시스템즈 최고경영자(CEO) 겸 예일대 컴퓨터과학 교수는 X(옛 트위터)를 통해 자사가 [...]",
+   "published": "2026-12-06T10:25:46+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175301?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "양자 내성 비트코인 거래 시작했다⋯앤트풀 등 채굴풀 블록 생성",
+   "url": "https://www.blockmedia.co.kr/archives/1175301?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 양자컴퓨터의 암호 해독 위협에 대비한 새로운 비트코인(BTC) 거래 방식이 실제 네트워크에서 활용되기 시작했다. 비트코인 시스템 전체를 업그레이드하지 않고도 개별 보유자가 자신의 자산을 양자 공격에 대비해 보호할 수 있는 기술이다. 6일 블록체인 기술 개발업체 에스프레소시스템즈는 X(옛 트위터)를 통해 자사가 개발한 양자내성 비트코인(PQSB·Practical Quantum Safe Bitcoin) 거래가 비트코인 블록체인에 잇따라 기록되고 있다고 밝혔다. 최근 [...]",
+   "published": "2026-12-06T10:14:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1174576?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인 크라임] 슈퍼컴으로 핵무기 만들랬더니 비트코인 채굴…’간 큰’ 러시아 엔지니어들",
+   "url": "https://www.blockmedia.co.kr/archives/1174576?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 러시아 연방원자력센터는 러시아 핵무기 연구의 심장부로 꼽히는 시설이다. 1946년 스탈린 정권이 핵무기 개발을 목적으로 설립한 비밀 연구소 ‘KB-11’이 전신으로, 1949년 소련 최초의 원자폭탄 개발에 성공하며 미국의 핵무기 독점 시대를 끝냈다. 1991년 소련이 해체된 뒤에도 러시아의 핵무기 개발과 유지·관리를 책임져 왔다. 2018년 2월9일. 이곳 센터에서 일하던 엔지니어들이 연방보안국(FSB)의 수사를 받고 있다는 소식이 전해졌다. [...]",
+   "published": "2026-12-06T10:00:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175297?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "머스크 “비트코인은 극도로 안전” 주장에 동의⋯양자 패닉 진화 동참",
+   "url": "https://www.blockmedia.co.kr/archives/1175297?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 일론 머스크 테슬라 최고경영자(CEO)가 비트코인(BTC)의 암호 체계가 극도로 안전하다는 주장에 동의했다. 인공지능(AI)과 양자컴퓨터의 암호 해독 가능성에 대한 공포가 디지털자산 시장을 강타한 가운데 머스크도 비트코인의 보안성을 옹호하고 나섰다. 머스크 CEO는 6일 X(옛 트위터)에서 비트코인의 개인키를 해독하려면 천문학적인 연산 능력이 필요하며 양자컴퓨터의 위협에도 전자서명 체계의 업그레이드를 통해 대응할 수 있다는 취지의 게시글에 찬성 의사(True)를 [...]",
+   "published": "2026-12-06T09:04:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  }
+ },
+ "updated": "2026-12-07 03:18",
+ "feeds_ok": [
+  "Cointelegraph",
+  "CoinDesk",
+  "Decrypt",
+  "The Block",
+  "CryptoPotato",
+  "Bitcoin Magazine",
+  "블록미디어"
+ ]
+}
