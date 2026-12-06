@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 03:28",
+ "updated": "2026-12-06 10:55",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -11,6 +11,145 @@
  ],
  "items": [
   {
+   "source": "블록미디어",
+   "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
+   "url": "https://www.blockmedia.co.kr/archives/1175270?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T00:16:56+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "This Critic Claims Strategy Could Face a Cash Shortfall by 2028",
+   "url": "https://cryptopotato.com/this-critic-claims-strategy-could-face-a-cash-shortfall-by-2028/",
+   "published": "2026-12-05T23:45:14+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "8일 국회 정무위 법안소위⋯디지털자산법 논의 주목",
+   "url": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T23:14:10+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "톰 리 “2027년 주식·디지털자산 강장 전망… 20년 만의 6가지 호재 결합”(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1175262?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T21:55:14+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "영국 MI6 수장 “AI 통제 불능 위험…암호체계 위협 가능성 경고”",
+   "url": "https://www.blockmedia.co.kr/archives/1175260?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T21:40:12+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+   "published": "2026-12-05T21:31:28+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "크라켄 모회사 페이워드, 미 신탁은행 조건부 인가 획득",
+   "url": "https://www.blockmedia.co.kr/archives/1175258?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T21:20:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "오픈AI·앤트로픽, 인터넷 암호체계 취약점 발견⋯양자내성암호 전환 앞당긴다",
+   "url": "https://www.blockmedia.co.kr/archives/1175256?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T21:04:57+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "BIS “달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어”",
+   "url": "https://www.blockmedia.co.kr/archives/1175254?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T20:55:01+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 암호화 보안 우려·기관 이탈·47억달러 청산…비트코인 4만달러선 위협",
+   "url": "https://www.blockmedia.co.kr/archives/1175251?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T20:39:46+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Robert Kiyosaki Says the ‘Greatest Crash in History’ Has Begun as Bitcoin Plunges",
+   "url": "https://cryptopotato.com/robert-kiyosaki-says-the-greatest-crash-in-history-has-begun-as-bitcoin-plunges/",
+   "published": "2026-12-05T20:15:16+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "“인간 해커 수준 넘어섰다”… FBI, AI 활용 데이터 탈취 위험 경고",
+   "url": "https://www.blockmedia.co.kr/archives/1175248?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T20:14:23+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "양자·AI 암호 위협 공포에 엑스알피 장중 0.68달러 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1175243?utm_source=general&utm_medium=rss",
+   "published": "2026-12-05T20:00:53+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+   "published": "2026-12-05T19:48:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+   "published": "2026-12-05T19:26:21+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Expert Names 6 Reasons to Expect a Better Crypto Market in 2027",
+   "url": "https://cryptopotato.com/expert-names-6-reasons-to-expect-a-better-crypto-market-in-2027/",
+   "published": "2026-12-05T18:37:08+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
    "source": "CoinDesk",
    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
@@ -18,7 +157,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 3
   },
   {
    "source": "Decrypt",
@@ -238,164 +377,6 @@
    "published": "2026-12-05T10:23:00+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
-   "url": "https://cryptopotato.com/cardano-ada-price-predictions-for-this-week-december-5th/",
-   "published": "2026-12-05T10:05:34+00:00",
-   "coins": [
-    "ADA"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ripple (XRP) Price Predictions for This Week (December 5th)",
-   "url": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-5th/",
-   "published": "2026-12-05T09:54:50+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-   "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-   "published": "2026-12-05T09:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "How Bitcoin Developers Are Preparing for Quantum Computers (For Dummies)",
-   "url": "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/",
-   "published": "2026-12-05T07:52:32+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-   "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-05T07:46:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
-   "url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
-   "published": "2026-12-05T07:17:32+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "블록미디어",
-   "title": "[PQC 논란④] ‘카더라’가 만든 비트코인 급락, 오픈AI 연구원도 “우리 연구 아니다” 부인",
-   "url": "https://www.blockmedia.co.kr/archives/1175035?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T06:13:51+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
-   "published": "2026-12-05T04:31:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 창시자 사토시, “양자컴 나와도 대비 가능” 시사⋯ 2010년 문답 재조명",
-   "url": "https://www.blockmedia.co.kr/archives/1175027?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T03:17:55+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "크립토퀀트 주기영 대표 “비트코인 암호체계 안전, 개인키 해독에 10조년 걸려”",
-   "url": "https://www.blockmedia.co.kr/archives/1175016?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T02:51:56+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
-   "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
-   "published": "2026-12-05T02:30:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 · 엑스알피 폭락에 마진콜 확산⋯메이플파이낸스 CEO “차입자들 모두 대응 중”(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1175007?utm_source=general&utm_medium=rss",
-   "published": "2026-12-05T02:20:44+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-   "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-   "published": "2026-12-05T02:11:09+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Adam Back Says Bitcoin’s Quantum Response Is ‘Under Control’ After Selloff",
-   "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
-   "published": "2026-12-05T02:00:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
-   "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
-   "published": "2026-12-05T01:50:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-   "published": "2026-12-05T01:48:30+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 5
   }
  ]
 }

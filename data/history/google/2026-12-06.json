@@ -213,7 +213,237 @@
      "source": "MHN스포츠"
     }
    ]
+  },
+  "성과급": {
+   "q": "성과급",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sat, 5 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+     "url": "https://www.yna.co.kr/view/AKR20261205039100003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04204966645675240",
+     "source": "마켓인"
+    },
+    {
+     "title": "삼성전자 전삼노, 반도체 특별성과급 재협상 추진…DS 대의원 전원 사퇴",
+     "url": "https://www.ajunews.com/view/20261206094908088",
+     "source": "아주경제"
+    }
+   ]
+  },
+  "kf-21 보라매": {
+   "q": "kf-21 보라매",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 5 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "中, '유·무인 겸용' 신형 스텔스 전투기 개발 추진",
+     "url": "https://www.yna.co.kr/view/AKR20261204036500009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1",
+     "source": "글로벌이코노믹"
+    },
+    {
+     "title": "中, 에어쇼 앞두고 미공개 스텔스 무인기 2종 공개",
+     "url": "https://www.newsis.com/view/NISX20261203_0003894153",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "뉴잉글랜드 대 콜럼버스 크루": {
+   "q": "뉴잉글랜드 대 콜럼버스 크루",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 5 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "뉴잉글랜드 레벌루션 vs 콜럼버스 크루 중계 – MLS 실시간 무료 생중계 | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/4675439",
+     "source": "懂球帝"
+    },
+    {
+     "title": "뉴잉글랜드 레벌루션 대 콜럼버스 크루 실시간 중계 – 경기 시간, 라인업 & 라이브 스코어 (MLS) | All Football",
+     "url": "https://m.dongqiudi.com/ko/live/new-england-vs-columbus-sc/50002006-50002007",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  "대한민국의 전시작전권 전환": {
+   "q": "대한민국의 전시작전권 전환",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 5 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+     "url": "https://www.yna.co.kr/view/AKR20261205039600004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "전시작전권 환수 국민대회",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261205_0021557291&pID=1&cID=&sID=1&type=photoMain&idx=4",
+     "source": "뉴시스"
+    },
+    {
+     "title": "허세 섞인 국방 장관 설화… 한미 동맹 근간을 흔들다",
+     "url": "https://www.chosun.com/international/us/2026/12/04/DFRD6IFAYVAYVAJP4W6PRF7KQ4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "연말정산": {
+   "q": "연말정산",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 5 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+     "url": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
+     "source": "머니투데이"
+    },
+    {
+     "title": "“이게 웬 돈이야? 1억 넘게 꽂혔다” 직장인들 깜짝…편하게 받으려면",
+     "url": "https://www.sedaily.com/article/20123133",
+     "source": "서울경제"
+    },
+    {
+     "title": "[짠富테크] 홈택스만 믿었다간…연말정산 환급금 놓친다",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905599",
+     "source": "뉴스웍스"
+    }
+   ]
+  },
+  "봉평터널": {
+   "q": "봉평터널",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 5 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "'겨울 호우'에 곳곳 빗길 교통사고 잇따라",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612052156164819_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "강원 횡성군 중앙고속도로 삼마치 터널 인근에서 차량 넘어져‥1명 부상",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871201_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "겨울비에 미끄러져 '쾅'…강풍에 항공편·배편도 결항",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879158",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  "별자리": {
+   "q": "별자리",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 5 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
+     "url": "https://www.ytn.co.kr/_ln/0121_202612060000000001",
+     "source": "YTN"
+    },
+    {
+     "title": "[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[녹유 오늘의 운세] 73년생 미루고 있던 계획 출발선에 서요",
+     "url": "https://www.newsis.com/view/NISX20261128_0003887256",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "축구": {
+   "q": "축구",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 5 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "FIFA-AFC 실사단 \"축구협회장 선거, 내년 상반기 중\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871229_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[분석] FIFA가 멈춰 세운 ‘2만 표’…축협 독립은 누구를 위한 것인가",
+     "url": "https://v.daum.net/v/5HCo4t2uEO",
+     "source": "Daum"
+    }
+   ]
+  },
+  "드라마": {
+   "q": "드라마",
+   "traffic": 20000,
+   "traffic_label": "20000+",
+   "pub": "Sat, 5 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "생의 마지막까지 무대에 …원로배우 이호재 별세",
+     "url": "https://www.khan.co.kr/article/202612060317001",
+     "source": "경향신문"
+    },
+    {
+     "title": "전날까지도 연극 무대에… 원로 배우 이호재 별세",
+     "url": "https://www.chosun.com/culture-life/performance-arts/2026/12/06/GKPEM6K2AJBKRIE4OECZ3N5AAY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "60여년 연기 외길 걸은 거목 이호재 별세…전날까지 무대 투혼(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261205054452005",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "마진 콜": {
+   "q": "마진 콜",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 5 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "메이플파이낸스(SYRUP), 추가 담보 요구 14건 해소…강제청산 0건",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850154",
+     "source": "제민일보"
+    },
+    {
+     "title": "\"비트코인 급락에 업계 전반 마진콜\" 메이플파이낸스",
+     "url": "https://economybloc.com/news/130033/",
+     "source": "이코노미블록"
+    },
+    {
+     "title": "엑스알피, 강제청산 0.70달러 마지노선⋯메이플파이낸스 9660만달러 대출 비상",
+     "url": "https://www.blockmedia.co.kr/archives/1174985",
+     "source": "블록미디어"
+    }
+   ]
   }
  },
- "updated": "2026-12-06 03:28"
+ "updated": "2026-12-06 10:55"
 }
