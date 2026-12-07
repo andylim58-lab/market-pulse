@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08 06:30",
+ "market_note": "비트코인은 약 4만 6,600달러(24시간 +1.4%, 7일 -20.7%), 전체 시가총액은 약 1.71조 달러예요. 공포·탐욕 지수는 3(극도의 공포)입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "비트코인 현물 ETF, 한 주에 18억 달러 순유출… 역대 두 번째",
+   "title_en": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "summary": [
+    "지난주 미국 비트코인 현물 ETF에서 18억 달러가 빠져, 2025년 2월 마지막 주(26억 달러)에 이어 역대 두 번째로 큰 주간 순유출을 기록했어요.",
+    "블랙록 IBIT에서만 15억 4,000만 달러가 나갔고, 이더리움 현물 ETF도 10주 연속 순유출이었어요."
+   ],
+   "why": "기관 자금 이탈이 확인된 만큼 투자 상품 영업과 코인 광고 집행은 보수적으로 잡는 편이 안전해요.",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "published": "2026-12-07T06:11:00+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "스트래티지, 평가손 244억 달러에도 비트코인 500개 추가 매수",
+   "title_en": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+   "summary": [
+    "스트래티지는 11월 30일~12월 6일 비트코인 500개를 평균 4만 8,270달러에 사들여 보유량을 85만 3,000개로 늘렸어요.",
+    "같은 기간 보통주를 팔아 약 3억 1,970만 달러를 마련했고, 그중 약 2억 9,270만 달러를 우선주(STRC) 되사기에 썼어요."
+   ],
+   "why": "최대 상장 보유사의 자금이 추가 매수보다 우선주 방어에 더 많이 쓰였다는 점은 코인 보유 전략 기업의 부담을 보여줘요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+   "published": "2026-12-07T13:09:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "美 NSA, AI 암호 해독 연구 제한 검토… 주요 AI 3사는 연구 중단",
+   "title_en": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "summary": [
+    "로이터에 따르면 미국 국가안보국(NSA)은 AI 암호 연구 인력의 보안 인가, 주요 발견의 사전 검토 같은 규제안을 검토하고 있어요.",
+    "구글·오픈AI·앤트로픽은 NSA 요청으로 관련 연구를 멈춘 것으로 전해졌으며, 규제안은 아직 확정 전이에요."
+   ],
+   "why": "암호 보안 불안이 정책 이슈로 커지고 있어, 디지털 자산·금융 고객사에는 보안 대응 설명이 영업의 필수 항목이 될 수 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "published": "2026-12-06T21:53:00+00:00",
+   "coverage": 3,
+   "cmc_url": ""
+  },
+  {
+   "rank": 4,
+   "title_ko": "영국, 토큰증권 제도 2028년 중반 틀 마련 목표",
+   "title_en": "UK targets near-final tokenized securities framework by mid-2028",
+   "summary": [
+    "영국 금융감독청(FCA)과 영란은행은 도매시장에서 토큰화 자산의 발행·거래·결제를 돕는 18개 이행 과제를 내놨어요.",
+    "FCA는 2027년 1분기에 토큰증권 지침을 내고 상반기에 토큰화 금 의견수렴을 추진하며, 2028년 중반까지 최종안에 가까운 틀을 갖출 계획이에요."
+   ],
+   "why": "주요 금융시장이 일정표를 공개한 만큼 국내 토큰증권 사업 제안에서 비교 사례로 활용할 수 있어요.",
+   "coins": [],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028",
+   "published": "2026-12-07T10:08:00+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "英 스마터웹, 비트코인 805개 팔아 코인베이스 대출 정리",
+   "title_en": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+   "summary": [
+    "런던 상장사 스마터웹은 코인베이스 대출을 갚기 위해 비트코인 805개를 평균 4만 4,400달러에 팔아 2,750만 파운드를 마련했어요.",
+    "보유량은 28% 줄어 2,100개가 됐고, 현금은 800만 파운드를 넘어요."
+   ],
+   "why": "급락기에는 기업 보유분이 매물로 나올 수 있어, 코인 보유 기업과 거래할 때는 차입 구조를 확인해야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "published": "2026-12-07T11:03:00+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
