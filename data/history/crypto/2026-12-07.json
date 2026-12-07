@@ -140,7 +140,7 @@
    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
    "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
    "published": "2026-12-06T16:01:03+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -151,7 +151,7 @@
    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
    "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
    "published": "2026-12-06T15:18:20+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -182,7 +182,7 @@
    "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
    "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027.",
    "published": "2026-12-05T17:01:02+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "XRP"
    ]
@@ -216,7 +216,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
    "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
    "published": "2026-12-06T17:14:44+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -287,7 +287,7 @@
    "url": "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/",
    "summary": "Bitcoin is safe, argues an expert. Elon Musk agrees. What's it all about?",
    "published": "2026-12-06T09:57:51+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -298,7 +298,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/",
    "summary": "After the intense price movements throughout the past few days, the market is starting to settle down.",
    "published": "2026-12-06T08:22:12+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -331,7 +331,7 @@
    "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
    "summary": "Can BTC collapse to a six-year low?",
    "published": "2026-12-06T06:43:37+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -380,7 +380,7 @@
    "url": "https://cryptopotato.com/btc-eth-or-xrp-we-asked-ai-which-crypto-is-ready-for-the-quantum-threat/",
    "summary": "Given the ongoing FUD and latest developments, we decided to ask AI itself about the potential dangers of AI and quantum.",
    "published": "2026-12-05T15:25:45+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "ETH",
@@ -413,7 +413,7 @@
    "url": "https://cryptopotato.com/3-reasons-why-42k-may-not-be-bitcoins-btc-ultimate-bottom/",
    "summary": "Despite the bloodbath, one analyst claimed the biggest opportunity may be right here.",
    "published": "2026-12-05T13:15:00+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -446,7 +446,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
    "summary": "BTC's market cap tumbled below the key $1 trillion psychological threshold.",
    "published": "2026-12-05T10:23:21+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -479,7 +479,7 @@
    "url": "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/",
    "summary": "Here's how developers plan to tackle the long-term threat of quantum coputers for Bitcoin.",
    "published": "2026-12-05T07:52:32+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -633,9 +633,196 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
+   "published": "2026-12-07T00:57:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+   "published": "2026-12-06T23:49:31+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA.",
+   "published": "2026-12-06T23:18:18+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": {
+   "source": "CoinDesk",
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+   "published": "2026-12-06T19:30:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": {
+   "source": "The Block",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+   "published": "2026-12-06T22:39:01+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": {
+   "source": "The Block",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
+   "published": "2026-12-06T21:53:21+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": {
+   "source": "The Block",
+   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+   "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+   "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+   "published": "2026-12-06T20:13:40+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/": {
+   "source": "CryptoPotato",
+   "title": "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
+   "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
+   "summary": "The analysts still expect more selling, while gold has already given back most of its gains.",
+   "published": "2026-12-06T23:45:57+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/": {
+   "source": "CryptoPotato",
+   "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+   "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
+   "summary": "The company said its post-quantum upgrades are already underway and has revealed a Bitcoin security measure designed.",
+   "published": "2026-12-06T18:27:55+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 4만달러까지 추락…유명 강세론자들 매도 러시가 방아쇠 됐나",
+   "url": "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 인공지능(AI)·양자컴퓨터 관련 보안 우려가 불거지면서 비트코인(BTC)이 4만달러까지 추락한 가운데 유명 강세론자들의 대거 매도가 폭락세를 부추긴 것 아니냐는 의문이 나온다. 7일(현지시각) 오전 코인마켓캡에 따르면 이날 오전 비트코인은 4만6000달러 선에서 거래되고 있다. 지난 5일에는 장중 4만810달러까지 밀리며 약 2년 11개월 만에 최저치를 기록했다. 장중 저점은 지난해 10월 기록한 사상 최고가인 12만6210달러 대비 약 68% [...]",
+   "published": "2026-12-07T01:54:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175451?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 NSA, AI 암호학 연구 전방위 규제 검토…주요 랩 연구 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1175451?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 국가안보국(NSA)이 인공지능(AI)을 활용한 암호학 연구에 대한 규제 도입을 검토하고 있다. AI 기업 연구원에게 정부의 보안 인가를 받도록 하고 주요 연구 성과를 NSA가 우선 검토하는 방안 등이 거론된다. AI 기술이 금융과 통신 등 디지털 경제의 근간인 암호체계의 취약점을 찾아내는 속도를 높이자 미국 정부가 민간 연구에 대한 통제 강화에 나선 것으로 풀이된다. 6일(현지시각) [...]",
+   "published": "2026-12-07T01:23:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코베이시 “양자 매도세에 비트코인 사망 아냐… 단기 압력 지속”",
+   "url": "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 인공지능(AI)과 양자컴퓨터의 발전에 따른 보안 우려로 디지털자산 시장이 급락한 가운데 글로벌 시장 분석기관 코베이시 레터(The Kobeissi Letter)가 6일(현지시각) 비트코인(BTC)의 존립을 위협할 정도의 위기는 아니라고 진단했다. 기술적 위협의 실체가 명확하지 않은 상황에서 투자자들의 공포가 가격에 과도하게 반영되고 있다는 분석이다. 다만 투자심리가 크게 위축된 만큼 추가 하락 가능성은 열어둬야 한다고 지적했다. 코베이시 레터는 디지털자산 [...]",
+   "published": "2026-12-07T00:59:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 지난주 급락 이후 1%대 상승하며 5300선을 회복했다. 금요일 미국 증시의 약세에도 삼성전자와 SK하이닉스 등 시가총액 상위 종목에 매수세가 유입됐다. 7일 한국거래소에 따르면 오전 9시5분 기준 코스피는 전 거래일보다 91.26포인트(1.74%) 오른 5332.81을 기록했다. 지수는 99.83포인트(1.90%) 상승한 5341.38에 출발했다. 개인과 기관은 각각 651억원, 173억원어치를 순매수했다. 외국인은 923억원어치를 순매도했다. 삼성전자는 2.07% 오른 19만2700원, SK하이닉스는 [...]",
+   "published": "2026-12-07T00:12:19+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175397?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
+   "url": "https://www.blockmedia.co.kr/archives/1175397?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방준비제도(Fed·연준)의 이번 주 기준금리 인상이 기정사실화한 가운데 내년 통화정책 방향을 둘러싼 채권시장의 전망이 크게 엇갈리고 있다. 인플레이션을 잡기 위해 기준금리를 5% 이상으로 올릴 것이라는 관측과 경기 침체를 막기 위해 다시 4% 미만으로 낮출 것이라는 전망이 맞서고 있다. 인공지능(AI) 투자 열풍에 따른 물가 상승 압력과 고용시장 위축이 동시에 나타나면서 연준의 정책 불확실성이 [...]",
+   "published": "2026-12-06T23:58:06+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 암호체계 위협 논란 속 4.6만달러 회복…불확실성은 여전",
+   "url": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인이 인공지능(AI)과 양자컴퓨팅 기술 발전에 따른 암호체계 붕괴 우려로 급락한 뒤 반등했다. 오픈AI와 앤트로픽이 최근 발견한 암호체계의 취약점이 즉각적인 보안 위협은 아니라고 밝히면서 투자심리가 일부 회복됐다. 다만 기존 비트코인 지갑의 보안 취약성을 둘러싼 불확실성은 여전히 남아 있다. 7일 오전 8시7분 기준 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 전날 오전 9시 대비 6.59% 상승한 [...]",
+   "published": "2026-12-06T23:20:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美주식 오늘부터 하루 23시간 거래…서학개미 낮에도 엔비디아 사고판다",
+   "url": "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 주요 증권거래소가 하루 23시간 거래 체제에 돌입한다. 뉴욕증권거래소 산하 NYSE 아르카(NYSE Arca)와 나스닥이 야간 거래를 정규 거래소 시스템에 편입하면서 한국을 비롯한 아시아 투자자들은 낮 시간에도 미국 주식을 거래할 수 있게 됐다. 디지털자산과 무기한 선물 등 24시간 거래 시장이 빠르게 성장하자 전통 금융시장도 거래시간 확대를 통해 투자 자금 확보에 나선 것으로 풀이된다. [...]",
+   "published": "2026-12-06T23:07:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175384?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 “이란 인근 F-16 전투기 추락, 이란군 아닌 아군 오인 사격 때문”",
+   "url": "https://www.blockmedia.co.kr/archives/1175384?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 군 당국이 지난 4일 이란 인근 호르무즈 해협에서 발생한 미군 F-16 전투기 추락 사고의 원인이 아군의 오인 사격으로 확인됐다고 밝혔다. 당초 이란군의 공격으로 추정됐으나 미군 항공기의 오인 공격에 따른 사고로 조사 결과가 뒤집혔다. 6일(현지시각) 블룸버그통신에 따르면 미군 중부사령부는 이날 소셜미디어 X를 통해 “호르무즈 해협 인근에서 다른 미군 항공기의 잘못된 표적 식별로 [...]",
+   "published": "2026-12-06T22:41:32+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175386?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "월가 “AI 거품 터지는 게 아니라 빠지는 중”…기술주 떠난 자금 어디로",
+   "url": "https://www.blockmedia.co.kr/archives/1175386?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI) 관련주가 급락하면서 월가에서 AI 거품 붕괴를 둘러싼 논쟁이 거세지고 있다. 최근 한 달간 미국 기술주가 9%가량 하락한 반면 필수소비재와 유틸리티, 산업재 등은 상승세를 유지하고 있다. 월가 전문가들은 자금이 주식시장 자체를 떠나기보다 AI에 집중됐던 투자 자금이 다른 산업과 자산으로 이동하는 순환매 장세가 펼쳐지고 있다고 분석했다. 6일(현지시각) 야후파이낸스에 따르면 미국 증시의 기술주 섹터를 [...]",
+   "published": "2026-12-06T22:24:09+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1175389?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프, FOMC 앞두고 금리 인하 압박…“소폭 아닌 대폭 내려야”",
+   "url": "https://www.blockmedia.co.kr/archives/1175389?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 도널드 트럼프 미국 대통령이 연방준비제도(Fed·연준)에 대폭적인 기준금리 인하를 요구했다. 높은 금리가 가계와 정부의 이자 부담을 키우는 것은 물론 주택시장을 침체에 빠뜨렸다는 주장이다. 연준이 추가 긴축에 나설 가능성이 거론되는 가운데 트럼프 대통령이 금리 인하 압박 수위를 높이면서 통화정책을 둘러싼 갈등이 커지고 있다. 6일(현지시각) 폭스비즈니스에 따르면 트럼프 대통령은 이날 자신의 소셜미디어 트루스소셜을 통해 “미국의 [...]",
+   "published": "2026-12-06T22:11:29+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-07 03:18",
+ "updated": "2026-12-07 11:06",
  "feeds_ok": [
   "Cointelegraph",
   "CoinDesk",

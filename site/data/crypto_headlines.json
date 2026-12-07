@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 03:18",
+ "updated": "2026-12-07 11:06",
  "feeds": [
   "Cointelegraph",
   "CoinDesk",
@@ -10,6 +10,174 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "비트코인 4만달러까지 추락…유명 강세론자들 매도 러시가 방아쇠 됐나",
+   "url": "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T01:54:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미 NSA, AI 암호학 연구 전방위 규제 검토…주요 랩 연구 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1175451?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T01:23:41+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "코베이시 “양자 매도세에 비트코인 사망 아냐… 단기 압력 지속”",
+   "url": "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T00:59:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T00:57:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T00:12:19+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
+   "url": "https://www.blockmedia.co.kr/archives/1175397?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T23:58:06+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T23:49:31+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
+   "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
+   "published": "2026-12-06T23:45:57+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 암호체계 위협 논란 속 4.6만달러 회복…불확실성은 여전",
+   "url": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T23:20:25+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-06T23:18:18+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "美주식 오늘부터 하루 23시간 거래…서학개미 낮에도 엔비디아 사고판다",
+   "url": "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T23:07:17+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "美 “이란 인근 F-16 전투기 추락, 이란군 아닌 아군 오인 사격 때문”",
+   "url": "https://www.blockmedia.co.kr/archives/1175384?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T22:41:32+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+   "published": "2026-12-06T22:39:01+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "월가 “AI 거품 터지는 게 아니라 빠지는 중”…기술주 떠난 자금 어디로",
+   "url": "https://www.blockmedia.co.kr/archives/1175386?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T22:24:09+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "트럼프, FOMC 앞두고 금리 인하 압박…“소폭 아닌 대폭 내려야”",
+   "url": "https://www.blockmedia.co.kr/archives/1175389?utm_source=general&utm_medium=rss",
+   "published": "2026-12-06T22:11:29+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+   "published": "2026-12-06T21:53:21+00:00",
+   "coins": [],
+   "coverage": 4
+  },
+  {
+   "source": "The Block",
+   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+   "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+   "published": "2026-12-06T20:13:40+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "CoinDesk",
+   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+   "published": "2026-12-06T19:30:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+   "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
+   "published": "2026-12-06T18:27:55+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
   {
    "source": "Bitcoin Magazine",
    "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
@@ -28,7 +196,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CoinDesk",
@@ -66,7 +234,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 3
   },
   {
    "source": "Decrypt",
@@ -76,7 +244,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "Cointelegraph",
@@ -205,186 +373,6 @@
    "published": "2026-12-06T10:35:50+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "“양자 내성 비트코인 64일이면 전환 가능”–에스프레소 CEO",
-   "url": "https://www.blockmedia.co.kr/archives/1175307?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T10:25:46+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "양자 내성 비트코인 거래 시작했다⋯앤트풀 등 채굴풀 블록 생성",
-   "url": "https://www.blockmedia.co.kr/archives/1175301?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T10:14:54+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[코인 크라임] 슈퍼컴으로 핵무기 만들랬더니 비트코인 채굴…’간 큰’ 러시아 엔지니어들",
-   "url": "https://www.blockmedia.co.kr/archives/1174576?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T10:00:05+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Is Still Extremely Secure Despite Growing Quantum Fears, Elon Musk Agrees",
-   "url": "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/",
-   "published": "2026-12-06T09:57:51+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "머스크 “비트코인은 극도로 안전” 주장에 동의⋯양자 패닉 진화 동참",
-   "url": "https://www.blockmedia.co.kr/archives/1175297?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T09:04:54+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch",
-   "url": "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/",
-   "published": "2026-12-06T08:22:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
-   "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-sustain-its-recovery-or-is-0-50-next/",
-   "published": "2026-12-06T08:12:42+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
-   "url": "https://cryptopotato.com/ethereum-price-analysis-can-eth-defend-1-4k-or-is-another-crash-imminent/",
-   "published": "2026-12-06T08:10:18+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T07:40:00+00:00",
-   "coins": [],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Peter Schiff Thrives During the Crisis: Here’s His Doom Scenario for Bitcoin (BTC)",
-   "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
-   "published": "2026-12-06T06:43:37+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "What Jensen Huang Told the Senate: Key Notes on China, Chip Smuggling, and Nvidia",
-   "url": "https://cryptopotato.com/what-jensen-huang-told-the-senate-key-notes-on-china-chip-smuggling-and-nvidia/",
-   "published": "2026-12-06T05:25:59+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "This Critic Claims Strategy Could Face a Cash Shortfall by 2028",
-   "url": "https://cryptopotato.com/this-critic-claims-strategy-could-face-a-cash-shortfall-by-2028/",
-   "published": "2026-12-05T23:45:14+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
-   "published": "2026-12-05T21:31:28+00:00",
-   "coins": [],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Robert Kiyosaki Says the ‘Greatest Crash in History’ Has Begun as Bitcoin Plunges",
-   "url": "https://cryptopotato.com/robert-kiyosaki-says-the-greatest-crash-in-history-has-begun-as-bitcoin-plunges/",
-   "published": "2026-12-05T20:15:16+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
-   "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
-   "published": "2026-12-05T19:48:22+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "The Block",
-   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
-   "published": "2026-12-05T19:26:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Expert Names 6 Reasons to Expect a Better Crypto Market in 2027",
-   "url": "https://cryptopotato.com/expert-names-6-reasons-to-expect-a-better-crypto-market-in-2027/",
-   "published": "2026-12-05T18:37:08+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-   "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-   "published": "2026-12-05T17:56:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Decrypt",
-   "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-   "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
-   "published": "2026-12-05T17:01:02+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 1
   }
  ]
 }

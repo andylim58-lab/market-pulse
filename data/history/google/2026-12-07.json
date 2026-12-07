@@ -219,7 +219,237 @@
      "source": "懂球帝"
     }
    ]
+  },
+  "강유정": {
+   "q": "강유정",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sun, 6 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "경찰, 강유정 '정치후원금 전별금 지급' 고발 사건 종로서 배당",
+     "url": "https://www.newsis.com/view/NISX20261207_0003897882",
+     "source": "뉴시스"
+    },
+    {
+     "title": "경찰, 강유정 후보자 ‘정치자금법 위반 혐의’ 수사 착수",
+     "url": "https://biz.chosun.com/topics/topics_social/2026/12/07/EJYSESFK4ZDODNNZVGKNATWD3M/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[단독] 후원금으로 산 아이패드·맥북…강유정, '200만원 셀프 매입'",
+     "url": "https://www.nocutnews.co.kr/news/6617484",
+     "source": "노컷뉴스"
+    }
+   ]
+  },
+  "해장와퍼": {
+   "q": "해장와퍼",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 6 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "초콜릿 와퍼 이어 ‘해장 버거’…버거킹, 최자와 한정 메뉴 출시",
+     "url": "https://www.ddaily.co.kr/page/view/2026120514423546328",
+     "source": "디지털데일리"
+    },
+    {
+     "title": "[똑똑한한끼] 버거킹, BBQ, 풀무원, 원앤원, 국순당, 부드바르, 로운 샤브샤브, 동서식품, 롯데웰푸드, 하이트진로, 셀렉스, 오뚜기",
+     "url": "https://m.ekn.kr/view.php?key=20261204025428741",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "연말 해장은 버거지...버거킹, 최자와 협업해 해장 와퍼 출시",
+     "url": "https://busan.fnnews.com/news/202612041132216466?pg=mny",
+     "source": "부산파이낸셜뉴스"
+    }
+   ]
+  },
+  "일본 엔": {
+   "q": "일본 엔",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 6 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "100엔당 820원 환율, 19년 만에 최저 \"돈 쓰는 맛 나요\"",
+     "url": "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "원화에도 밀린 엔화‥\"한국 여행도 그림의 떡\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871395_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "'지금 일본서 털어와야 할 것'…한국인 계산기 바빠진 이유",
+     "url": "https://www.hankyung.com/article/2026120728457",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "학교": {
+   "q": "학교",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 6 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "제주경찰, 연말연시 특별 치안활동 돌입",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=850342",
+     "source": "제민일보"
+    },
+    {
+     "title": "경찰·교육부, 학교 내 긴급 경찰 출동 ‘비상벨’ 설치 추진",
+     "url": "https://www.chosun.com/national/incident/2026/12/07/F47SMEYLJ5AVNJUVRP4RR66AYU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[인천소식] 인천경찰청, 학교 주변 통학로 안전점검",
+     "url": "https://www.yna.co.kr/view/AKR20261207033600065",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "피클": {
+   "q": "피클",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 6 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612070914437002",
+     "source": "YTN"
+    },
+    {
+     "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\"",
+     "url": "https://www.yna.co.kr/view/AKR20261207049900030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한 달 새 설치 19배 증가…네이버·쿠팡은 왜 '피클' 막았나",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879583",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  "샘 올트먼": {
+   "q": "샘 올트먼",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sun, 6 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+     "source": "AI타임스"
+    },
+    {
+     "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
+     "url": "https://www.mt.co.kr/tech/2026/12/07/2026120708320681109",
+     "source": "머니투데이"
+    },
+    {
+     "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+     "url": "https://news.hada.io/topic?id=38436",
+     "source": "GeekNews"
+    }
+   ]
+  },
+  "애널리스트": {
+   "q": "애널리스트",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 6 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "금융공학으로 리서치 고도화…상상인증권, 퀀트 전담조직 띄웠다 [2026 AI 애널리스트 어워즈]",
+     "url": "https://economist.co.kr/article/view/ecn202611270021",
+     "source": "이코노미스트"
+    },
+    {
+     "title": "AI 에이전트로 증권 업무 다시 짠다 [2026 AI 애널리스트 어워즈]",
+     "url": "https://economist.co.kr/article/view/ecn202611270023",
+     "source": "이코노미스트"
+    },
+    {
+     "title": "“2027년 2차전지 반등, ESS가 이끈다…2029년까지 회복 지속” [2026 AI 애널리스트 어워즈]",
+     "url": "https://economist.co.kr/article/view/ecn202611270043",
+     "source": "이코노미스트"
+    }
+   ]
+  },
+  "김시우": {
+   "q": "김시우",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 6 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "“우즈에겐 그 자체로 큰 승리였다”…얼마만의 72홀 완주인가",
+     "url": "https://www.joongang.co.kr/article/25485170",
+     "source": "중앙일보"
+    },
+    {
+     "title": "셰플러, 히어로 월드 챌린지 3번째 우승…김시우 공동 3위",
+     "url": "https://www.yna.co.kr/view/AKR20261207013900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8730709",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "qwen4": {
+   "q": "qwen4",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 6 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+     "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+     "source": "AMD"
+    },
+    {
+     "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+     "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+     "source": "Wccftech"
+    },
+    {
+     "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+     "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+     "source": "VentureBeat"
+    }
+   ]
+  },
+  "오클라호마시티 대 la 레이커스": {
+   "q": "오클라호마시티 대 la 레이커스",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 6 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "What happened to Luka Doncic? Lakers star enters locker room in OKC game",
+     "url": "https://basketnews.com/news-260821-what-happened-to-luka-doncic-lakers-star-exits-okc-game-with-injury.html",
+     "source": "BasketNews.com"
+    },
+    {
+     "title": "“For Him, It’s Free Throws”: Thunder HC Mark Daigneault Reveals Key to Containing Luka Doncic",
+     "url": "https://sports.yahoo.com/nba/articles/him-free-throws-thunder-hc-025347942.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Luka Doncic Injury: Exits Sunday's game",
+     "url": "https://www.rotowire.com/basketball/headlines/luka-doncic-injury-exits-sundays-game-542566",
+     "source": "RotoWire"
+    }
+   ]
   }
  },
- "updated": "2026-12-07 03:18"
+ "updated": "2026-12-07 11:06"
 }
