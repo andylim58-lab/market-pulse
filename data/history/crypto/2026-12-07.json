@@ -44,7 +44,7 @@
    "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
    "published": "2026-12-06T07:40:00+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": []
   },
   "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -82,7 +82,7 @@
    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
    "summary": "Bitcoin’s fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash.",
    "published": "2026-12-06T16:31:23+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -93,7 +93,7 @@
    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
    "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new.",
    "published": "2026-12-05T17:56:00+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -171,7 +171,7 @@
    "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
    "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
    "published": "2026-12-06T11:37:58+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -204,7 +204,7 @@
    "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
    "summary": "Developers are fast-tracking post-quantum upgrades after this week's warnings—but some smaller networks already offer protection.",
    "published": "2026-12-05T14:01:04+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC",
     "ZEC"
@@ -227,7 +227,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
    "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public.",
    "published": "2026-12-05T21:31:28+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": []
   },
   "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": {
@@ -236,7 +236,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
    "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto.",
    "published": "2026-12-05T19:26:21+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -287,7 +287,7 @@
    "url": "https://cryptopotato.com/bitcoin-is-still-extremely-secure-despite-growing-quantum-fears-elon-musk-agrees/",
    "summary": "Bitcoin is safe, argues an expert. Elon Musk agrees. What's it all about?",
    "published": "2026-12-06T09:57:51+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -298,7 +298,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-calms-at-44k-this-altcoin-explodes-55-weekend-watch/",
    "summary": "After the intense price movements throughout the past few days, the market is starting to settle down.",
    "published": "2026-12-06T08:22:12+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -331,7 +331,7 @@
    "url": "https://cryptopotato.com/peter-schiff-thrives-during-the-crisis-heres-his-doom-scenario-for-bitcoin-btc/",
    "summary": "Can BTC collapse to a six-year low?",
    "published": "2026-12-06T06:43:37+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -393,7 +393,7 @@
    "url": "https://cryptopotato.com/bitcoin-has-been-this-cheap-on-fewer-than-40-days-in-its-entire-history/",
    "summary": "Bitcoin has entered a historically rare valuation zone, dropping to the 2.7% quantile.",
    "published": "2026-12-05T14:57:10+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -413,7 +413,7 @@
    "url": "https://cryptopotato.com/3-reasons-why-42k-may-not-be-bitcoins-btc-ultimate-bottom/",
    "summary": "Despite the bloodbath, one analyst claimed the biggest opportunity may be right here.",
    "published": "2026-12-05T13:15:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -446,7 +446,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
    "summary": "BTC's market cap tumbled below the key $1 trillion psychological threshold.",
    "published": "2026-12-05T10:23:21+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -479,7 +479,7 @@
    "url": "https://cryptopotato.com/how-bitcoin-developers-are-preparing-for-quantum-computers-for-dummies/",
    "summary": "Here's how developers plan to tackle the long-term threat of quantum coputers for Bitcoin.",
    "published": "2026-12-05T07:52:32+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -490,7 +490,7 @@
    "url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
    "summary": "Trump Media & Technology Group is facing serious financial challenges following the recent decline in Bitcoin's price, related to their crypto holdings.",
    "published": "2026-12-05T07:17:32+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -501,7 +501,7 @@
    "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
    "summary": "Bitcoin Magazine ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears The \"Rich Dad Poor Dad\" author said he sold all his crypto after being told AI could hack it, weeks after saying he was waiting to buy more bitcoin. This post ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears fi",
    "published": "2026-12-06T18:00:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -512,7 +512,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
    "summary": "Bitcoin Magazine Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000 The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze pushed it near $47,250 and quantum panic cooled. This post Bitcoin Price Rebounds Above $47,000 a Day After Flir",
    "published": "2026-12-06T16:09:43+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -523,7 +523,7 @@
    "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
    "summary": "Bitcoin Magazine Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat, sending bitcoin briefly back toward $45,000. This post Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Thre",
    "published": "2026-12-05T19:48:22+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": [
     "BTC"
    ]
@@ -640,7 +640,7 @@
    "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency.",
    "published": "2026-12-07T00:57:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -678,7 +678,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
    "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
    "published": "2026-12-06T22:39:01+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -689,7 +689,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
    "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography.",
    "published": "2026-12-06T21:53:21+00:00",
-   "coverage": 4,
+   "coverage": 5,
    "coins": []
   },
   "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": {
@@ -709,7 +709,7 @@
    "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
    "summary": "The analysts still expect more selling, while gold has already given back most of its gains.",
    "published": "2026-12-06T23:45:57+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -720,7 +720,7 @@
    "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
    "summary": "The company said its post-quantum upgrades are already underway and has revealed a Bitcoin security measure designed.",
    "published": "2026-12-06T18:27:55+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -820,12 +820,449 @@
    "published": "2026-12-06T22:11:29+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+   "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
+   "published": "2026-12-07T13:51:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+   "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Strategy’s Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks.",
+   "published": "2026-12-07T13:29:45+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+   "published": "2026-12-07T13:08:46+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
+   "published": "2026-12-07T11:38:28+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued.",
+   "published": "2026-12-07T10:36:57+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "UK targets near-final tokenized securities framework by mid-2028",
+   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.",
+   "published": "2026-12-07T10:08:30+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion.",
+   "published": "2026-12-07T08:40:22+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Dozens of crypto protocols, networks and developer tools currently or previously relied on BN254 in some way.",
+   "published": "2026-12-07T06:00:11+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat": {
+   "source": "Decrypt",
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+   "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+   "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
+   "published": "2026-12-07T13:51:41+00:00",
+   "coverage": 5,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime": {
+   "source": "Decrypt",
+   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+   "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+   "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+   "published": "2026-12-07T11:40:49+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan": {
+   "source": "Decrypt",
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+   "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+   "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+   "published": "2026-12-07T11:28:35+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report": {
+   "source": "Decrypt",
+   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+   "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+   "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
+   "published": "2026-12-07T10:40:03+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894": {
+   "source": "The Block",
+   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+   "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+   "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
+   "published": "2026-12-07T13:09:43+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886": {
+   "source": "The Block",
+   "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+   "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "summary": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
+   "published": "2026-12-07T11:03:45+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877": {
+   "source": "The Block",
+   "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+   "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+   "summary": "Seturion aims to build a pan-European blockchain-based platform designed to support settlement against onchain money and central bank money.",
+   "published": "2026-12-07T10:32:16+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872": {
+   "source": "The Block",
+   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+   "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+   "summary": "Lloyds has launched a blockchain wallet for corporate clients to use tokenized deposits and trade tokenized money market funds.",
+   "published": "2026-12-07T10:21:59+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": {
+   "source": "The Block",
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "summary": "The figure was surpassed only by the $2.6 billion in net outflows registered in the final week of February 2025.",
+   "published": "2026-12-07T06:11:51+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-btc-eyes-50k-as-recovery-gains-momentum/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-btc-eyes-50k-as-recovery-gains-momentum/",
+   "summary": "Bitcoin’s rebound has extended toward $46.9K after buyers defended the recent demand zone. The recovery is gaining traction, but overhead supply and the network’s realized price remain key barriers before a broader reversal can take hold. Bitcoin Price Analysis: The Daily Chart The daily chart shows Bitcoin recovering ",
+   "published": "2026-12-07T13:57:13+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/strategy-buys-the-dip-adds-500-bitcoin-btc-worth-23-million/": {
+   "source": "CryptoPotato",
+   "title": "Strategy Buys the Dip, Adds 500 Bitcoin (BTC) Worth $23 Million",
+   "url": "https://cryptopotato.com/strategy-buys-the-dip-adds-500-bitcoin-btc-worth-23-million/",
+   "summary": "At current prices, the company is sitting on an unrealized loss of nearly $25 billion.",
+   "published": "2026-12-07T13:28:28+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-price-prediction-can-eth-break-1-55k-or-is-another-crash-looming/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming?",
+   "url": "https://cryptopotato.com/ethereum-price-prediction-can-eth-break-1-55k-or-is-another-crash-looming/",
+   "summary": "Ethereum is attempting a recovery after a sharp sell-off briefly drove the asset toward $1.25K. With ETH now trading around $1.5K, the rebound has reclaimed the $1.4K support, but the price remains capped below the $1.55K resistance, which is likely to decide whether the bounce extends or fades. Meanwhile, the Coinbase",
+   "published": "2026-12-07T13:19:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/shocking-bitcoin-predictions-as-btc-rebounds-15-from-its-cycle-bottom/": {
+   "source": "CryptoPotato",
+   "title": "Shocking Bitcoin Predictions as BTC Rebounds 15% From Its Cycle Bottom",
+   "url": "https://cryptopotato.com/shocking-bitcoin-predictions-as-btc-rebounds-15-from-its-cycle-bottom/",
+   "summary": "Was the plunge below $42K really the ultimate bottom?",
+   "published": "2026-12-07T12:58:30+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/tech-giants-google-openai-and-anthropic-pause-cryptographic-research-report/": {
+   "source": "CryptoPotato",
+   "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+   "url": "https://cryptopotato.com/tech-giants-google-openai-and-anthropic-pause-cryptographic-research-report/",
+   "summary": "The companies have not yet responded to requests for comment.",
+   "published": "2026-12-07T11:55:21+00:00",
+   "coverage": 5,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-btc-nears-50k-this-meme-coin-soars-20-daily-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-nears-50k-this-meme-coin-soars-20-daily-market-watch/",
+   "summary": "The crypto market has finally staged a relief rally after days of intense selling pressure.",
+   "published": "2026-12-07T10:28:04+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/why-are-bitcoins-oldest-whales-moving-their-coins/": {
+   "source": "CryptoPotato",
+   "title": "Why Are Bitcoin’s Oldest Whales Moving Their Coins?",
+   "url": "https://cryptopotato.com/why-are-bitcoins-oldest-whales-moving-their-coins/",
+   "summary": "Nearly 39,000 long-dormant BTC changed hands in a week, fueling speculation that Bitcoin’s earliest holders are migrating their wallets amid growing concerns over quantum computing.",
+   "published": "2026-12-07T08:13:19+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Saw Second-Worst Week in History",
+   "url": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
+   "summary": "This was the sixth consecutive red week for spot BTC ETFs.",
+   "published": "2026-12-07T07:35:38+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-faces-another-volatile-week-4-things-that-could-impact-crypto-markets-dec-7-11/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces Another Volatile Week: 4 Things That Could Impact Crypto Markets (Dec 7-11)",
+   "url": "https://cryptopotato.com/bitcoin-faces-another-volatile-week-4-things-that-could-impact-crypto-markets-dec-7-11/",
+   "summary": "The Fed's final interest rate decision of 2026 and key inflation data come at a particularly vulnerable time for BTC.",
+   "published": "2026-12-07T06:35:22+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/wrapped-xrp-battle-coinbases-cbxrp-pulls-ahead-of-flares-fxrp-with-164m-tokens/": {
+   "source": "CryptoPotato",
+   "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens",
+   "url": "https://cryptopotato.com/wrapped-xrp-battle-coinbases-cbxrp-pulls-ahead-of-flares-fxrp-with-164m-tokens/",
+   "summary": "About 135.3 million cbXRP sits in Morpho's lending contract on Base, where Coinbase runs its XRP-backed loans.",
+   "published": "2026-12-07T05:15:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-rebounds-from-40k-lows-whats-behind-the-recovery/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
+   "url": "https://cryptopotato.com/bitcoin-rebounds-from-40k-lows-whats-behind-the-recovery/",
+   "summary": "Bitcoin's price is recovering, but here's what it needs to keep going up.",
+   "published": "2026-12-07T04:54:32+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin": {
+   "source": "Bitcoin Magazine",
+   "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
+   "url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin",
+   "summary": "Bitcoin Magazine Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot Strive bought 758 bitcoin for about $34.6 million, including 667.85 BTC at $44,920 after Friday's crash, lifting its holdings to 44,210 BTC. This post Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public ",
+   "published": "2026-12-07T13:55:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270": {
+   "source": "Bitcoin Magazine",
+   "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+   "url": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+   "summary": "Bitcoin Magazine Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC Strategy (MSTR) bought 500 bitcoin for $24.1 million last week. This post Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC first appeared on Bitcoin Magazine and is written by Micah Zimmerman .",
+   "published": "2026-12-07T13:36:39+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography": {
+   "source": "Bitcoin Magazine",
+   "title": "“We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography",
+   "url": "https://bitcoinmagazine.com/videos/we-might-see-smoke-but-we-dont-see-fire-erik-cason-on-ai-and-bitcoins-cryptography",
+   "summary": "▶ Bitcoin Magazine “We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography Who benefits from the fear? This post “We Might See Smoke, but We Don’t See Fire”: Erik Cason on AI and Bitcoin’s Cryptography first appeared on Bitcoin Magazine and is written by Mark Mason .",
+   "published": "2026-12-06T15:00:11+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175815?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "테슬라·스페이스X 합병 무산…TSLA 선물 9% 급락",
+   "url": "https://www.blockmedia.co.kr/archives/1175815?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 테슬라와 스페이스X의 합병 협상이 기업가치 평가를 둘러싼 이견으로 무산됐다. 합병 결렬 소식에 탈중앙화 파생상품 거래소 하이퍼리퀴드(HYPE)에서 테슬라 연계 무기한선물 가격이 약 9% 급락했다. 반면 스페이스X 연계 상품은 상승하며 엇갈린 흐름을 보였다. 7일(현지시각) 코인데스크에 따르면 테슬라는 미국 증권거래위원회(SEC)에 제출한 수시공시(8-K)를 통해 스페이스X와의 잠재적 기업결합 논의를 종료했다고 밝혔다. 양사 특별위원회가 협상을 진행했지만 기업가치 평가를 포함한 [...]",
+   "published": "2026-12-07T14:05:17+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175813?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 약세장 막바지 진입 가능성…자금 이탈 속 반전 신호 주목",
+   "url": "https://www.blockmedia.co.kr/archives/1175813?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 역대 약세장에서 바닥을 형성했던 가격 구간에 진입했다. 주요 기술적 지표인 피보나치 되돌림 61.8% 수준을 하회하면서 하락장이 막바지에 접어들었을 가능성이 제기됐다. 다만 과거와 달라진 금리 환경과 스테이블코인 자금 흐름은 변수로 남아 있다. 7일(현지시각) 코인데스크에 따르면 비트코인은 지난 주말 피보나치 되돌림 61.8%에 해당하는 4만8215달러를 하향 돌파했다. 이후 4만1000달러 부근까지 밀렸다가 4만7000달러 수준을 회복했다. 과거 [...]",
+   "published": "2026-12-07T13:43:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175803?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 양자컴퓨터 위협 노출 물량 3.7% 감소",
+   "url": "https://www.blockmedia.co.kr/archives/1175803?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC) 초기 채굴자와 바이낸스가 대규모 비트코인을 이동하면서 양자컴퓨터 공격에 노출된 비트코인 물량이 감소했다. 공개키가 외부에 노출된 주소에 보관된 비트코인이 일주일 새 3.7% 줄어 700만개를 밑돌았다. 7일(현지시각) 코인텔레그래프에 따르면 갤럭시 리서치는 이날 X(옛 트위터)를 통해 비트코인 초기 채굴자가 지난 2일부터 1만5400BTC를 이동했다고 밝혔다. 금액으로는 약 7억1400만달러 규모다. 17년 만에 움직인 초기 채굴 물량 갤럭시 [...]",
+   "published": "2026-12-07T13:34:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175792?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "스트래티지, BTC 급락 속 500개 추가 매입…보유 85.3만개",
+   "url": "https://www.blockmedia.co.kr/archives/1175792?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 스트래티지(MSTR)가 비트코인(BTC) 급락으로 244억달러 규모의 미실현 손실을 기록한 가운데 비트코인 500개를 추가 매입했다. 보통주 발행으로 확보한 자금을 활용해 비트코인을 매수하고 우선주도 환매했다. 7일(현지시각) 더블록에 따르면 스트래티지는 미국 증권거래위원회(SEC) 공시를 통해 지난달 30일부터 이달 6일까지 비트코인 500개를 2410만달러에 매입했다고 밝혔다. 평균 매입 단가는 4만8270달러다. 비트코인 85만3000개 확보⋯우선주 환매 병행 스트래티지의 비트코인 보유량은 85만3000BTC로 늘었다. [...]",
+   "published": "2026-12-07T13:21:51+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175621?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 역대 최대 투매 발생…사흘 새 180억달러 손실, ‘바닥 신호’일까",
+   "url": "https://www.blockmedia.co.kr/archives/1175621?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 4만달러 초반까지 추락하는 과정에서 역대 최대 규모의 순실현 손실이 발생했다. 인공지능(AI)·양자컴퓨터 관련 보안 우려가 확산한 가운데 장기 보유 물량에서도 대규모 손실 실현이 나타났다. 일각에서는 이 같은 극단적 손실 실현이 하락 사이클의 막바지를 알리는 신호일 수 있다는 분석도 나온다. 7일(현지시각) 온체인 데이터 분석업체 크립토퀀트에 따르면 최근 사흘간 비트코인 순실현 손실 규모는 180억달러(약 [...]",
+   "published": "2026-12-07T12:30:45+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175579?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 7% 반등에도 안심 못 한다…미 국채·금리·물가 ‘삼중 시험대’",
+   "url": "https://www.blockmedia.co.kr/archives/1175579?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 지난주 급락을 딛고 7%가량 반등한 가운데 시장에서 이번 주 주요 거시경제 이벤트를 앞두고 긴장감이 이어지고 있다. 미국 10년물 국채 입찰을 시작으로 연방공개시장위원회(FOMC) 금리 결정과 소비자물가지수(CPI) 발표가 사흘 연속 예정돼 있어 반등세 지속 여부를 가늠할 분수령이 될 전망이다. 7일(현지시각) 디지털자산 전문매체 비인크립토에 따르면 이날 낮 비트코인은 24시간 전보다 약 7% 상승한 4만6956달러에 [...]",
+   "published": "2026-12-07T11:30:40+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "16년 잠든 비트코인 1만7950개 깨어났다…‘양자 엑소더스’ 시작됐나",
+   "url": "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC) 탄생 초기에 채굴된 물량이 16년여 만에 잇따라 움직이고 있다. 양자컴퓨팅에 따른 보안 위협이 장기 보유자들의 지갑 이전을 촉발했을 가능성이 있다는 분석이 나온다. 7일(현지시각) 비트코인 재무전략 기업 스트라이브(Strive)는 파토시(Patoshi) 패턴이 관측된 시기와 2010년 말에 채굴된 비트코인 가운데 올해 처음 이동한 물량이 1만7950개에 달한다고 밝혔다. 이 가운데 최근 일주일간 1만5100개(84%)가 움직였으며, 최근 24시간 [...]",
+   "published": "2026-12-07T10:30:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175689?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 하락해도 미동 없는 ‘고래들’…대형 물량 30일 새 4만5000BTC 감소",
+   "url": "https://www.blockmedia.co.kr/archives/1175689?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 4만달러 초반까지 추락하면서 고래 투자자들의 저가 매수 가능성이 제기되고 있지만 실제 온체인 데이터에서는 뚜렷한 매집 신호가 확인되지 않고 있다. 초대형 물량은 늘었으나 전체 대형 물량은 오히려 감소한 것으로 나타났다. 7일(현지시각) 온체인 데이터 분석업체 크립토퀀트에 따르면 최근 30일간 개당 1000BTC 이상인 미사용 거래 출력값(UTXO)에 포함된 비트코인 물량은 약 6만9000BTC 증가했다. 반면 100BTC [...]",
+   "published": "2026-12-07T10:00:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175717?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘FOMC 경계감’ 코스피 5200선 턱걸이⋯비트코인 4만8000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1175717?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 7일 국내 증시에서 코스피는 지난주 급락에 따른 반발 매수세에 상승 출발했으나 외국인과 기관의 매도세에 하락 전환했다. 디지털자산 시장에서는 비트코인(BTC)이 10% 넘게 반등하며 4만8000달러 선을 회복했다. 다만 투자심리가 극단적 공포 수준에 머무는 가운데 미국 디지털자산 현물 상장지수펀드(ETF) 시장에서는 대규모 자금 이탈이 이어졌다. 국내에서는 사이버 공격에 따른 기업 피해와 디지털자산 업계의 보안 강화 조치가 [...]",
+   "published": "2026-12-07T09:00:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1175653?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이번 주 4억달러 넘는 토큰 풀린다…휴미디파이 공급량 53% 급증 예고",
+   "url": "https://www.blockmedia.co.kr/archives/1175653?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 디지털자산 시장이 이번 주 4억달러(약 5264억원) 이상의 토큰 잠금 해제(언락)를 앞두고 있다. 밈코어(M)와 유니베이스(UB)에만 5500만달러(약 724억원) 이상의 물량 해제가 예정된 가운데 솔라나 기반 탈중앙화거래소(DEX) 휴미디파이(WET)는 기존 해제 물량의 절반이 넘는 토큰을 추가로 풀 예정이다. 비트코인(BTC) 급락 여파로 투자심리가 위축된 상황에서 알트코인 시장의 수급 부담이 커질 가능성이 제기된다. 7일(현지시각) 디지털자산 전문매체 비인크립토에 따르면 [...]",
+   "published": "2026-12-07T08:00:32+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "SOL"
+   ]
   }
  },
- "updated": "2026-12-07 11:06",
+ "updated": "2026-12-07 23:17",
  "feeds_ok": [
   "Cointelegraph",
-  "CoinDesk",
   "Decrypt",
   "The Block",
   "CryptoPotato",

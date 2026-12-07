@@ -1,8 +1,7 @@
 {
- "updated": "2026-12-07 11:06",
+ "updated": "2026-12-07 23:17",
  "feeds": [
   "Cointelegraph",
-  "CoinDesk",
   "Decrypt",
   "The Block",
   "CryptoPotato",
@@ -12,319 +11,67 @@
  "items": [
   {
    "source": "블록미디어",
-   "title": "비트코인 4만달러까지 추락…유명 강세론자들 매도 러시가 방아쇠 됐나",
-   "url": "https://www.blockmedia.co.kr/archives/1175478?utm_source=general&utm_medium=rss",
-   "published": "2026-12-07T01:54:29+00:00",
+   "title": "테슬라·스페이스X 합병 무산…TSLA 선물 9% 급락",
+   "url": "https://www.blockmedia.co.kr/archives/1175815?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T14:05:17+00:00",
    "coins": [
-    "BTC"
+    "HYPE"
    ],
    "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미 NSA, AI 암호학 연구 전방위 규제 검토…주요 랩 연구 중단",
-   "url": "https://www.blockmedia.co.kr/archives/1175451?utm_source=general&utm_medium=rss",
-   "published": "2026-12-07T01:23:41+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "코베이시 “양자 매도세에 비트코인 사망 아냐… 단기 압력 지속”",
-   "url": "https://www.blockmedia.co.kr/archives/1175450?utm_source=general&utm_medium=rss",
-   "published": "2026-12-07T00:59:04+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-07T00:57:00+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "[개장시황] 코스피, 개인·기관 매수에 1%대 상승…5300선 회복",
-   "url": "https://www.blockmedia.co.kr/archives/1175434?utm_source=general&utm_medium=rss",
-   "published": "2026-12-07T00:12:19+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
-   "url": "https://www.blockmedia.co.kr/archives/1175397?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T23:58:06+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-   "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T23:49:31+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 2
   },
   {
    "source": "CryptoPotato",
-   "title": "Kobeissi Says Bitcoin Isn’t Dead After the Quantum Sell-Off, but Won’t Call a Bottom",
-   "url": "https://cryptopotato.com/kobeissi-says-bitcoin-isnt-dead-after-the-quantum-sell-off-but-wont-call-a-bottom/",
-   "published": "2026-12-06T23:45:57+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "블록미디어",
-   "title": "[코인시황] 비트코인, 암호체계 위협 논란 속 4.6만달러 회복…불확실성은 여전",
-   "url": "https://www.blockmedia.co.kr/archives/1175415?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T23:20:25+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T23:18:18+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "美주식 오늘부터 하루 23시간 거래…서학개미 낮에도 엔비디아 사고판다",
-   "url": "https://www.blockmedia.co.kr/archives/1175394?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T23:07:17+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "美 “이란 인근 F-16 전투기 추락, 이란군 아닌 아군 오인 사격 때문”",
-   "url": "https://www.blockmedia.co.kr/archives/1175384?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T22:41:32+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-   "published": "2026-12-06T22:39:01+00:00",
+   "title": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-btc-eyes-50k-as-recovery-gains-momentum/",
+   "published": "2026-12-07T13:57:13+00:00",
    "coins": [
     "BTC"
    ],
    "coverage": 2
   },
   {
-   "source": "블록미디어",
-   "title": "월가 “AI 거품 터지는 게 아니라 빠지는 중”…기술주 떠난 자금 어디로",
-   "url": "https://www.blockmedia.co.kr/archives/1175386?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T22:24:09+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프, FOMC 앞두고 금리 인하 압박…“소폭 아닌 대폭 내려야”",
-   "url": "https://www.blockmedia.co.kr/archives/1175389?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T22:11:29+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-   "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-   "published": "2026-12-06T21:53:21+00:00",
-   "coins": [],
+   "source": "Bitcoin Magazine",
+   "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
+   "url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin",
+   "published": "2026-12-07T13:55:00+00:00",
+   "coins": [
+    "BTC"
+   ],
    "coverage": 4
   },
   {
-   "source": "The Block",
-   "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-   "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-   "published": "2026-12-06T20:13:40+00:00",
+   "source": "Decrypt",
+   "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+   "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+   "published": "2026-12-07T13:51:41+00:00",
    "coins": [
-    "ETH"
+    "BTC"
    ],
-   "coverage": 2
+   "coverage": 5
   },
   {
-   "source": "CoinDesk",
-   "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-   "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-   "published": "2026-12-06T19:30:00+00:00",
+   "source": "Cointelegraph",
+   "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+   "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:51:07+00:00",
    "coins": [],
    "coverage": 0
   },
   {
-   "source": "CryptoPotato",
-   "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
-   "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
-   "published": "2026-12-06T18:27:55+00:00",
+   "source": "블록미디어",
+   "title": "비트코인 약세장 막바지 진입 가능성…자금 이탈 속 반전 신호 주목",
+   "url": "https://www.blockmedia.co.kr/archives/1175813?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T13:43:42+00:00",
    "coins": [
     "BTC"
    ],
-   "coverage": 3
+   "coverage": 0
   },
   {
    "source": "Bitcoin Magazine",
-   "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
-   "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-   "published": "2026-12-06T18:00:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-   "published": "2026-12-06T17:14:44+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CoinDesk",
-   "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-   "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-   "published": "2026-12-06T16:31:23+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-   "published": "2026-12-06T16:09:43+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Tom Lee Buys 6,944 BitMine Shares in First Open-Market Purchase Since July 2025",
-   "url": "https://cryptopotato.com/tom-lee-buys-6944-bitmine-shares-in-first-open-market-purchase-since-july-2025/",
-   "published": "2026-12-06T16:03:15+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
-   "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-   "published": "2026-12-06T16:01:03+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "Decrypt",
-   "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-   "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-   "published": "2026-12-06T15:18:20+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:20:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Payward wins conditional OCC approval for US national trust bank",
-   "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:08:00+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Decrypt",
-   "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-   "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
-   "published": "2026-12-06T14:01:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "France’s DeFi liability proposal could leave platforms paying",
-   "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T14:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 46K 터치, 양자 패닉셀 벗어나나⋯ 저점 대비 14.7% 반등(상보)",
-   "url": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T13:50:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 4만6000달러선 회복…저가 매수세 유입",
-   "url": "https://www.blockmedia.co.kr/archives/1175329?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T12:44:33+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025",
-   "url": "https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/",
-   "published": "2026-12-06T12:38:17+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "9년 묵은 비트코인 3955개 이동…10배 수익 실현",
-   "url": "https://www.blockmedia.co.kr/archives/1175326?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T12:01:29+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "published": "2026-12-06T11:37:58+00:00",
+   "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+   "url": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+   "published": "2026-12-07T13:36:39+00:00",
    "coins": [
     "BTC"
    ],
@@ -332,47 +79,322 @@
   },
   {
    "source": "블록미디어",
-   "title": "WSJ “엔비디아 회계 문제 이제 시작일 수도” …회계 부정 ‘엔론 사태’ 소환",
-   "url": "https://www.blockmedia.co.kr/archives/1175322?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T11:17:34+00:00",
-   "coins": [],
+   "title": "비트코인 양자컴퓨터 위협 노출 물량 3.7% 감소",
+   "url": "https://www.blockmedia.co.kr/archives/1175803?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T13:34:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+   "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:29:45+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Strategy Buys the Dip, Adds 500 Bitcoin (BTC) Worth $23 Million",
+   "url": "https://cryptopotato.com/strategy-buys-the-dip-adds-500-bitcoin-btc-worth-23-million/",
+   "published": "2026-12-07T13:28:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "스트래티지, BTC 급락 속 500개 추가 매입…보유 85.3만개",
+   "url": "https://www.blockmedia.co.kr/archives/1175792?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T13:21:51+00:00",
+   "coins": [
+    "BTC"
+   ],
    "coverage": 0
   },
   {
    "source": "CryptoPotato",
-   "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?",
-   "url": "https://cryptopotato.com/buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility/",
-   "published": "2026-12-06T11:15:41+00:00",
+   "title": "Ethereum Price Prediction: Can ETH Break $1.55K or Is Another Crash Looming?",
+   "url": "https://cryptopotato.com/ethereum-price-prediction-can-eth-break-1-55k-or-is-another-crash-looming/",
+   "published": "2026-12-07T13:19:26+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+   "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+   "published": "2026-12-07T13:09:43+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+   "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T13:08:46+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Shocking Bitcoin Predictions as BTC Rebounds 15% From Its Cycle Bottom",
+   "url": "https://cryptopotato.com/shocking-bitcoin-predictions-as-btc-rebounds-15-from-its-cycle-bottom/",
+   "published": "2026-12-07T12:58:30+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 역대 최대 투매 발생…사흘 새 180억달러 손실, ‘바닥 신호’일까",
+   "url": "https://www.blockmedia.co.kr/archives/1175621?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T12:30:45+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+   "url": "https://cryptopotato.com/tech-giants-google-openai-and-anthropic-pause-cryptographic-research-report/",
+   "published": "2026-12-07T11:55:21+00:00",
+   "coins": [],
+   "coverage": 5
+  },
+  {
+   "source": "Decrypt",
+   "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+   "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+   "published": "2026-12-07T11:40:49+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+   "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T11:38:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 7% 반등에도 안심 못 한다…미 국채·금리·물가 ‘삼중 시험대’",
+   "url": "https://www.blockmedia.co.kr/archives/1175579?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T11:30:40+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+   "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+   "published": "2026-12-07T11:28:35+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+   "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+   "published": "2026-12-07T11:03:45+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Decrypt",
+   "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+   "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+   "published": "2026-12-07T10:40:03+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T10:36:57+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "The Block",
+   "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+   "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+   "published": "2026-12-07T10:32:16+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "16년 잠든 비트코인 1만7950개 깨어났다…‘양자 엑소더스’ 시작됐나",
+   "url": "https://www.blockmedia.co.kr/archives/1175492?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T10:30:41+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-nears-50k-this-meme-coin-soars-20-daily-market-watch/",
+   "published": "2026-12-07T10:28:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+   "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+   "published": "2026-12-07T10:21:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "UK targets near-final tokenized securities framework by mid-2028",
+   "url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T10:08:30+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 하락해도 미동 없는 ‘고래들’…대형 물량 30일 새 4만5000BTC 감소",
+   "url": "https://www.blockmedia.co.kr/archives/1175689?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T10:00:56+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘FOMC 경계감’ 코스피 5200선 턱걸이⋯비트코인 4만8000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1175717?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T09:00:14+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T08:40:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Why Are Bitcoin’s Oldest Whales Moving Their Coins?",
+   "url": "https://cryptopotato.com/why-are-bitcoins-oldest-whales-moving-their-coins/",
+   "published": "2026-12-07T08:13:19+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "이번 주 4억달러 넘는 토큰 풀린다…휴미디파이 공급량 53% 급증 예고",
+   "url": "https://www.blockmedia.co.kr/archives/1175653?utm_source=general&utm_medium=rss",
+   "published": "2026-12-07T08:00:32+00:00",
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Saw Second-Worst Week in History",
+   "url": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
+   "published": "2026-12-07T07:35:38+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces Another Volatile Week: 4 Things That Could Impact Crypto Markets (Dec 7-11)",
+   "url": "https://cryptopotato.com/bitcoin-faces-another-volatile-week-4-things-that-could-impact-crypto-markets-dec-7-11/",
+   "published": "2026-12-07T06:35:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+   "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+   "published": "2026-12-07T06:11:51+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "BN254 explained: What Ethereum’s warning means for crypto",
+   "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-07T06:00:11+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens",
+   "url": "https://cryptopotato.com/wrapped-xrp-battle-coinbases-cbxrp-pulls-ahead-of-flares-fxrp-with-164m-tokens/",
+   "published": "2026-12-07T05:15:14+00:00",
    "coins": [
     "XRP"
    ],
-   "coverage": 1
+   "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "“사토시, 양자 패닉에 직접 나서줘요”⋯ NYT 기자 “아담 백이 그렇게 하고 있다”",
-   "url": "https://www.blockmedia.co.kr/archives/1175312?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T10:55:19+00:00",
+   "source": "CryptoPotato",
+   "title": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
+   "url": "https://cryptopotato.com/bitcoin-rebounds-from-40k-lows-whats-behind-the-recovery/",
+   "published": "2026-12-07T04:54:32+00:00",
    "coins": [
     "BTC"
    ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-   "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-06T10:40:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미 하원 소위, 인공지능·암호학 리스크 청문회 연다",
-   "url": "https://www.blockmedia.co.kr/archives/1175311?utm_source=general&utm_medium=rss",
-   "published": "2026-12-06T10:35:50+00:00",
-   "coins": [],
-   "coverage": 0
+   "coverage": 3
   }
  ]
 }
