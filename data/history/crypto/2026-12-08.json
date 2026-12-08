@@ -305,7 +305,7 @@
    "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
    "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike threaten to derail the cryptocurrency's tentative rebound.",
    "published": "2026-12-07T16:46:02+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -356,7 +356,7 @@
    "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
    "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
    "published": "2026-12-07T11:28:35+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -489,7 +489,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
    "summary": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
    "published": "2026-12-07T15:38:54+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -551,7 +551,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
    "summary": "The figure was surpassed only by the $2.6 billion in net outflows registered in the final week of February 2025.",
    "published": "2026-12-07T06:11:51+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -582,7 +582,7 @@
    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
    "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
    "published": "2026-12-06T20:13:40+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -730,7 +730,7 @@
    "url": "https://cryptopotato.com/bitcoin-etfs-saw-second-worst-week-in-history/",
    "summary": "This was the sixth consecutive red week for spot BTC ETFs.",
    "published": "2026-12-07T07:35:38+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -849,7 +849,7 @@
    "url": "https://bitcoinmagazine.com/videos/rob-hamilton-why-freezing-satoshis-coins-would-be-a-mistake",
    "summary": "▶ Bitcoin Magazine Rob Hamilton: Why Freezing Satoshi’s Coins Would be a Mistake AnchorWatch CEO Rob Hamilton joins BMTV to game out how Bitcoin's post-quantum upgrade could unfold, from the \"fog of war\" around recent NSA and frontier AI lab warnings to the mining-economics game theory of attackers forming a cartel to ",
    "published": "2026-12-07T20:15:01+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -871,7 +871,7 @@
    "url": "https://bitcoinmagazine.com/print/the-quantum-issue-hourglass-a-radical-post-quantum-compromise-for-the-satoshi-era-horde",
    "summary": "Bitcoin Magazine The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Horde From The Quantum Issue: Hourglass, a response to proposals to freeze Satoshi-era bitcoin to prevent quantum-theft. This post The Quantum Issue: Hourglass, A Radical Post-Quantum Compromise for the Satoshi Era Hord",
    "published": "2026-12-07T17:50:19+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -915,7 +915,7 @@
    "url": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
    "summary": "Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC) sold 805 BTC for £27.5 million to repay its Coinbase loan in full, cutting its holdings 28% to 2,100 BTC. This post Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan first appeared on Bitcoin Mag",
    "published": "2026-12-07T14:30:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1023,9 +1023,243 @@
    "published": "2026-12-07T21:46:10+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+   "published": "2026-12-08T05:57:10+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+   "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+   "published": "2026-12-08T04:57:35+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+   "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
+   "published": "2026-12-08T03:22:43+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+   "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
+   "published": "2026-12-08T00:57:41+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174": {
+   "source": "The Block",
+   "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+   "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+   "published": "2026-12-08T05:40:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185": {
+   "source": "The Block",
+   "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+   "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
+   "published": "2026-12-08T05:13:03+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186": {
+   "source": "The Block",
+   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+   "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
+   "published": "2026-12-08T05:11:37+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-developers-propose-cryptography-overhaul-wont-address-satoshi-coins/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Developers Propose Cryptography Overhaul, Won’t Address Satoshi Coins",
+   "url": "https://cryptopotato.com/bitcoin-developers-propose-cryptography-overhaul-wont-address-satoshi-coins/",
+   "summary": "Bitcoin’s proposed security upgrade leaves Satoshi’s dormant coins in limbo.",
+   "published": "2026-12-08T04:20:15+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/could-an-ai-take-satoshis-bitcoin-starknet-founder-says-yes-but-theres-a-catch/": {
+   "source": "CryptoPotato",
+   "title": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch",
+   "url": "https://cryptopotato.com/could-an-ai-take-satoshis-bitcoin-starknet-founder-says-yes-but-theres-a-catch/",
+   "summary": "A proposed rescue of Satoshi Nakamoto's BTC by an AI company could turn into a dispute over ownership, consent, and vigilantism.",
+   "published": "2026-12-08T04:15:53+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/": {
+   "source": "CryptoPotato",
+   "title": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
+   "url": "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/",
+   "summary": "Anthropic's latest research has stirred crypto debate, but Coinbase insists Bitcoin and Ethereum's existing digital signatures remain unaffected.",
+   "published": "2026-12-08T01:15:59+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/vitalik-buterin-details-why-bn254-is-no-longer-safe/": {
+   "source": "CryptoPotato",
+   "title": "Vitalik Buterin Details Why BN254 Is No Longer Safe",
+   "url": "https://cryptopotato.com/vitalik-buterin-details-why-bn254-is-no-longer-safe/",
+   "summary": "Users of Tornado Cash, which relies on BN254, have been advised to withdraw funds to fresh addresses and to beware of fake recovery services.",
+   "published": "2026-12-07T23:45:55+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot": {
+   "source": "Bitcoin Magazine",
+   "title": "Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot",
+   "url": "https://bitcoinmagazine.com/videos/danielle-dimartino-booth-freezing-credit-could-force-a-2019-style-fed-pivot",
+   "summary": "▶ Bitcoin Magazine Danielle DiMartino Booth: Freezing Credit Could Force a 2019-Style Fed Pivot Former Fed insider Danielle DiMartino Booth says the most important headline for Fed policymakers right now is that \"it looks like the credit markets are freezing. This post Danielle DiMartino Booth: Freezing Credit Could Fo",
+   "published": "2026-12-07T23:30:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176223?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 하락 출발 딛고 2% 상승…5300선 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1176223?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국 인공지능(AI) 관련주 약세 여파로 하락 출발했지만 오후 들어 상승폭을 키워 5300선을 회복했다. 코스닥도 이차전지주 강세에 힘입어 3% 넘게 올랐다. 8일 한국거래소에 따르면 코스피는 전 거래일보다 104.47포인트(2.00%) 오른 5328.41에 거래를 마쳤다. 지수는 110.30포인트(2.11%) 내린 5113.64에 출발해 장중 5105.98까지 밀렸다. 이후 상승 전환해 장중 최고치로 마감했다. 투자자별로는 외국인이 1조50억원어치를 순매도했다. 개인도 2176억원어치를 [...]",
+   "published": "2026-12-08T06:51:50+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176187?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코인베이스, 비트코인 양자내성암호 연구에 100만달러 지원",
+   "url": "https://www.blockmedia.co.kr/archives/1176187?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 최대 디지털자산 거래소 코인베이스가 비트코인(BTC)의 양자내성암호(PQC) 전환을 지원하기 위해 자금과 전문 인력을 투입한다. 블랙록과 피델리티 등 주요 금융기관도 비트코인 개발자들의 양자내성암호 도입 작업을 지원하기로 하면서 업계 차원의 대응이 본격화하는 모습이다. 7일(현지시각) 코인베이스는 비트코인 전문 연구기관 로컬호스트 리서치(Localhost Research)에 100만달러(약 13억원)를 기부한다고 밝혔다. 자체 엔지니어와 암호학 전문가를 투입하는 한편 최신 인공지능(AI) 보안 [...]",
+   "published": "2026-12-08T06:33:31+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176188?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 ETF 순유입 전환, 2.1억달러 흡수…이더리움은 15거래일째 ‘썰물’",
+   "url": "https://www.blockmedia.co.kr/archives/1176188?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인(BTC) 현물 상장지수펀드(ETF)가 3거래일 만에 순유입으로 돌아섰다. 피델리티 상품이 자금 유입을 주도한 반면 이더리움(ETH) 현물 ETF는 15거래일 연속 순유출을 기록하며 엇갈린 수급 흐름을 나타냈다. 8일(현지시각) 금융정보업체 파사이드 인베스터스에 따르면 지난 24시간 동안 미국 비트코인 현물 ETF에는 잠정 집계 기준 2억1400만달러(약 2812억원)가 순유입됐다. 지난 3일과 4일 각각 7억1560만달러(약 9404억원)와 5억3570만달러(약 7040억원)의 순유출을 [...]",
+   "published": "2026-12-08T06:30:50+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176180?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비탈릭 “내년 6월까지 양자내성 영지식증명 도입하자”…이더리움 업그레이드 가속",
+   "url": "https://www.blockmedia.co.kr/archives/1176180?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 비탈릭 부테린 이더리움 공동창립자가 내년 6월까지 양자컴퓨터 공격에도 안전한 영지식증명(ZKP) 기술을 이더리움 메인넷에 도입하자고 제안했다. 최근 기존 암호체계인 BN254의 보안 취약성에 대한 우려가 확대되면서 이더리움의 양자내성암호(PQC) 전환에도 속도가 붙는 모습이다. 부테린은 차기 네트워크 업그레이드인 I*(아이 스타)에 양자내성 영지식증명 기술을 우선 적용하고 나머지 기능은 최소화하자고 제안했다. 다른 기능의 개발이 늦어지더라도 암호체계의 안전성 확보를 [...]",
+   "published": "2026-12-08T06:00:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176147?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 암호체계 위협에 누가 더 당황했나…머스크·세일러는 ‘침착’, 시프·기요사키는 ‘패닉’",
+   "url": "https://www.blockmedia.co.kr/archives/1176147?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI)이 비트코인의 암호체계를 무력화할 수 있다는 우려가 확산하면서 디지털자산(가상자산) 업계 주요 인사들의 상반된 대응이 화제다. 일론 머스크와 마이클 세일러 등은 비교적 침착한 태도를 보인 반면 피터 시프와 로버트 기요사키 등은 위기감을 드러낸 인물로 분류됐다. 기술적 위협의 실체가 확인되지 않은 상황에서 오픈AI의 암호 해독 기술 확보설까지 제기되자 업계 내에서도 논쟁이 이어지고 있다. 머스크·세일러와 [...]",
+   "published": "2026-12-08T05:43:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176135?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "디지털자산법, 시행령 하나로 ‘인가 취소·법인 해산’까지…경영 불안 커질 수도",
+   "url": "https://www.blockmedia.co.kr/archives/1176135?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 여당 지도부가 디지털자법 입법 논의에 속도를 내는 가운데 산업의 제도적 불확실성을 해소하려던 당초 입법 취지가 퇴색하고 있다는 지적이 나온다. 거래소 대주주 지분 제한과 스테이블코인 발행사 주주 구성 등 기업의 경영 자율성을 제약하는 규제가 담긴 데다 핵심 규제의 세부 기준마저 하위법령에 대거 위임되면서다. 개별 규제의 필요성과 실효성에 대한 충분한 검증 없이 법안이 통과될 [...]",
+   "published": "2026-12-08T05:35:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176150?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아담 백, 양자 위협 앞세운 알트코인 저격…”비트코인 공포 마케팅 그만해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1176150?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 비트코인(BTC) 초기 개발에 영향을 미친 아담 백 블록스트림 최고경영자(CEO)가 양자컴퓨터와 인공지능(AI)에 따른 비트코인의 보안 위협을 마케팅 수단으로 활용하는 알트코인 진영을 비판했다. 백 CEO는 7일(현지시각) 엑스(X)를 통해 “‘양자컴퓨터와 AI가 위험하니 내 잡코인을 사라’는 어리석은 행동을 하지 않았으면 한다”며 “비트코인은 성숙하고 신중한 방식으로 대응하고 있다”고 밝혔다. 그는 복잡한 암호학적 위험을 안고 있는 알트코인 진영이 [...]",
+   "published": "2026-12-08T05:15:48+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176130?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "XRP 급락 전 ‘큰손’은 이미 움직였다…선물 5050만개 털고 숏 베팅",
+   "url": "https://www.blockmedia.co.kr/archives/1176130?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 디지털자산 시장이 급락하기 직전 엑스알피(XRP) 파생상품 시장에서 기관 및 전문 투자자들의 대규모 포지션 조정이 이뤄진 것으로 나타났다. 시카고상품거래소(CME)를 중심으로 XRP 선물 위험 노출(익스포저) 규모가 5050만XRP 이상 쪼그라든 가운데, 코인베이스에서는 가격 하락에 베팅하는 숏(매도) 포지션이 급증했다. 레버리지 펀드들이 전체 베팅 규모를 줄이는 동시에 하락장에 대비한 방어막을 선제적으로 구축했다는 분석이다. CME 미결제약정 4665만XRP 급감…롱·숏 [...]",
+   "published": "2026-12-08T05:12:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176129?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움 재단 “BN254 암호체계 안전하지 않아”…토네이도캐시 5000억원 유출",
+   "url": "https://www.blockmedia.co.kr/archives/1176129?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이더리움 재단(EF)이 영지식증명(ZKP)에 활용되는 타원곡선 암호체계 BN254에 대한 공식 보안 경고를 내놨다. 양자컴퓨터가 아닌 기존 컴퓨터를 활용한 공격에도 취약할 수 있다는 판단에서다. 보안 경고 이후 프라이버시 프로토콜인 토네이도캐시에서 약 4200만달러(약 5380억원) 규모의 자산이 순유출된 가운데 이더리움 생태계 전반에서 암호체계 재점검과 양자내성암호(PQC) 전환 움직임이 본격화하고 있다. 6일(현지시각) 이더리움 재단 소속 연구원 저스틴 드레이크와 [...]",
+   "published": "2026-12-08T04:35:58+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176121?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아담 백 “비트코인 2028년 양자내성 서명 도입 가능”…탭루트 v2 구상 공개",
+   "url": "https://www.blockmedia.co.kr/archives/1176121?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC) 핵심 개발자 출신인 아담 백 블록스트림 최고경영자(CEO)가 오는 2028년 비트코인 네트워크에 양자내성 전자서명 체계를 도입할 수 있다는 구상을 제시했다. 인공지능(AI)과 양자컴퓨터의 발전으로 기존 암호체계의 안전성에 대한 우려가 커진 가운데 해시 기반의 새로운 전자서명 방식을 도입해 기존 타원곡선암호(ECC)를 단계적으로 대체한다는 계획이다. 백 CEO는 비트코인의 차세대 업그레이드인 ‘탭루트 v2(Taproot v2)’를 통해 양자내성 서명 [...]",
+   "published": "2026-12-08T04:13:15+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-08 08:21",
+ "updated": "2026-12-08 15:56",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
