@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09 06:24",
+ "market_note": "비트코인은 약 4만 6,700달러(24시간 +0.6%, 7일 -23.5%), 전체 시가총액은 약 1.71조 달러예요. 공포·탐욕 지수는 3(극도의 공포)입니다(12월 8일 23:57 집계).",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "美 연준 금리 결정 임박… 0.25%p 인상은 이미 반영, 관건은 2027년 전망",
+   "title_en": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+   "summary": [
+    "CME 페드워치 기준 12월 0.25%p 인상 확률은 약 95%이며, 인상되면 기준금리는 4.00~4.25%가 돼요.",
+    "결과는 미국 시간 12월 9일에 나오고, 시장은 인상 자체보다 2027년 금리 전망에 주목하고 있어요."
+   ],
+   "why": "금리 전망이 높게 나오면 투자 심리가 더 얼 수 있어, 연말 금융·코인 광고 예산은 발표 뒤에 조정하는 편이 안전해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+   "published": "2026-12-08T05:29:00+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 현물 ETF, 2억 1,400만 달러 순유입 전환",
+   "title_en": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "summary": [
+    "12월 7일 미국 비트코인 현물 ETF는 피델리티 상품에 3억 4,040만 달러가 들어오며 전체 2억 1,400만 달러 순유입을 기록했어요.",
+    "다만 블랙록 IBIT에서는 약 1억 2,000만 달러가 빠졌고, 직전 이틀(3~4일)에는 합쳐 약 12억 5,000만 달러가 순유출됐어요."
+   ],
+   "why": "하루 반등만으로 기관 자금이 돌아왔다고 보기는 일러서, 며칠간의 흐름을 더 확인해야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T08:31:57+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "블랙록·코인베이스 등 9곳, 비트코인 양자 보안 업그레이드 지원",
+   "title_en": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+   "summary": [
+    "블랙록, 피델리티 디지털에셋, 코인베이스, 스트래티지 등 9곳이 컨소시엄을 만들어 양자컴퓨터에 견디는 서명 방식의 자금 지원·검토·시험에 참여하기로 했어요.",
+    "개발자 9명은 2027년 1월 말까지 제안서 초안을 내는 것이 목표예요."
+   ],
+   "why": "보안 대응이 대형 금융사의 공동 과제가 된 만큼, 디지털 자산 서비스는 보안 로드맵을 고객에게 설명할 준비가 필요해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+   "published": "2026-12-07T16:17:54+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "아이오닉 디지털, 비트코인 전량 팔아 AI 데이터센터에 투자",
+   "title_en": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "summary": [
+    "아이오닉 디지털은 남은 비트코인 2,991개를 평균 5만 8,446달러에 팔아 순액 1억 7,500만 달러를 확보했다고 밝혔어요.",
+    "매각은 3분기 말부터 진행됐고, 자금은 2027년까지 확대할 AI·고성능 컴퓨팅 데이터센터 사업에 쓸 예정이에요."
+   ],
+   "why": "채굴·코인 보유 기업의 자금이 AI 인프라로 옮겨가는 흐름이라, B2B 영업 대상의 사업 방향이 바뀌는지 확인할 만해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "published": "2026-12-08T10:31:52+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "싱가포르 DBS, 1g 단위 '금 토큰' 일반 고객에게 판매",
+   "title_en": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "summary": [
+    "싱가포르 최대 은행 DBS는 12월 8일 자체 금고의 실물 금 1g을 담보로 하는 토큰을 출시해 은행 앱에서 사고팔 수 있게 했어요.",
+    "가격은 출시일 기준 1g당 약 160싱가포르달러이며, 첫 1g 이후에는 0.01g 단위로 추가할 수 있어요."
+   ],
+   "why": "은행이 실물자산 토큰을 일반 앱에 넣은 사례라, 국내 토큰증권·금융 마케팅 제안에서 참고할 수 있어요.",
+   "coins": [],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T10:31:57+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  }
+ ]
+}
