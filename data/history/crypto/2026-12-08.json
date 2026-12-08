@@ -59,7 +59,7 @@
    "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Binance co-founder CZ urged clear quantum security deadlines, saying AI research curbs would only buy companies limited time to prepare.",
    "published": "2026-12-07T18:29:37+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -356,7 +356,7 @@
    "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
    "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
    "published": "2026-12-07T11:28:35+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -427,7 +427,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
    "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
    "published": "2026-12-07T20:41:02+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139": {
@@ -805,7 +805,7 @@
    "url": "https://cryptopotato.com/8600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025/",
    "summary": "Kairos found that 135 of the 145 addresses used in 2020 to call Craig Wright a liar and a fraud sit on its list for the 2009 miner now moving coins.",
    "published": "2026-12-06T12:38:17+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -915,7 +915,7 @@
    "url": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
    "summary": "Bitcoin Magazine Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan The Smarter Web Company (SWC) sold 805 BTC for £27.5 million to repay its Coinbase loan in full, cutting its holdings 28% to 2,100 BTC. This post Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan first appeared on Bitcoin Mag",
    "published": "2026-12-07T14:30:00+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1257,9 +1257,466 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
+   "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later 2028.",
+   "published": "2026-12-08T14:20:01+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Zcash poll sees near-unanimous support for quantum security measures",
+   "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
+   "published": "2026-12-08T13:43:40+00:00",
+   "coverage": 2,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+   "published": "2026-12-08T13:30:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+   "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+   "published": "2026-12-08T12:33:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
+   "published": "2026-12-08T12:11:06+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+   "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
+   "published": "2026-12-08T11:00:47+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+   "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
+   "published": "2026-12-08T10:31:57+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+   "published": "2026-12-08T10:03:06+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+   "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+   "published": "2026-12-08T08:31:57+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+   "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+   "published": "2026-12-08T07:43:49+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us": {
+   "source": "Decrypt",
+   "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+   "url": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+   "summary": "The self-custodial wallet is tapping MoonPay's rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance.",
+   "published": "2026-12-08T14:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan": {
+   "source": "Decrypt",
+   "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+   "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
+   "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
+   "published": "2026-12-08T13:18:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report": {
+   "source": "Decrypt",
+   "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+   "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+   "summary": "The European Commission says KuCoin has been \"significantly frustrating\" sanctions, a day after Austria's regulator halted its EU operations.",
+   "published": "2026-12-08T11:59:29+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach": {
+   "source": "Decrypt",
+   "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+   "published": "2026-12-08T10:52:16+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report": {
+   "source": "Decrypt",
+   "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+   "published": "2026-12-08T10:12:57+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491": {
+   "source": "The Block",
+   "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+   "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+   "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+   "published": "2026-12-08T14:43:16+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266": {
+   "source": "The Block",
+   "title": "UBS taps Galaxy to help US wealth clients move crypto into spot ETPs",
+   "url": "https://www.theblock.co/news/business/2026-12-08-ubs-taps-galaxy-to-help-us-wealth-clients-move-crypto-into-spot-etps-451266",
+   "summary": "Eligible UBS U.S. wealth clients can lend crypto to a Galaxy affiliate for repayment in spot crypto ETP shares.",
+   "published": "2026-12-08T14:31:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169": {
+   "source": "The Block",
+   "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
+   "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+   "summary": "Explorer covers more than 9,700 stablecoins and tokenized real-world assets across more than 100 blockchain networks in 75 jurisdictions.",
+   "published": "2026-12-08T13:31:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252": {
+   "source": "The Block",
+   "title": "Block’s Bitkey says attacker accessed 8,708 customer email addresses through AfterShip APIs",
+   "url": "https://www.theblock.co/news/defi/2026-12-08-blocks-bitkey-says-attacker-accessed-8708-customer-email-addresses-through-aftership-apis-451252",
+   "summary": "Block’s self-custody wallet unit Bitkey said an attacker accessed 8,708 customer emails through third-party shipping provider AfterShip.",
+   "published": "2026-12-08T13:12:08+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245": {
+   "source": "The Block",
+   "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+   "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
+   "published": "2026-12-08T13:10:21+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236": {
+   "source": "The Block",
+   "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+   "published": "2026-12-08T10:31:52+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229": {
+   "source": "The Block",
+   "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+   "url": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+   "summary": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
+   "published": "2026-12-08T09:48:52+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224": {
+   "source": "The Block",
+   "title": "DBS launches tokenized physical gold from as little as 1 gram",
+   "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+   "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+   "published": "2026-12-08T08:15:56+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216": {
+   "source": "The Block",
+   "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+   "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+   "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+   "published": "2026-12-08T07:38:25+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-etfs-return-to-the-green-as-fidelity-leads-with-340m-inflows/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Return to the Green as Fidelity Leads With $340M Inflows",
+   "url": "https://cryptopotato.com/bitcoin-etfs-return-to-the-green-as-fidelity-leads-with-340m-inflows/",
+   "summary": "Despite the green day, BlackRock's IBIT recorded another outflow of almost $120 million.",
+   "published": "2026-12-08T14:25:27+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/extreme-fear-hits-7-is-bitcoins-47k-bounce-the-bottom-or-just-a-liquidation-pause-before-the-fed/": {
+   "source": "CryptoPotato",
+   "title": "Extreme Fear Hits 7: Is Bitcoin’s $47K Bounce the Bottom or Just a Liquidation Pause Before the Fed?",
+   "url": "https://cryptopotato.com/extreme-fear-hits-7-is-bitcoins-47k-bounce-the-bottom-or-just-a-liquidation-pause-before-the-fed/",
+   "summary": "All eyes are now locked on Fed's crucial interest rate decision.",
+   "published": "2026-12-08T13:10:02+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/cz-buys-the-bitcoin-dip-says-btc-will-stay/": {
+   "source": "CryptoPotato",
+   "title": "CZ Buys the Bitcoin Dip, Says BTC ‘Will Stay’",
+   "url": "https://cryptopotato.com/cz-buys-the-bitcoin-dip-says-btc-will-stay/",
+   "summary": "\"No selling. No leverage, spot only,\" Zhao posted.",
+   "published": "2026-12-08T12:22:13+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/privacy-coins-quietly-outperform-as-quantum-fears-rattle-bitcoin-and-ethereum/": {
+   "source": "CryptoPotato",
+   "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum",
+   "url": "https://cryptopotato.com/privacy-coins-quietly-outperform-as-quantum-fears-rattle-bitcoin-and-ethereum/",
+   "summary": "Check out why ZEC and XMR have weathered the storm better than BTC and ETH.",
+   "published": "2026-12-08T11:21:32+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ETH",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-btc-stabilizes-above-47k-algorand-algo-plunges-12-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Stabilizes Above $47K, Algorand (ALGO) Plunges 12%: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-stabilizes-above-47k-algorand-algo-plunges-12-market-watch/",
+   "summary": "BTC remains 37% down on a monthly basis.",
+   "published": "2026-12-08T09:42:24+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-defies-wall-street-sell-off-as-markets-brace-for-december-fed-rate-hike/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Defies Wall Street Sell-Off as Markets Brace for December Fed Rate Hike",
+   "url": "https://cryptopotato.com/bitcoin-defies-wall-street-sell-off-as-markets-brace-for-december-fed-rate-hike/",
+   "summary": "Bitcoin has been defying the broader risk-off trend throughout the last trading session, stabilizing around $47K following a sharp yet partial recovery from the weekend’s massive collapse. Interestingly, this happened as US equities extended their losses just ahead of the Federal Reserve’s highly anticipated interest r",
+   "published": "2026-12-08T08:22:28+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/2-reasons-why-bitcoin-btc-can-crash-again-in-the-short-term/": {
+   "source": "CryptoPotato",
+   "title": "2 Reasons Why Bitcoin (BTC) Can Crash Again in the Short Term",
+   "url": "https://cryptopotato.com/2-reasons-why-bitcoin-btc-can-crash-again-in-the-short-term/",
+   "summary": "Bitcoin’s key whales and sharks sold over $10 billion worth of BTC in the last five weeks.",
+   "published": "2026-12-08T07:01:57+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker": {
+   "source": "Bitcoin Magazine",
+   "title": "Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner",
+   "url": "https://bitcoinmagazine.com/news/blocks-bitkey-wallet-says-attacker",
+   "summary": "Bitcoin Magazine Block’s Bitkey Wallet Says Attacker Reached 8,708 Customer Emails Through Shipping Partner Bitkey, the bitcoin hardware wallet built by Block (XYZ), said Sunday that an attacker gained access to customer order data tied to 8,708 email addresses through AfterShip, a third-party shipping and tracking pro",
+   "published": "2026-12-08T14:08:25+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic": {
+   "source": "Bitcoin Magazine",
+   "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
+   "url": "https://bitcoinmagazine.com/news/td-cowen-quantum-scare-makes-cryptographic",
+   "summary": "Bitcoin Magazine TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer According to TD Cowen, bitcoin’s quantum risk highlights the growing need for adaptable cryptographic infrastructure, creating investment opportunities in platforms that enable secure upgrades and asset migratio",
+   "published": "2026-12-08T13:55:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai": {
+   "source": "Bitcoin Magazine",
+   "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
+   "url": "https://bitcoinmagazine.com/news/microsoft-calls-for-legal-limits-on-ai",
+   "summary": "Bitcoin Magazine Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027 Microsoft President Brad Smith called for legal limits on private AI that can break encryption and asked Congress to pass frontier-model safety rules by mid-2027, warning that AI may pull the quantum thr",
+   "published": "2026-12-08T13:32:21+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176370?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "테더, 써클의 디파이 시장 입지 넘본다⋯에테나 투자 추진",
+   "url": "https://www.blockmedia.co.kr/archives/1176370?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 스테이블코인 발행사 테더가 에테나랩스에 전략적 투자를 추진한다. 달러 기반 스테이블코인과 실물 금 기반 토큰의 탈중앙화금융(DeFi·디파이) 활용도를 높이기 위해서다. 써클의 USDC가 널리 사용되는 탈중앙화 거래·대출 시장에서 입지를 확대하려는 행보다. 8일(현지시각) 테더는 공식 발표를 통해 에테나랩스에 투자할 계획이라고 밝혔다. 에테나는 테더(USDT)와 미국 규제 체계에 맞춘 스테이블코인 USAT를 거래소와 대출 시장, 디파이 애플리케이션에 확대 적용할 예정이다. [...]",
+   "published": "2026-12-08T14:29:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "USDC",
+    "USDT"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176360?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "오스트리아, 쿠코인 영업 금지⋯쿠코인 법적 대응",
+   "url": "https://www.blockmedia.co.kr/archives/1176360?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 유럽연합(EU)이 러시아에 대한 22차 제재 패키지에 디지털자산(가상자산) 거래소 쿠코인을 포함했다. 쿠코인이 러시아와 벨라루스에서 서비스를 중단한 지 약 6주 만이다. 오스트리아 금융당국도 쿠코인 현지 법인에 영업 금지 명령을 내렸다. 8일(현지시각) 크립토폴리탄이 인용한 로이터통신에 따르면 EU 집행위원회는 역내 이용자와 기관의 쿠코인 거래를 금지하는 방안을 추진하고 있다. 집행위원회는 지난달 23일 제재안을 발의했으며 이번 주 쿠코인을 제재 [...]",
+   "published": "2026-12-08T13:58:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176356?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI 성장 신뢰 흔들린다⋯기술주 밸류에이션 급락",
+   "url": "https://www.blockmedia.co.kr/archives/1176356?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 인공지능(AI) 산업의 성장 전망을 둘러싼 투자자들의 불신이 커지고 있다. AI 기업 경영진의 낙관적인 전망에도 주요 기술주의 밸류에이션(기업가치 평가 지표)은 하락하고 있다. 중국 관련 매출 불확실성과 AI 서비스 수익성, 기술 보안 위험을 둘러싼 엇갈린 메시지가 투자심리를 짓누르고 있다. 8일(현지시각) 미국 인터넷 매체 악시오스(Axios)에 따르면 전날 나스닥100지수는 1.6% 하락했다. 엔비디아는 5.7% 급락했다. 매도세는 앤트로픽(앤스로픽)을 비롯해 [...]",
+   "published": "2026-12-08T13:40:37+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176344?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엔비디아, 회계보고서 추가 연기 가능성⋯젠슨 황 피소",
+   "url": "https://www.blockmedia.co.kr/archives/1176344?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 엔비디아(NVDA)가 분기 실적보고서 제출 시한을 앞두고 이사회 내부 이견에 직면했다. 재무제표 정확성과 내부통제 문제를 둘러싼 논란이 이어지는 가운데 젠슨 황 최고경영자(CEO)와 이사진을 상대로 주주 소송까지 제기됐다. 7일(현지시각) 미국 경제매체 세마포르에 따르면 엔비디아 재무팀은 오는 9일까지 분기보고서(10-Q)를 완성하기 위해 작업을 진행하고 있다. 그러나 일부 이사는 제출 시한을 맞추기보다 재무보고와 내부통제 문제를 충분히 검토해야 한다는 [...]",
+   "published": "2026-12-08T13:25:27+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176334?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 4분기 43% 하락⋯달러 강세에 바닥론 흔들",
+   "url": "https://www.blockmedia.co.kr/archives/1176334?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 역사적으로 가장 높은 수익률을 기록했던 4분기에 43% 급락했다. 반면 미국 달러는 통상 보합세를 보였던 4분기에 강세를 나타냈다. 미국 기준금리 인상 전망과 양자컴퓨터 보안 우려가 겹치면서 비트코인의 추가 하락 가능성도 제기됐다. 8일(현지시각) 코인데스크에 따르면 비트코인은 9월 말 이후 약 43% 하락했다. 2010년 이후 4분기 수익률 중앙값인 28% 상승과 대조적이다. 비트코인이 이처럼 부진한 4분기를 [...]",
+   "published": "2026-12-08T13:09:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176122?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 20% 넘게 빠질 때 43% 뛰었다…‘양자 공포’ 뚫은 알트코인 5종",
+   "url": "https://www.blockmedia.co.kr/archives/1176122?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 인공지능(AI)과 양자컴퓨팅발 보안 우려로 디지털자산 시장이 급락한 가운데 일부 알트코인은 오히려 역주행에 성공해 배경에 관심이 쏠린다. 양자내성암호(PQC) 도입 계획과 독자적인 수요 기반이 차별화 요인으로 꼽힌다. 8일(현지시각) 디지털자산 시세 플랫폼 코인게코에 따르면 최근 일주일간 레인(RAIN)은 약 43% 상승했다. 파이버스(PIEVERSE)는 21.5% 올랐으며 페페(PEPE)와 스택스(STX), 카스파(KAS)도 각각 16%, 14.1%, 13.3%의 상승률을 기록했다. 이들이 상승세를 이어간 [...]",
+   "published": "2026-12-08T12:30:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176107?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 미결제약정 급감에 숏 스퀴즈 기대감…복병은 ‘고래 매도 압력’",
+   "url": "https://www.blockmedia.co.kr/archives/1176107?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 세계 최대 디지털자산(가상자산) 거래소 바이낸스의 비트코인 파생상품 미결제약정이 40% 이상 감소하면서 숏스퀴즈(숏 포지션 청산에 따른 가격 급등)에 따른 추가 반등 가능성이 제기된다. 다만 고래 투자자들의 거래소 입금 비중이 여전히 높아 추세 전환을 낙관하기는 이르다는 분석도 나온다. 8일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡에 따르면 지난 9월 하순 8만7000달러 선에서 거래되던 비트코인은 이달 초 4만2000달러 [...]",
+   "published": "2026-12-08T11:30:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176066?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI발 암호체계 공포에 코인베이스로 자금 이동…“양자 보안이 경쟁력”",
+   "url": "https://www.blockmedia.co.kr/archives/1176066?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 인공지능(AI) 기술 발전으로 기존 암호체계의 안전성을 둘러싼 우려가 커지면서 미국 최대 디지털자산 거래소 코인베이스의 수탁 서비스로 자금이 유입되고 있다. AI가 암호학적 취약점을 찾아내는 속도가 빨라지면서 자산 보관 능력과 보안 인프라가 디지털자산 거래소의 새로운 경쟁력으로 부상하는 모습이다. 7일(현지시각) 알레시아 하스 코인베이스 최고재무책임자(CFO)는 이날 골드만삭스 금융서비스 콘퍼런스에서 “최근 일주일간 보안성이 높은 서비스에 대한 선호가 [...]",
+   "published": "2026-12-08T10:30:10+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1176247?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 반등의 함정?…고래 22만개 이탈에 “3만6000달러 추락” 경고",
+   "url": "https://www.blockmedia.co.kr/archives/1176247?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 4만7000달러대를 회복했지만 추가 하락 가능성에 무게를 싣는 분석이 잇따르고 있다. 대형 투자자들의 보유 물량 감소와 파생상품 시장의 레버리지 부담이 맞물리면서 3만6000달러까지 밀릴 수 있다는 전망이 나왔다. 8일(현지시각) 디지털자산 거래소 비트파이넥스는 시장 분석 보고서에서 비트코인의 추가 하락 가능 구간으로 3만6000~4만달러를 제시했다. 해당 구간의 하단은 현재 4만7300달러 안팎인 가격보다 약 24% 낮은 수준이다. [...]",
+   "published": "2026-12-08T10:00:43+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1176274?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘이차전지 랠리’ 코스피 2% 반등⋯비트코인 4만7000달러·공포지수 3점",
+   "url": "https://www.blockmedia.co.kr/archives/1176274?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 8일 국내 증시에서 코스피는 LG에너지솔루션을 비롯한 이차전지주 강세에 힘입어 2% 상승했다. 코스닥도 3% 넘게 올랐다. 반면 디지털자산 시장에서는 비트코인(BTC)이 4만7000달러대로 밀리며 전날 반등세를 이어가지 못했다. 국내에서는 수출 호조에 따른 경상수지 흑자와 사이버 공격을 받은 LG에너지솔루션의 생산 재개가 화두로 떠올랐다. 한국은행이 이날 발표한 10월 경상수지 흑자 규모는 503억6000만달러(약 66조4853억원)로 월간 기준 역대 두 [...]",
+   "published": "2026-12-08T09:00:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-08 15:56",
+ "updated": "2026-12-08 23:57",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

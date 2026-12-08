@@ -443,7 +443,237 @@
      "source": "뉴스1"
     }
    ]
+  },
+  "로키": {
+   "q": "로키",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 05:10:00 -0800",
+   "news": [
+    {
+     "title": "Steve Rogers at the TVA? New Avengers: Doomsday Still Shows Chris Evans in a Green-Lit Room",
+     "url": "https://aroundprague.cz/en/news/curious/steve-rogers-at-the-tva-new-avengers-doomsday-still-shows-chris-evans-in-a",
+     "source": "Around Prague"
+    },
+    {
+     "title": "Chris Evans' Steve Rogers Arrives At Loki's Time Variance Authority In New 'Avengers: Doomsday' Photograph",
+     "url": "https://thedirect.com/article/chris-evans-steve-rogers-loki-time-variance-authority-avengers-doomsday",
+     "source": "The Direct"
+    },
+    {
+     "title": "Marvel Television, Disney+ Era: ‘WandaVision,’ ‘Loki’ & More",
+     "url": "https://www.imdb.com/news/ni66143256/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    }
+   ]
+  },
+  "김민재": {
+   "q": "김민재",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 8 Dec 2026 05:00:00 -0800",
+   "news": [
+    {
+     "title": "김민재와 작별→또 韓 국가대표와 한솥밥?...'日 국대' 이토 뮌헨 탈출 가능성 급부상, 분데스리가에 '일본인 5명+한국인 1명' 조합 탄생하나",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024242",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "'대반전' 방출 후보였던 김민재, 이제는 본격 재계약 논의…獨 대서특필 \"크리스마스 지나 새해에 다시 논의\" 뮌헨 잔류 청신호",
+     "url": "https://www.sportschosun.com/football/2026-12-07/202612070100040520002925",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "선제 결승 골 넣는 마이클 올리세",
+     "url": "https://www.newsis.com/view/NISI20261205_0002311492",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "조창조": {
+   "q": "조창조",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 04:50:00 -0800",
+   "news": [
+    {
+     "title": "‘주먹계 큰형님’ 조창조씨 대구서 사망···경찰, 빈소에 형사 3~4개팀 투입",
+     "url": "https://www.khan.co.kr/article/202612081942001",
+     "source": "경향신문"
+    },
+    {
+     "title": "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로",
+     "url": "https://www.donga.com/news/Society/article/all/20261208/135165149/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "1970년대 조직폭력배 조창조 씨 사망…경찰, 형사팀 투입",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8733480",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "커피빈": {
+   "q": "커피빈",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "title": "커피빈, '커피서울'로 매장 상호 변경…로고 사용 계약 종료",
+     "url": "https://www.yna.co.kr/view/AKR20261208185500030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "커피빈, ‘커피서울’로 상호 바꾼다…멤버십·쿠폰 그대로",
+     "url": "https://www.donga.com/news/Economy/article/all/20261208/135165302/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "졸리비와 결별 수순 밟는 커피빈코리아…독자 브랜드 '커피서울' 출범",
+     "url": "https://www.news1.kr/industry/distribution/6380165",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "수수료": {
+   "q": "수수료",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 8 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "title": "배달비 아끼려 포장했는데…'이중 가격'에 또 눈속임?",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881892&plink=RSSLINK&cooper=GSTAND",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "‘클릭 한 번으로’ 주문 간편해지고 플랫폼은 커졌지만…끝없는 자영업자의 비용 부담",
+     "url": "https://www.sedaily.com/article/20123208",
+     "source": "서울경제"
+    },
+    {
+     "title": "\"일회성 지원금 원치 않는다\" 불어나는 빚에 자영업자들 국회서 기자회견(동영상)",
+     "url": "http://www.4ihjnews.com/default/index_view_page.php?idx=44310",
+     "source": "www.4ihjnews.com"
+    }
+   ]
+  },
+  "종합병원": {
+   "q": "종합병원",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 8 Dec 2026 04:10:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 제6기 상급종합병원 지정평가 결과 병원별 통보…의료계 촉각",
+     "url": "https://www.whosaeng.com/175997",
+     "source": "후생신보"
+    },
+    {
+     "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943468",
+     "source": "데일리메디"
+    },
+    {
+     "title": "3년간 400~500억원 지원받는 상급종합병원 주인공은?",
+     "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1172359",
+     "source": "메디칼타임즈"
+    }
+   ]
+  },
+  "明天的天氣": {
+   "q": "明天的天氣",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 8 Dec 2026 04:00:00 -0800",
+   "news": [
+    {
+     "title": "今北臺略轉變明至週六北轉濕涼",
+     "url": "http://www.metapp.org.tw/pages/post-916ec2eb501488c7b2d8.html",
+     "source": "氣象應用推廣基金會"
+    },
+    {
+     "title": "寒流要來了嗎？今天天氣12/8午後變天，北台灣雨下到週六、下週低溫探16度",
+     "url": "https://www.elle.com/tw/life/hot-news/g74636095/taiwan-weather-1208/",
+     "source": "ELLE"
+    },
+    {
+     "title": "變天了！鋒面接力報到 北部低溫下探18度、週末雨區擴大 | 民視新聞網",
+     "url": "https://today.line.me/tw/v3/article/mWvzBrr",
+     "source": "LINE TODAY"
+    }
+   ]
+  },
+  "영덕군": {
+   "q": "영덕군",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 03:50:00 -0800",
+   "news": [
+    {
+     "title": "\"평생 없던 일\" 겨울 폭우가 ‘물 먹은 눈’으로…최대 30cm 비상",
+     "url": "https://news.jtbc.co.kr/article/NB12331951",
+     "source": "JTBC"
+    },
+    {
+     "title": "120mm 폭우에 영덕 저수지 둑 유실…포항에선 하천 범람",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208221339Ti4",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "\"겨울 맞아?\"‥제방 유실되고 하천 범람 '긴급 대피'",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871886_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "김용대": {
+   "q": "김용대",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 8 Dec 2026 03:50:00 -0800",
+   "news": [
+    {
+     "title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
+     "url": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900132",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'평양 무인기' 윤석열·김용현 징역 23년 불복…대법으로",
+     "url": "https://www.yna.co.kr/view/AKR20261208089400004",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "장현승": {
+   "q": "장현승",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Tue, 8 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "title": "“가수? 알바 뛰고 올게”…장현승, 전재산 주식투자 실패 고백",
+     "url": "https://www.munhwa.com/article/11637197",
+     "source": "문화일보"
+    },
+    {
+     "title": "\"알바 뛰고 오겠다\"…전재산 주식에 쏟아부은 아이돌 근황",
+     "url": "https://www.hankyung.com/article/202612086122H",
+     "source": "한국경제"
+    },
+    {
+     "title": "장현승, 주식 손실 토로…가수로 돈 벌자는 팬에게 \"앨범 제작비는 조상님이 내주니?\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MQYTCYZUGZSGCMRTGU4TSYTCGA/",
+     "source": "조선일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-08 15:55"
+ "updated": "2026-12-08 23:57"
 }
