@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-10 06:35",
+ "market_note": "연준 발표 전(12월 10일 02:27 한국시간) 비트코인은 약 5만 784달러(24시간 +8.9%, 7일 -14.5%), 공포·탐욕 지수는 5(극도의 공포)였고, 금리 인상 발표 뒤 1시간 만에는 약 4만 9,400달러로 내렸어요.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "美 연준 0.25%p 인상, 비트코인 5만 달러 아래로",
+   "title_en": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "summary": [
+    "미국 연준이 12월 9일(현지시간) 만장일치(12대 0)로 기준금리를 0.25%p 올려 4.00~4.25%로 정했어요.",
+    "발표 뒤 1시간 동안 비트코인은 약 3% 내린 4만 9,400달러, 이더리움은 약 1,470달러였고, 위원 대부분은 2027년에 2~3회 추가 인상을 예상했어요."
+   ],
+   "why": "추가 인상 전망은 투자 심리와 광고 경기에 부담이라, 내년 금융·코인 업종 광고 예산은 보수적으로 잡는 편이 안전해요.",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "published": "2026-12-09T20:23:00+00:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 현물 ETF, 이틀간 6억 3,200만 달러 순유입",
+   "title_en": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "summary": [
+    "미국 비트코인 현물 ETF에 12월 7~8일 합쳐 6억 3,200만 달러가 순유입됐고, 피델리티 상품에만 약 6억 3,900만 달러가 들어왔어요.",
+    "직전 6주 동안의 순유출은 약 78억 달러였고, 피델리티를 뺀 나머지 상품 합계는 여전히 순유출이었어요."
+   ],
+   "why": "유입이 한 운용사에 몰려 있어, 기관 자금이 전반적으로 돌아왔다고 보기는 아직 일러요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:20:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "美 노동부, 401(k) 퇴직연금에 코인 편입 길 확정",
+   "title_en": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+   "summary": [
+    "미국 노동부가 401(k) 운용 책임자가 디지털 자산 등 대체자산을 편입할 때 법적 보호를 받는 기준을 담은 최종 규칙을 내놨어요.",
+    "올해 3월 제안한 안을 확정한 것으로, 워런·샌더스 상원의원은 변동성 위험을 이유로 폐기를 요구해 왔어요."
+   ],
+   "why": "퇴직연금이라는 장기 자금의 통로가 열린 것이라, 금융사의 상품 교육·투자자 안내 수요가 늘 수 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
+   "published": "2026-12-08T19:38:12+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "구글 연구진 \"양자컴퓨터 13대면 21초\"… 아직 없는 장비",
+   "title_en": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don't Exist Yet",
+   "summary": [
+    "구글 양자 AI 연구진은 동료 심사 전 논문에서, 연결된 양자컴퓨터 13대가 있으면 처리 대기 중인 비트코인 거래의 개인키를 21초에 알아낼 수 있다고 추정했어요.",
+    "그런 장비는 아직 어떤 연구소도 만들지 못했고, 논문은 언제 가능할지 날짜를 제시하지 않았어요."
+   ],
+   "why": "당장의 위협은 아니지만 보안 불안이 가격과 여론을 흔드는 만큼, 디지털 자산 서비스는 고객용 설명 자료를 준비할 필요가 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+   "published": "2026-12-09T13:06:59+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "게임스톱, 보유 비트코인 전량 처분",
+   "title_en": "GameStop dumps $329 million in bitcoin after buying at much higher prices",
+   "summary": [
+    "게임스톱은 10월 31일에 끝난 분기에 비트코인 약 3,858개를 3억 2,870만 달러에 팔았다고 공시했어요.",
+    "평균 매도가는 약 8만 5,200달러로, 2025년 매입가(약 10만 6,157달러)보다 20% 가까이 낮았어요."
+   ],
+   "why": "본업과 무관한 코인 보유 전략을 접는 기업 사례라, 상장사의 재무·브랜드 리스크를 점검할 때 참고할 만해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+   "published": "2026-12-08T22:50:00+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
