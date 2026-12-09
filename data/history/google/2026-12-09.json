@@ -229,7 +229,237 @@
      "source": "The Guardian"
     }
    ]
+  },
+  "성빈": {
+   "q": "성빈",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 8 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "title": "성동일 딸 성빈, 현대무용으로 성균관대 합격",
+     "url": "https://www.donga.com/news/Society/article/all/20261209/135167754/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "성동일, 아들은 한양대·딸은 성균관대…“자식 농사 대박”",
+     "url": "https://sports.khan.co.kr/article/202612090923013",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "성동일 딸 성빈, 벌써 대학생…성균관대 합격",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901490",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "자율주행 택시": {
+   "q": "자율주행 택시",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 8 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "title": "[자율주행택시에 지각변동] 국토부 만난 택시노동자 “이익공유 참여 보장을”",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238141",
+     "source": "매일노동뉴스"
+    },
+    {
+     "title": "무인자율주행 상용화 앞당긴다…국토부, 실증도시 확대 논의",
+     "url": "https://www.mt.co.kr/estate/2026/12/08/2026120815022124660",
+     "source": "머니투데이"
+    },
+    {
+     "title": "정부, 자율주행 실증도시 내년 초 추가 공모…이달 로드맵 발표",
+     "url": "https://www.news1.kr/realestate/general/6379806",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "화성시": {
+   "q": "화성시",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "title": "부산 금정구의회, 지방의회법 조속 제정 촉구 결의안 채택",
+     "url": "https://www.yna.co.kr/view/AKR20261208079900051",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "화성시 공무원 148명 증원… 미래전략국 신설 등 조직개편",
+     "url": "https://www.kyeongin.com/article/1776216",
+     "source": "경인일보"
+    },
+    {
+     "title": "지방의회법 제정안 국회 법사위 통과, 국회 본회의 의결만 남아",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338896",
+     "source": "인천일보"
+    }
+   ]
+  },
+  "지게차": {
+   "q": "지게차",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "title": "부산 강서구서 지게차에 깔려 40대 숨져",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733856",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "화물차서 3t 지게차 몰고 내려오다 ‘쾅’…40대 탁송기사 깔려 숨져",
+     "url": "https://www.munhwa.com/article/11637343",
+     "source": "문화일보"
+    },
+    {
+     "title": "지게차 내리다 노동자 깔려 숨져…경찰 “사고 경위 조사”(종합)",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261209.99099002855",
+     "source": "국제신문"
+    }
+   ]
+  },
+  "인포테인먼트": {
+   "q": "인포테인먼트",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 8 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "title": "KGM ‘렉스턴 PHEV’ 실내 디자인 공개… 패밀리 SUV 완성",
+     "url": "https://www.newswire.co.kr/newsRead.php?no=1048957",
+     "source": "뉴스와이어"
+    },
+    {
+     "title": "KGM, '렉스턴 PHEV' 실내 공개…15.6인치 디스플레이·AI 음성비서 탑재",
+     "url": "https://www.etnews.com/20261208000187",
+     "source": "전자신문"
+    },
+    {
+     "title": "‘2027년’ 1월 가장 기대되는 차 ‘렉스텐 PHEV’ 실내 디자인 공개",
+     "url": "https://sports.khan.co.kr/article/202612081858003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  "디지털온누리": {
+   "q": "디지털온누리",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 8 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "디지털 온누리상품권 10일부터 10% 특별 할인",
+     "url": "https://www.chosun.com/economy/market_trend/2026/12/09/3LREZ334RRDKHGFMGBW7UTY4GI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "이형일 \"유가연동보조금 내년 3월 말까지 연장‥민생 안정·양극화 대응에 집중\"",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6872038_36932.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이형일 “13차 석유 최고가격 모레 오후 6시 발표…온누리상품권 10% 특별할인”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733860",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "대기업": {
+   "q": "대기업",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 8 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "대기업 17곳·딥테크 스타트업 77곳 협업…투자·공급계약 성과",
+     "url": "https://stock.mk.co.kr/news/view/1214069",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "삼성·SK하이닉스·현대차 등 17곳, 딥테크 스타트업 77곳과 협업",
+     "url": "https://www.mt.co.kr/future/2026/12/09/2026120817194894692",
+     "source": "머니투데이"
+    },
+    {
+     "title": "대기업과 딥테크 스타트업 '시너지'…파트너십 데이 개최",
+     "url": "https://www.news1.kr/industry/sb-founded/6380493",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "건축": {
+   "q": "건축",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 8 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "양평군, 제2회 건축문화상 수상작 발표",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776707",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "양평군, '제2회 건축문화상' 수상작 3점 선정금상에 서종면 '오오르트'",
+     "url": "https://www.eroun.net/news/articleView.html?idxno=98296",
+     "source": "이로운넷"
+    },
+    {
+     "title": "양평군, '제2회 건축문화상' 수상작 발표",
+     "url": "https://www.hksisaeconomy.com/news/article.html?no=1317154",
+     "source": "한국시사경제"
+    }
+   ]
+  },
+  "철도 파업": {
+   "q": "철도 파업",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 8 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "내일 철도노조 파업… 서울 지하철 1·3·4호선 증차",
+     "url": "https://www.chosun.com/national/national_general/2026/12/09/CKZ3BALWDJBR7PXS5PMVO4U3MY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "무기한 총파업 예고한 철도노조",
+     "url": "https://mobile.newsis.com/photo/NISI20261209_0021561584",
+     "source": "뉴시스"
+    },
+    {
+     "title": "인천시, 철도파업 대비 비상수송대책 가동…시내버스 예비차량 최대 179대 투입",
+     "url": "https://www.kyeonggi.com/article/20261208580430",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "현대 싼타페": {
+   "q": "현대 싼타페",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 8 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "“싼타페, 3년 만에 더 강인해져 돌아왔다”…현대차, 더 뉴 싼타페 디자인 공개",
+     "url": "https://www.khan.co.kr/article/202612091133001",
+     "source": "경향신문"
+    },
+    {
+     "title": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹",
+     "url": "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-the-new-santa-fe-design-reveal",
+     "source": "Hyundai Motor Group"
+    },
+    {
+     "title": "3년 만에 확 바뀐 현대차 싼타페… 혹평받던 ‘H자 램프’ 앞뒤 모두 손질",
+     "url": "https://www.chosun.com/economy/auto/2026/12/09/ITS2UXTI2RHXZC2LFYJNDF5VOE/",
+     "source": "조선일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-09 06:36"
+ "updated": "2026-12-09 14:08"
 }
