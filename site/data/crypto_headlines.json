@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 09:24",
+ "updated": "2026-12-10 18:04",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,195 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘반도체 훈풍’ 코스피 5300선 탈환⋯비트코인 5만달러 회복 불발",
+   "url": "https://www.blockmedia.co.kr/archives/1177476?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T09:03:20+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 하원, 고위 공직자 주식 매수 금지법 통과…디지자산·예측시장은 제외",
+   "url": "https://www.blockmedia.co.kr/archives/1177458?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T09:00:09+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "드래곤플라이 캐피털 “AI발 암호체계 위협, AI로 대응해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T08:40:20+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
+   "url": "https://cryptopotato.com/bitcoin-whales-accumulate-ahead-of-the-us-cpi-report-do-they-know-something-we-dont/",
+   "published": "2026-12-10T08:35:01+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "日 리믹스포인트, 비트코인 10억엔어치 매입 이어 최대 5억엔 더 산다",
+   "url": "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T07:37:27+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "테더 “초과준비금 60억달러 이상”…갤럭시, 재무건전성 악화 과대평가했나",
+   "url": "https://www.blockmedia.co.kr/archives/1177424?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T07:35:16+00:00",
+   "coins": [
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인·이더리움 ETF에 1.8억달러 순유입⋯피델리티·블랙록 ‘쌍끌이’",
+   "url": "https://www.blockmedia.co.kr/archives/1177432?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T07:35:00+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors?",
+   "url": "https://cryptopotato.com/solana-sol-flashes-a-major-buy-signal-generational-opportunity-for-investors/",
+   "published": "2026-12-10T07:29:21+00:00",
+   "coins": [
+    "SOL"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비탈릭 “100년간 바꾸지 않을 암호체계 만들자”…이더리움, 128비트 넘어 보안 강화",
+   "url": "https://www.blockmedia.co.kr/archives/1177405?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T07:15:56+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "크립토퀀트 “비트코인 ‘양자 방패’ 구축 2027년 넘길 수도”⋯업계 공동 대응",
+   "url": "https://www.blockmedia.co.kr/archives/1177382?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T07:00:55+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[마감시황] 삼성전자·SK하이닉스 강세에 코스피 1.71% 상승…5351 마감",
+   "url": "https://www.blockmedia.co.kr/archives/1177413?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T06:44:29+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "삼성전자, 美 데이터센터 냉각업체 19조원에 인수…역대 최대 M&A",
+   "url": "https://www.blockmedia.co.kr/archives/1177294?utm_source=general&utm_medium=rss",
+   "published": "2026-12-10T06:25:01+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Flashes Rare Bottom Signal for Only the Fourth Time Since 2010",
+   "url": "https://cryptopotato.com/bitcoin-flashes-rare-bottom-signal-for-only-the-fourth-time-since-2010/",
+   "published": "2026-12-10T05:22:33+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+   "published": "2026-12-10T05:20:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Tether to Invest in Ethena, Gets Option on Up to 3% of Token Supply",
+   "url": "https://cryptopotato.com/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply/",
+   "published": "2026-12-10T04:15:24+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+   "published": "2026-12-10T03:17:20+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-10T03:03:46+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "These Altcoins Buck the Market Downturn as Bitcoin Sheds 21% in a Week",
+   "url": "https://cryptopotato.com/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week/",
+   "published": "2026-12-10T01:15:09+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-10T01:03:24+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+   "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+   "published": "2026-12-10T00:45:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
   {
    "source": "블록미디어",
    "title": "[개장시황] 삼성전자 4%·SK하이닉스 6% 급등…코스피, 외국인 매수에 5400선 돌파",
@@ -125,7 +314,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
    "published": "2026-12-09T22:20:42+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -189,197 +378,6 @@
    "coins": [
     "ZEC"
    ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding",
-   "url": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
-   "published": "2026-12-09T21:05:17+00:00",
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-   "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T20:54:53+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-   "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-   "published": "2026-12-09T20:46:04+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
-   "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-   "published": "2026-12-09T20:36:03+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
-   "published": "2026-12-09T20:23:39+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Decrypt",
-   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-   "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
-   "published": "2026-12-09T19:46:03+00:00",
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
-   "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
-   "published": "2026-12-09T19:41:09+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
-   "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
-   "published": "2026-12-09T19:36:01+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Decrypt",
-   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-   "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
-   "published": "2026-12-09T19:28:03+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "The Block",
-   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-   "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
-   "published": "2026-12-09T19:27:10+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
-   "url": "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/",
-   "published": "2026-12-09T19:20:20+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Decrypt",
-   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-   "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-   "published": "2026-12-09T19:10:07+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T19:05:45+00:00",
-   "coins": [],
-   "coverage": 4
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
-   "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
-   "published": "2026-12-09T19:05:29+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
-   "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T18:50:41+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators",
-   "url": "https://cryptopotato.com/ethereums-new-quantum-proof-devnet-goes-live-with-65k-validators/",
-   "published": "2026-12-09T18:45:06+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "The Block",
-   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
-   "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
-   "published": "2026-12-09T18:43:49+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
-   "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
-   "published": "2026-12-09T18:30:45+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
-   "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-09T18:21:30+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Decrypt",
-   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-   "url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-   "published": "2026-12-09T18:15:03+00:00",
-   "coins": [],
    "coverage": 0
   }
  ]

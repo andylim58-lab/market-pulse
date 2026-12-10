@@ -37,7 +37,7 @@
    "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
    "published": "2026-12-09T13:30:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -185,7 +185,7 @@
    "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
    "published": "2026-12-08T19:36:24+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH",
     "USDT"
@@ -246,7 +246,7 @@
    "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
    "published": "2026-12-08T14:20:01+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -514,7 +514,7 @@
    "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
    "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
    "published": "2026-12-08T10:12:57+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615": {
@@ -1062,7 +1062,7 @@
    "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
    "summary": "▶ Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
    "published": "2026-12-08T23:15:18+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1250,7 +1250,7 @@
    "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
    "published": "2026-12-09T20:54:53+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -1358,7 +1358,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
    "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
    "published": "2026-12-09T22:20:42+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807": {
@@ -1652,9 +1652,218 @@
    "published": "2026-12-09T21:58:50+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+   "url": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The legislation comes as Hong Kong’s single-family office sector has grown 25% in two years to an estimated 3,384 firms.",
+   "published": "2026-12-10T03:03:46+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+   "url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+   "published": "2026-12-10T01:03:24+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114": {
+   "source": "The Block",
+   "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+   "summary": "In today's newsletter, CryptoQuant says Bitcoin's quantum-resistant upgrade could take all of 2027 or longer; 83 crypto firms join forces on post-quantum security; and more.",
+   "published": "2026-12-10T05:20:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156": {
+   "source": "The Block",
+   "title": "SEC’s Trading and Markets Division to prioritize framework for self-custodial wallets",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+   "summary": "SEC's Jamie Selway says the division will prioritize establishing a framework distinguishing self-custodial wallets from brokerage activity.",
+   "published": "2026-12-10T03:17:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-whales-accumulate-ahead-of-the-us-cpi-report-do-they-know-something-we-dont/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
+   "url": "https://cryptopotato.com/bitcoin-whales-accumulate-ahead-of-the-us-cpi-report-do-they-know-something-we-dont/",
+   "summary": "One investor purchased $177 million worth of BTC in a single day.",
+   "published": "2026-12-10T08:35:01+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/solana-sol-flashes-a-major-buy-signal-generational-opportunity-for-investors/": {
+   "source": "CryptoPotato",
+   "title": "Solana (SOL) Flashes a Major Buy Signal: ‘Generational Opportunity’ For Investors?",
+   "url": "https://cryptopotato.com/solana-sol-flashes-a-major-buy-signal-generational-opportunity-for-investors/",
+   "summary": "\"A significant rebound could be on the horizon,\" Ali Martinez predicted.",
+   "published": "2026-12-10T07:29:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-flashes-rare-bottom-signal-for-only-the-fourth-time-since-2010/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Flashes Rare Bottom Signal for Only the Fourth Time Since 2010",
+   "url": "https://cryptopotato.com/bitcoin-flashes-rare-bottom-signal-for-only-the-fourth-time-since-2010/",
+   "summary": "Bitcoin may be in the process of forming a bottom.",
+   "published": "2026-12-10T05:22:33+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply/": {
+   "source": "CryptoPotato",
+   "title": "Tether to Invest in Ethena, Gets Option on Up to 3% of Token Supply",
+   "url": "https://cryptopotato.com/tether-to-invest-in-ethena-gets-option-on-up-to-3-of-token-supply/",
+   "summary": "Ethena's USDTe, due in the first quarter, will lend USDT to institutions against Bitcoin, Ether, gold and real-world assets.",
+   "published": "2026-12-10T04:15:24+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week/": {
+   "source": "CryptoPotato",
+   "title": "These Altcoins Buck the Market Downturn as Bitcoin Sheds 21% in a Week",
+   "url": "https://cryptopotato.com/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week/",
+   "summary": "Pieverse gained 45% in seven days while RYO climbed 24%, showing that some smaller tokens were holding up during Bitcoin's steep decline.",
+   "published": "2026-12-10T01:15:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold": {
+   "source": "Bitcoin Magazine",
+   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+   "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+   "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their fork rules in advance and to keep forked assets for shareholders for 180 days. This post Outgoing S",
+   "published": "2026-12-10T00:45:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177476?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] ‘반도체 훈풍’ 코스피 5300선 탈환⋯비트코인 5만달러 회복 불발",
+   "url": "https://www.blockmedia.co.kr/archives/1177476?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 10일 국내 증시에서 코스피는 미국의 기준금리 인상에도 반도체주 강세에 힘입어 5300선을 회복했다. 코스닥도 1% 넘게 올랐다. 디지털자산 시장에서는 비트코인(BTC)이 한때 5만달러선을 넘어섰으나 상승폭을 대부분 반납하며 4만8000달러대로 밀렸다. 국내에서는 국민성장펀드의 지원 확대와 가계대출 증가세가 화두로 떠올랐다. 금융위원회는 이날 국민성장펀드 출범 1주년을 맞아 내년도 자금 공급 규모를 기존 30조원에서 40조원으로 확대하고 우주항공과 양자산업을 지원 [...]",
+   "published": "2026-12-10T09:03:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177458?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미국 하원, 고위 공직자 주식 매수 금지법 통과…디지자산·예측시장은 제외",
+   "url": "https://www.blockmedia.co.kr/archives/1177458?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 하원이 연방의회 의원과 대통령 등 고위 공직자의 개별 주식 매수를 금지하는 법안을 통과시켰다. 다만 디지털자산(가상자산)과 예측시장이 규제 대상에 명시적으로 포함되지 않으면서 미공개 정책 정보를 활용한 사적 이익 추구를 차단하는 데 한계가 있다는 지적이 제기될 전망이다. 9일(현지시각) 미국 하원은 브라이언 스타일 공화당 의원이 발의한 ‘내부자거래 방지법(Stop Insider Trading Act·H.R.11235)’을 찬성 296표, 반대 [...]",
+   "published": "2026-12-10T09:00:09+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "드래곤플라이 캐피털 “AI발 암호체계 위협, AI로 대응해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1177449?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 인공지능(AI)의 발전으로 기존 암호체계의 보안에 대한 우려가 확산되는 가운데 역으로 AI를 활용해 블록체인의 보안을 강화해야 한다는 주장이 나왔다. AI가 기존 암호체계의 취약점을 발견하는 데 그치지 않고 새로운 암호체계로의 전환을 앞당기는 수단이 될 수 있다는 분석이다. 디지털자산 전문 벤처캐피털(VC) 드래곤플라이캐피털의 하시브 쿠레시 매니징 파트너는 최근 스콧 멜커가 진행하는 팟캐스크 ‘울프 오브 올 스트리트(Wolf [...]",
+   "published": "2026-12-10T08:40:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "日 리믹스포인트, 비트코인 10억엔어치 매입 이어 최대 5억엔 더 산다",
+   "url": "https://www.blockmedia.co.kr/archives/1177399?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 일본 상장사 리믹스포인트가 비트코인을 최대 5억엔(약 310만달러)어치 추가 매입하기로 했다. 지난 7일 비트코인 10억엔어치를 사들였다고 공시한 지 사흘 만이다. 이번 매입 한도를 모두 쓰면 두 차례에 걸쳐 투입하는 자금은 15억엔에 이른다. 리믹스포인트는 10일 이사회에서 비트코인 추가 매입안을 의결했다고 밝혔다. 회사는 사업 운영과 성장 투자에 필요한 자금을 확보한 뒤 여유 자금으로 비트코인 현물을 [...]",
+   "published": "2026-12-10T07:37:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177424?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "테더 “초과준비금 60억달러 이상”…갤럭시, 재무건전성 악화 과대평가했나",
+   "url": "https://www.blockmedia.co.kr/archives/1177424?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 세계 최대 스테이블코인 테더(USDT) 발행사가 최근 디지털자산 시장 급락에도 60억달러(약 7조9200억원) 이상의 초과준비금을 유지하고 있다고 밝혔다. 앞서 알렉스 손 갤럭시 디지털 리서치 책임자가 추산한 규모의 두 배 이상으로, 시장에서 제기된 테더의 재무건전성 악화 우려가 과도했을 가능성이 제기된다. 9일(현지시각) 디인포메이션에 따르면 테더는 최근 디지털자산 시장 하락으로 초과준비금이 지난 9월 말 약 80억달러(약 10조5600억원)에서 [...]",
+   "published": "2026-12-10T07:35:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "USDT"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177432?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인·이더리움 ETF에 1.8억달러 순유입⋯피델리티·블랙록 ‘쌍끌이’",
+   "url": "https://www.blockmedia.co.kr/archives/1177432?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인(BTC)과 이더리움(ETH) 현물 상장지수펀드(ETF) 시장에 2억달러에 육박하는 자금이 순유입됐다. 비트코인 현물 ETF가 3거래일 연속 순유입을 기록한 가운데 이더리움 현물 ETF에도 소폭의 자금이 유입됐다. 다만 비트코인 현물 ETF의 순유입 규모가 이더리움의 약 29배에 달하는 등 자산별 수급 차별화가 뚜렷했다. 10일(현지시각) 디지털자산 데이터 플랫폼 소소밸류에 따르면 지난 24시간 동안 미국 비트코인 현물 ETF [...]",
+   "published": "2026-12-10T07:35:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177405?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비탈릭 “100년간 바꾸지 않을 암호체계 만들자”…이더리움, 128비트 넘어 보안 강화",
+   "url": "https://www.blockmedia.co.kr/archives/1177405?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 비탈릭 부테린 이더리움 공동창립자가 양자컴퓨터와 인공지능(AI)을 활용한 암호 해독 공격에 대비해 이더리움의 암호체계를 대대적으로 개편하자고 제안했다. 디지털 서명뿐 아니라 블록체인의 데이터 저장 및 검증 방식까지 보안 강도를 높여 향후 100년간 변경할 필요가 없는 인프라를 구축하자는 구상이다. 이더리움 암호학 연구원 조지 카디아나키스(George Kadianakis)는 엑스(X·옛 트위터)를 통해 이더리움용 해시 기반 양자내성 디지털 서명 기술인 [...]",
+   "published": "2026-12-10T07:15:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177382?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "크립토퀀트 “비트코인 ‘양자 방패’ 구축 2027년 넘길 수도”⋯업계 공동 대응",
+   "url": "https://www.blockmedia.co.kr/archives/1177382?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 양자컴퓨터의 암호 해독 위협에 대응하기 위한 보안 체계 전환을 완료하는 시점이 2027년을 넘어설 수 있다는 분석이 나왔다. 탈중앙화 네트워크 특성상 기술 개발뿐 아니라 생태계 전반의 합의가 필요하다는 이유에서다. 디지털자산 업계에서는 양자 보안 위협에 대응하기 위한 공동 대응 움직임이 본격화하고 있다. 훌리오 모레노 크립토퀀트 리서치 총괄은 9일(현지시각) 공개한 보고서에서 “비트코인의 양자내성 보안 [...]",
+   "published": "2026-12-10T07:00:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177413?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 삼성전자·SK하이닉스 강세에 코스피 1.71% 상승…5351 마감",
+   "url": "https://www.blockmedia.co.kr/archives/1177413?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 코스피가 10일 삼성전자와 SK하이닉스의 동반 강세에 힘입어 전 거래일보다 90.13포인트(1.71%) 오른 5351.01에 마감했다. 미국 반도체주 급등에 개장과 함께 5400선을 넘어섰지만 외국인이 장중 순매도로 돌아서면서 상승폭이 줄었다. 대형 반도체주가 지수를 끌어올린 가운데 유가증권시장에서는 내린 종목이 오른 종목보다 많았다. 이날 코스피는 전 거래일보다 163.35포인트(3.10%) 오른 5424.23으로 출발했다. 장중 한때 5445.97까지 올랐으나 오후 1시 5분 [...]",
+   "published": "2026-12-10T06:44:29+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177294?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "삼성전자, 美 데이터센터 냉각업체 19조원에 인수…역대 최대 M&A",
+   "url": "https://www.blockmedia.co.kr/archives/1177294?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 삼성전자가 미국 인공지능(AI) 데이터센터 냉각·공조 전문기업 모덱서스 솔루션스(Modexus Solutions)를 약 19조원에 인수한다. 2017년 미국 자동차 전장업체 하만 인수 규모를 뛰어넘는 삼성전자 역대 최대 인수·합병(M&A)이다. AI 반도체에 이어 데이터센터의 핵심 인프라인 냉각 설비 시장까지 사업 영역을 확대하겠다는 전략이다. 삼성전자는 9일(현지시각) 임시 이사회를 열고 미국 법인(SEA)을 통해 모덱서스 지분 100%를 144억6000만달러(약 19조200억원)에 현금 취득하는 [...]",
+   "published": "2026-12-10T06:25:01+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-10 09:24",
+ "updated": "2026-12-10 18:04",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
