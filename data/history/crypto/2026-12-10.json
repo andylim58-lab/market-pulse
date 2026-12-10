@@ -6,7 +6,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
    "published": "2026-12-09T16:27:50+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -48,7 +48,7 @@
    "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
    "published": "2026-12-09T13:30:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -132,7 +132,7 @@
    "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
    "published": "2026-12-09T05:44:07+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "ETH"
    ]
@@ -163,7 +163,7 @@
    "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
    "published": "2026-12-08T23:35:03+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -206,7 +206,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
    "published": "2026-12-08T17:01:59+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -255,7 +255,7 @@
    "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
    "published": "2026-12-08T13:43:40+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ZEC"
    ]
@@ -266,7 +266,7 @@
    "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
    "published": "2026-12-08T13:30:00+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -315,7 +315,7 @@
    "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
    "summary": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
    "published": "2026-12-09T17:19:04+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -337,7 +337,7 @@
    "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
    "summary": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
    "published": "2026-12-09T15:56:52+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k": {
@@ -346,7 +346,7 @@
    "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
    "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
    "published": "2026-12-09T13:40:05+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -399,7 +399,7 @@
    "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
    "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
    "published": "2026-12-08T21:46:03+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -430,7 +430,7 @@
    "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
    "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
    "published": "2026-12-08T19:16:03+00:00",
-   "coverage": 1,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -545,7 +545,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637",
    "summary": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
    "published": "2026-12-09T16:42:24+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": []
   },
   "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638": {
@@ -594,7 +594,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
    "summary": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
    "published": "2026-12-09T10:45:27+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566": {
@@ -647,7 +647,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
    "summary": "CFTC Chair Michael Selig said the agency plans to finalize ongoing rules while also putting in place a software developer framework.",
    "published": "2026-12-09T03:29:33+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618": {
@@ -697,7 +697,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
    "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
    "published": "2026-12-08T18:56:21+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "SOL"
    ]
@@ -728,7 +728,7 @@
    "url": "https://cryptopotato.com/bitcoin-bottom-may-be-in-as-arthur-hayes-predicts-fed-liquidity-boost/",
    "summary": "Government support for AI research could eventually bring easier monetary policy, giving investors more liquidity to buy risk assets.",
    "published": "2026-12-09T17:15:07+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -917,7 +917,7 @@
    "url": "https://cryptopotato.com/bitcoin-reserves-climb-across-major-exchanges-ahead-of-fed-meeting/",
    "summary": "Coinbase holds its lowest BTC balance since March 2024, while rivals like Kraken and OKX see reserves climb back toward multi-month highs.",
    "published": "2026-12-08T15:08:24+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -939,7 +939,7 @@
    "url": "https://cryptopotato.com/extreme-fear-hits-7-is-bitcoins-47k-bounce-the-bottom-or-just-a-liquidation-pause-before-the-fed/",
    "summary": "All eyes are now locked on Fed's crucial interest rate decision.",
    "published": "2026-12-08T13:10:02+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -974,7 +974,7 @@
    "url": "https://cryptopotato.com/bitcoin-btc-stabilizes-above-47k-algorand-algo-plunges-12-market-watch/",
    "summary": "BTC remains 37% down on a monthly basis.",
    "published": "2026-12-08T09:42:24+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -985,7 +985,7 @@
    "url": "https://cryptopotato.com/bitcoin-defies-wall-street-sell-off-as-markets-brace-for-december-fed-rate-hike/",
    "summary": "Bitcoin has been defying the broader risk-off trend throughout the last trading session, stabilizing around $47K following a sharp yet partial recovery from the weekend’s massive collapse. Interestingly, this happened as US equities extended their losses just ahead of the Federal Reserve’s highly anticipated interest r",
    "published": "2026-12-08T08:22:28+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -996,7 +996,7 @@
    "url": "https://cryptopotato.com/2-reasons-why-bitcoin-btc-can-crash-again-in-the-short-term/",
    "summary": "Bitcoin’s key whales and sharks sold over $10 billion worth of BTC in the last five weeks.",
    "published": "2026-12-08T07:01:57+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1018,7 +1018,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000",
    "summary": "Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke below $50,000 on Friday, as spot bitcoin ETFs posted their biggest inflow since Oct. 21. This post Bitcoin Price Nears $50,000 for the First Time S",
    "published": "2026-12-09T14:19:31+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1212,9 +1212,449 @@
    "published": "2026-12-09T12:01:53+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Broadridge pilots stock tokenization for employee shareholders",
+   "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+   "published": "2026-12-09T23:10:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+   "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Fed chair pointed to falling commodity prices and a stronger US dollar as encouraging inflation signals, while Bitcoin recovered some of its losses.",
+   "published": "2026-12-09T22:23:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Cypherpunk moves to shore up share price with reverse stock split",
+   "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
+   "published": "2026-12-09T21:19:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+   "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
+   "published": "2026-12-09T20:54:53+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+   "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+   "published": "2026-12-09T19:05:45+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+   "published": "2026-12-09T18:50:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
+   "published": "2026-12-09T18:21:30+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Wall Street already has the customers crypto wants",
+   "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+   "published": "2026-12-09T17:21:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed": {
+   "source": "Decrypt",
+   "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+   "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+   "published": "2026-12-09T21:36:02+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade": {
+   "source": "Decrypt",
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+   "published": "2026-12-09T20:46:04+00:00",
+   "coverage": 4,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad": {
+   "source": "Decrypt",
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+   "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+   "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+   "published": "2026-12-09T19:46:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps": {
+   "source": "Decrypt",
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "summary": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+   "published": "2026-12-09T19:28:03+00:00",
+   "coverage": 3,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price": {
+   "source": "Decrypt",
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "summary": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
+   "published": "2026-12-09T19:10:07+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter": {
+   "source": "Decrypt",
+   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+   "url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+   "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
+   "published": "2026-12-09T18:15:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120": {
+   "source": "The Block",
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+   "published": "2026-12-09T22:20:42+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807": {
+   "source": "The Block",
+   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "summary": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
+   "published": "2026-12-09T20:23:39+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685": {
+   "source": "The Block",
+   "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+   "url": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+   "summary": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
+   "published": "2026-12-09T19:41:09+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800": {
+   "source": "The Block",
+   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+   "summary": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
+   "published": "2026-12-09T19:27:10+00:00",
+   "coverage": 3,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681": {
+   "source": "The Block",
+   "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+   "summary": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
+   "published": "2026-12-09T18:43:49+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665": {
+   "source": "The Block",
+   "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+   "summary": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
+   "published": "2026-12-09T17:53:01+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669": {
+   "source": "The Block",
+   "title": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+   "url": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+   "summary": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
+   "published": "2026-12-09T17:46:55+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/early-bitcoin-miner-just-moved-19300-btc-heres-the-good-news/": {
+   "source": "CryptoPotato",
+   "title": "Early Bitcoin Miner Just Moved 19,300 BTC: Here’s the Good News",
+   "url": "https://cryptopotato.com/early-bitcoin-miner-just-moved-19300-btc-heres-the-good-news/",
+   "summary": "The miner has shifted over $930 million worth of BTC since December 3.",
+   "published": "2026-12-09T23:45:34+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Log First Back-to-Back Inflows in 6 Weeks, Ripple ETFs Keep Bleeding",
+   "url": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
+   "summary": "Fidelity's BTC fund once again captured the lion's share of inflows.",
+   "published": "2026-12-09T21:05:17+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/": {
+   "source": "CryptoPotato",
+   "title": "The Fed Raises Interest Rates, Bitcoin (BTC) Reacts",
+   "url": "https://cryptopotato.com/the-fed-raises-interest-rates-bitcoin-btc-reacts/",
+   "summary": "This was the second rate increase in 2026.",
+   "published": "2026-12-09T19:20:20+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereums-new-quantum-proof-devnet-goes-live-with-65k-validators/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators",
+   "url": "https://cryptopotato.com/ethereums-new-quantum-proof-devnet-goes-live-with-65k-validators/",
+   "summary": "The pq-devnet-2 explorer recorded over 2 million ETH staked, with 65,000 active validators participating in the experimental network.",
+   "published": "2026-12-09T18:45:06+00:00",
+   "coverage": 3,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next": {
+   "source": "Bitcoin Magazine",
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+   "url": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+   "summary": "▶ Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-09T23:48:43+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove": {
+   "source": "Bitcoin Magazine",
+   "title": "Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’",
+   "url": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+   "summary": "Bitcoin Magazine Jack Mallers Tells AI Labs to ‘Prove You Broke Cryptography or Shut Up’ Strike founder and CEO Jack Mallers said the quantum scare is “largely overblown” and praised the cryptography upgrade design that Bitcoin developers posted in less than a week. This post Jack Mallers Tells AI Labs to ‘Prove You Br",
+   "published": "2026-12-09T23:45:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages",
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+   "summary": "▶ Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflare CEO with “Reported” Widespread Outages first appeared on Bitcoin Magazine and is written by Patrick Gre",
+   "published": "2026-12-09T21:55:13+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto": {
+   "source": "Bitcoin Magazine",
+   "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+   "url": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
+   "summary": "Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 organizations, including crypto-adjacent organizations like Coinbase, Block and Stacks Labs, that pledges research and roadmaps but sets no d",
+   "published": "2026-12-09T21:27:17+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up": {
+   "source": "Bitcoin Magazine",
+   "title": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
+   "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
+   "summary": "▶ Bitcoin Magazine Jack Mallers: “Prove You Broke Cryptography or Shut Up” Bitcoin lost nearly a third of its value on quantum fears, and Strike CEO Jack Mallers says it's largely overblown. This post Jack Mallers: “Prove You Broke Cryptography or Shut Up” first appeared on Bitcoin Magazine and is written by Patrick Gr",
+   "published": "2026-12-09T20:36:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points": {
+   "source": "Bitcoin Magazine",
+   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+   "url": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+   "summary": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and the bitcoin price fell back under $50,000 minutes after the decision. This post Fed Raises Rates by 25 Basis Points, Most Officials Project ",
+   "published": "2026-12-09T19:36:01+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey": {
+   "source": "Bitcoin Magazine",
+   "title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
+   "url": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
+   "summary": "▶ Bitcoin Magazine Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey Should Satoshi's coins be frozen? This post Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-09T19:05:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison": {
+   "source": "Bitcoin Magazine",
+   "title": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
+   "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison",
+   "summary": "Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish transactions using privacy coins or mixers with up to five years in prison. This post French Lawmakers Propose 5-Year Prison Terms for Privacy Co",
+   "published": "2026-12-09T18:30:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177227?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 삼성전자 4%·SK하이닉스 6% 급등…코스피, 외국인 매수에 5400선 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1177227?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 국내 증시가 반도체주를 중심으로 장 초반 강하게 반등하고 있다. 삼성전자와 SK하이닉스가 각각 4%, 6% 넘게 상승한 가운데 외국인과 기관투자자가 동반 순매수에 나서면서 코스피는 5400선을 넘어섰다. 코스닥에서도 로봇과 반도체, 이차전지 관련주가 일제히 강세를 보이고 있다. 10일 오전 9시 7분 기준 코스피는 전 거래일보다 179.00포인트(3.40%) 오른 5439.88에 거래되고 있다. 이날 코스피는 전 거래일보다 3.10% [...]",
+   "published": "2026-12-10T00:14:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177194?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“첩보영화 방불케 하는 엔비디아 리스크”…월가가 가장 두려워하는 상황",
+   "url": "https://www.blockmedia.co.kr/archives/1177194?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 인공지능(AI) 반도체 기업 엔비디아를 둘러싼 의혹이 첩보영화를 방불케 할 정도로 복잡해지면서 월가의 불안감이 커지고 있다. 젠슨 황 엔비디아 최고경영자(CEO)의 사생활 논란에서 시작된 사태가 중국 정보기관 연루 의혹과 첨단 AI 반도체 불법 수출 혐의로 확대되고 있기 때문이다. 시장에서는 개별 악재보다 새로운 의혹이 언제까지 이어질지 알 수 없다는 불확실성이 엔비디아 주가에 더 큰 [...]",
+   "published": "2026-12-09T22:58:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177209?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 현대차 무기한 선물 2.7% 상승…10일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1177209?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 10일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 현대차 무기한 선물 가격이 직전 거래일 종가보다 2.7% 높은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 35분 기준 현대차 무기한 선물의 원화 환산 가격은 28만1863원으로, 12월 9일 한국거래소(KRX) 종가 27만4500원 대비 +2.68%다. 최근 24시간 거래대금은 136만달러, 미결제약정은 77만1000달러 규모다. 거래 [...]",
+   "published": "2026-12-09T22:49:28+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177206?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 삼성전자 무기한 선물 5.2% 상승…10일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1177206?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 10일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 삼성전자 무기한 선물 가격이 직전 거래일 종가보다 5.2% 높은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 삼성전자 무기한 선물의 원화 환산 가격은 19만1858원으로, 12월 9일 한국거래소(KRX) 종가 18만2400원 대비 +5.19%다. 최근 24시간 거래대금은 5360만달러, 미결제약정은 3070만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-09T22:47:50+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177200?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "젠슨 황 연봉 1달러로 삭감…엔비디아, 다른 임원엔 1500만달러 보너스",
+   "url": "https://www.blockmedia.co.kr/archives/1177200?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 인공지능(AI) 반도체 기업 엔비디아가 젠슨 황 최고경영자(CEO)의 연봉을 1달러로 낮추고 주요 임원들에게는 각각 1500만달러의 특별 보너스를 지급하기로 했다. 황 CEO를 둘러싼 사생활 논란과 중국 관련 반도체 수출 의혹으로 경영 불확실성이 커진 가운데 핵심 경영진의 이탈을 막기 위한 조치로 풀이된다. 9일(현지시각) 월스트리트저널(WSJ)에 따르면 엔비디아는 이날 미국 증권거래위원회(SEC)에 제출한 공시를 통해 황 CEO의 [...]",
+   "published": "2026-12-09T22:46:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177203?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] SK하이닉스 무기한 선물 6.7% 상승…10일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1177203?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 10일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 SK하이닉스 무기한 선물 가격이 직전 거래일 종가보다 6.7% 높은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 SK하이닉스 무기한 선물의 원화 환산 가격은 131만1364원으로, 12월 9일 한국거래소(KRX) 종가 122만9000원 대비 +6.70%다. 최근 24시간 거래대금은 2억5100만달러, 미결제약정은 1억7900만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-09T22:46:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177187?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“젠슨 황 논란에 흔들리는 엔비디아”…美 당국 조사에 내부통제 취약점까지",
+   "url": "https://www.blockmedia.co.kr/archives/1177187?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 인공지능(AI) 반도체 기업 엔비디아가 제출을 연기했던 분기 재무보고서를 최종 마감일에 맞춰 미국 증권거래위원회(SEC)에 제출했다. 젠슨 황 엔비디아 최고경영자(CEO)를 둘러싼 논란과 재무보고 내부통제의 중대한 취약점이 드러나면서 공시 일정에 차질이 빚어진 가운데 가까스로 제출 기한을 지킨 것이다. 10일 블룸버그통신에 따르면 엔비디아는 9일(현지시각) SEC에 분기보고서인 10-Q를 제출했다. 미국 상장기업이 의무적으로 제출하는 10-Q에는 분기 실적뿐 [...]",
+   "published": "2026-12-09T22:31:26+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177186?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "2경원 美 퇴직연금 빗장 풀린다…디지털자산 편입 기대(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1177186?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 15조달러(약 1경9800조원) 규모의 미국 직장인 퇴직연금 시장에 디지털자산(가상자산)과 사모신용 등 대체자산의 진입 문턱이 낮아진다. 미국 정부가 퇴직연금 운영사의 법적 부담을 완화하면서 기관투자자 중심이었던 대체투자 시장이 일반 근로자에게도 확대될 전망이다. 8일(현지시각) 미국 노동부는 확정기여형(DC) 퇴직연금인 401(k)의 대체자산 편입과 관련한 최종 규칙을 발표했다. 운영사가 대체자산을 편입할 때 발생할 수 있는 집단소송 부담을 줄이는 것이 핵심이다. [...]",
+   "published": "2026-12-09T22:12:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177168?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 약세론자도 매수 전환…벤저민 코웬 “지나친 비관론 경계해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1177168?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인 약세론자로 알려진 시장 분석가 벤저민 코웬이 최근 비트코인을 다시 매수한 것으로 나타났다. 비트코인 가격이 급락하면서 과거 약세장 저점에서 관측됐던 온체인 지표들이 잇따라 나타나자 투자 전략을 일부 변경한 것이다. 다만 단기적인 추가 하락 가능성은 여전히 열어두고 있어 본격적인 상승 전환보다는 저점 형성 과정에 무게를 두는 모습이다. 10일 디지털자산 전문매체 벤징가에 따르면 코웬은 [...]",
+   "published": "2026-12-09T22:12:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177179?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프 금리 인하 요구 일축한 워시…두 번째 긴축 단행",
+   "url": "https://www.blockmedia.co.kr/archives/1177179?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 케빈 워시 미국 연방준비제도(Fed·연준) 의장이 도널드 트럼프 미국 대통령의 금리 인하 압박에도 통화정책 독립성을 강조했다. 백악관의 요구와 달리 기준금리를 인상하면서도 트럼프 대통령과의 소통은 지속하겠다는 입장을 밝혔다. 9일(현지시각) 블룸버그와 로이터 등에 따르면 워시 의장은 이날 연방공개시장위원회(FOMC) 정례회의 직후 기자회견에서 트럼프 대통령의 금리 인하 요구가 연준 이사들에게 중대한 사안으로 받아들여지지 않았다고 밝혔다. 연준은 이날 기준금리를 [...]",
+   "published": "2026-12-09T21:58:50+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-10 02:27",
+ "updated": "2026-12-10 09:24",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
