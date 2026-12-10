@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11 06:50",
+ "market_note": "12월 11일 04:00(한국시간) 기준 비트코인은 약 4만 7,399달러(24시간 -6.9%, 7일 -8.5%), 전체 시가총액은 약 1조 7,200억 달러(24시간 -4.8%), 공포·탐욕 지수는 4(극도의 공포)였어요.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "끈적한 美 물가에 비트코인 4만 8,000달러 아래로",
+   "title_en": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+   "summary": [
+    "11월 미국 소비자물가가 1년 전보다 3.7% 올라 시장 예상과 같게 나오면서, 비트코인은 12월 10일(현지시간) 4만 8,000달러 아래로 밀렸어요.",
+    "같은 날 S&P500과 나스닥 등 증시도 함께 내렸고, 연준 전망은 2027년에 0.25%p씩 두 번 더 올리는 쪽을 가리켜요."
+   ],
+   "why": "코인만의 악재가 아니라 고금리에 따른 위험자산 전반의 조정이라, 내년 투자·광고 예산은 금리 변수를 넣어 잡는 편이 좋아요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+   "published": "2026-12-10T17:46:30+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "코인베이스·리플 등 83곳, 양자내성 전환 계획 공개 약속",
+   "title_en": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "summary": [
+    "블록체인협회 서한에 서명한 83개 기업·단체가 양자컴퓨터에 견디는 암호 체계로 옮기기 위한 계획을 공개하겠다고 약속했어요.",
+    "다만 공동 마감일은 정하지 않았고, 코인베이스는 별도로 1월 19일까지 보관 중인 비트코인을 양자내성 상태로 바꾸는 목표를 내놨어요."
+   ],
+   "why": "보안 대응이 거래소·수탁사의 신뢰 경쟁 요소가 되고 있어, 고객에게 알기 쉽게 설명하는 커뮤니케이션 수요가 생겨요.",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "published": "2026-12-09T19:28:03+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "이더리움, 급하지 않은 업그레이드 미루고 양자 대비 우선",
+   "title_en": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+   "summary": [
+    "비탈릭 부테린은 이더리움 핵심 개발자들이 급하지 않은 기능을 다음 업그레이드에서 빼고 양자내성 합의 설계를 앞당기겠다고 밝혔어요.",
+    "이더리움재단은 양자내성 지갑 기술을 담는 업그레이드를 2027년 1분기로 당기는 것도 추진하고 있어요."
+   ],
+   "why": "주요 플랫폼이 기능 확장보다 안전을 앞세운 만큼, 이더리움 기반 사업은 업그레이드 일정 변화를 확인해야 해요.",
+   "coins": [
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+   "published": "2026-12-10T18:41:19+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/ethereum/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "EU 의회·이사회, 디지털 유로 법안 합의",
+   "title_en": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+   "summary": [
+    "유럽의회와 EU 이사회가 12월 10일 디지털 유로의 법적 틀에 합의했고, 시범 운영은 2027년으로 예상돼요.",
+    "소비자의 보유·송금은 무료이고 대부분의 사업자는 결제를 받아야 하지만, 의회와 이사회의 최종 승인이 남아 있어요."
+   ],
+   "why": "유럽에서 장사하는 커머스·결제 사업자는 새 결제 수단 수용을 중기 과제로 올려 둘 필요가 있어요.",
+   "coins": [],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+   "published": "2026-12-10T10:09:13+00:00",
+   "coverage": 2,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "업비트, 비트코인 새 콜드월렛으로 선제 이동",
+   "title_en": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+   "summary": [
+    "업비트는 12월 10일 암호기술 변화에 미리 대비하는 보안 조치로 보유 비트코인을 새 콜드월렛으로 옮겼다고 밝혔어요.",
+    "회사는 이용자 자산 가치의 99% 이상을 인터넷과 분리된 콜드월렛에 보관한다고 설명했고, 이는 법정 최소 기준 80%를 웃돌아요."
+   ],
+   "why": "큰 자금 이동은 매도로 오해받기 쉬운 만큼, 사전 안내와 투명한 설명이 거래소 신뢰를 좌우해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+   "published": "2026-12-10T10:51:39+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
