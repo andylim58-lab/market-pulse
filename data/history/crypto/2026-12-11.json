@@ -115,7 +115,7 @@
    "url": "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "EU lawmakers agreed on how digital euro holding limits and payment processing fees will be determined, with formal legislative approval still pending.",
    "published": "2026-12-10T09:54:53+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -191,7 +191,7 @@
    "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
    "published": "2026-12-09T18:50:41+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -280,7 +280,7 @@
    "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
    "published": "2026-12-09T11:05:16+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -324,7 +324,7 @@
    "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
    "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
    "published": "2026-12-10T17:06:15+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance": {
@@ -342,7 +342,7 @@
    "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
    "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
    "published": "2026-12-10T14:02:20+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -364,7 +364,7 @@
    "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
    "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.",
    "published": "2026-12-10T11:41:57+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries": {
@@ -391,7 +391,7 @@
    "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
    "summary": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
    "published": "2026-12-09T20:46:04+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "ETH"
    ]
@@ -402,7 +402,7 @@
    "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
    "summary": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
    "published": "2026-12-09T19:46:03+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ETH",
     "SOL"
@@ -540,7 +540,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
    "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
    "published": "2026-12-10T18:41:19+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "ETH"
    ]
@@ -569,7 +569,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
    "summary": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
    "published": "2026-12-10T17:15:02+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -660,7 +660,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
    "summary": "Upbit said it holds more than 99% of users' digital assets by value in cold wallets disconnected from the internet.",
    "published": "2026-12-10T10:51:39+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -671,7 +671,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
    "summary": "The European Parliament and Council have agreed on a legal framework for the creation of the digital euro.",
    "published": "2026-12-10T10:09:13+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183": {
@@ -709,7 +709,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
    "summary": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
    "published": "2026-12-09T22:20:42+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807": {
@@ -862,7 +862,7 @@
    "url": "https://cryptopotato.com/these-altcoins-buck-the-market-downturn-as-bitcoin-sheds-21-in-a-week/",
    "summary": "Pieverse gained 45% in seven days while RYO climbed 24%, showing that some smaller tokens were holding up during Bitcoin's steep decline.",
    "published": "2026-12-10T01:15:09+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -884,7 +884,7 @@
    "url": "https://cryptopotato.com/bitcoin-etfs-log-first-back-to-back-inflows-in-6-weeks-ripple-etfs-keep-bleeding/",
    "summary": "Fidelity's BTC fund once again captured the lion's share of inflows.",
    "published": "2026-12-09T21:05:17+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC",
     "XRP"
@@ -907,7 +907,7 @@
    "url": "https://cryptopotato.com/ethereums-new-quantum-proof-devnet-goes-live-with-65k-validators/",
    "summary": "The pq-devnet-2 explorer recorded over 2 million ETH staked, with 65,000 active validators participating in the experimental network.",
    "published": "2026-12-09T18:45:06+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ETH"
    ]
@@ -1036,7 +1036,7 @@
    "url": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
    "summary": "Bitcoin Magazine Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades In his weekly CIO memo on Wednesday, Hougan said last week’s AI cryptography scare leaves crypto in “the best of all possible worlds” if blockchains deliver upgrades in time. This post Bitwise CIO Ma",
    "published": "2026-12-10T18:13:18+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1232,9 +1232,301 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+   "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+   "published": "2026-12-11T02:43:27+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+   "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+   "published": "2026-12-11T00:55:47+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+   "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+   "published": "2026-12-11T00:11:47+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+   "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
+   "published": "2026-12-10T23:16:48+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+   "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+   "published": "2026-12-10T21:29:16+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US regulators push ahead with crypto rules before Democrats take control",
+   "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+   "published": "2026-12-10T21:14:54+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+   "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
+   "published": "2026-12-10T20:52:35+00:00",
+   "coverage": 3,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+   "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
+   "published": "2026-12-10T19:01:26+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike": {
+   "source": "Decrypt",
+   "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
+   "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+   "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator's prompts.",
+   "published": "2026-12-10T22:16:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china": {
+   "source": "Decrypt",
+   "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+   "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+   "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.",
+   "published": "2026-12-10T21:07:22+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january": {
+   "source": "Decrypt",
+   "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+   "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+   "summary": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+   "published": "2026-12-10T19:46:03+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training": {
+   "source": "Decrypt",
+   "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+   "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+   "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+   "published": "2026-12-10T19:16:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288": {
+   "source": "The Block",
+   "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+   "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+   "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
+   "published": "2026-12-10T20:40:56+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/": {
+   "source": "CryptoPotato",
+   "title": "Digital Euro Nears Reality After Landmark EU Deal",
+   "url": "https://cryptopotato.com/digital-euro-nears-reality-after-landmark-eu-deal/",
+   "summary": "\"I'm really happy to see this important step forward,\" ECB's President stated.",
+   "published": "2026-12-10T23:45:30+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://cryptopotato.com/senator-lummis-pushes-new-crypto-bill-as-quantum-fork-concerns-grow/": {
+   "source": "CryptoPotato",
+   "title": "Senator Lummis Pushes New Crypto Bill as Quantum Fork Concerns Grow",
+   "url": "https://cryptopotato.com/senator-lummis-pushes-new-crypto-bill-as-quantum-fork-concerns-grow/",
+   "summary": "If approved, the framework would primarily affect issuers of spot crypto ETPs.",
+   "published": "2026-12-10T20:32:32+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden": {
+   "source": "Bitcoin Magazine",
+   "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+   "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+   "summary": "Bitcoin Magazine Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed’s rate hike “theater to provoke the crisis that’s needed to print.” This post Doomberg Says Bitcoin Could Harden Itself ",
+   "published": "2026-12-10T21:03:11+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic": {
+   "source": "Bitcoin Magazine",
+   "title": "Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic",
+   "url": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
+   "summary": "▶ Bitcoin Magazine Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees “Asymmetric” Upside After Quantum Panic first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-10T21:00:38+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty": {
+   "source": "Bitcoin Magazine",
+   "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
+   "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+   "summary": "▶ Bitcoin Magazine BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it. This post BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty first appeared on Bitcoin Magazine and is written ",
+   "published": "2026-12-10T19:45:29+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer": {
+   "source": "Bitcoin Magazine",
+   "title": "Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer",
+   "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+   "summary": "▶ Bitcoin Magazine Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's needed to print. This post Doomberg: The Fed Hike Is “Theater” to Unleash the Money Printer first appeared on Bitcoin Magazin",
+   "published": "2026-12-10T18:51:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177820?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘금리 인상’ 뿔난 트럼프, 직접 발탁한 워시까지 비판…“연준에 맞설 용기 없어”",
+   "url": "https://www.blockmedia.co.kr/archives/1177820?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 도널드 트럼프 미국 대통령이 자신이 직접 발탁한 케빈 워시 연방준비제도(Fed·연준) 의장을 공개적으로 비판했다. 연준의 기준금리 인상 결정에 강한 불만을 드러내며 “워시 의장이 연준 이사회에 맞서 금리를 낮출 의지가 부족하다”고 지적했다. 월스트리트저널(WSJ)과 로이터통신에 따르면 트럼프 대통령은 10일(현지시각) 기자들과 만나 연준의 금리 인상 결정에 실망감을 나타냈다. 그는 “해야 할 일을 할 용기가 있는 사람은 [...]",
+   "published": "2026-12-11T02:45:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177777?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "앤스로픽, AI 재앙 위험 높였다…차세대 모델 개발에 ’14일 브레이크’",
+   "url": "https://www.blockmedia.co.kr/archives/1177777?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 인공지능(AI) 안전성 연구기업 앤스로픽(Anthropic, 이하 앤트로픽)이 최신 AI 모델의 성능 향상에 따라 목표 불일치와 자동화 연구개발(R&D)에 따른 재난적 위험 평가를 강화했다. AI가 스스로 차세대 모델 개발에 참여하는 수준까지 발전하면서 기존 안전성 평가만으로 위험이 낮다고 판단하기 어려워졌다는 이유에서다. 앤트로픽은 10일(현지시각) 공개한 위험 평가 업데이트에서 “목표 불일치에 따른 재난적 위험이 이전보다 커졌다”고 밝혔다. 다만 [...]",
+   "published": "2026-12-11T02:00:12+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177804?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "캔코어, CNRX 토큰 공개⋯이용자에 5000만개 배정",
+   "url": "https://www.blockmedia.co.kr/archives/1177804?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 정윤재 에디터] 캔톤 네트워크 기반 거래 플랫폼 캔코어(Cancore)가 자체 토큰 CNRX를 공개하고 이용자 보상 프로그램을 시작했다. 이달 중 사전 유동성 예치가 필요 없는 신규 브리지도 선보일 예정이다. 지난 10일 캔코어는 이용자와 커뮤니티 기여자를 대상으로 보상 프로그램 ‘캔코어 제네시스(Cancore Genesis)’를 시작한다고 밝혔다. 보상 풀에는 전체 CNRX 공급량의 5%에 해당하는 5000만개의 토큰이 배정됐다. 캔코어는 참여자 증가에 [...]",
+   "published": "2026-12-11T01:55:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피 장중 4% 급락해 매도 사이드카…삼성전자 5%·SK하이닉스 7%↓",
+   "url": "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 코스피가 11일 장 초반 4% 넘게 떨어지면서 유가증권시장에 매도 사이드카가 발동됐다. 미국의 추가 긴축 우려에 인공지능(AI) 데이터센터 건설 자금 조달을 둘러싼 불안이 겹치면서 간밤 뉴욕증시에서 시작된 반도체주 매도세가 국내로 이어졌다. 이날 오전 9시 20분께 코스피는 전 거래일보다 203.78포인트(3.81%) 내린 5147.31을 기록했다. 지수는 211.33포인트(3.95%) 내린 5139.76에 출발해 한때 낙폭이 4%를 넘었다. 유가증권시장에서 외국인은 [...]",
+   "published": "2026-12-11T00:31:04+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177762?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 코스피 급락, 매도 사이드카 발동",
+   "url": "https://www.blockmedia.co.kr/archives/1177762?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 뉴욕증시 급락 영향으로 11일 코스피가 급락하자 매도 사이드카를 발동",
+   "published": "2026-12-11T00:11:55+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177754?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 국내서 6400만원 밑돌아…글로벌 가격도 7% 가까이 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1177754?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 국내 시장에서 장중 6800만원을 웃돌다 6400만원 아래로 밀렸다. 글로벌 시장에서도 24시간 전보다 7% 가까이 떨어져 4만7000달러선을 간신히 지켰다. 미국 금리 인상과 인공지능(AI) 투자 자금 조달 우려로 뉴욕증시가 급락한 가운데 디지털자산 파생시장에서는 하루 새 3억달러가 넘는 상승 베팅이 강제 청산됐다. 11일 오전 8시 40분께 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 6395만원에 거래됐다. 장중 [...]",
+   "published": "2026-12-10T23:49:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177742?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 셧다운 세 번 중 두 번, 비트코인 10% 하락…예산 시한 다시 코앞",
+   "url": "https://www.blockmedia.co.kr/archives/1177742?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 도널드 트럼프 대통령의 두 번째 임기 들어 미국 연방정부가 셧다운(일부 업무정지)에 들어간 세 차례 가운데 두 차례는 비트코인 가격이 10% 넘게 떨어졌다. 미 의회가 11일 자정(현지시각)까지 예산안에 합의하지 못하면 12일부터 네 번째 셧다운이 시작된다. 이번에는 연방준비제도(Fed·연준)가 금리를 올린 데다 비트코인 현물 상장지수펀드(ETF)에서도 자금이 빠져나간 상태다. 미 경제매체 벤징가에 따르면 미 상·하원은 이란 [...]",
+   "published": "2026-12-10T23:41:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177728?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "1달러 턱걸이한 코스모스 ATOM…연간 발행량 1550만개 줄이나",
+   "url": "https://www.blockmedia.co.kr/archives/1177728?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 코스모스 허브가 자체 토큰 아톰(ATOM)의 연간 신규 발행량을 약 1550만개 줄이는 방안을 표결에 부쳤다. 블록 생성 속도가 빨라지면서 연간 발행률이 당초 정한 상한인 10%를 넘어 12.8%에 이르자 이를 바로잡으려는 조치다. 제안이 통과되면 기존 보유자의 지분 희석은 줄지만 네트워크 운영에 토큰을 맡기는 스테이킹 보상도 감소한다. 11일 디지털자산 전문매체 크립토슬레이트에 따르면 이날 마감하는 코스모스 [...]",
+   "published": "2026-12-10T23:19:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177702?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“비트코인 만든 사토시는 두 사람”…인터넷 방송인 “2주 안에 증거 공개”",
+   "url": "https://www.blockmedia.co.kr/archives/1177702?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인 창시자 ‘사토시 나카모토’라는 이름을 두 사람이 함께 썼다는 주장이 나왔다. 인터넷 방송인 클라비큘러(본명 브레이든 피터스)는 한 명이 대외 서신을 맡고 다른 한 명이 코드를 작성했다며 2주 안에 두 사람의 신원을 공개하겠다고 밝혔다. 이를 뒷받침할 자료는 아직 공개하지 않았다. 11일 디지털자산 전문매체 크립토슬레이트에 따르면 피터스는 전날 인터넷 방송 진행자 라스머의 생방송에서 이같이 [...]",
+   "published": "2026-12-10T22:57:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177736?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 현대차 무기한 선물 1.5% 하락…11일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1177736?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 11일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 현대차 무기한 선물 가격이 직전 거래일 종가보다 1.5% 낮은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 35분 기준 현대차 무기한 선물의 원화 환산 가격은 27만3875원으로, 12월 10일 한국거래소(KRX) 종가 27만8000원 대비 -1.48%다. 최근 24시간 거래대금은 92만6000달러, 미결제약정은 91만1000달러 규모다. 거래 [...]",
+   "published": "2026-12-10T22:51:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
   }
  },
- "updated": "2026-12-11 04:00",
+ "updated": "2026-12-11 11:56",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

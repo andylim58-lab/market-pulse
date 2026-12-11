@@ -229,7 +229,237 @@
      "source": "조선일보"
     }
    ]
+  },
+  "대기 오염": {
+   "q": "대기 오염",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 10 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+     "url": "https://edata.ekn.kr/article/view/ekn202612100002",
+     "source": "기후에너지데이터뱅크"
+    },
+    {
+     "title": "데이터센터의 대기오염, 보이지 않는 매연을 마시다",
+     "url": "https://www.pressian.com/pages/articles/2026121012430468906",
+     "source": "프레시안"
+    },
+    {
+     "title": "머스크 건설 데이터센터서 질소산화물 기준치 19배 배출 '지역사회 파장'",
+     "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=74992",
+     "source": "베이비타임즈"
+    }
+   ]
+  },
+  "사이드카": {
+   "q": "사이드카",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 10 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1291550.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261211036351008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "코스피, 장중 매도 사이드카...반도체주 급락세",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0102_202612110942598120_005.html",
+     "source": "YTN"
+    }
+   ]
+  },
+  "조권": {
+   "q": "조권",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 10 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
+     "url": "https://www.newsis.com/view/NISX20261210_0003903389",
+     "source": "뉴시스"
+    },
+    {
+     "title": "‘구용규와 열애설’ 조권, 돌연 신동엽 영상 공유…“휘둘리는 삶 살지 마”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12230966",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘양성애자와 열애설 해명’ 조권, 3시간짜리 팩으로 홈케어…왁스 “여배우도 그렇게 안해”[핫피플]",
+     "url": "https://www.osen.co.kr/article/G1112921070",
+     "source": "OSEN"
+    }
+   ]
+  },
+  "최정": {
+   "q": "최정",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Thu, 10 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
+     "url": "https://www.newsis.com/view/NISX20261210_0003904168",
+     "source": "뉴시스"
+    },
+    {
+     "title": "프로야구 SSG, 2027시즌 신임 주장으로 최정 선임",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8735124",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'538홈런 레전드' 최정도 믿지 못했던 구자욱 이적설, 그런데 308억에 정말 왔다 \"아직도 실감나지 않아\"",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/10/MI4GEZLEHFQWMNBRGE2GKZJVGM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "위성락": {
+   "q": "위성락",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 10 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "위성락 \"핵잠 등 협의 신속 재개 합의\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872580_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904",
+     "source": "YTN"
+    },
+    {
+     "title": "꽉 막혔던 한미 안보 협의, G20 계기로 돌파구 가능성 주목",
+     "url": "https://www.yna.co.kr/view/AKR20261210159700504",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "폴란드": {
+   "q": "폴란드",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 10 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "Poland Makes Outreach to China as EU Goes For ‘Kill Switch’",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/poland-makes-outreach-to-china-as-eu-goes-for-kill-switch",
+     "source": "Bloomberg"
+    },
+    {
+     "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+     "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Poland's Tusk raises Ukraine, trade with China's Xi in Beijing talks",
+     "url": "https://www.reuters.com/world/china/polands-tusk-raises-ukraine-trade-with-chinas-xi-beijing-talks-2026-12-08/",
+     "source": "Reuters"
+    }
+   ]
+  },
+  "야구": {
+   "q": "야구",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Thu, 10 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "베테랑? 미완의 대기? '모두 있다'…'308억 주장 이탈' 삼성, 보상의 날이 밝았다",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/11/G4ZDQYTGMFRGKOBYGYYTONZZMU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "SSG의 특급 ‘구자욱 맞이’…김광현·최정도 총출동",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736093",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'입단을 축하합니다'",
+     "url": "https://www.newsis.com/view/NISI20261210_0021563247",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "엔키화이트햇": {
+   "q": "엔키화이트햇",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 10 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
+     "url": "https://www.mk.co.kr/news/stock/12231763",
+     "source": "매일경제"
+    },
+    {
+     "title": "'코스닥 데뷔' 엔키화이트햇, 첫날 190% 급등",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02138566645677536",
+     "source": "마켓인"
+    },
+    {
+     "title": "공모주 불황 잊은 보안 새내기…엔키화이트햇, 상장 첫날 180%대 상승",
+     "url": "https://www.mt.co.kr/stock/2026/12/11/2026121109073198334",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "박지성": {
+   "q": "박지성",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 10 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "박지성, 메시와 뛴다…맨유 옛 동료 테베스 은퇴경기 초청",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736158",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "박지성, 메시와 한 그라운드에…’맨유 옛 동료’ 테베즈 은퇴경기 초청",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261211094840JUJ",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "[오피셜] '미쳤다' 한국 축구 최초의 초대형 공식발표, 박지성+메시 같은 팀 성사...테베즈 은퇴경기 '전격 합류'",
+     "url": "https://www.sportschosun.com/football/2026-12-11/202612110100068120005177",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  "제이비어 브런슨": {
+   "q": "제이비어 브런슨",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 10 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "유럽 초점 미국 장거리타격부대, 태평양 다영역작전 지원 재배치",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736175",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "러시아 겨냥했던 美 미사일 부대, 중국 견제로 돌린다…독일 미군도 한국행 대기",
+     "url": "https://www.chosun.com/international/international_general/2026/12/11/5BTS5PZKXRHAZF5FCBRLJRBSDU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[동아광장/이정은]브런슨 사령관의 잠 못 드는 밤",
+     "url": "https://www.donga.com/news/Opinion/article/all/20261210/135180900/2",
+     "source": "동아일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-11 04:00"
+ "updated": "2026-12-11 11:56"
 }
