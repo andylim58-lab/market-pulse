@@ -1524,12 +1524,232 @@
    "coins": [
     "HYPE"
    ]
+  },
+  "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+   "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Blockchain.com joins Luno and Quidax among the first crypto exchanges to secure full registration from Nigeria’s Securities and Exchange Commission.",
+   "published": "2026-12-11T10:02:35+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Washington state judge rules Coinbase staking is not a security",
+   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Washington judge set aside a proposed $4 million fine against Coinbase, ruling that its staking service does not constitute a securities offering.",
+   "published": "2026-12-11T09:14:53+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+   "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+   "published": "2026-12-11T07:58:36+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+   "url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+   "published": "2026-12-11T03:51:23+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693": {
+   "source": "The Block",
+   "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+   "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+   "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves.",
+   "published": "2026-12-11T09:10:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689": {
+   "source": "The Block",
+   "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+   "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+   "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm.",
+   "published": "2026-12-11T09:01:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684": {
+   "source": "The Block",
+   "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+   "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+   "summary": "The judge ruled that Coinbase's staking service does not constitute the offer of a security under Washington law.",
+   "published": "2026-12-11T06:00:20+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665": {
+   "source": "The Block",
+   "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+   "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+   "published": "2026-12-11T05:35:00+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668": {
+   "source": "The Block",
+   "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+   "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
+   "summary": "Devices running versions earlier than Ledger OS 2.6.0 can 'compromise the Taproot private key under certain conditions,' Clarke said.",
+   "published": "2026-12-11T03:06:42+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/anthropic-raises-alarm-over-advanced-ais-ability-to-deploy-itself/": {
+   "source": "CryptoPotato",
+   "title": "Anthropic Raises Alarm Over Advanced AI’s Ability to Deploy Itself",
+   "url": "https://cryptopotato.com/anthropic-raises-alarm-over-advanced-ais-ability-to-deploy-itself/",
+   "summary": "The warning involves the company's internal frontier AI Model 7.",
+   "published": "2026-12-11T09:14:55+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/vitalik-buterin-sam-altman-and-bill-gates-hit-by-passport-data-exposure/": {
+   "source": "CryptoPotato",
+   "title": "Vitalik Buterin, Sam Altman, and Bill Gates Hit by Passport Data Exposure",
+   "url": "https://cryptopotato.com/vitalik-buterin-sam-altman-and-bill-gates-hit-by-passport-data-exposure/",
+   "summary": "Some systems exposed watchlists, deportation records, and real-time traveler data, extending the breach beyond passport data files.",
+   "published": "2026-12-11T07:46:28+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/top-ripple-price-predictions-as-xrp-hovers-around-0-80/": {
+   "source": "CryptoPotato",
+   "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80",
+   "url": "https://cryptopotato.com/top-ripple-price-predictions-as-xrp-hovers-around-0-80/",
+   "summary": "\"XRP is back where legends are made,\" one analyst maintained.",
+   "published": "2026-12-11T04:15:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177854?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코인베이스, 미 워싱턴주 법원 ‘스테이킹 소송’ 승소…400만달러 벌금 무산",
+   "url": "https://www.blockmedia.co.kr/archives/1177854?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 디지털자산 거래소 코인베이스가 워싱턴주 금융 규제 당국과 3년 반 동안 이어온 스테이킹 관련 법적 분쟁에서 승소했다. 주 행정법원이 코인베이스의 스테이킹 서비스가 증권에 해당하지 않는다고 판단하면서 당국이 요구한 400만달러(약 53억3480만원) 규모의 벌금과 영업 제한 조치도 무산됐다. 워싱턴주 행정청 소속 테리 슈 행정법원장은 10일(현지시각) 코인베이스의 약식판결 신청을 받아들이고 2023년 6월 제기된 기소 명령을 [...]",
+   "published": "2026-12-11T10:30:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177985?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 ‘장기 투자자’도 움직였다…거래소 유입 비중 10년 만에 최고",
+   "url": "https://www.blockmedia.co.kr/archives/1177985?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인 장기 보유자들의 거래소 유입이 급증하면서 시장의 잠재적 매도 압력이 커지고 있다. 장기간 움직이지 않던 비트코인이 거래소로 대거 이동하면서 투자자들의 차익 실현과 손실 축소 움직임이 본격화하는 것 아니냐는 관측이 나온다. 11일(현지시각) 온체인 분석업체 크립토퀀트(CryptoQuant)에 따르면 장기 보유자가 전체 비트코인 거래소 유입량에서 차지하는 비중은 지난 7일 기준 30일 평균 9.60%를 기록했다. 이는 2016년 [...]",
+   "published": "2026-12-11T10:00:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178010?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 코스피 5.36% 급락⋯비트코인 4만6000달러 후퇴·공포지수 4점",
+   "url": "https://www.blockmedia.co.kr/archives/1178010?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 11일 국내 증시에서 코스피는 외국인과 기관의 동반 매도세에 5% 넘게 급락하며 5100선을 내줬다. 코스닥도 3% 넘게 하락했다. 디지털자산 시장에서는 비트코인(BTC)이 4만6000달러대로 밀렸고, 공포·탐욕 지수는 4점까지 떨어지며 극단적 공포를 나타냈다. 국내에서는 12월 초순 수출 호조와 디지털자산기본법 입법 논의가 화두로 떠올랐다. 관세청에 따르면 이달 1~10일 수출액은 377억달러(약 50조2805억원)로 전년 동기 대비 83.4% 증가해 같은 [...]",
+   "published": "2026-12-11T09:00:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177896?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "그레이스케일 “무기한 선물, 내년 美 제도권 진입 전망…하이퍼리퀴드 주목”",
+   "url": "https://www.blockmedia.co.kr/archives/1177896?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 글로벌 디지털자산 운용사 그레이스케일이 디지털자산 시장에서 주로 활용돼 온 무기한 선물(Perpetual Futures)이 미국 제도권 금융시장으로 확산할 것이라는 전망을 내놨다. 미국의 규제 환경 변화와 전통 금융시장의 24시간 거래 움직임이 맞물리면서 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)가 기관투자자 시장으로 영역을 넓힐 수 있다는 분석이다. “美 금융기관, 이르면 내년 하이퍼리퀴드 무기한 선물 거래” 10일(현지시각) 미국 경제전문매체 포천에 [...]",
+   "published": "2026-12-11T08:17:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177986?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "빚으로 산 거래소…미래에셋컨설팅, 디지털엑스 인수에 차입금 1720억↑",
+   "url": "https://www.blockmedia.co.kr/archives/1177986?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미래에셋그룹 지배구조의 최정점에 있는 미래에셋컨설팅이 가상자산 거래소 디지털엑스(옛 코빗)를 인수하면서 9개월 만에 차입금이 1700억원 넘게 불어난 것으로 나타났다. 미래에셋컨설팅은 인수 결의 직후부터 은행 5곳과 사모사채 시장을 통해 공격적으로 외부 자금을 끌어모았다. 회계상 순이익은 4000억원대에 달하지만 실제 손에 쥐는 현금은 400억원대에 불과해 차입 의존도가 높아졌다는 분석이다. 11일 한국신용평가(한신평)가 발표한 미래에셋컨설팅 기업어음(CP) 신용평가 보고서에 [...]",
+   "published": "2026-12-11T08:10:27+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177890?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "빌 게이츠·샘 올트먼·비탈릭 여권 정보 노출…6개국 출입국 시스템 보안 구멍",
+   "url": "https://www.blockmedia.co.kr/archives/1177890?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 세계 각국의 출입국 관리 시스템에서 보안 취약점이 발견돼 빌 게이츠 마이크로소프트(MS) 공동창립자와 샘 올트먼 오픈AI 최고경영자(CEO), 비탈릭 부테린 이더리움 공동창립자 등 주요 인사들의 여권 정보가 노출된 것으로 나타났다. 에티오피아에서만 약 130만건의 비자 신청 정보에 접근할 수 있었던 것으로 파악됐다. 정부기관뿐 아니라 고객 신원정보를 대량으로 수집하는 디지털자산(가상자산) 거래소의 개인정보 관리 문제도 다시 부각되고 [...]",
+   "published": "2026-12-11T07:35:50+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177955?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인·이더리움 ETF 동반 순유출…하루 만에 기관 자금 다시 ‘썰물’",
+   "url": "https://www.blockmedia.co.kr/archives/1177955?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인과 이더리움 현물 상장지수펀드(ETF)에서 자금이 동반 순유출됐다. 비트코인 ETF는 3거래일 연속 순유입 흐름을 이어가지 못했고, 이더리움 ETF도 16거래일 만에 순유입으로 전환한 지 하루 만에 다시 자금이 빠져나갔다. 11일(현지시각) 파사이드 인베스터스에 따르면 지난 24시간 동안 미국 비트코인 현물 ETF에서는 8630만달러(약 1151억원)의 순유출이 발생했다. 이더리움 현물 ETF에서도 6730만달러(약 898억원)가 빠져나갔다. 두 상품군의 확인된 [...]",
+   "published": "2026-12-11T07:15:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1177885?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "팔란티어 CEO “하나의 AI 모델이 시장 지배하면 미국에 재앙”",
+   "url": "https://www.blockmedia.co.kr/archives/1177885?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 알렉스 카프 팔란티어 최고경영자(CEO)가 특정 기업의 인공지능(AI) 모델이 시장을 독점하는 구조는 미국의 기술 경쟁력에 심각한 위협이 될 수 있다고 경고했다. 중국과의 AI 패권 경쟁에서 우위를 확보하려면 미국 기업들이 다양한 AI 모델을 활용하고 자체적으로 개발할 수 있는 개방형 생태계를 구축해야 한다는 주장이다. 10일(현지시각) 카프 CEO는 야후파이낸스와의 인터뷰에서 단일 기업이 지배적인 AI 모델을 보유하는 [...]",
+   "published": "2026-12-11T06:56:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177946?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 美 긴축·AI 자금난에 코스피 5.4% 급락…삼성전자 6%·SK하이닉스 8%↓",
+   "url": "https://www.blockmedia.co.kr/archives/1177946?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방준비제도(Fed·연준)의 추가 금리 인상 우려와 인공지능(AI) 산업의 자금 조달 불안이 맞물리면서 국내 증시가 급락했다. 외국인이 유가증권시장에서 2조7000억원에 육박하는 주식을 순매도한 가운데 삼성전자와 SK하이닉스 등 반도체 대형주가 일제히 떨어지며 지수 하락을 주도했다. 11일 한국거래소에 따르면 코스피는 전 거래일보다 286.78포인트(5.36%) 하락한 5064.31에 거래를 마쳤다. 장 초반 급락한 코스피는 오후 들어서도 뚜렷한 반등 없이 [...]",
+   "published": "2026-12-11T06:44:48+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1177920?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "지캐시, 보안 위협 시 거래 일시 중단에 99.9% 찬성…네트워크 통제권 논란",
+   "url": "https://www.blockmedia.co.kr/archives/1177920?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 프라이버시 중심 디지털자산 지캐시(ZEC) 커뮤니티가 암호체계의 취약점이 발견될 경우 일부 비공개 거래를 긴급 중단하는 방안에 압도적인 찬성표를 던졌다. 다만 개발진이 토큰 보유자 투표에 긴급 대응을 결정할 권한이 있는지 문제를 제기하면서 보안 위기 발생 시 네트워크 통제권을 누가 행사할 것인지를 둘러싼 논쟁이 불거졌다. 11일 디지털자산 전문매체 크립토슬레이트에 따르면 지난 8일 실시된 지캐시 보유자 [...]",
+   "published": "2026-12-11T05:58:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
   }
  },
- "updated": "2026-12-11 11:56",
+ "updated": "2026-12-11 19:41",
  "feeds_ok": [
   "Cointelegraph",
-  "Decrypt",
   "The Block",
   "CryptoPotato",
   "Bitcoin Magazine",
