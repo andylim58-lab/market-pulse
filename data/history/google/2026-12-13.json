@@ -1,0 +1,235 @@
+{
+ "items": {
+  "seoul weather": {
+   "q": "seoul weather",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
+     "url": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "Chilly Weekend Continues with Rain and Snow in Some Regions",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890094",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "[Weather] Winter Weather Returns Next Week... Morning Temperatures Fall Below Freezing After Midweek Rain",
+     "url": "https://www.asiae.co.kr/en/article/2026121220500912471",
+     "source": "아시아경제"
+    }
+   ]
+  },
+  "psg": {
+   "q": "psg",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "PSG-Paris FC : Marquinhos revient, Dembélé sur le banc",
+     "url": "https://www.tufutbolero.com/fr/actualites/psg-paris-fc-marquinhos-revient-dembele-sur-le-banc-0dc175",
+     "source": "Tu Futbolero"
+    },
+    {
+     "title": "Ligue 1 : le Paris SG remporte le derby parisien et prend le large",
+     "url": "https://www.la-croix.com/ligue-1-le-paris-sg-remporte-le-derby-parisien-et-prend-le-large-20261212",
+     "source": "La Croix"
+    },
+    {
+     "title": "Les compositions pour le match Paris SG - Paris FC",
+     "url": "https://www.20minutes.fr/sport/football/ligue-1/4269591-20261212-paris-sg-paris-fc-composition-officielle-14e-journee-ligue-1-2027",
+     "source": "20 Minutes"
+    }
+   ]
+  },
+  "첼시": {
+   "q": "첼시",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 09:30:00 -0800",
+   "news": [
+    {
+     "title": "마레스카, \"첼시, 최근 결과로 상승세를 타고 있다\"",
+     "url": "https://kr.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932606",
+     "source": "Manchester City FC"
+    },
+    {
+     "title": "프리미어 리그 15라운드 프리뷰: 에티하드 스타디움에 집중, 치열한 강등권 싸움.",
+     "url": "https://www.vietnam.vn/ko/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "맨체스터 시티, 첼시와 홈 맞대결…12골 홀란 앞세워 격돌",
+     "url": "https://news.jkn.co.kr/post/1160918",
+     "source": "재경일보"
+    }
+   ]
+  },
+  "al nassr": {
+   "q": "al nassr",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 09:30:00 -0800",
+   "news": [
+    {
+     "title": "Video: Cristiano Ronaldo scores career goal No. 989 for Al Nassr vs Al Shabab",
+     "url": "https://bolavip.com/en/soccer/video-cristiano-ronaldo-scores-career-goal-no-989-for-al-nassr-vs-al-shabab",
+     "source": "Bolavip US"
+    },
+    {
+     "title": "🎥 Just 11 to go! CR7 clashes with rival, but wins it for Al-Nassr",
+     "url": "https://ca.sports.yahoo.com/news/just-11-cr7-clashes-rival-181700168.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Ronaldo Eyes 1,000 Goals as Messi Weighs a Break: An Era Is Ending",
+     "url": "https://reporteri.net/sports/ronaldo-messi-rivalry-nears-end/",
+     "source": "Reporteri.net"
+    }
+   ]
+  },
+  "málaga vs barcelona": {
+   "q": "málaga vs barcelona",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 09:00:00 -0800",
+   "news": [
+    {
+     "title": "Alineación confirmada del Barça ante el Málaga: los mismos que ante el City",
+     "url": "https://as.com/futbol/alineacion-confirmada-del-barca-ante-el-malaga-los-mismos-que-ante-el-city-f202612-n/",
+     "source": "Diario AS"
+    },
+    {
+     "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Comienza la segunda parte",
+     "url": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html",
+     "source": "EL PAÍS"
+    },
+    {
+     "title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
+     "url": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  "man city vs chelsea": {
+   "q": "man city vs chelsea",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 09:00:00 -0800",
+   "news": [
+    {
+     "title": "Match Summary",
+     "url": "https://www.bbc.com/sport/football/live/crx20pngwyd5t",
+     "source": "BBC"
+    },
+    {
+     "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+     "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Dias and Semenyo start as City make two changes",
+     "url": "https://www.mancity.com/news/mens/manchester-city-v-chelsea-team-news-and-tactics-63932686",
+     "source": "Manchester City FC"
+    }
+   ]
+  },
+  "웨스트 햄 대 브리스틀 시티": {
+   "q": "웨스트 햄 대 브리스틀 시티",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 08:40:00 -0800",
+   "news": [
+    {
+     "title": "West Ham United 2-0 Bristol City: Hammers get rare win against managerless Robins",
+     "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
+     "source": "BBC"
+    },
+    {
+     "title": "West Ham United 2-0 Bristol City: Divine Mukasa and Pablo steer Hammers to victor",
+     "url": "https://www.skysports.com/football/news/13616479/west-ham-united-2-0-bristol-city-divine-mukasa-and-pablo-steer-hammers-to-victor",
+     "source": "Sky Sports"
+    },
+    {
+     "title": "Parker: Alvarez out with hamstring injury, Pablo trains for first time",
+     "url": "https://m.dongqiudi.com/en/news/388230",
+     "source": "懂球帝"
+    }
+   ]
+  },
+  "고아성": {
+   "q": "고아성",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 08:30:00 -0800",
+   "news": [
+    {
+     "title": "고아성 “결혼이 인생 목표인 사람과 안 맞아…친한 친구 될 수 없어”",
+     "url": "https://sports.khan.co.kr/article/202612120853003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
+     "url": "https://www.xportsnews.com/article/2228520",
+     "source": "엑스포츠뉴스"
+    }
+   ]
+  },
+  "sa vs ban": {
+   "q": "sa vs ban",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
+     "url": "https://www.cricinfo.com/story/sa-vs-ban-jordan-hermann-chasing-personal-milestones-cost-bangladesh-in-the-death-overs-after-tanzid-hasan-century-1566570",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Brevis-Ferreira lift South Africa to 215-4 after initial setback",
+     "url": "https://tob.news/brevis-ferreira-lift-south-africa-to-215-4-after-initial-setback/",
+     "source": "Daily Times Of Bangladesh"
+    },
+    {
+     "title": "Eyes on a whitewash: Can the Proteas send Tigers home winless",
+     "url": "https://novanews.co.za/proteas-target-all-format-clean-sweep-bangladesh-t20-series/",
+     "source": "https://novanews.co.za/"
+    }
+   ]
+  },
+  "seoul universities": {
+   "q": "seoul universities",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "[Issue Pick] South Korea’s Entrenched University Hierarchy: Seoul National University Graduates Make Up 43% of New Judges",
+     "url": "https://www.mk.co.kr/en/culture/12232537",
+     "source": "매일경제"
+    },
+    {
+     "title": "\"Why Study at All?\"… Passing Exams Met With Doubt and Outrage",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889729",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "Jeonnam-Gwangju Student Scores Perfect CSAT, Cites Friends as Witnesses",
+     "url": "https://www.chosun.com/english/national-en/2026/12/12/OBANXZSRYREGLHKFEIOB5Y2M5A/",
+     "source": "조선일보"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-13 04:00"
+}
