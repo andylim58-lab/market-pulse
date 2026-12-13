@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14 06:40",
+ "market_note": "비트코인은 13일 오후(한국시간) 4만 8,400달러 선을 회복했지만, 공포·탐욕 지수는 6(극도의 공포)이에요. 전체 시가총액은 약 1.74조 달러, 비트코인 점유율은 약 55.5%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "美 셧다운 피하자 비트코인 4만 8,400달러 회복",
+   "title_en": "美 셧다운 회피·숏 청산 확대…비트코인 반등폭 키워 4만8400달러 돌파(종합)",
+   "summary": [
+    "트럼프 대통령이 연방정부 예산을 내년 3월 19일까지 이어가는 임시예산안에 서명하면서 셧다운 우려가 풀렸고, 비트코인은 13일 오후(한국시간) 4만 8,437달러까지 올랐어요.",
+    "최근 24시간 청산액 약 1억 6,200만 달러 중 1억 3,300만 달러가 하락 베팅 물량이었고, 현물 시장은 여전히 매도가 우세했어요."
+   ],
+   "why": "숏 청산이 밀어올린 반등은 현물 매수가 따라오지 않으면 힘이 약할 수 있어, 추세 전환으로 보기는 이릅니다.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1178469",
+   "published": "2026-12-13T05:25:44+00:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 ETF, 6주 만에 주간 순유입… 약 5.7억 달러",
+   "title_en": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "summary": [
+    "미국 현물 비트코인 ETF에 지난주 약 5억 7,090만 달러가 들어오며 약 77.8억 달러가 빠졌던 6주 연속 순유출이 끝났어요.",
+    "다만 목·금요일은 다시 순유출이었고, 이더리움 ETF는 11주 연속 순유출을 이어갔어요."
+   ],
+   "why": "기관 자금이 돌아오는 신호일 수 있지만 비트코인에 쏠려 있어, 다음 주에도 유입이 이어지는지 확인이 필요해요.",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "published": "2026-12-12T19:01:02+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "블랙록·피델리티까지 나선 비트코인 암호 개편, 사토시 물량이 쟁점",
+   "title_en": "AI 위협에 손잡은 월가·비트코인 개발자…사토시의 65조원 자산 동결하나",
+   "summary": [
+    "AI·양자 공격에 대비해 블랙록과 피델리티의 디지털자산 조직이 비트코인 개발자들의 암호체계 개편 작업을 지원하기로 했어요.",
+    "기존 서명 방식을 없애면 사토시 몫으로 추정되는 약 110만 BTC 등 옮기지 않은 코인이 묶일 수 있어, 동결 여부를 두고 의견이 갈립니다."
+   ],
+   "why": "대형 금융사가 비트코인의 규칙 논의에 영향력을 갖기 시작해, 자산의 신뢰와 거버넌스를 함께 따져봐야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1178456",
+   "published": "2026-12-13T05:01:03+00:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "트럼프미디어, 일주일 새 300BTC를 바이낸스로 이체",
+   "title_en": "트럼프미디어, 일주일 새 바이낸스로 300BTC 이체",
+   "summary": [
+    "트럼프미디어가 4일과 11일에 150BTC씩, 당시 시세로 약 1,422만 달러어치를 같은 바이낸스 입금 주소로 보냈어요.",
+    "회사는 비트코인 담보대출의 마진콜에 대응한 바 있지만, 이번에 옮긴 코인을 실제로 팔았는지는 확인되지 않았어요."
+   ],
+   "why": "비트코인을 쌓아둔 상장사가 담보 압박을 받으면 매물 부담으로 이어질 수 있어 지켜볼 대목이에요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1178433",
+   "published": "2026-12-12T21:25:24+00:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "솔라나 디파이 하일로, 986만 달러 피해 후 10% 현상금 제안",
+   "title_en": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "summary": [
+    "공격자가 hyloSOL의 실시간 환율과 저장된 환율의 차이를 노려 하일로의 예치 풀에서 약 986만 달러 피해를 냈고, 이 중 공격자 몫은 약 519만 달러로 추정돼요.",
+    "하일로는 48시간 안에 90%를 돌려주면 10%를 현상금으로 인정하고 추가 조치를 하지 않겠다고 제안했어요."
+   ],
+   "why": "가격 반영의 작은 시차가 대형 손실이 될 수 있어, 디파이 예치 상품은 수익률보다 보안 구조를 먼저 봐야 합니다.",
+   "coins": [
+    "SOL"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+   "published": "2026-12-13T07:07:00+00:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/solana/"
+  }
+ ]
+}
