@@ -239,7 +239,7 @@
    "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
    "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
    "published": "2026-12-12T16:12:33+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "SOL"
    ]
@@ -292,7 +292,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
    "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure.",
    "published": "2026-12-11T17:00:11+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -419,7 +419,7 @@
    "url": "https://cryptopotato.com/arthur-hayes-buys-more-hype-uni-and-ena-betting-the-fed-is-printing-again/",
    "summary": "Hayes sold 28 million ENA at prices below $0.2 in late October but he is buying it back at much lower levels.",
    "published": "2026-12-12T12:20:49+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "HYPE"
    ]
@@ -864,9 +864,151 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+   "published": "2026-12-13T07:07:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
+   "url": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
+   "summary": "The latest decline was steeper than the previous increase, but the hash price is still near record lows.",
+   "published": "2026-12-13T08:37:05+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/": {
+   "source": "CryptoPotato",
+   "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
+   "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
+   "summary": "The catch in the massive short is that the position now sits less than 20% below its liquidation price.",
+   "published": "2026-12-13T08:09:41+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/": {
+   "source": "CryptoPotato",
+   "title": "AI News Is Getting More Bearish, But the Numbers Tell a Different Story",
+   "url": "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/",
+   "summary": "Something appears to have changed in the way markets are talking about AI, the Kobeissi Letter said.",
+   "published": "2026-12-13T06:59:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프미디어, 8일간 비트코인 450개 바이낸스로 이체…매도할까",
+   "url": "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 트럼프미디어앤드테크놀로지그룹(TMTG)이 최근 8일간 2144만달러 규모의 비트코인(BTC)을 글로벌 디지털자산 거래소 바이낸스로 이체했다. 이달 초 비트코인 담보대출과 관련해 2500만달러의 추가 증거금 납입 요구(마진콜)를 받은 가운데 주요 비트코인 지갑의 잔액도 39% 넘게 줄었다. 12일(현지시각) 디지털자산 전문매체 코인텔레그래프에 따르면 트럼프미디어는 이날 바이낸스로 비트코인 150개를 추가 이체했다. 지난 4일과 11일 각각 150개를 이체하는 등 최근 8일간 바이낸스로 [...]",
+   "published": "2026-12-13T08:00:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코딩은 이렇게도 한다…AI에 고함치며 게임 만드는 250만 유튜버",
+   "url": "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss",
+   "summary": "“나 정말 화내기 전에 다들 일하러 돌아가!” [블록미디어 명정선 기자] 컴퓨터 앞에 앉은 남성이 마이크에 대고 고함을 지른다. 자동차를 만들고 섬을 개발하라고 지시하더니 작업이 제대로 진행되지 않는다며 재촉한다. 그가 호통을 치는 대상은 사람이 아니다. 인공지능(AI) 에이전트들이다. 유튜브 구독자 250만여 명을 보유한 유명 게임 스트리머 엑스큐씨(xQc·본명 펠릭스 렝기엘)가 AI를 활용한 게임 개발에 나서면서 온라인에서 화제를 모으고 [...]",
+   "published": "2026-12-13T07:29:19+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "바이낸스, 콜드월렛 자산 이전 완료…“양자내성 보안 구축 지속”",
+   "url": "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 세계 최대 디지털자산 거래소 바이낸스가 양자컴퓨터 시대에 대비한 보안 강화 작업의 일환으로 콜드월렛(오프라인 지갑) 자산의 단계적 이전을 진행하고 있다. 최근 진행한 지갑 재편 작업을 마무리했으며 추가 자산 이전도 예정돼 있다. 12일(현지시각) 바이낸스 공동창업자인 허이 공동 최고경영자(CEO)는 단계적으로 진행 중인 지갑 재편 작업의 최근 일정을 완료했다고 밝혔다. 이번 작업에서는 기존 지갑에 보관된 자산을 [...]",
+   "published": "2026-12-13T07:00:22+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178463?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI 거품 꺼지자 가치주로 돈 몰린다…성장주와 수익률 격차 2000년 이후 최대",
+   "url": "https://www.blockmedia.co.kr/archives/1178463?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI) 관련 기술주에서 빠져나온 투자 자금이 금융·에너지·산업재 등 전통 산업으로 이동하고 있다. 미국 증시에서 가치주와 성장주의 수익률 격차는 닷컴버블이 붕괴했던 2000년 이후 가장 크게 벌어졌다. AI 인프라 투자에 필요한 자금 조달 부담이 커진 데다 미 연방준비제도(Fed·연준)의 금리 인상까지 맞물리면서 안정적인 현금흐름을 창출하는 기업들이 재평가받고 있다. 12일(현지시각) 월스트리트저널(WSJ)이 다우존스 마켓데이터를 인용한 보도에 따르면 [...]",
+   "published": "2026-12-13T06:39:44+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178474?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아서 헤이즈, 일주일간 토큰 261만달러 매수…HYPE·ENA·UNI 담았다",
+   "url": "https://www.blockmedia.co.kr/archives/1178474?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트멕스 공동창업자 아서 헤이즈가 디지털자산 시장의 조정 국면에서 알트코인 매수에 나섰다. 최근 일주일간 에테나(ENA)와 하이퍼리퀴드(HYPE), 유니스왑(UNI) 등 탈중앙화금융(디파이·DeFi) 관련 토큰을 약 261만달러어치 사들인 것으로 나타났다. 13일 온체인 데이터 분석업체 룩온체인에 따르면 헤이즈는 최근 일주일간 에테나 1052만개를 평균 0.105달러에 매입했다. 매입 규모는 약 110만달러로 세 종목 가운데 가장 컸다. 탈중앙화 파생상품 거래소 하이퍼리퀴드의 [...]",
+   "published": "2026-12-13T06:02:36+00:00",
+   "coverage": 1,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178459?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "SK하이닉스 2배 ETF 폭락에 엇갈린 韓·홍콩…한국은 투자 제한, 홍콩은 배율 조정",
+   "url": "https://www.blockmedia.co.kr/archives/1178459?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI) 투자 열풍을 타고 급성장한 단일 종목 레버리지 상장지수펀드(ETF)가 대규모 투자 손실과 주가 변동성 확대를 초래하면서 한국과 홍콩 금융당국이 서로 다른 규제 해법을 내놓고 있다. 한국은 기본예탁금을 높이고 투자 한도를 제한하는 등 개인투자자의 시장 진입 문턱을 높이는 데 초점을 맞췄다. 반면 홍콩은 자산운용사가 시장 상황에 따라 레버리지 배율을 탄력적으로 조정할 수 있도록 [...]",
+   "published": "2026-12-13T05:43:16+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178469?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 셧다운 회피·숏 청산 확대…비트코인 반등폭 키워 4만8400달러 돌파(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1178469?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방정부가 연말 셧다운(일시적 업무 중단) 위기를 넘긴 가운데 비트코인(BTC)이 주말 상승폭을 확대하며 4만8400달러선을 돌파했다. 미국의 재정 불확실성이 일부 해소된 가운데 파생상품 시장에서는 가격 하락에 베팅했던 투자자들의 포지션 청산이 잇따르고 있다. 13일 오후 2시20분(한국시각) 트레이딩뷰에 따르면 비트코인은 4만8437달러에 거래됐다. 이날 오전 4만8000달러선을 회복한 비트코인은 오후 2시께 상승폭을 빠르게 확대하며 4만8400달러선을 넘어섰다. 美 [...]",
+   "published": "2026-12-13T05:25:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178466?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 셧다운 위기 넘겼다…비트코인 4만8400달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1178466?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방정부의 셧다운(일시적 업무 중단) 우려가 해소된 가운데 비트코인(BTC)이 주말 상승폭을 확대하며 4만8400달러선을 돌파했다. 13일 오후 2시13분(한국시각) 트레이딩뷰에 따르면 비트코인은 24시간 전보다 1.70% 오른 4만8437달러에 거래됐다. 이날 오후 2시께 4만8100달러 부근에서 거래되던 비트코인은 단숨에 4만8400달러선을 넘어섰다. 앞서 도널드 트럼프 미국 대통령은 12일(현지시각) 연방정부 운영 예산을 내년 3월19일까지 연장하는 임시예산안에 서명했다. 이에 따라 [...]",
+   "published": "2026-12-13T05:15:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178456?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI 위협에 손잡은 월가·비트코인 개발자…사토시의 65조원 자산 동결하나",
+   "url": "https://www.blockmedia.co.kr/archives/1178456?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 은행과 정부의 통제에서 벗어나겠다는 이상에서 출발한 비트코인(BTC)이 인공지능(AI)발 보안 위협에 맞서 월가와 손을 잡았다. 세계 최대 자산운용사 블랙록과 피델리티가 비트코인 암호체계 개편을 지원하고 나서면서 전통 금융기관이 비트코인의 의사결정 과정에 영향력을 행사할 수 있다는 관측이 나온다. 특히 비트코인 창시자 사토시 나카모토가 보유한 것으로 추정되는 500억달러(약 65조5000억원) 이상의 비트코인을 동결할지를 놓고 기관투자자와 탈중앙화 원칙을 [...]",
+   "published": "2026-12-13T05:01:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178453?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "주가 98% 폭락에 14억달러 빚 상환 위기…‘기업사냥꾼’ 칼 아이칸의 몰락",
+   "url": "https://www.blockmedia.co.kr/archives/1178453?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] ‘기업사냥꾼’으로 불리며 60여 년간 월가를 호령했던 행동주의 투자자 칼 아이칸(90)이 자신의 투자 제국을 지켜야 하는 처지에 놓였다. 수년간 이어진 투자 실패로 아이칸 엔터프라이즈(IEP)의 주가는 역대 최고점 대비 98% 폭락했다. 당장 내년 5월까지 14억달러 규모의 채무를 상환해야 하는 가운데 채권자들도 법률대리인을 선임하며 채무조정 협상에 대비하고 있다. 12일(현지시각) 월스트리트저널(WSJ)에 따르면 아이칸 엔터프라이즈는 지난달 기존 [...]",
+   "published": "2026-12-13T04:17:59+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-13 10:37",
+ "updated": "2026-12-13 17:56",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

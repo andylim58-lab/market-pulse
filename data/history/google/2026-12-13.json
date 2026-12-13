@@ -459,7 +459,221 @@
      "source": "미주한국일보"
     }
    ]
+  },
+  "아르헨티나": {
+   "q": "아르헨티나",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "[르포] 아르헨티나 교민 \"42년 장사했지만, 이런 불경기는 처음\"",
+     "url": "https://www.yna.co.kr/view/AKR20261213013300009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "아르헨티나 빈곤율 43.4% 도달, 극빈율 6.8%에서 9.8%로 늘어나",
+     "url": "https://www.usjournal.kr/news/newsview.php?ncode=1065614878846973",
+     "source": "울산저널i"
+    },
+    {
+     "title": "아르헨 빈곤율 43%대로…농축산물 수출 역대 최대에도 민생 악화",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450230",
+     "source": "연합뉴스 한민족센터"
+    }
+   ]
+  },
+  "ind vs sl": {
+   "q": "ind vs sl",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 23:40:00 -0800",
+   "news": [
+    {
+     "title": "Cricbuzz Live: Sri Lanka opt to bowl | Siraj & Shreyas miss out",
+     "url": "https://www.cricbuzz.com/cricket-videos/223537/cricbuzz-live-sri-lanka-opt-to-bowl-siraj-shreyas-miss-out",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "IND vs SL 2026/27, IND vs SL 1st ODI Match Preview - India and Sri Lanka meet after two years with eye on World Cup",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-odi-1529235/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Rohit Sharma record in Vizag: How has the Indian batter perform in Visakhapatnam across formats and IPL?",
+     "url": "https://sports.yahoo.com/cricket/articles/rohit-sharma-record-vizag-indian-033001587.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  "부산 kcc 대 대구 한국가스공사": {
+   "q": "부산 kcc 대 대구 한국가스공사",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 12 Dec 2026 23:10:00 -0800",
+   "news": []
+  },
+  "유가": {
+   "q": "유가",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 23:10:00 -0800",
+   "news": [
+    {
+     "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+     "url": "https://www.donga.com/news/Economy/article/all/20261213/135189994/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "미 달러화 하락…美·이란 전쟁 완화 기대감에 유가 급락",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449264",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "IEA, 우크라이나·이란 분쟁에 2027년 세계 원유 공급 초과 전망 축소",
+     "url": "https://kr.investing.com/news/commodities-news/article-2207803",
+     "source": "Investing.com 한국어"
+    }
+   ]
+  },
+  "홍준표": {
+   "q": "홍준표",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 23:00:00 -0800",
+   "news": [
+    {
+     "title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”",
+     "url": "https://www.kyeonggi.com/article/20261213580007",
+     "source": "경기일보"
+    },
+    {
+     "title": "홍준표 \"대학생 일어나면 체제 무너져…이승만·박근혜·윤석열 때도 그랬다\"",
+     "url": "https://www.ikbc.co.kr/article/view/kbc202612120033",
+     "source": "KBC광주방송"
+    }
+   ]
+  },
+  "아파트": {
+   "q": "아파트",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Sat, 12 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "李 언급한 '일본 부동산 버블 붕괴'…정말 그럴까?[손바닥부동산]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
+     "url": "https://www.newsis.com/view/NISX20261213_0003906725",
+     "source": "뉴시스"
+    },
+    {
+     "title": "국토장관 \"전월세 우려 상황 있어...연내 추가 대책\"",
+     "url": "https://www.ytn.co.kr/_ln/0102_202612131706376642",
+     "source": "YTN"
+    }
+   ]
+  },
+  "동국제강(포항공장)": {
+   "q": "동국제강(포항공장)",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "포항 동국제강 공장 화재…1시간 만에 진화",
+     "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8736670",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "동국제강 포항공장서 불…소방 당국 \"진화 중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261211069900053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "동국제강 포항제강소 CS공장 화재…생산 중단 결정",
+     "url": "https://www.news1.kr/industry/general-industry/6384349",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "australia vs new zealand": {
+   "q": "australia vs new zealand",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "Australia v New Zealand: first men’s Test, day five – live",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/13/australia-v-new-zealand-first-test-day-five-cricket-optus-stadium-perth-live-updates",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+     "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Aus vs NZ LIVE: Attention fast turning to Adelaide second Test in four days as Perth Test peters out towards a draw",
+     "url": "https://www.brisbanetimes.com.au/sport/cricket/live-test-cricket-perth-test-reaches-a-fifth-day-finale-to-open-series-20261213-p61m23.html?post=p5blu6",
+     "source": "Brisbane Times"
+    }
+   ]
+  },
+  "상장지수 펀드": {
+   "q": "상장지수 펀드",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "313억이 44억으로 '폭삭'…'SK하닉 2배' 베팅 개미들 결국 [이수의 ETF줌인]",
+     "url": "https://www.hankyung.com/article/2026121148396",
+     "source": "한국경제"
+    },
+    {
+     "title": "증시 조정에도 ETF 담는 개미…14개월 만에 100조원 순매수",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01223446645678192",
+     "source": "마켓인"
+    },
+    {
+     "title": "ETF 최근 주춤했지만…개인, 14개월간 '최단기간 100조' 순매수",
+     "url": "https://stock.mk.co.kr/news/view/1216224",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  "올림피아드": {
+   "q": "올림피아드",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 22:20:00 -0800",
+   "news": [
+    {
+     "title": "‘최연소’ 한국 13살 과학올림피아드 세계 1위…“AI에 답 안 물어, 그 대신”",
+     "url": "https://www.hani.co.kr/arti/society/schooling/1291775.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "올림피아드 '세계 1등'한 중학생…\"AI 쓰냐\" 물었더니",
+     "url": "https://www.yna.co.kr/view/AKR20261211178500017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3457080",
+     "source": "천지일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-13 10:37"
+ "updated": "2026-12-13 17:56"
 }

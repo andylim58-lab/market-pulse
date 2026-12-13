@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 10:37",
+ "updated": "2026-12-13 17:56",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,134 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
+   "url": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
+   "published": "2026-12-13T08:37:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
+   "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
+   "published": "2026-12-13T08:09:41+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "트럼프미디어, 8일간 비트코인 450개 바이낸스로 이체…매도할까",
+   "url": "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T08:00:10+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "코딩은 이렇게도 한다…AI에 고함치며 게임 만드는 250만 유튜버",
+   "url": "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T07:29:19+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-13T07:07:00+00:00",
+   "coins": [
+    "SOL"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "바이낸스, 콜드월렛 자산 이전 완료…“양자내성 보안 구축 지속”",
+   "url": "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T07:00:22+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "AI News Is Getting More Bearish, But the Numbers Tell a Different Story",
+   "url": "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/",
+   "published": "2026-12-13T06:59:36+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "AI 거품 꺼지자 가치주로 돈 몰린다…성장주와 수익률 격차 2000년 이후 최대",
+   "url": "https://www.blockmedia.co.kr/archives/1178463?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T06:39:44+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "아서 헤이즈, 일주일간 토큰 261만달러 매수…HYPE·ENA·UNI 담았다",
+   "url": "https://www.blockmedia.co.kr/archives/1178474?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T06:02:36+00:00",
+   "coins": [
+    "HYPE"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "SK하이닉스 2배 ETF 폭락에 엇갈린 韓·홍콩…한국은 투자 제한, 홍콩은 배율 조정",
+   "url": "https://www.blockmedia.co.kr/archives/1178459?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T05:43:16+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "美 셧다운 회피·숏 청산 확대…비트코인 반등폭 키워 4만8400달러 돌파(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1178469?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T05:25:44+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "美 셧다운 위기 넘겼다…비트코인 4만8400달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1178466?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T05:15:33+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "AI 위협에 손잡은 월가·비트코인 개발자…사토시의 65조원 자산 동결하나",
+   "url": "https://www.blockmedia.co.kr/archives/1178456?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T05:01:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "주가 98% 폭락에 14억달러 빚 상환 위기…‘기업사냥꾼’ 칼 아이칸의 몰락",
+   "url": "https://www.blockmedia.co.kr/archives/1178453?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T04:17:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "비트코인 4만8000달러 고비 넘겼지만…현물 매수세는 여전히 부족",
@@ -169,7 +297,7 @@
    "coins": [
     "SOL"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -244,144 +372,13 @@
    "coins": [
     "HYPE"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
    "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
    "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-12T12:02:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Popular Altcoin Crashes 34% While BTC Price Reclaims $47K: Weekend Watch",
-   "url": "https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/",
-   "published": "2026-12-12T11:40:46+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
-   "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
-   "published": "2026-12-12T09:21:13+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T09:13:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
-   "url": "https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/",
-   "published": "2026-12-12T08:36:20+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
-   "url": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
-   "published": "2026-12-12T07:15:55+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-   "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-12T06:44:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-   "published": "2026-12-12T05:40:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ledger Users Warned: Older Firmware May Expose Bitcoin Taproot Private Keys",
-   "url": "https://cryptopotato.com/ledger-users-warned-older-firmware-may-expose-bitcoin-taproot-private-keys/",
-   "published": "2026-12-12T04:15:25+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
-   "url": "https://cryptopotato.com/ethereum-whale-wakes-up-after-10-years-to-move-massive-holdings-details-inside/",
-   "published": "2026-12-11T23:45:05+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "US lawmaker moves to block CFTC’s prediction market framework",
-   "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T21:52:25+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-   "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T21:32:38+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "3 Reasons Why Chainlink Could Rally By 40%",
-   "url": "https://cryptopotato.com/3-reasons-why-chainlink-could-rally-by-40/",
-   "published": "2026-12-11T21:32:08+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Keith McCullough: “The Mother of All Bubbles” Meets a Fed Policy Mistake",
-   "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
-   "published": "2026-12-11T21:19:38+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-   "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-   "published": "2026-12-11T20:16:59+00:00",
    "coins": [],
    "coverage": 0
   }
