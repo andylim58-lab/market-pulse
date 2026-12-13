@@ -1,0 +1,522 @@
+{
+ "items": {
+  "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-13T14:25:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+   "published": "2026-12-13T12:15:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+   "published": "2026-12-13T10:11:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+   "published": "2026-12-13T07:07:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+   "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+   "published": "2026-12-12T12:02:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+   "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+   "published": "2026-12-12T09:13:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+   "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Board looking at architecture that allows changing the cryptography algorithms frequently and easily.",
+   "published": "2026-12-12T06:44:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix": {
+   "source": "Decrypt",
+   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+   "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+   "published": "2026-12-13T15:01:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "ZEC"
+   ]
+  },
+  "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography": {
+   "source": "Decrypt",
+   "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+   "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
+   "summary": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first.",
+   "published": "2026-12-12T15:01:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": {
+   "source": "The Block",
+   "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+   "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+   "summary": "A7 also ran a business where customers would bring stacks of cash to a Moscow skyscraper and get USDT in return.",
+   "published": "2026-12-13T17:01:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": {
+   "source": "The Block",
+   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+   "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+   "published": "2026-12-12T21:12:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": {
+   "source": "The Block",
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+   "published": "2026-12-12T19:01:02+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "HYPE"
+   ]
+  },
+  "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": {
+   "source": "The Block",
+   "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+   "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+   "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+   "published": "2026-12-12T16:12:33+00:00",
+   "coverage": 1,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/": {
+   "source": "CryptoPotato",
+   "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
+   "url": "https://cryptopotato.com/why-goldman-sachs-quietly-pulled-the-plug-on-its-bitcoin-etf-just-before-launch/",
+   "summary": "Goldman Sachs pulled its ETF after numerous delays.",
+   "published": "2026-12-13T18:25:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-whale-moves-28m-in-btc-for-the-first-time-in-15-years/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Whale Moves $28M in BTC for the First Time in 15 Years",
+   "url": "https://cryptopotato.com/bitcoin-whale-moves-28m-in-btc-for-the-first-time-in-15-years/",
+   "summary": "The whale's own address had shown its public key on-chain since its first outgoing transfers in 2011.",
+   "published": "2026-12-13T17:06:53+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-etfs-finally-break-painful-streak-but-ethereum-funds-keep-bleeding/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Finally Break Painful Streak, but Ethereum Funds Keep Bleeding",
+   "url": "https://cryptopotato.com/bitcoin-etfs-finally-break-painful-streak-but-ethereum-funds-keep-bleeding/",
+   "summary": "There was another warning sign for the BTC ETFs as well at the end of the business week.",
+   "published": "2026-12-13T16:38:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-price-analysis-eth-bounces-hits-critical-wall-is-a-liquidation-sweep-below-1-4k-next/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: ETH Bounce Hits Critical Wall – Is a Liquidation Sweep Below $1.4K Next?",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-bounces-hits-critical-wall-is-a-liquidation-sweep-below-1-4k-next/",
+   "summary": "Ethereum has entered a gradual recovery phase following its aggressive decline toward the $1.24K region. However, the price remains below a significant supply zone, while the formation of an ascending channel raises concerns about the sustainability of the recent rebound. Ethereum Price Analysis: The Daily Chart On the",
+   "published": "2026-12-13T16:07:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/nvidia-just-erased-nearly-3-trillion-despite-explosive-growth-what-is-going-on/": {
+   "source": "CryptoPotato",
+   "title": "Nvidia Just Erased Nearly $3 Trillion Despite Explosive Growth: What Is Going On?",
+   "url": "https://cryptopotato.com/nvidia-just-erased-nearly-3-trillion-despite-explosive-growth-what-is-going-on/",
+   "summary": "NVDA's price has slumped by almost 50% from its October record, even as the company continues to report triple-digit revenue growth.",
+   "published": "2026-12-13T14:55:42+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In",
+   "url": "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/",
+   "summary": "One analyst warned that whales have \"sold or redisributed\" about 40,000 BTC within a week, another said the bottomed might be near (or here).",
+   "published": "2026-12-13T13:20:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/ethereums-exit-queue-is-3-6-times-its-entry-queue-as-1-47m-eth-waits-to-leave/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum’s Exit Queue Is 3.6 Times Its Entry Queue as 1.47M ETH Waits to Leave",
+   "url": "https://cryptopotato.com/ethereums-exit-queue-is-3-6-times-its-entry-queue-as-1-47m-eth-waits-to-leave/",
+   "summary": "The exit queue went from nearly empty to about 1.5 million ETH in less than two weeks.",
+   "published": "2026-12-13T11:42:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/pi-networks-pi-continues-to-defy-market-sluggishness-btc-taps-48k-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch",
+   "url": "https://cryptopotato.com/pi-networks-pi-continues-to-defy-market-sluggishness-btc-taps-48k-weekend-watch/",
+   "summary": "LIT, JUP, and QNT have also posted impressive gains over the past 24 hours.",
+   "published": "2026-12-13T09:58:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
+   "url": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
+   "summary": "The latest decline was steeper than the previous increase, but the hash price is still near record lows.",
+   "published": "2026-12-13T08:37:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/": {
+   "source": "CryptoPotato",
+   "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
+   "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
+   "summary": "The catch in the massive short is that the position now sits less than 20% below its liquidation price.",
+   "published": "2026-12-13T08:09:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/": {
+   "source": "CryptoPotato",
+   "title": "AI News Is Getting More Bearish, But the Numbers Tell a Different Story",
+   "url": "https://cryptopotato.com/ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story/",
+   "summary": "Something appears to have changed in the way markets are talking about AI, the Kobeissi Letter said.",
+   "published": "2026-12-13T06:59:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
+   "url": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/",
+   "summary": "The letter lands a week after the NSA, CISA and the White House cyber office said US AI companies had disclosed discoveries affecting some cryptography in use, while judging that they pose no immediate and widespread threat.",
+   "published": "2026-12-12T22:42:35+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/house-intel-republican-says-jensen-huang-should-not-be-nvidia-ceo-after-classified-hearing/": {
+   "source": "CryptoPotato",
+   "title": "House Intel Republican Says Jensen Huang Should Not Be Nvidia CEO After Classified Hearing",
+   "url": "https://cryptopotato.com/house-intel-republican-says-jensen-huang-should-not-be-nvidia-ceo-after-classified-hearing/",
+   "summary": "A day before the hearing, Nvidia's 10-Q warned of possibly material fines over Taiwan deliveries of controlled products to one customer.",
+   "published": "2026-12-12T20:06:53+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-quantum-debate-splits-over-urgency-signatures-and-old-btc/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Quantum Debate Splits Over Urgency, Signatures, and Old BTC",
+   "url": "https://cryptopotato.com/bitcoin-quantum-debate-splits-over-urgency-signatures-and-old-btc/",
+   "summary": "One proposal called Hourglass would neither freeze early coins nor let them all move at once. It allows just one per block.",
+   "published": "2026-12-12T18:01:55+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/": {
+   "source": "CryptoPotato",
+   "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
+   "url": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
+   "summary": "Why are two popular analysts staying away from alts even as a popular signal has flashed?",
+   "published": "2026-12-12T17:29:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/xrp-is-stuck-in-consolidation-but-one-analyst-sees-a-wick-to-0-55/": {
+   "source": "CryptoPotato",
+   "title": "XRP Is Stuck in Consolidation but One Analyst Sees a Wick to $0.55",
+   "url": "https://cryptopotato.com/xrp-is-stuck-in-consolidation-but-one-analyst-sees-a-wick-to-0-55/",
+   "summary": "EGRAG CRYPTO warned that if BTC closes below $40,000, XRP could follow suit with another massive leg down. His long-term target, though, remains in the double digits.",
+   "published": "2026-12-12T15:48:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-btc-holds-key-trendline-support-as-consolidation-drags-on/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: BTC Holds Key Trendline Support as Consolidation Drags On",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-btc-holds-key-trendline-support-as-consolidation-drags-on/",
+   "summary": "Bitcoin’s recovery has lost momentum following a rejection from the $50K supply region, with the price currently consolidating around $48K. While buyers have managed to establish a higher low, the market remains vulnerable to further volatility as liquidity builds on boath sides of the current range. Bitcoin Price Anal",
+   "published": "2026-12-12T15:16:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/us-economy-is-growing-at-a-historic-pace-but-theres-a-catch/": {
+   "source": "CryptoPotato",
+   "title": "US Economy Is Growing at a Historic Pace, But There’s a Catch",
+   "url": "https://cryptopotato.com/us-economy-is-growing-at-a-historic-pace-but-theres-a-catch/",
+   "summary": "The numbers of the US economy look spectcular on the surface, but they come with some important caveats.",
+   "published": "2026-12-12T14:48:55+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/pi-network-launches-major-ai-feature-heres-how-pioneers-could-earn-pi/": {
+   "source": "CryptoPotato",
+   "title": "Pi Network Launches Major AI Feature: Here’s How Pioneers Could Earn PI",
+   "url": "https://cryptopotato.com/pi-network-launches-major-ai-feature-heres-how-pioneers-could-earn-pi/",
+   "summary": "Here's what changed for Pioneers and how they can benefit.",
+   "published": "2026-12-12T12:58:30+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/arthur-hayes-buys-more-hype-uni-and-ena-betting-the-fed-is-printing-again/": {
+   "source": "CryptoPotato",
+   "title": "Arthur Hayes Buys More HYPE, UNI, and ENA, Betting the Fed Is Printing Again",
+   "url": "https://cryptopotato.com/arthur-hayes-buys-more-hype-uni-and-ena-betting-the-fed-is-printing-again/",
+   "summary": "Hayes sold 28 million ENA at prices below $0.2 in late October but he is buying it back at much lower levels.",
+   "published": "2026-12-12T12:20:49+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "Popular Altcoin Crashes 34% While BTC Price Reclaims $47K: Weekend Watch",
+   "url": "https://cryptopotato.com/popular-altcoin-crashes-34-while-btc-price-reclaims-47k-weekend-watch/",
+   "summary": "STABLE has also dumped hard, while PI is among the top-performing alts today.",
+   "published": "2026-12-12T11:40:46+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/": {
+   "source": "CryptoPotato",
+   "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
+   "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
+   "summary": "The Microsoft co-founder didn't really offer any evidence, and no AI lab, agency, or exchange has supported his view so far.",
+   "published": "2026-12-12T09:21:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/": {
+   "source": "CryptoPotato",
+   "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
+   "url": "https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/",
+   "summary": "Meanwhile, the ETF landscape worsened once again on Thursday and Friday.",
+   "published": "2026-12-12T08:36:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/": {
+   "source": "CryptoPotato",
+   "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
+   "url": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
+   "summary": "Here's what BitGo CEO Mike Belshe said, and whether he believes the danger is real.",
+   "published": "2026-12-12T07:15:55+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose": {
+   "source": "Bitcoin Magazine",
+   "title": "Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose",
+   "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+   "summary": "▶ Bitcoin Magazine Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin’s Post-Quantum Tripwire Design “Coercive” — Users MUST be Free to Choose f",
+   "published": "2026-12-12T15:00:16+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178488?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 역사적 저평가 구간 진입…5만1700달러 회복이 관건",
+   "url": "https://www.blockmedia.co.kr/archives/1178488?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC) 투자자들의 손익 상태를 나타내는 핵심 온체인 지표가 2022년 약세장 당시 저점에 근접했다. 최근 일주일간 투자자들이 확정한 실현손실도 164억달러로 사상 최대치를 기록했다. 과거 약세장 바닥에서 나타났던 신호들이 잇따라 포착되고 있지만 추세적 반등을 위해서는 시장 전체의 평균 취득가격에 해당하는 실현가격을 회복해야 한다는 분석이 나온다. 13일 디지털자산 전문매체 뉴스BTC에 따르면 비트코인 손익 지수(P&L Index)는 [...]",
+   "published": "2026-12-13T14:23:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178502?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "라이트코인 한 달 22% 급락했는데…고래 지갑은 180개 늘었다",
+   "url": "https://www.blockmedia.co.kr/archives/1178502?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 라이트코인(LTC) 가격이 최근 한 달간 22% 넘게 하락한 가운데 대규모 보유 지갑 수는 오히려 증가한 것으로 나타났다. 가격 하락을 틈타 대형 투자자들이 매집에 나섰다는 분석이다. 최근 일주일간 라이트코인 가격이 15% 넘게 반등하면서 파생상품 시장의 거래도 활발해지고 있다. 12일(현지시각) 디지털자산 전문매체 코인피디아에 따르면 라이트코인을 1000~100만개 보유한 지갑 수는 최근 5주간 180개(3.7%) 증가한 5096개로 [...]",
+   "published": "2026-12-13T13:28:28+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "XRP 선물 미결제약정 74% 급감…2년 만에 최저치",
+   "url": "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 엑스알피(XRP) 가격 하락세가 이어지면서 파생상품 시장에서도 투자자들의 이탈이 가속화하고 있다. 글로벌 주요 디지털자산 거래소 5곳의 XRP 선물 미결제약정 규모가 2년여 만에 최저 수준으로 떨어졌다. 바이낸스와 바이비트에서만 11억달러 이상 감소했다. 12일 온체인 데이터 분석업체 크립토퀀트에 따르면 바이낸스와 바이비트, OKX, 비트파이넥스, 크라켄 등 주요 거래소 5곳의 XRP 미결제약정 규모는 4억1220만달러로 집계됐다. 지난 2024년 11월22일 [...]",
+   "published": "2026-12-13T12:25:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178490?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“반등에 속지 마라”…애널리스트가 경고한 알트코인 ‘BNB·비텐서·지캐시’",
+   "url": "https://www.blockmedia.co.kr/archives/1178490?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 디지털자산 시장이 극단적 공포 국면에 놓인 가운데 주요 알트코인의 추가 하락 가능성이 제기됐다. 시장 분석가 알리 마르티네즈는 바이낸스코인(BNB)과 비텐서(TAO), 지캐시(ZEC)를 지목하며 이들 종목이 주요 기술적 지지선을 이탈한 만큼 매수에 신중해야 한다고 경고했다. 12일 디지털자산 전문매체 코인피디아에 따르면 마르티네즈는 최근 알트코인 시장에서 나타나는 반등이 ‘데드캣 바운스(급락 이후 일시적인 기술적 반등)’에 그칠 수 있다고 [...]",
+   "published": "2026-12-13T11:53:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BNB",
+    "ZEC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "300달러에 사서 10년 넘게 버틴 투자자도 떠났다…비트코인 ‘존버’ 신화 흔들",
+   "url": "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 사상 최장기 약세장에 진입하면서 10년 넘게 자산을 보유해 온 초기 투자자들마저 시장을 떠나고 있다. 억만장자 투자자 마크 큐반은 보유 비트코인의 80%를 처분했고 ‘부자 아빠 가난한 아빠’의 저자 로버트 기요사키도 인공지능(AI)발 암호체계 위협을 이유로 비트코인을 매도했다. 과거에는 가격이 아무리 떨어져도 보유하고 있으면 결국 더 큰 수익으로 돌아온다는 믿음이 비트코인 투자자들을 지탱했다. 그러나 [...]",
+   "published": "2026-12-13T11:05:40+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178315?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인 크라임] 네트워크서 8000억 털어가고 “재미였다”며 돌려준 해커의 정체",
+   "url": "https://www.blockmedia.co.kr/archives/1178315?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] “왜 해킹했냐고? 재미로(For fun).” 2021년 8월10일. 디지털자산 업계가 사상 초유의 해킹 사건으로 발칵 뒤집혔다. 탈중앙화 금융(DeFi·디파이) 프로토콜 폴리네트워크(Poly Network)에서 6억1000만달러(약 8100억원) 상당의 디지털자산이 감쪽같이 사라진 것. 당시 디파이 역사상 최대 규모의 해킹 사건이었다. 그런데 이튿날부터 이해하기 어려운 일이 벌어졌다. 해커가 훔쳐 간 디지털자산을 스스로 돌려주기 시작한 것이다. 해킹 피해를 본 폴리네트워크는 해커에게 [...]",
+   "published": "2026-12-13T10:00:55+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178485?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "60만 BTC 옮기는 양자 공포에도…세일러 “비트코인은 안전하다”",
+   "url": "https://www.blockmedia.co.kr/archives/1178485?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC)의 암호체계를 둘러싼 보안 위협 논란이 확산하는 가운데 마이클 세일러 스트래티지 회장이 기존 암호 기술의 안전성을 재차 강조하고 나섰다. 인공지능(AI)과 양자컴퓨터에 대한 공포가 오히려 새로운 암호 기술 도입을 앞당기고 비트코인 네트워크의 보안성을 강화하는 계기가 될 것이라는 주장이다. 12일(현지시각) 세일러 회장은 엑스(X·옛 트위터)를 통해 “비트코인의 타원곡선 암호체계는 안전하다”며 “현재의 보안성이 유지될 것으로 보는 [...]",
+   "published": "2026-12-13T08:59:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프미디어, 8일간 비트코인 450개 바이낸스로 이체…매도할까",
+   "url": "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 트럼프미디어앤드테크놀로지그룹(TMTG)이 최근 8일간 2144만달러 규모의 비트코인(BTC)을 글로벌 디지털자산 거래소 바이낸스로 이체했다. 이달 초 비트코인 담보대출과 관련해 2500만달러의 추가 증거금 납입 요구(마진콜)를 받은 가운데 주요 비트코인 지갑의 잔액도 39% 넘게 줄었다. 12일(현지시각) 디지털자산 전문매체 코인텔레그래프에 따르면 트럼프미디어는 이날 바이낸스로 비트코인 150개를 추가 이체했다. 지난 4일과 11일 각각 150개를 이체하는 등 최근 8일간 바이낸스로 [...]",
+   "published": "2026-12-13T08:00:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코딩은 이렇게도 한다…AI에 고함치며 게임 만드는 250만 유튜버",
+   "url": "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss",
+   "summary": "“나 정말 화내기 전에 다들 일하러 돌아가!” [블록미디어 명정선 기자] 컴퓨터 앞에 앉은 남성이 마이크에 대고 고함을 지른다. 자동차를 만들고 섬을 개발하라고 지시하더니 작업이 제대로 진행되지 않는다며 재촉한다. 그가 호통을 치는 대상은 사람이 아니다. 인공지능(AI) 에이전트들이다. 유튜브 구독자 250만여 명을 보유한 유명 게임 스트리머 엑스큐씨(xQc·본명 펠릭스 렝기엘)가 AI를 활용한 게임 개발에 나서면서 온라인에서 화제를 모으고 [...]",
+   "published": "2026-12-13T07:29:19+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "바이낸스, 콜드월렛 자산 이전 완료…“양자내성 보안 구축 지속”",
+   "url": "https://www.blockmedia.co.kr/archives/1178496?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 세계 최대 디지털자산 거래소 바이낸스가 양자컴퓨터 시대에 대비한 보안 강화 작업의 일환으로 콜드월렛(오프라인 지갑) 자산의 단계적 이전을 진행하고 있다. 최근 진행한 지갑 재편 작업을 마무리했으며 추가 자산 이전도 예정돼 있다. 12일(현지시각) 바이낸스 공동창업자인 허이 공동 최고경영자(CEO)는 단계적으로 진행 중인 지갑 재편 작업의 최근 일정을 완료했다고 밝혔다. 이번 작업에서는 기존 지갑에 보관된 자산을 [...]",
+   "published": "2026-12-13T07:00:22+00:00",
+   "coverage": 0,
+   "coins": []
+  }
+ },
+ "updated": "2026-12-14 03:33",
+ "feeds_ok": [
+  "Cointelegraph",
+  "Decrypt",
+  "The Block",
+  "CryptoPotato",
+  "Bitcoin Magazine",
+  "블록미디어"
+ ]
+}
