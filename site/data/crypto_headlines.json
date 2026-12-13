@@ -1,13 +1,146 @@
 {
- "updated": "2026-12-13 04:00",
+ "updated": "2026-12-13 10:37",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
   "The Block",
   "CryptoPotato",
-  "Bitcoin Magazine"
+  "Bitcoin Magazine",
+  "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "비트코인 4만8000달러 고비 넘겼지만…현물 매수세는 여전히 부족",
+   "url": "https://www.blockmedia.co.kr/archives/1178447?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T01:22:13+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 채굴 난이도 7.18% 하락…채굴업체 수익성 개선되나",
+   "url": "https://www.blockmedia.co.kr/archives/1178445?utm_source=general&utm_medium=rss",
+   "published": "2026-12-13T00:18:51+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“양자컴퓨터 없이도 내년 비트코인 암호 뚫릴 수도”…핵심 개발자의 경고",
+   "url": "https://www.blockmedia.co.kr/archives/1178442?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T23:14:49+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
+   "url": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/",
+   "published": "2026-12-12T22:42:35+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "소프트뱅크, 스카이볼트 인수 철회…메가스피드 연계 우려",
+   "url": "https://www.blockmedia.co.kr/archives/1178438?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T21:55:16+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "앨리스 황, 메가스피드 퇴사 뒤에도 수개월간 사업 지휘-로이터",
+   "url": "https://www.blockmedia.co.kr/archives/1178435?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T21:45:34+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "트럼프미디어, 일주일 새 바이낸스로 300BTC 이체",
+   "url": "https://www.blockmedia.co.kr/archives/1178433?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T21:25:24+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“젠슨 황, 엔비디아 이끌어선 안 돼”…미 하원 비공개 청문회 후폭풍",
+   "url": "https://www.blockmedia.co.kr/archives/1178431?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T21:20:16+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+   "published": "2026-12-12T21:12:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 비트코인 4만7700달러대 반등…월가는 목표가 하향",
+   "url": "https://www.blockmedia.co.kr/archives/1178428?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T21:07:20+00:00",
+   "coins": [
+    "BTC",
+    "SOL"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "톰 리 “미 기술주 저평가, 내년 반등”…1월 CPI·FOMC가 시험대",
+   "url": "https://www.blockmedia.co.kr/archives/1178426?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T20:36:43+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "‘스테이킹 접고 BTC 담보대출로’…바빌론 방향 전환에 예치금 92% 썰물",
+   "url": "https://www.blockmedia.co.kr/archives/1178424?utm_source=general&utm_medium=rss",
+   "published": "2026-12-12T20:23:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "House Intel Republican Says Jensen Huang Should Not Be Nvidia CEO After Classified Hearing",
+   "url": "https://cryptopotato.com/house-intel-republican-says-jensen-huang-should-not-be-nvidia-ceo-after-classified-hearing/",
+   "published": "2026-12-12T20:06:53+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+   "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+   "published": "2026-12-12T19:01:02+00:00",
+   "coins": [
+    "BTC",
+    "HYPE"
+   ],
+   "coverage": 2
+  },
   {
    "source": "CryptoPotato",
    "title": "Bitcoin Quantum Debate Splits Over Urgency, Signatures, and Old BTC",
@@ -251,144 +384,6 @@
    "published": "2026-12-11T20:16:59+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Ledger finds 7 more apps affected by private key vulnerability",
-   "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T19:59:39+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram",
-   "url": "https://cryptopotato.com/maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram/",
-   "published": "2026-12-11T19:07:27+00:00",
-   "coins": [
-    "USDC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
-   "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
-   "published": "2026-12-11T18:40:20+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-   "published": "2026-12-11T18:39:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Washington Tribunal Sides With Coinbase in Crypto Staking Dispute",
-   "url": "https://cryptopotato.com/washington-tribunal-sides-with-coinbase-in-crypto-staking-dispute/",
-   "published": "2026-12-11T18:15:06+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-   "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-   "published": "2026-12-11T17:51:22+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-   "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:43:44+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Bitcoin’s Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
-   "url": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
-   "published": "2026-12-11T17:30:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-   "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
-   "published": "2026-12-11T17:15:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-   "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-11T17:05:44+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-   "published": "2026-12-11T17:00:11+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Important Ripple News and XRP Price Update: December 11",
-   "url": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-11/",
-   "published": "2026-12-11T16:15:05+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
-   "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
-   "published": "2026-12-11T16:15:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "The Block",
-   "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-   "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-   "published": "2026-12-11T15:39:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
   }
  ]
 }

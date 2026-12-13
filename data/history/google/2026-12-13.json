@@ -229,7 +229,237 @@
      "source": "조선일보"
     }
    ]
+  },
+  "커버드 콜": {
+   "q": "커버드 콜",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "코스피부터 美 AI 광통신까지…ETF 4종 신규 상장",
+     "url": "https://www.newspim.com/news/view/20261211000935",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "[이주의 상장ETF] 코스피·커버드콜·회사채·AI광통신",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003203",
+     "source": "IT조선"
+    },
+    {
+     "title": "美 AI 광통신 ETF 경쟁 가열…신한운용, 마벨·루멘텀에 50% 투자",
+     "url": "https://www.hankyung.com/article/202612102271i",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "핫픽스": {
+   "q": "핫픽스",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 12 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "WoW: Forever Hotfixes - December 11, 2026 — World of Warcraft",
+     "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+     "source": "Blizzard News"
+    },
+    {
+     "title": "World of Warcraft: Forever receives Blizzard hotfix to simplify reputation progression and unlock crafting recipes",
+     "url": "https://karlobag.eu/en/technology/world-of-warcraft-forever-receives-blizzard-hotfix-to-simplify-reputation-progre-8n44c/",
+     "source": "KarloBag.eu"
+    },
+    {
+     "title": "World of Warcraft: Forever's 3 Worst Classes Officially Getting Huge Buffs",
+     "url": "https://opencritic.com/news/41343/world-of-warcraft-forevers-3-worst-classes-officially-getting-huge-buffs",
+     "source": "OpenCritic"
+    }
+   ]
+  },
+  "주한 미군": {
+   "q": "주한 미군",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "'미국이 절대 포기 못한다' 주한미군 분위기 심상치 않다",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449284",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "中 군사력 급팽창에 긴장한 美, 한국 찍었다…무기 정비 거점 추진 [밀리터리+]",
+     "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261210601004",
+     "source": "나우뉴스"
+    },
+    {
+     "title": "주한미군사령관, 한국 '단검'이라는데도 한미 동맹 여전히 굳건하다?",
+     "url": "https://www.pressian.com/pages/articles/2026121116194623905",
+     "source": "프레시안"
+    }
+   ]
+  },
+  "일본원숭이": {
+   "q": "일본원숭이",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "오랑우탄 인형 품에 꼭…아기 원숭이 ’펀치’ 하늘나라로",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261212151233bXC",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "어미 외면에 인형 안고 다닌 아기 원숭이 ‘펀치’, 세상 떠났다",
+     "url": "https://www.donga.com/news/Inter/article/all/20261211/135187483/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘인형 엄마’ 끌어안던 日 아기 원숭이 펀치, 세상 떠났다",
+     "url": "https://www.chosun.com/international/asia/2026/12/12/WYF3MB6TJBA4HIZYDSDRR3DWQQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "삼성 갤럭시 z 시리즈": {
+   "q": "삼성 갤럭시 z 시리즈",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "\"갤럭시Z폴드9, 더 얇아지고 배터리 용량은 늘어난다\"",
+     "url": "https://zdnet.co.kr/view/?no=20261211130020",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "삼성은 생산량을 유출했습니다. 과연 몇 대나 생산할까요? Galaxy Z Fold9?",
+     "url": "https://samsungmagazine.eu/ko/2026/12/08/samsung-fold9-flip9/",
+     "source": "Samsung Magazine"
+    },
+    {
+     "title": "차기 '갤럭시Z 플립9' 셀카 카메라 또 그대로?…8년째 1000만 화소 유지하나",
+     "url": "https://kbench.com/?q=node/283999",
+     "source": "케이벤치"
+    }
+   ]
+  },
+  "배치표": {
+   "q": "배치표",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736749",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "수능 성적 나왔다…성적 분포별 정시 지원 전략은",
+     "url": "https://www.donga.com/news/Society/article/all/20261213/135188702/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "수능 만점 ‘그게 나야’…\"불신의 시대\" 숨지 않은 고3",
+     "url": "https://news.jtbc.co.kr/article/NB12332604",
+     "source": "JTBC"
+    }
+   ]
+  },
+  "불": {
+   "q": "불",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "새벽 광주 고시원서 화재…15명 대피",
+     "url": "https://www.yna.co.kr/view/AKR20261213006800054",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261213082150b4E",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "광주 북구 고시원서 불…15명 대피·인명피해 없어",
+     "url": "https://www.newsis.com/view/NISX20261213_0003906563",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "학교": {
+   "q": "학교",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 12 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "울산 지역 초중고 오늘부터 순차적 겨울 방학",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8736149",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "충북 유·초·중·고 753곳 겨울방학…최장 77일",
+     "url": "https://www.newsis.com/view/NISX20261211_0003904844",
+     "source": "뉴시스"
+    },
+    {
+     "title": "충북 학교 겨울방학 최장 77일-최단 10일…753곳 조사",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778902",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  "김수민 아나운서": {
+   "q": "김수민 아나운서",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 12 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "‘검사♥’ 김수민, 고아성 결혼 발언에 “기혼자 향한 시기질투도 많아” 불편한 심기 [MK★이슈]",
+     "url": "https://www.mk.co.kr/news/entertain/12232790",
+     "source": "매일경제"
+    },
+    {
+     "title": "고아성 “결혼이 인생 목표인 사람과 안 맞아…친한 친구 될 수 없어”",
+     "url": "https://sports.khan.co.kr/article/202612120853003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "김수민 前아나, \"결혼 목표인 사람 불편\" 고아성 소신에 \"이른 결혼에 시기·질투 많아\"",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527975",
+     "source": "iMBC 연예"
+    }
+   ]
+  },
+  "노화": {
+   "q": "노화",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sat, 12 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "같은 초가공식품인데… 요거트 먹으면 ‘느리게’ 늙고 소시지 먹으면 ‘빠르게’ 늙는다",
+     "url": "https://www.donga.com/news/It/article/all/20261211/135180005/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "맛있어서 매일 아침 퍼먹었는데 “노화 느려져”…美 연구진이 발견한 뜻밖의 음식 [헬시타임]",
+     "url": "https://www.sedaily.com/article/20125881",
+     "source": "서울경제"
+    },
+    {
+     "title": "[건강포커스] “초가공 동물성 식품·가당 음료, 생물학적 노화 가속과 연관”",
+     "url": "https://www.koreatimes.com/article/11635085",
+     "source": "미주한국일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-13 04:00"
+ "updated": "2026-12-13 10:37"
 }
