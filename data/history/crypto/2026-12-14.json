@@ -120,7 +120,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
    "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
    "published": "2026-12-12T19:01:02+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "HYPE"
@@ -165,7 +165,7 @@
    "url": "https://cryptopotato.com/bitcoin-etfs-finally-break-painful-streak-but-ethereum-funds-keep-bleeding/",
    "summary": "There was another warning sign for the BTC ETFs as well at the end of the business week.",
    "published": "2026-12-13T16:38:45+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "ETH"
@@ -197,7 +197,7 @@
    "url": "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/",
    "summary": "One analyst warned that whales have \"sold or redisributed\" about 40,000 BTC within a week, another said the bottomed might be near (or here).",
    "published": "2026-12-13T13:20:35+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC",
     "ETH"
@@ -367,7 +367,7 @@
    "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
    "summary": "The Microsoft co-founder didn't really offer any evidence, and no AI lab, agency, or exchange has supported his view so far.",
    "published": "2026-12-12T09:21:13+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -508,9 +508,165 @@
    "published": "2026-12-13T07:00:22+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+   "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+   "published": "2026-12-14T00:02:43+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+   "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+   "published": "2026-12-13T23:16:27+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": {
+   "source": "The Block",
+   "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+   "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+   "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+   "published": "2026-12-13T19:49:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/": {
+   "source": "CryptoPotato",
+   "title": "Optimism Cuts About Half Its Staff, Says Laid-Off OP Labs Engineer",
+   "url": "https://cryptopotato.com/optimism-cuts-about-half-its-staff-says-laid-off-op-labs-engineer/",
+   "summary": "Optimism's ZK proofs for fast withdrawals were two days from going live when the Ethereum Foundation flagged the BN254 curve as insecure.",
+   "published": "2026-12-13T22:44:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/": {
+   "source": "CryptoPotato",
+   "title": "Tokenized Stocks Face New Test in 2027 as Analyst Flags Key Hurdles",
+   "url": "https://cryptopotato.com/tokenized-stocks-face-new-test-in-2027-as-analyst-flags-key-hurdles/",
+   "summary": "Tokenized stocks may need deeper ties to brokers and traditional exchanges before attracting mainstream issuers.",
+   "published": "2026-12-13T20:18:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178590?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 9주 연속 하락 끝 3% 반등…2022년 폭락장 재현 우려도",
+   "url": "https://www.blockmedia.co.kr/archives/1178590?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 9주 연속 하락세를 끊고 10주 만에 주간 상승 마감에 성공했다. 지난 10월 이후 46%에 달하는 낙폭을 기록한 뒤 반등에 나섰지만 과거 비슷한 하락장이 이어졌던 2022년에는 단기 반등 이후 추가로 40% 급락한 전례가 있어 시장의 경계감은 여전하다. 14일(현지시각) 디지털자산 전문매체 코인텔레그래프 등에 따르면 비트코인은 지난주 약 3% 상승하며 9주 연속 이어진 하락세에 [...]",
+   "published": "2026-12-14T00:54:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178587?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 기관 매수에 5100선 회복…코스닥 3%대 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1178587?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 지난주 급락분을 일부 만회하며 5100선에서 상승하고 있다. 금요일 미국 반도체주가 반등한 가운데 기관이 순매수에 나섰다. 코스닥은 외국인과 기관의 매수세에 3%대 강세를 보이고 있다. 14일 한국거래소에 따르면 오전 9시31분 기준 코스피는 전 거래일보다 87.26포인트(1.72%) 오른 5151.58을 기록했다. 지수는 전 거래일보다 98.84포인트(1.95%) 상승한 5163.16에 출발했다. 기관은 917억원어치를 순매수했다. 외국인과 개인은 각각 1166억원, 230억원어치를 [...]",
+   "published": "2026-12-14T00:35:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178535?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 연준이 돌연 금리 인상에 나선 이유…“서비스 물가까지 번졌다”",
+   "url": "https://www.blockmedia.co.kr/archives/1178535?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 연방준비제도(Fed·연준)가 고물가를 일시적인 현상으로 판단했던 기존 입장에서 벗어나 공격적인 긴축 기조로 돌아선 배경에는 인플레이션의 확산에 대한 우려가 자리 잡고 있다. 국제유가 급등과 트럼프 행정부의 관세 정책에서 비롯된 물가 상승 압력이 상품을 넘어 서비스 부문으로 번지고 있기 때문이다. 상품 물가와 달리 서비스 물가는 한번 오르면 쉽게 내려가지 않는 특성이 있어 연준의 긴축 [...]",
+   "published": "2026-12-13T23:51:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178564?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 파생상품 매수세에 4.8만달러 근접…현물 수요는 여전히 부진",
+   "url": "https://www.blockmedia.co.kr/archives/1178564?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 파생상품 시장의 매수세에 힘입어 4만8000달러선에 근접했다. 지난 두 달간 급락한 비트코인이 반등에 나섰지만, 미국 비트코인 현물 상장지수펀드(ETF)에서 자금 유출이 지속되는 등 현물 투자 수요는 여전히 부진하다. 인공지능(AI) 산업의 수익성 논란과 주요국 중앙은행의 긴축 기조도 시장에 부담으로 작용하고 있다. 14일 오전 8시9분 기준 국내 디지털자산(가상자산) 거래소 업비트에서 비트코인은 전날 오전 9시 대비 [...]",
+   "published": "2026-12-13T23:19:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178532?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“美 증시 아직 바닥 아니다”…월가서 나오는 추가 폭락 경고",
+   "url": "https://www.blockmedia.co.kr/archives/1178532?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 뉴욕증시가 고점 대비 10% 가까이 하락했지만 본격적인 반등에 앞서 더 큰 폭의 조정이 필요하다는 분석이 월가에서 나오고 있다. 인공지능(AI) 투자 열풍의 중심에 있는 엔비디아의 불확실성과 미 연방준비제도(Fed·연준)의 추가 금리 인상 전망이 증시를 짓누르는 가운데 투자자들의 투매가 충분히 진행되지 않았다는 지적이다. 13일(현지시각) 블룸버그에 따르면 스탠더드앤드푸어스(S&P)500지수는 지난 10월6일 기록한 사상 최고치보다 10% 가까이 [...]",
+   "published": "2026-12-13T22:56:42+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178529?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 폭락에 주가 76% 추락…트럼프 미디어, 이번엔 핵융합에 베팅",
+   "url": "https://www.blockmedia.co.kr/archives/1178529?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 도널드 트럼프 미국 대통령의 주요 자산인 트럼프 미디어 앤드 테크놀로지 그룹(이하 트럼프 미디어)이 디지털자산 시장 침체와 정치적 위기 속에 핵융합 에너지 사업으로 돌파구를 모색하고 있다. 비트코인(BTC) 가격 폭락으로 담보 대출의 추가 증거금 납부 요구(마진콜)까지 받은 가운데 새로운 성장 동력 확보에 나선 것이다. 내년 미국 의회 주도권을 확보하는 민주당도 트럼프 일가의 사업 거래에 [...]",
+   "published": "2026-12-13T22:34:28+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178526?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "MS 사장 “AI 재앙 터지기 전에 행동해야”…美 의회에 규제 촉구",
+   "url": "https://www.blockmedia.co.kr/archives/1178526?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 마이크로소프트(MS)가 미국 의회에 인공지능(AI) 규제 입법에 속도를 낼 것을 촉구했다. AI를 활용한 사이버 공격이 급증하면서 정부 기관과 기업의 기존 보안 역량으로는 대응하기 어려운 상황에 이르렀다는 판단에서다. 미국이 중국과의 AI 기술 경쟁에서 앞서 나가는 동시에 사회적 안전을 확보하기 위한 법적 장치를 마련해야 한다는 주장이다. 13일(현지시각) 블룸버그에 따르면 브래드 스미스 마이크로소프트 사장은 이날 폭스뉴스에 [...]",
+   "published": "2026-12-13T22:13:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1178523?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움 무너지면 재산 90% 날아가도…부테린 “팔지 않겠다”",
+   "url": "https://www.blockmedia.co.kr/archives/1178523?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비탈릭 부테린 이더리움(ETH) 공동창업자가 인공지능(AI) 발전에 따른 암호체계 붕괴 우려에도 보유 중인 디지털자산을 매도하지 않겠다는 입장을 밝혔다. AI가 이더리움의 보안 체계를 무력화할 경우 자신의 순자산이 90%가량 줄어들 수 있지만 AI를 활용한 보안 기술 발전으로 위기를 극복할 수 있다는 판단에서다. 부테린은 13일(현지시각) 엑스(X·옛 트위터)를 통해 “AI발 사이버 보안 재앙으로 이더리움이 무너지면 내 순자산의 [...]",
+   "published": "2026-12-13T21:54:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인보다 우선주 사들이는 스트래티지…4분기에 20억달러 투입",
+   "url": "https://www.blockmedia.co.kr/archives/1178521?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 세계 최대 비트코인(BTC) 보유 기업인 스트래티지(Strategy)가 비트코인 추가 매입보다 자사 우선주를 되사들이는 데 5배 이상 많은 자금을 투입한 것으로 나타났다. 마이클 세일러 스트래티지 공동창업자 겸 회장이 7주 연속 비트코인 매입을 시사했지만 실제 회사의 자금 운용은 우선주 배당 부담을 줄이는 데 집중되고 있다. 13일(현지시각) 세일러 회장은 엑스(X·옛 트위터)에 스트래티지의 비트코인 매입 이력을 주황색 [...]",
+   "published": "2026-12-13T21:31:36+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1178519?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 옵션시장 ‘패닉’ 진정…하락 베팅 줄었지만 경계감 여전",
+   "url": "https://www.blockmedia.co.kr/archives/1178519?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인(BTC) 옵션시장에서 가격 하락에 대비한 방어적 거래가 줄어들고 있다. 지난달 말 급락 가능성에 대비해 풋옵션 매수에 집중했던 투자자들이 최근에는 상승과 하락 양방향에 고르게 베팅하는 모습이다. 다만 기존에 구축한 하락 방어 포지션은 여전히 높은 수준을 유지하고 있어 투자심리가 본격적으로 회복됐다고 보기는 어렵다는 분석이다. 풋·콜옵션 거래 비율 1대1 회복…공포성 매수 진정 14일 온체인 데이터 [...]",
+   "published": "2026-12-13T21:07:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-14 03:33",
+ "updated": "2026-12-14 10:23",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

@@ -229,7 +229,221 @@
      "source": "서울경제"
     }
    ]
+  },
+  "해군사관학교": {
+   "q": "해군사관학교",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "해군사관학교는 제35회 베트남 학생 정보 올림피아드에서 6개 부문 상을 수상했습니다.",
+     "url": "https://www.vietnam.vn/ko/hoc-vien-hai-quan-dat-6-giai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "박닌특수고등학교 학생들이 ICPC 아시아 다낭 2026 국제 정보학 경진대회에서 두각을 나타냈습니다.",
+     "url": "https://www.vietnam.vn/ko/hoc-sinh-trung-hoc-pho-thong-chuyen-bac-ninh-ghi-dau-an-tai-dau-truong-tin-hoc-quoc-te-icpc-asia-danang-2026",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "하노이 국립대학교 남학생이 정보 올림피아드에서 금메달을 획득했습니다.",
+     "url": "https://www.vietnam.vn/ko/nam-sinh-dai-hoc-quoc-gia-ha-noi-gianh-cup-vang-olympic-tin-hoc",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  "상속세": {
+   "q": "상속세",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 13 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "한국이 ‘세금지옥’ 유럽 이겼다…재산세·상속세 비중 OECD 1위",
+     "url": "https://www.mk.co.kr/news/economy/12233235",
+     "source": "매일경제"
+    },
+    {
+     "title": "'세금 지옥' 한국...재산세·상속세 OECD 3년째 1위",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01722006645678520",
+     "source": "마켓인"
+    },
+    {
+     "title": "韓 재산 세수 비중 3년째 OECD 1위…\"거래세 비중 낮추고 보유세 높여야\"",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907073",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "샌안토니오 대 la 클리퍼스": {
+   "q": "샌안토니오 대 la 클리퍼스",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 13 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "It’s time for Basketball: San Antonio Spurs vs Los Angeles Clippers",
+     "url": "https://www.poundingtherock.com/spurs-discussion-threads/111900/its-time-for-basketball-san-antonio-spurs-vs-los-angeles-clippers",
+     "source": "Pounding The Rock"
+    },
+    {
+     "title": "GAME PREVIEW: 5 Things You Should Know About Clippers vs. Spurs",
+     "url": "https://www.nba.com/clippers/news/clippers-vs-spurs-2026-12-13",
+     "source": "NBA.com"
+    },
+    {
+     "title": "San Antonio plays Los Angeles, aims for 6th straight home win",
+     "url": "https://abcnews.com/Sports/wireStory/san-antonio-plays-los-angeles-aims-6th-straight-138867746",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    }
+   ]
+  },
+  "골드뱅킹": {
+   "q": "골드뱅킹",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 13 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "“올 한해, 믿었던 금에 뒤통수 맞았습니다”…내년엔 반등 가능할까",
+     "url": "https://www.mk.co.kr/news/stock/12233076",
+     "source": "매일경제"
+    },
+    {
+     "title": "금 한돈, 100만원 주고 샀는데 58만원으로 폭락…증권가 점찍은 바닥 시점은",
+     "url": "https://www.etnews.com/20261214000046",
+     "source": "전자신문"
+    },
+    {
+     "title": "\"역대 최악 폭락\"...101만원→59만원, 더 떨어진다는 금값 '이 때' 사라",
+     "url": "https://www.fnnews.com/news/202612140611081555",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "유담": {
+   "q": "유담",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "감사원 \"인천대, 유승민 딸 교수 채용 때 공정성 훼손\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/14/LNSC7VID3RHDZOBI6B7H2SNSCE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "감사원 \"유승민 자녀 교수 임용 과정서 부정청탁\"…유승민 \"정치감사\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/14/2026121409373144293",
+     "source": "머니투데이"
+    },
+    {
+     "title": "감사원, 유승민 딸 교수 임용 과정서 부정 청탁 확인…유승민 \"기획된 정치 보복\"",
+     "url": "https://news.jtbc.co.kr/article/NB12332821",
+     "source": "JTBC"
+    }
+   ]
+  },
+  "박기량": {
+   "q": "박기량",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sun, 13 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "SK ‘득점왕 출신’ 신인 고찬유 빛났다…선두 정관장 꺾고 2연승",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737530",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "'잠실 워니' SK 통산 최다 득점자 우뚝…SK, 선두 정관장 격파(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261213038451007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[사진]치어리더 박기량,'미소가 아름다워'",
+     "url": "https://www.chosun.com/sports/sports_photo/2026/12/13/MM3GIZLCGY2WGMLFGQ4TANRYMQ/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "수도권 광역급행철도": {
+   "q": "수도권 광역급행철도",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "중부권 동서횡단철도 국가계획안 반영 (이 와중에 탕정 84㎡ 8.50억 신고가, 아산 중위의 2.7배",
+     "url": "https://contents.premium.naver.com/plaform/bg/contents/261213222614757lh",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "서산~울진 99분 단축…중부권 동서횡단철도 ‘7조3000억 사업’ 조기 착공 전략 나왔다",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=357290",
+     "source": "녹색경제신문"
+    },
+    {
+     "title": "'기흥~오산 분당선 연장' 5차 철도망 반영…與손명수 \"추진 박차\"",
+     "url": "https://www.mt.co.kr/politics/2026/12/13/2026121311402973159",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "변호사": {
+   "q": "변호사",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 13 Dec 2026 15:30:00 -0800",
+   "news": []
+  },
+  "전원주": {
+   "q": "전원주",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 13 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "\"돈밖에 모른다고 욕먹었는데\"...연예계 대표 '짠순이' 전원주의 파격 변신",
+     "url": "https://www.fnnews.com/news/202612111618086299",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "'휘청' 부축받던 전원주 근황...\"펑펑 누리고 사셔라\" 누리꾼 응원",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120714002011115",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘출연료 갈등’ 전원주, 5개월만 유튜브 복귀..채널명 바꾸고 AI 손잡았다 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/10/MYYDQMTDGI4TQOLGMU2TIMBWMM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "맥스 할로웨이": {
+   "q": "맥스 할로웨이",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 13 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "‘파격 결단’ 맥그리거 “다시 싸우자” 제안에도 거절…“타이틀전 뛰고 싶다” 할로웨이 공언",
+     "url": "https://isplus.com/article/view/isp202612130022",
+     "source": "일간스포츠"
+    },
+    {
+     "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=851501",
+     "source": "제민일보"
+    },
+    {
+     "title": "페레이라, 파블로비치 제압…UFC 헤비급 첫 승 신고",
+     "url": "https://www.newsis.com/view/NISX20261213_0003906921",
+     "source": "뉴시스"
+    }
+   ]
   }
  },
- "updated": "2026-12-14 03:33"
+ "updated": "2026-12-14 10:23"
 }
