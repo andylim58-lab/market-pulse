@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15 06:35",
+ "market_note": "비트코인은 15일 새벽(한국시간) 4만 6,800달러 선으로 밀렸고, 공포·탐욕 지수는 6(극도의 공포)이에요. 전체 시가총액은 약 1.71조 달러, 비트코인 점유율은 약 55.1%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "비트코인, 10주 만의 주간 상승 뒤 4만 7,000달러 아래로",
+   "title_en": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+   "summary": [
+    "비트코인은 9주 연속 하락을 끊은 직후인 15일 새벽(한국시간) 약 4만 6,824달러로 24시간 전보다 1.4% 내렸고, 코인 시장 청산액은 1억 7,700만 달러를 넘었어요.",
+    "같은 시간 미국 증시는 올랐으며, 시장은 무역 휴전 연장이 논의될 것으로 예상되는 미·중 정상회담을 앞두고 있어요."
+   ],
+   "why": "증시가 올라도 코인이 따라가지 못해, 투자 심리 회복을 말하기는 아직 이릅니다.",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
+   "published": "2026-12-14T17:27:00+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "스트래티지, 비트코인 500개 추가 매수… 우선주 환매 한도는 50억 달러로",
+   "title_en": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+   "summary": [
+    "스트래티지가 지난주 약 2,380만 달러로 비트코인 500개를 더 사 보유량이 85만 3,500개가 됐어요.",
+    "같은 기간 우선주 STRC 환매에는 매수액의 약 13배인 3억 720만 달러를 썼고, 환매 승인 한도는 50억 달러로 늘렸어요."
+   ],
+   "why": "최대 상장 보유사의 자금이 추가 매수보다 주가·배당 구조 방어에 더 쓰이고 있어, 기업발 매수세를 크게 기대하기 어려워요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion",
+   "published": "2026-12-14T13:22:00+00:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "양자 위협에 일주일 새 300억 달러 넘는 비트코인이 주소 이동",
+   "title_en": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "summary": [
+    "체이널리시스 분석에 따르면 약 일주일 동안 300억 달러가 넘는 비트코인이 양자 공격에 취약한 주소에서 빠져나갔고, 취약 주소의 비중은 35.9%에서 33%로 낮아졌어요.",
+    "거래소와 금융기관이 이동을 주도했으며, 10년 넘게 움직이지 않던 물량도 약 10억 달러 포함됐어요."
+   ],
+   "why": "오래된 지갑의 이동이 곧 매도는 아니지만, 보안 신뢰가 가격과 직결되는 국면이라 거래소·지갑 업체의 대응이 중요해졌어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+   "published": "2026-12-14T02:25:00+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "하드웨어 지갑 트레저, 배송업체발 고객정보 유출 11만 4,000명으로 확대",
+   "title_en": "Trezor shipping partner leak widens to include 114,000 customers",
+   "summary": [
+    "트레저는 배송 협력사 스클라돈에서 고객 11만 4,133명의 주문 정보가 추가로 유출됐다고 밝혔고, 이름·연락처·배송 주소 등이 포함됐어요.",
+    "이 중 10만 3,964건은 대부분 2021년 주문으로, 삭제하거나 익명화했어야 할 기록이 남아 있었던 것이 문제였어요."
+   ],
+   "why": "협력사의 데이터 보관 실수가 브랜드 신뢰를 흔들 수 있어, 마케팅·커머스에서도 위탁업체의 파기 관리를 점검해야 합니다.",
+   "coins": [],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151",
+   "published": "2026-12-14T15:23:00+00:00",
+   "coverage": 3,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "케이뱅크, 일본 SBI와 스테이블코인 한일 송금 추진",
+   "title_en": "South Korea's Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+   "summary": [
+    "국내 보도에 따르면 케이뱅크는 SBI홀딩스와 업무협약을 맺고 엔화 스테이블코인 JPYSC 등을 활용한 한일 송금 체계를 검토해요.",
+    "며칠 걸리는 해외 송금을 몇 초에서 몇 분으로 줄이고 수수료를 낮추는 것이 목표이며, 출시 일정은 공개되지 않았어요."
+   ],
+   "why": "업비트 제휴은행이 스테이블코인 결제 실험에 나선 만큼, 국내 금융권의 제도 논의와 관련 서비스 마케팅을 지켜볼 만해요.",
+   "coins": [],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "published": "2026-12-14T07:26:00+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  }
+ ]
+}
