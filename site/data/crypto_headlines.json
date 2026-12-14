@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 10:23",
+ "updated": "2026-12-14 18:12",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,192 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "[속보] 한은, KRX금시장에서 350킬로 금지금 매입",
+   "url": "https://www.blockmedia.co.kr/archives/1178778?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T09:06:15+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "이더스캔도 뚫렸다…마이크로소프트 취약점 2종 악용에 서버 침해",
+   "url": "https://www.blockmedia.co.kr/archives/1178743?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T08:30:17+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "AI Could Destroy 90% of Vitalik’s Net Worth if Ethereum Breaks, but He’s Not Selling",
+   "url": "https://cryptopotato.com/ai-could-destroy-90-of-vitaliks-net-worth-if-ethereum-breaks-but-hes-not-selling/",
+   "published": "2026-12-14T08:18:39+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Crypto app Bamboo halts withdrawals after voluntary administration; $18.4 million in user funds at stake",
+   "url": "https://www.theblock.co/news/business/2026-12-14-bamboo-halts-withdrawals-455095",
+   "published": "2026-12-14T08:18:02+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+   "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T08:13:59+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "‘모두의 AI’ 드디어 나온다…15일 출시, 전화로 묻고 KTX 예매도 가능",
+   "url": "https://www.blockmedia.co.kr/archives/1178755?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T07:51:25+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "머스크 “인류 이미 AI 특이점 진입…15년 내 로봇 수십억대 보급”",
+   "url": "https://www.blockmedia.co.kr/archives/1178728?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T07:48:46+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+   "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T07:36:02+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "66% 폭등했던 ‘양자내성 코인’의 추락…한 달 수수료 수익 1000원대",
+   "url": "https://www.blockmedia.co.kr/archives/1178731?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T07:30:48+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Pi Network’s PI Pumps 15% With No Clear Catalyst: What We Know and What We Don’t",
+   "url": "https://cryptopotato.com/pi-networks-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-dont/",
+   "published": "2026-12-14T07:30:13+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+   "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+   "published": "2026-12-14T07:26:27+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "모건스탠리 “미 연준, 내년 1·3·4월 연속 금리 인상 나설 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1178722?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T07:14:32+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "인스타·페북·뮤즈 동시 접속 장애…메타 “복구 위해 신속 대응”",
+   "url": "https://www.blockmedia.co.kr/archives/1178738?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T07:11:07+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces Another Big Week: 5 Events That Could Move Crypto Markets (Dec 14-18)",
+   "url": "https://cryptopotato.com/bitcoin-faces-another-big-week-5-events-that-could-move-crypto-markets-dec-14-18/",
+   "published": "2026-12-14T07:01:12+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 외인 매도세에도 5100선 회복…코스닥 3.71% 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1178720?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T06:45:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[양자내성 전쟁②] 이더리움은 ‘전시 체제’…알트코인, 양자내성 전환 속도전",
+   "url": "https://www.blockmedia.co.kr/archives/1178699?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T06:28:35+00:00",
+   "coins": [
+    "BNB",
+    "BTC",
+    "ETH",
+    "SOL",
+    "SUI"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[양자내성 전쟁①] 비트코인, 긴급 소프트포크 논의 본격화…암호체계 전환 방안 잇따라 등장",
+   "url": "https://www.blockmedia.co.kr/archives/1178686?utm_source=general&utm_medium=rss",
+   "published": "2026-12-14T06:25:21+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "XRP ETFs See Biggest Outflows Since January as SOL Funds Extend Red Streak",
+   "url": "https://cryptopotato.com/xrp-etfs-see-biggest-outflows-since-january-as-sol-funds-extend-red-streak/",
+   "published": "2026-12-14T05:08:40+00:00",
+   "coins": [
+    "SOL",
+    "XRP"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+   "url": "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
+   "published": "2026-12-14T04:34:37+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+   "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-14T02:25:13+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
   {
    "source": "블록미디어",
    "title": "비트코인, 9주 연속 하락 끝 3% 반등…2022년 폭락장 재현 우려도",
@@ -148,7 +334,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -168,7 +354,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 2
   },
   {
    "source": "The Block",
@@ -201,198 +387,6 @@
     "ETH"
    ],
    "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-   "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-   "published": "2026-12-13T15:01:03+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "ZEC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Nvidia Just Erased Nearly $3 Trillion Despite Explosive Growth: What Is Going On?",
-   "url": "https://cryptopotato.com/nvidia-just-erased-nearly-3-trillion-despite-explosive-growth-what-is-going-on/",
-   "published": "2026-12-13T14:55:42+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T14:25:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 역사적 저평가 구간 진입…5만1700달러 회복이 관건",
-   "url": "https://www.blockmedia.co.kr/archives/1178488?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T14:23:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "라이트코인 한 달 22% 급락했는데…고래 지갑은 180개 늘었다",
-   "url": "https://www.blockmedia.co.kr/archives/1178502?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T13:28:28+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Whales Shed Nearly $2B as Analysts Split on Whether the Bottom Is In",
-   "url": "https://cryptopotato.com/bitcoin-whales-shed-nearly-2b-as-analysts-split-on-whether-the-bottom-is-in/",
-   "published": "2026-12-13T13:20:35+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "XRP 선물 미결제약정 74% 급감…2년 만에 최저치",
-   "url": "https://www.blockmedia.co.kr/archives/1178500?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T12:25:38+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-   "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T12:15:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "“반등에 속지 마라”…애널리스트가 경고한 알트코인 ‘BNB·비텐서·지캐시’",
-   "url": "https://www.blockmedia.co.kr/archives/1178490?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T11:53:30+00:00",
-   "coins": [
-    "BNB",
-    "ZEC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum’s Exit Queue Is 3.6 Times Its Entry Queue as 1.47M ETH Waits to Leave",
-   "url": "https://cryptopotato.com/ethereums-exit-queue-is-3-6-times-its-entry-queue-as-1-47m-eth-waits-to-leave/",
-   "published": "2026-12-13T11:42:29+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "300달러에 사서 10년 넘게 버틴 투자자도 떠났다…비트코인 ‘존버’ 신화 흔들",
-   "url": "https://www.blockmedia.co.kr/archives/1178506?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T11:05:40+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-   "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T10:11:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[코인 크라임] 네트워크서 8000억 털어가고 “재미였다”며 돌려준 해커의 정체",
-   "url": "https://www.blockmedia.co.kr/archives/1178315?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T10:00:55+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch",
-   "url": "https://cryptopotato.com/pi-networks-pi-continues-to-defy-market-sluggishness-btc-taps-48k-weekend-watch/",
-   "published": "2026-12-13T09:58:54+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "60만 BTC 옮기는 양자 공포에도…세일러 “비트코인은 안전하다”",
-   "url": "https://www.blockmedia.co.kr/archives/1178485?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T08:59:57+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Mining Difficulty Falls 7.18%, but Miner Pay Is Still Near Record Lows",
-   "url": "https://cryptopotato.com/bitcoin-mining-difficulty-falls-7-18-but-miner-pay-is-still-near-record-lows/",
-   "published": "2026-12-13T08:37:05+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
-   "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
-   "published": "2026-12-13T08:09:41+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프미디어, 8일간 비트코인 450개 바이낸스로 이체…매도할까",
-   "url": "https://www.blockmedia.co.kr/archives/1178482?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T08:00:10+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "코딩은 이렇게도 한다…AI에 고함치며 게임 만드는 250만 유튜버",
-   "url": "https://www.blockmedia.co.kr/archives/1178472?utm_source=general&utm_medium=rss",
-   "published": "2026-12-13T07:29:19+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-   "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-13T07:07:00+00:00",
-   "coins": [
-    "SOL"
-   ],
-   "coverage": 1
   }
  ]
 }

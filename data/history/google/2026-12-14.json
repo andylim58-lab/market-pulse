@@ -443,7 +443,237 @@
      "source": "뉴시스"
     }
    ]
+  },
+  "mbc 가요대제전": {
+   "q": "mbc 가요대제전",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "MBC 가요대제전, 37팀 출연…민호·카리나·도훈 MC",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907896",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[NOTICE] LNGSHOT 261218 KBS 가요대축제 글로벌 페스",
+     "url": "https://weverse.io/lngshot/notice/41812?hl=ko",
+     "source": "Weverse"
+    },
+    {
+     "title": "카리나, 첫 연말 가요제 MC…에스파·아이브→스키즈 `MBC 가요대제전` 출격",
+     "url": "https://mydaily.co.kr/page/view/2026121408062245340",
+     "source": "마이데일리"
+    }
+   ]
+  },
+  "녹십자": {
+   "q": "녹십자",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 13 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "\"XX새끼! X새끼!\"...녹십자MS 대표, 직원에 욕설·폭언 논란",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612141523193289",
+     "source": "YTN"
+    },
+    {
+     "title": "GC녹십자엠에스 대표 폭언 의혹…그룹 \"사실관계 확인 후 조치\"",
+     "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121415565860963",
+     "source": "머니투데이"
+    },
+    {
+     "title": "GC녹십자, 계열사 논란에 즉각 그룹 차원 대응…임직원 보호·조직문화 개선",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317672",
+     "source": "스트레이트뉴스"
+    }
+   ]
+  },
+  "우지원": {
+   "q": "우지원",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Sun, 13 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "title": "우지원, 둘째 딸 한예종 합격…'미코 진' 첫째 딸 이어 '경사'",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/14/2026121416212798209",
+     "source": "머니투데이"
+    },
+    {
+     "title": "‘첫째 딸 미코’ 우지원, 둘째 딸은 한예종 무용원 합격",
+     "url": "https://www.donga.com/news/Culture/article/all/20261214/135195931/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907818",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "서울특별시": {
+   "q": "서울특별시",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "title": "연도별 시유지 현황 [2025년]",
+     "url": "https://news.seoul.go.kr/gov/archives/582492",
+     "source": "분야별 정보"
+    },
+    {
+     "title": "물재생센터 채수확대지점 수질검사 결과(2026년11월)",
+     "url": "https://news.seoul.go.kr/env/archives/571815",
+     "source": "분야별 정보"
+    },
+    {
+     "title": "“분양 안 되면 LH가 사준다는데”…건설사들이 당장 삽 못 뜨는 이유",
+     "url": "https://www.mk.co.kr/news/realestate/12233660",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "바이올린": {
+   "q": "바이올린",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 23:20:00 -0800",
+   "news": [
+    {
+     "title": "바이올린·피아노 선율이 전하는 겨울 서정",
+     "url": "https://www.mdilbo.com/detail/EHdc4G/761381",
+     "source": "무등일보"
+    },
+    {
+     "title": "바이올린 케이스는 반입 안 된다?…항공사 ’55cm 규정’ 시끌",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261214111417euR",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "김혜령 바이올린 리사이틀...음악에 회화가 함께 공명한다",
+     "url": "https://www.kbsm.net/news/view.php?idx=545920",
+     "source": "경북신문"
+    }
+   ]
+  },
+  "김어준": {
+   "q": "김어준",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 13 Dec 2026 23:00:00 -0800",
+   "news": [
+    {
+     "title": "'산타 카리나'보다 더 봤다고?…토스트 알바생에 열광하더니 [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612136642i",
+     "source": "한국경제"
+    },
+    {
+     "title": "이삭토스트에 이순채 있다면 파리바게뜨엔 ‘사위’가 있다? [잇슈#태그]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737993",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "‘이삭토스트의 기적’…“알바님, 감사합니다” 전국 800여 매장 ‘들썩’",
+     "url": "https://www.munhwa.com/article/11638301",
+     "source": "문화일보"
+    }
+   ]
+  },
+  "성심당": {
+   "q": "성심당",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sun, 13 Dec 2026 22:50:00 -0800",
+   "news": [
+    {
+     "title": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450",
+     "source": "충청매일"
+    },
+    {
+     "title": "윤원옥 대전 중구의회 의장, 희망나눔캠페인 성금 기탁",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117438",
+     "source": "충청매일"
+    },
+    {
+     "title": "안동시어린이집연합회, `이웃돕기 성금 1천370여만 원 기부`",
+     "url": "https://www.imaeil.com/page/view/2026121312112028318",
+     "source": "매일신문"
+    }
+   ]
+  },
+  "배치표": {
+   "q": "배치표",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 13 Dec 2026 22:50:00 -0800",
+   "news": [
+    {
+     "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737057",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "정시, '상아탑'을 향한 또 하나의 도전",
+     "url": "https://www.yna.co.kr/view/PYH20261213070000013",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대입 묘수 찾아… 빼곡한 간절함",
+     "url": "https://www.chosun.com/national/national_general/2026/12/14/H54IX4KDERCRTBPZRSAY33A3OM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "무명전설": {
+   "q": "무명전설",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 13 Dec 2026 22:50:00 -0800",
+   "news": [
+    {
+     "title": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
+     "url": "https://www.ytn.co.kr/_ln/0117_202612141000540302",
+     "source": "YTN"
+    },
+    {
+     "title": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
+     "url": "https://www.yna.co.kr/view/AKR20261214033400005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘무명전설2’ 내년 1월 26일 첫 방송…남진·주현미·설운도 심사위원 합류",
+     "url": "https://www.viva100.com/article/20261214500494",
+     "source": "브릿지경제"
+    }
+   ]
+  },
+  "조영수": {
+   "q": "조영수",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 13 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[Y현장] \"올하트 쉽게 못 받는다\"…문턱 높인 '미스터트롯4'의 자신감",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612141253413217",
+     "source": "YTN"
+    },
+    {
+     "title": "미스터트롯4 \"임영웅·안성훈·김용빈 이을 육각형 인재 찾는다\"",
+     "url": "https://www.yna.co.kr/view/AKR20261214091400005",
+     "source": "연합뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-14 10:23"
+ "updated": "2026-12-14 18:12"
 }
