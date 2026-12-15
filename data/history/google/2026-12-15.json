@@ -213,7 +213,237 @@
      "source": "일간투데이"
     }
    ]
+  },
+  "화순전남대학교병원": {
+   "q": "화순전남대학교병원",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 14 Dec 2026 22:00:00 -0800",
+   "news": [
+    {
+     "title": "상급종합병원 지정 탈락 ‘후폭풍’…수가·지원금 등 경영 직격탄",
+     "url": "http://www.whosaeng.com/176170",
+     "source": "후생신보"
+    },
+    {
+     "title": "﻿고신대복음병원 “상급종병 탈락 아니다” 진화",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=943646",
+     "source": "데일리메디"
+    },
+    {
+     "title": "상급종합병원 간판에 걸린 병원 경영…중증진료 투자한 병원들 촉각",
+     "url": "https://www.medigatenews.com/news/3193173381",
+     "source": "MEDI:GATE NEWS"
+    }
+   ]
+  },
+  "갈등": {
+   "q": "갈등",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 14 Dec 2026 21:40:00 -0800",
+   "news": [
+    {
+     "title": "'배달 오토바이 출입 거부' 청담동 아파트서 라이더 분신 시도",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10000704_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "'출입금지 논란' 청담 아파트서 배달기사 분신 시도…병원 이송",
+     "url": "https://www.mt.co.kr/society/2026/12/15/2026121514335340808",
+     "source": "머니투데이"
+    },
+    {
+     "title": "음식은 받고 바이크는 막고…갑질 논란 아파트, 이젠 ‘초소’까지",
+     "url": "https://news.jtbc.co.kr/article/NB12333072",
+     "source": "JTBC"
+    }
+   ]
+  },
+  "케일라 해리슨": {
+   "q": "케일라 해리슨",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 14 Dec 2026 21:00:00 -0800",
+   "news": [
+    {
+     "title": "팔 부러진 선수 앞 ‘조롱 세리머니’ 논란…“패배·부상 기뻐한 것 아냐” UFC 챔피언 해명",
+     "url": "https://isplus.com/article/view/isp202612150015",
+     "source": "일간스포츠"
+    },
+    {
+     "title": "오른팔 '뚝' 부러지는 소리까지 생중계…UFC 女 경기 충격적인 장면, 시청자도 놀랐다→미셸 몬태규 9전 전승 질주, 해설위원도 \"듣기 힘들었다\"",
+     "url": "https://www.xportsnews.com/article/2228736",
+     "source": "www.xportsnews.com"
+    },
+    {
+     "title": "‘경악’ 경기 도중 팔이 부러졌다…‘항복’도 못 하게 한 몬태규, UFC서 잔혹한 승리로 강렬 인상",
+     "url": "https://isplus.com/article/view/isp202612130085",
+     "source": "일간스포츠"
+    }
+   ]
+  },
+  "박성광": {
+   "q": "박성광",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 14 Dec 2026 20:50:00 -0800",
+   "news": [
+    {
+     "title": "'이혼설' 부인 이솔이 \"박성광 함께 여행 가고파, 그런 날 올까\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121507411128537",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'박성광♥' 이솔이, 부부 여행에 의미심장 \"과연 그럴 날이 올까\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908975",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'이혼설 부인' 이솔이, 의미심장..\"남편 박성광과 그런 날 올까\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/HA4DMMJSMM2WCOJRGA2TOZLGHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "삼성물산": {
+   "q": "삼성물산",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 14 Dec 2026 20:50:00 -0800",
+   "news": [
+    {
+     "title": "흥국證 \"삼성물산, 건설·바이오 실적 호조…저평가 여전해\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003908864",
+     "source": "뉴시스"
+    },
+    {
+     "title": "[리포트 브리핑]삼성물산, '2차 리레이팅을 위한 준비' 목표가 420,000원 - 흥국증권",
+     "url": "https://www.newspim.com/news/view/20261215000168",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "[특징주] 삼성물산, 증권가 ‘저평가’ 평가에도 4%대 약세",
+     "url": "https://www.etoday.co.kr/news/view/2660946",
+     "source": "이투데이"
+    }
+   ]
+  },
+  "엔제리너스": {
+   "q": "엔제리너스",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 14 Dec 2026 20:20:00 -0800",
+   "news": [
+    {
+     "title": "내국인 매출 주춤에도 올리브영, 스벅 떠난 자리 꿰찼다",
+     "url": "https://www.mt.co.kr/living/2026/12/15/2026121513311176527",
+     "source": "머니투데이"
+    },
+    {
+     "title": "저가에 치이고 뷰티에 밀리고…1세대 커피 ’수난시대’ By EBN",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2209973",
+     "source": "Investing.com 한국어"
+    },
+    {
+     "title": "24년 만에 문 닫은 스타벅스 광화문점…올리브영 들어선다",
+     "url": "https://www.donga.com/news/Economy/article/all/20261215/135201595/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "백화점": {
+   "q": "백화점",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 14 Dec 2026 20:10:00 -0800",
+   "news": [
+    {
+     "title": "신세계백화점, 한국유통대상 '대규모점포 안전 유공' 수상",
+     "url": "https://www.yna.co.kr/view/AKR20261215114100030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'글로벌 스낵' 해송식품 유통대상 동탑산업훈장",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909513",
+     "source": "뉴시스"
+    },
+    {
+     "title": "해송식품·아로마라이프, 유통산업 발전 훈장·표창받아",
+     "url": "https://stock.mk.co.kr/news/view/1217487",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  "부천시": {
+   "q": "부천시",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 14 Dec 2026 20:10:00 -0800",
+   "news": [
+    {
+     "title": "의왕시, 소규모 주거용 위반건축물 18개월 한시 양성화 접수",
+     "url": "https://www.kyeonggi.com/article/20261215580214",
+     "source": "경기일보"
+    },
+    {
+     "title": "사용승인 못 받은 주택에 기회…부천시, 위반건축물 한시적 양성화",
+     "url": "https://www.mt.co.kr/policy/2026/12/15/2026121514555963360",
+     "source": "머니투데이"
+    },
+    {
+     "title": "길종성-김보경-손동숙-원종범 고양시의원 자유발언, ‘낭중지추’",
+     "url": "https://m.ekn.kr/view.php?key=20261215021463434",
+     "source": "에너지경제신문"
+    }
+   ]
+  },
+  "호랑이": {
+   "q": "호랑이",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 14 Dec 2026 19:50:00 -0800",
+   "news": [
+    {
+     "title": "식인호랑이 잡으러 코끼리까지 출동… 발칵 뒤집어진 인도",
+     "url": "https://www.chosun.com/culture-life/2026/12/14/W4WKRESUVBBWHJPESPRAL33QLY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "동물원 탈출한 인도 ‘살인 호랑이’…8일 만에 극적 생포 [잇슈 SNS]",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738780",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[영상] 인도 '살인 호랑이' 8일 만에 생포…\"평생 재활센터서 지낼 것\"",
+     "url": "https://www.yna.co.kr/view/MYH20261214013800704",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "데이비드 베이커": {
+   "q": "데이비드 베이커",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 14 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "노벨화학상 교수도 AI 검증에 사과…“일부 데이터 인위적 생성”",
+     "url": "https://www.hani.co.kr/arti/science/science_general/1292032.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
+     "url": "https://news.hada.io/topic?id=38869",
+     "source": "GeekNews"
+    },
+    {
+     "title": "[연구·신뢰] 난수와 일치한 논문 500편…‘해외 연구’ 광고 믿을까",
+     "url": "https://www.coinreaders.com/278360",
+     "source": "코인리더스"
+    }
+   ]
   }
  },
- "updated": "2026-12-15 05:06"
+ "updated": "2026-12-15 16:07"
 }
