@@ -229,7 +229,237 @@
      "source": "국제뉴스"
     }
    ]
+  },
+  "김준호": {
+   "q": "김준호",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "김준호, 子 출산 앞두고 큰일 날 뻔..“조카들 놀아주다 머리로 넘어져” (기유TV)",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/15/ME4GCNJRGAYDGNTBMQZGMNDDGU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "김준호♥김지민, 출산 두 달 앞두고 친정 KBS 나들이…김종국에 ‘임신 꿀팁’ 전수",
+     "url": "https://www.sedaily.com/article/20126920",
+     "source": "서울경제"
+    },
+    {
+     "title": "김준호, 내기 골프 논란→‘1박 2일’ 하차 7년 만에 ‘깜짝’ (옥문아)",
+     "url": "https://sports.donga.com/ent/article/all/20261215/135204032/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  "정성호": {
+   "q": "정성호",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "경기도 내년 장기요양비 부담 1조원 전망…추미애 \"국비 투입을\"",
+     "url": "https://www.yna.co.kr/view/AKR20261215165900061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "경기도 열린도지사실",
+     "url": "https://www.gg.go.kr/governor/user/governor/TB00000026/BR00000125?currentPage=1",
+     "source": "경기도청"
+    },
+    {
+     "title": "9개월치 급여에 70% 수당까지…의회 예산 축소로 드러난 경기도 재정의 벼랑 끝",
+     "url": "https://www.kyeonggi.com/article/20261215580097",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "정수빈": {
+   "q": "정수빈",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "18년 원클럽맨에게 들이댄 '가두리 시장 논리'…두산, 페어플레이어 정수빈에 그러면 안 된다",
+     "url": "https://www.maniareport.com/view.php?ud=20261215080034577691b55a0d56_19",
+     "source": "마니아타임즈"
+    },
+    {
+     "title": "FA 정수빈은 골든글러브 시상식에서 왜 그런말을 했을까…두산 협상 테이블의 온도 차",
+     "url": "https://sports.khan.co.kr/article/202612101532003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "정수빈도 당혹스러운 겨울, 이 시기에 '무소속'이라니 \"어떻게 돼 있을 줄… 생각보다 안 되고 있어\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024337",
+     "source": "SPOTV NEWS"
+    }
+   ]
+  },
+  "vix": {
+   "q": "vix",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
+     "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "Buyer Spends More Than $220,000 on 'Armageddon' VIX Calls on Quiet Friday",
+     "url": "https://www.tradingview.com/news/binance_news:413cf69db094b:0-buyer-spends-more-than-220-000-on-armageddon-vix-calls-on-quiet-friday/",
+     "source": "TradingView"
+    },
+    {
+     "title": "The 'VIX' just did something it hasn't done in 40 years",
+     "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+     "source": "CNBC"
+    }
+   ]
+  },
+  "종합부동산세": {
+   "q": "종합부동산세",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 15 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "종부세 피하려 친인척에 법인 아파트 명의신탁… 대표 등 2명 송치",
+     "url": "https://www.segye.com/newsView/20261215504185",
+     "source": "세계일보"
+    },
+    {
+     "title": "종합부동산세 줄이려 친척에게 부동산 명의신탁한 40대 송치",
+     "url": "https://www.yna.co.kr/view/AKR20261215061700053",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "대구성서경찰서, 종부세 줄이기 위해 법인 부동산 명의신탁한 법인대표 등 2명 검거",
+     "url": "https://www.lawissue.co.kr/view.php?ud=2026121510010961289a8c8bf58f_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  "다우 존스 산업평균지수": {
+   "q": "다우 존스 산업평균지수",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "뉴욕증시, 긴축 우려에 하락…엔비디아 고점 대비 반토막(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216011251072",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "AI 수익성 우려·금리 인상 부담에 주가 약세",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01446486645679176",
+     "source": "마켓인"
+    },
+    {
+     "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…오라클 깜짝 실적에도 '불안'",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894696",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  "관리종목": {
+   "q": "관리종목",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 15 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
+     "source": "뉴스웨이"
+    },
+    {
+     "title": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
+     "url": "https://www.newskr.kr/news/articleView.html?idxno=108828",
+     "source": "센트럴경제"
+    },
+    {
+     "title": "자금 조달 줄줄이 무산된 더코디…수십억에 대주주 변경?",
+     "url": "https://www.sedaily.com/article/20125211",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "이해욱": {
+   "q": "이해욱",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 15 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8739801",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
+     "source": "마켓인"
+    },
+    {
+     "title": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449395",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  "kt": {
+   "q": "kt",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 15 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "AI Assistant Handles Calls, Chats, TV and Train Bookings",
+     "url": "https://dbr.donga.com/kfocus/view/en/article_no/4162",
+     "source": "동아비즈니스리뷰"
+    },
+    {
+     "title": "Fluent Responses, but Failing Context: How Was the First Day of \"Modu AI\"?",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008894594",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "“Pickle to Launch a Subscription Model Next Year ... Confident in the Edge Only a Startup Can Offer”",
+     "url": "https://www.mk.co.kr/en/it/12234816",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "schd": {
+   "q": "schd",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "title": "Why Selling SCHD Before Year-End Gets Expensive",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-selling-schd-end-gets-132508637.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street’s AI Obsession to Thank.",
+     "url": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "SCHD Has Lost The Juice (Rating Downgrade) (NYSEARCA:SCHD)",
+     "url": "https://seekingalpha.com/article/4977715-schd-has-lost-the-juice-rating-downgrade",
+     "source": "Seeking Alpha"
+    }
+   ]
   }
  },
- "updated": "2026-12-16 00:10"
+ "updated": "2026-12-16 08:54"
 }
