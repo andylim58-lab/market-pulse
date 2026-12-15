@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16 06:40",
+ "market_note": "16일 0시(한국시간) 기준 비트코인은 약 4만 4,855달러(24시간 -4.2%), 전체 시가총액은 약 1.65조 달러(-3.7%), 공포·탐욕 지수는 5(극도의 공포)예요.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "비트코인 4만 4,000달러 안팎까지 급락… ETF서 2.9억 달러 이탈",
+   "title_en": "Bitcoin Price Drops to $43,629 Overnight as Spot Bitcoin ETFs Shed $289 Million Monday",
+   "summary": [
+    "비트코인은 현지시간 15일 새벽 4만 3,629달러 선까지 밀려 지난주 상승분을 모두 반납했어요.",
+    "14일 미국 현물 비트코인 ETF에서는 2억 8,900만 달러가 순유출됐고, 매파적인 연준 전망과 증시 약세, 연말 절세 매도가 원인으로 꼽혀요."
+   ],
+   "why": "공포·탐욕 지수가 5까지 떨어진 국면이라 거래소의 거래량과 마케팅 집행이 함께 위축될 수 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-price-drops-to-43629-overnight",
+   "published": "2026-12-15T12:49:34+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "美 통화감독청, 스테이블코인 인가 신청 접수 시작… 마감까지 5주",
+   "title_en": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+   "summary": [
+    "미국 통화감독청(OCC)이 14일부터 지니어스법에 따른 결제용 스테이블코인 인가와 유예 신청을 받기 시작했어요.",
+    "법은 2027년 1월 18일 시행되며, 이후 승인 없이 발행하면 형사 처벌 대상이 되고 기존 발행사는 유예를 받아야 영업을 이어갈 수 있어요."
+   ],
+   "why": "달러 스테이블코인이 인가제로 넘어가는 첫 관문이라, 원화 스테이블코인 제도와 결제 제휴를 준비하는 국내 기업의 참고 기준이 됩니다.",
+   "coins": [
+    "USDC",
+    "USDT"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+   "published": "2026-12-14T20:32:08+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  },
+  {
+   "rank": 3,
+   "title_ko": "프랑스 중앙은행·유로클리어, 약 3,000억 유로 단기채 시장 토큰화 시동",
+   "title_en": "Euroclear, French central bank launch tokenized debt in $322B market",
+   "summary": [
+    "프랑스 중앙은행과 유로클리어가 기업어음을 분산원장에서 발행·결제하는 인프라를 가동했고, 첫 단계에 8개 발행사가 참여해요.",
+    "잔액 약 3,000억 유로(약 3,220억 달러)인 이 시장을 2028년까지 새 인프라로 옮기는 것이 목표예요."
+   ],
+   "why": "블록체인이 코인 거래를 넘어 중앙은행이 참여하는 제도권 결제망으로 들어오고 있다는 신호예요.",
+   "coins": [],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
+   "published": "2026-12-15T11:39:06+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  },
+  {
+   "rank": 4,
+   "title_ko": "레저, 탭루트 지갑 개인키 노출 결함 원인 공개… 자금 이동 권고",
+   "title_en": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+   "summary": [
+    "레저는 자사 운영체제의 난수 생성 결함 때문에 서명이 쌓이면 개인키를 복원당할 수 있었다고 밝혔고, 영향 범위는 탭루트 주소와 일부 코인 앱이에요.",
+    "이용자는 운영체제와 앱을 업데이트한 뒤 새 주소로 자산을 옮겨야 하며, 복구 문구 자체는 영향을 받지 않았어요."
+   ],
+   "why": "보안을 상품으로 파는 하드웨어 지갑에서도 결함이 나온 만큼, 고객 자산을 맡는 사업자는 외부 지갑·솔루션 점검이 필요해요.",
+   "coins": [
+    "BTC",
+    "KAS"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
+   "published": "2026-12-15T13:59:32+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "비탈릭 부테린, AI 대비해 이더리움 보안 기준 160비트 상향 제안",
+   "title_en": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+   "summary": [
+    "부테린은 AI가 암호 해독 능력을 높일 수 있다며 이더리움의 보안 기준을 128비트에서 160비트로 올리자고 제안했어요.",
+    "이 경우 해시 길이가 32바이트에서 40바이트로 늘고 데이터·연산 비용이 약 25~50% 증가할 것으로 추산돼요."
+   ],
+   "why": "양자컴퓨터에 이어 AI까지 암호 보안의 변수로 거론되면서, 블록체인 서비스의 중장기 비용과 신뢰 설명이 과제가 되고 있어요.",
+   "coins": [
+    "ETH"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+   "published": "2026-12-15T07:20:59+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/ethereum/"
+  }
+ ]
+}
