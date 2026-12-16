@@ -459,7 +459,237 @@
      "source": "Seeking Alpha"
     }
    ]
+  },
+  "김민수": {
+   "q": "김민수",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
+     "url": "https://www.newsis.com/view/NISX20261215_0003909906",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 \"김민수!\"",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000513_37004.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "ces": {
+   "q": "ces",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027",
+     "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027",
+     "source": "TechPowerUp"
+    },
+    {
+     "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
+     "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/",
+     "source": "ASUS Pressroom"
+    },
+    {
+     "title": "[ENG] ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027",
+     "url": "https://www.mynewsdesk.com/de/asus-dach/pressreleases/eng-asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-3488113",
+     "source": "Mynewsdesk"
+    }
+   ]
+  },
+  "버드": {
+   "q": "버드",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "[써보니] 귀마개 추천부터 결제까지 척척…네이버 생태계 넘나든 '버드'",
+     "url": "https://www.yna.co.kr/view/AKR20261216091500017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "쇼핑·예약까지 한 번에…네이버 AI 에이전트 ‘버드’ 출시",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8740227",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동",
+     "url": "https://biz.chosun.com/it-science/ict/2026/12/16/VLIANYPHURC75CVPC4MYHW4AJE/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "삼전닉스": {
+   "q": "삼전닉스",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 15 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
+     "url": "https://www.khan.co.kr/article/202612160734001",
+     "source": "경향신문"
+    },
+    {
+     "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "500대 기업 올해 3분기까지 법인세 71조 납부…삼전닉스가 41조",
+     "url": "https://www.yna.co.kr/view/AKR20261215153600003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "투수": {
+   "q": "투수",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 15 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "'100억 홍창기' KIA 보호선수 명단 나왔다...LG, 또 투수를 지명 할까, 깜짝 선택 나올까",
+     "url": "https://www.chosun.com/sports/baseball/2026/12/16/MEZTENDDHA4WGOJRGFRWIMZZHE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "KIA, 우승 도전의 열쇠는 좌투 전력 회복",
+     "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003294714",
+     "source": "오마이스타"
+    },
+    {
+     "title": "100억 출루머신 왔다고 KIA 타선 최강일까? 역대 우승키맨 주전 3루수 찾아야 가능하다",
+     "url": "https://www.mt.co.kr/sports/2026/12/14/202612140849771656O",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "종합운동장": {
+   "q": "종합운동장",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
+     "url": "https://www.donga.com/news/Society/article/all/20261215/135205738/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
+     "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028",
+     "source": "서울신문"
+    },
+    {
+     "title": "공연 즐길 권리, 객석에서 시작된다...따뜻한동행·YG, 장애인 관람 환경 개선",
+     "url": "https://www.nc.press/news/articleView.html?idxno=633413",
+     "source": "뉴스컬처"
+    }
+   ]
+  },
+  "윤상도": {
+   "q": "윤상도",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 15 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "title": "[속보]서울북부지법원장 사의 표명…대법원장 탄핵 국면 첫 법원장 사의",
+     "url": "https://www.khan.co.kr/article/202612161105001",
+     "source": "경향신문"
+    },
+    {
+     "title": "조희대 탄핵안 가결 나흘 만에…서울북부지법원장 첫 사의",
+     "url": "https://news.jtbc.co.kr/article/NB12333240",
+     "source": "JTBC"
+    },
+    {
+     "title": "윤상도 서울북부지법원장 사의…‘사법 독립’ 적극 목소리 내와",
+     "url": "https://www.donga.com/news/Society/article/all/20261216/135210116/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "최형우": {
+   "q": "최형우",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 15 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "\"돈은 KIA가 더 많았지만, 조금 서운했다\"...'우승 청부사' 최형우 드디어 밝힌 비화, 왜 삼성 복귀 택했나",
+     "url": "https://www.mt.co.kr/sports/2026/12/16/202612160913772823O",
+     "source": "머니투데이"
+    },
+    {
+     "title": "돈은 KIA가 더 많이 줬다는데…최형우는 왜 삼성을 선택했을까",
+     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41687",
+     "source": "파이트타임즈"
+    },
+    {
+     "title": "\"구자욱 만나면? 우리가 이겨야죠\"…최형우 덕담 \"축하하고, 다치지 말고 잘해라\"→\"은퇴前 3천안타·2천타점 이루고 싶어\"",
+     "url": "https://www.sportschosun.com/baseball/2026-12-11/202612110100070140005346",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  "위스키": {
+   "q": "위스키",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "세븐일레븐, 대만·일본 인기 먹거리 출시…홈파티 시즌 겨냥",
+     "url": "https://www.yna.co.kr/view/AKR20261215026500030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "회식·외식 대신 홈파티…편의점 매대에도 소맥 대신 와인·증류주",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911314",
+     "source": "뉴시스"
+    },
+    {
+     "title": "“연말엔 역시 샴페인·위스키”…세븐일레븐, 최대 40% 할인",
+     "url": "https://www.mk.co.kr/news/business/12235456",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "엔드게임": {
+   "q": "엔드게임",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
+     "url": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
+     "source": "NVIDIA"
+    },
+    {
+     "title": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
+     "url": "https://zdnet.co.kr/view/?no=20261214083042",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "POE 2, 출시 이틀만에 스팀서 68만 접속…흥행몰이 성공",
+     "url": "https://www.yna.co.kr/view/AKR20261214021100017",
+     "source": "연합뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-16 08:54"
+ "updated": "2026-12-16 13:33"
 }
