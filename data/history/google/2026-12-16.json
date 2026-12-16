@@ -689,7 +689,237 @@
      "source": "연합뉴스"
     }
    ]
+  },
+  "김영옥": {
+   "q": "김영옥",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 16 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "김영옥, 촬영장 민폐 배우에 일침 \"그만해라, 미친 X야\"",
+     "url": "https://www.newsis.com/view/NISX20261215_0003910404",
+     "source": "뉴시스"
+    },
+    {
+     "title": "김나운, 촬영장 민폐 배우 폭로…\"그만해라 미친 X야\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/15/2026121516534419176",
+     "source": "머니투데이"
+    },
+    {
+     "title": "“우리도 네 대사 다 외우겠다”…김영옥, 민폐 배우에 사이다 일침",
+     "url": "https://www.mk.co.kr/news/culture/12235260",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "외국인": {
+   "q": "외국인",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 16 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "김천시·성주군, 경북 외국인정책 평가 최우수",
+     "url": "https://www.imaeil.com/page/view/2026121614523255519",
+     "source": "매일신문"
+    },
+    {
+     "title": "경산시, 연말 시상식 싹쓸이…행정·복지·환경 분야 연말 성과 잇따라",
+     "url": "https://www.kukinews.com/article/view/kuk202612160212",
+     "source": "쿠키뉴스"
+    },
+    {
+     "title": "경산시, 외국인정책 우수시군 평가 장려상 수상",
+     "url": "https://m.joongdo.co.kr/view.php?key=20261216010005795",
+     "source": "중도일보"
+    }
+   ]
+  },
+  "india vs sri lanka": {
+   "q": "india vs sri lanka",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 16 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+     "url": "https://sports.yahoo.com/cricket/articles/sri-lanka-wins-toss-decides-083022532.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+     "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+     "source": "Rediff.com"
+    }
+   ]
+  },
+  "자녀": {
+   "q": "자녀",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "12월 31일 전에 챙길 것부터 2027년 달라지는 것까지, 사장님 연말·연초 체크리스트",
+     "url": "https://story.pay.naver.com/content/4209",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "초2 피아노 학원비도 공제될까?…올해 달라진 연말정산 혜택",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978036&pWise=sub&pWiseSub=C2",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "'13월의 보너스' 미리 챙기세요…주말부부 월세·자녀 카드 한도 달라진다",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911142",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "한국은행": {
+   "q": "한국은행",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 15 Dec 2026 23:10:00 -0800",
+   "news": [
+    {
+     "title": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기",
+     "url": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+     "url": "https://www.joongang.co.kr/article/25488108",
+     "source": "중앙일보"
+    },
+    {
+     "title": "중앙은행 지방 이전 추진하나…한은 노조, 강력 반발·대응 예고",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449913",
+     "source": "연합인포맥스"
+    }
+   ]
+  },
+  "강예원": {
+   "q": "강예원",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 23:00:00 -0800",
+   "news": [
+    {
+     "title": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★]",
+     "url": "https://sports.donga.com/ent/article/all/20261216/135210640/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "강예원, 1일1식 하더니 뼈말라됐다..맥주 마셔도 청바지가 헐렁할 지경 [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GUYDAZDFGQ2GEYTEGA4TOZTDHA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘화장품 CEO’ 강예원, 얼마나 관리하길래?..청바지가 헐렁 “1일 1식”",
+     "url": "https://www.koreadaily.com/article/20261215062317011",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "밥은영": {
+   "q": "밥은영",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 22:20:00 -0800",
+   "news": [
+    {
+     "title": "박은영 셰프, 홍콩서 얼마나 벌었나…“1년 반 전 월급카드에 아직도 돈 있어”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261216/135209341/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘의사♥’ 박은영, 2세 태명 공개 “태몽에 나온 수사자라고 불러”(밥은영)",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GIZTCNDBGUYTOZDEG42DOZJZGY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'의사♥' 박은영, 첫 아들 태명은 '수사자'…남다른 태몽",
+     "url": "https://www.newsis.com/view/NISX20261216_0003910951",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "창원시": {
+   "q": "창원시",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 15 Dec 2026 21:50:00 -0800",
+   "news": [
+    {
+     "title": "국가간선도로망 690km 확대…고속도로 신규 사업비 95% 지방권에",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376142",
+     "source": "전기신문"
+    },
+    {
+     "title": "\"세종시 접근성 개선\"…세종~완주 고속도 등 국가계획 반영",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216172237CXt",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "동부경남 숙원 ‘비음산터널’ 뚫린다…국토부 종합계획 발표",
+     "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557637",
+     "source": "경남신문"
+    }
+   ]
+  },
+  "마비노기 모바일": {
+   "q": "마비노기 모바일",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 15 Dec 2026 21:50:00 -0800",
+   "news": [
+    {
+     "title": "'마비노기 모바일' 시즌3, 17일 '용의 피'로 개막...8종 콘텐츠 순차 공개",
+     "url": "https://www.thisisgame.com/articles/434325",
+     "source": "디스이즈게임"
+    },
+    {
+     "title": "[오늘의 게임·콘텐츠 소식] 넥슨, ‘마비노기 모바일’ 시즌3 ‘용의 피’ 17일 업데이트外 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224517556308&redirect=Dlog",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "마비노기 모바일 시즌3, 전투·성장 개편…‘변화의 첫걸음’",
+     "url": "https://www.kukinews.com/article/view/kuk202612150051",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  "임웅순": {
+   "q": "임웅순",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 15 Dec 2026 21:40:00 -0800",
+   "news": [
+    {
+     "title": "이 대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR202612161142383Ja",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "李대통령, 강금실·임웅순·홍익표도 임명 수순",
+     "url": "https://www.ekn.kr/web/view.php?key=20261216024274227",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10000973_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-16 13:33"
+ "updated": "2026-12-16 18:22"
 }
