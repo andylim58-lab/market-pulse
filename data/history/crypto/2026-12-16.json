@@ -231,7 +231,7 @@
    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
    "published": "2026-12-14T08:13:59+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -511,7 +511,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
    "summary": "Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility.",
    "published": "2026-12-15T10:18:41+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "USDC"
    ]
@@ -1522,7 +1522,7 @@
    "url": "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
    "summary": "▶ Bitcoin Magazine Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets Lyn Alden, founder of Lyn Alden Investment Strategy, says the hacks on Bitcoin are still alleged, while Microsoft and other companies face real security issues. This post Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets first appeared on Bitc",
    "published": "2026-12-15T20:00:53+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1544,7 +1544,7 @@
    "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
    "summary": "Bitcoin Magazine Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock as Buybacks Top $2.6 Billion Strategy’s head of investor relations said the company over-issued STRC from February to May, when it sold $5 billion to $6 billion of the preferred stock. This post Strategy (MSTR) Admits It Over-Issued STRC Prefer",
    "published": "2026-12-15T16:30:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1843,7 +1843,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
    "summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
    "published": "2026-12-16T06:34:54+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704": {
@@ -1874,7 +1874,7 @@
    "url": "https://cryptopotato.com/bitcoins-oldest-coins-moved-at-10-times-the-previous-record-galaxy-research-says/",
    "summary": "A 50 BTC block reward mined in 2010 was spent overnight as well.",
    "published": "2026-12-16T08:49:47+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -2002,9 +2002,251 @@
    "published": "2026-12-16T06:24:38+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+   "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+   "published": "2026-12-16T13:15:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+   "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+   "published": "2026-12-16T13:05:34+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+   "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+   "published": "2026-12-16T10:26:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+   "published": "2026-12-16T10:05:34+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup": {
+   "source": "Decrypt",
+   "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+   "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+   "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+   "published": "2026-12-16T13:01:02+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710": {
+   "source": "The Block",
+   "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+   "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+   "summary": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral.",
+   "published": "2026-12-16T14:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792": {
+   "source": "The Block",
+   "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+   "summary": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+   "published": "2026-12-16T13:55:46+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714": {
+   "source": "The Block",
+   "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+   "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+   "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+   "published": "2026-12-16T13:00:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755": {
+   "source": "The Block",
+   "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+   "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+   "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
+   "published": "2026-12-16T11:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/strategys-btc-floor-drops-to-16152-as-ir-head-admits-strc-was-over-issued/": {
+   "source": "CryptoPotato",
+   "title": "Strategy’s BTC Floor Drops to $16,152 as IR Head Admits STRC Was Over-Issued",
+   "url": "https://cryptopotato.com/strategys-btc-floor-drops-to-16152-as-ir-head-admits-strc-was-over-issued/",
+   "summary": "Buybacks and cash management lowered Strategy's BTC floor, claimed the company.",
+   "published": "2026-12-16T14:00:08+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/once-viral-meme-coin-crashes-50-in-a-day-is-binance-to-blame/": {
+   "source": "CryptoPotato",
+   "title": "Once-Viral Meme Coin Crashes 50% in a Day: Is Binance to Blame?",
+   "url": "https://cryptopotato.com/once-viral-meme-coin-crashes-50-in-a-day-is-binance-to-blame/",
+   "summary": "PNUT is now down 99.5% from its ATH registered in late 2024.",
+   "published": "2026-12-16T12:02:31+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics/": {
+   "source": "CryptoPotato",
+   "title": "Margex Launches Prediction Markets for Event Trading Across Crypto, Sports, and Economics",
+   "url": "https://cryptopotato.com/margex-launches-prediction-markets-for-event-trading-across-crypto-sports-and-economics/",
+   "summary": "[PRESS RELEASE – Victoria, Seychelles, December 16th, 2026] Margex, a specialized digital asset trading platform powered by proprietary MP Shield technology, has launched Prediction Markets, enabling users to trade on the outcome of real-world events across crypto, sports, and economics. Each listed event features two ",
+   "published": "2026-12-16T11:48:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Safe for 279 Trillion Years? New Report Dismisses AI and Quantum Threats",
+   "url": "https://cryptopotato.com/bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats/",
+   "summary": "How real is the quantum threat to Bitcoin?",
+   "published": "2026-12-16T10:40:43+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029": {
+   "source": "Bitcoin Magazine",
+   "title": "Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029",
+   "url": "https://bitcoinmagazine.com/news/dutch-senate-passes-tax-from-2029",
+   "summary": "Bitcoin Magazine Dutch Senate Passes Tax on Unrealized Crypto Gains From 2029 The Dutch Senate passed a new Box 3 wealth tax system that taxes bitcoin held in a personal wallet on its yearly change in value from 2029, while a switch to taxing gains at sale from 2030 needs a new bill. This post Dutch Senate Passes Tax o",
+   "published": "2026-12-16T14:16:01+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Falls Near $43,000 as ETF Outflows Continue",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
+   "summary": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of withdrawals. This post Bitcoin Price Falls Ne",
+   "published": "2026-12-16T14:07:18+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180033?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 4만4000달러 하회⋯주기영, 4만달러 주목(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1180033?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 4만4000달러 아래에서 거래되는 가운데 주기영 크립토퀀트 최고경영자(CEO)가 4만달러를 이번 하락장의 바닥 후보로 제시했다. 시세가 실현가격을 2012년 이후 가장 큰 폭으로 밑도는 경우에는 3만달러까지 밀릴 수 있다고 봤다. 실현가격으로 본 두 가지 저점 16일(현지시각) 비트코인닷컴에 따르면 주기영 대표는 전날 소셜미디어에서 비트코인의 실현가격을 기준으로 두 수준을 산출했다. 실현가격은 각 비트코인이 마지막으로 이동했을 때의 가격을 [...]",
+   "published": "2026-12-16T14:08:31+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180031?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "지캐시 NU8 앞두고 600달러 지지 시험",
+   "url": "https://www.blockmedia.co.kr/archives/1180031?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 지캐시(ZEC)가 17일 양자내성 서명을 도입하는 네트워크 업그레이드에 나선다. 디지털자산(가상자산) 시장이 약세를 보인 가운데 지캐시는 이틀 연속 600달러 부근에서 매수세가 유입됐다. 16일(현지시각) 코인마켓캡에 따르면 지캐시는 616.12달러로 전일 대비 2.06% 하락했다. 전체 디지털자산(가상자산) 시총은 24시간 동안 2.12% 줄어든 1조6300억달러였다. 비트코인(BTC)은 앞선 이틀간 약 7% 하락해 4만3732달러 부근에서 거래됐다. 이더리움(ETH)은 1388달러, 엑스알피(XRP)는 0.742달러 부근에 머물렀다. 17",
+   "published": "2026-12-16T13:49:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP",
+    "ZEC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180019?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엔비디아 황 CEO, 미 하원서 추가 외도 두 건 인정",
+   "url": "https://www.blockmedia.co.kr/archives/1180019?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 젠슨 황 엔비디아 최고경영자(CEO)가 지난주 미국 하원 정보위원회 비공개 청문회에서 외도 두 건을 추가로 인정했다고 뉴욕타임스(NYT)가 보도했다. 엔비디아는 앞서 열린 하원 외교위원회 청문회 증언도 정확했으며 두 증언은 양립한다고 밝혔다. 외교위 증언은 2023년 이후로 한정 16일(현지시각) 야후파이낸스가 인용한 NYT 보도에 따르면 황 CEO는 대만 출신 여성 한 명과 또 다른 외국인 여성 한 명과 [...]",
+   "published": "2026-12-16T13:36:38+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180006?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만3000달러대 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1180006?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 16일(현지시각) 비트코인은 전일 대비 4.20% 내린 4만3880.43달러에 거래되고 있다. 최근 7일간 하락률은 11.55%다. 시가총액은 8828억7000만달러, 24시간 거래량은 299억2000만달러로 집계됐다.",
+   "published": "2026-12-16T13:23:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180003?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "송금·결제 업은 테더, 이더리움 제치고 시총 2위",
+   "url": "https://www.blockmedia.co.kr/archives/1180003?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 달러 연동 스테이블코인 테더(USDT)가 이더리움(ETH)을 제치고 디지털자산(가상자산) 시가총액 2위에 올랐다. 12월 초 급락한 이더리움이 저점 부근에 머무는 사이 테더는 국경 간 송금과 달러 저축 등으로 쓰임새를 넓혔다. 테더 1720억달러⋯이더리움과 50억달러 차 16일(현지시각) 코인데스크에 따르면 테더의 시총은 1720억달러로 이더리움(1670억달러)을 50억달러 앞섰다. 1위 비트코인(BTC)의 시총은 8900억달러로 전체 시장의 약 54%를 차지했다. 이더리움은 이달 초 1300달러 [...]",
+   "published": "2026-12-16T13:15:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1179783?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 22.6% 급락에도 개인 매수 3개월 최고…페이비스 구매 13.5%↑",
+   "url": "https://www.blockmedia.co.kr/archives/1179783?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 일주일 사이 22.6% 급락하는 동안 개인 투자자들의 디지털자산 구매 활동은 오히려 3개월 만에 가장 활발했던 것으로 나타났다. 가격 하락에도 디지털자산 구매 건수가 평소보다 13.5% 늘었고, 페이비스(Paybis)에서 처음 구매를 완료한 고객도 전주보다 19.7% 증가했다. 16일(현지시각) 디지털자산 거래소 페이비스가 공개한 자체 거래 데이터에 따르면 11월30일부터 12월6일까지 이용자들의 디지털자산 구매 건수는 과거 11주간 같은 [...]",
+   "published": "2026-12-16T12:30:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1179749?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 88만개 ‘양자 위험’ 줄었다…”개인키 한 개 뚫으려면 279조년 걸려”",
+   "url": "https://www.blockmedia.co.kr/archives/1179749?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인 네트워크에서 양자 컴퓨팅과 인공지능(AI)의 잠재적 공격에 노출될 수 있는 물량이 11월 말 이후 88만개 감소한 것으로 나타났다. 미국 국가안보국(NSA)이 양자내성 암호체계로의 전환을 촉구한 이후 초기 채굴자와 글로벌 거래소들이 공개키가 노출된 주소에서 새로운 지갑으로 자산을 옮기면서 보안 강화 움직임이 본격화하는 모습이다. 16일(현지시각) 크립토퀀트(CryptoQuant)가 공개한 분석에 따르면 지난 13일 기준 온체인에서 공개키가 노출된 [...]",
+   "published": "2026-12-16T11:30:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1179694?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 신규 투자자 줄줄이 ‘손실’…ETF 42%·MSTR 39% 평가손실",
+   "url": "https://www.blockmedia.co.kr/archives/1179694?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인 시장에 진입한 신규 투자자 상당수가 이번 상승 사이클에서 매수한 물량을 손실 상태로 보유하고 있는 것으로 나타났다. 기관과 개인을 가리지 않고 매입 가격을 밑도는 상황이 이어지고 있다. 주기영 크립토퀀트(CryptoQuant) 대표는 16일 자신의 X(옛 트위터)에 “이번 사이클에서 비트코인을 새롭게 매수한 투자자 대부분이 평가손실 구간에 진입했다”고 밝혔다. 투자 주체별로는 ETF 보유자가 약 42%의 손실을 [...]",
+   "published": "2026-12-16T10:30:49+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-16 18:22",
+ "updated": "2026-12-16 23:56",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
