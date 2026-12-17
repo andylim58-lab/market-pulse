@@ -230,7 +230,7 @@
    "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Hong Kong’s new wholesale CBDC payment system supports after-hours derivatives trading ahead of a planned 75-minute session extension in March 2027.",
    "published": "2026-12-15T13:17:47+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -516,7 +516,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
    "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses.",
    "published": "2026-12-16T16:07:03+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803": {
@@ -594,7 +594,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-15-us-court-jan-8-oral-ruling-tornado-cash-roman-storm-455725",
    "summary": "Last year, a jury convicted Storm of conspiracy to operate an unlicensed money-transmitting business, but failed to decide on other counts.",
    "published": "2026-12-16T04:23:00+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716": {
@@ -1034,7 +1034,7 @@
    "url": "https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins",
    "summary": "Bitcoin Magazine Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS The first installment of a Nakamoto and UTXO research series said about 7.16 million BTC, or 35.6% of all unspent bitcoin, sits behind public keys that are visible on the blockchain. This post Nakamoto and UTXO Report",
    "published": "2026-12-15T17:36:07+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1422,9 +1422,238 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+   "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Zcash holders can now move their funds to addresses secured by hash-based signatures as the network begins phasing out its older privacy pool.",
+   "published": "2026-12-17T09:26:02+00:00",
+   "coverage": 3,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+   "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+   "published": "2026-12-17T08:17:35+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+   "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+   "published": "2026-12-17T05:14:29+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896": {
+   "source": "The Block",
+   "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+   "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
+   "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
+   "published": "2026-12-17T09:56:37+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": {
+   "source": "The Block",
+   "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+   "url": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+   "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+   "published": "2026-12-17T07:16:27+00:00",
+   "coverage": 2,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": {
+   "source": "The Block",
+   "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+   "published": "2026-12-17T05:09:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": {
+   "source": "The Block",
+   "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+   "published": "2026-12-17T04:35:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/zec-and-link-rebound-8-btc-eyes-45k-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch",
+   "url": "https://cryptopotato.com/zec-and-link-rebound-8-btc-eyes-45k-market-watch/",
+   "summary": "Other notable gainers today include LIT, ENA, and PUMP.",
+   "published": "2026-12-17T10:15:52+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "LINK",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday/": {
+   "source": "CryptoPotato",
+   "title": "‘A Slap in the Face’: XRP Holders Turn on Ripple Over RLUSD’s Second Birthday",
+   "url": "https://cryptopotato.com/a-slap-in-the-face-xrp-holders-turn-on-ripple-over-rlusds-second-birthday/",
+   "summary": "Critics contrasted the stablecoin's growth to about $3B in market cap with XRP's dump to around $0.75. Neverhtless, many still congratulaed Ripple.",
+   "published": "2026-12-17T09:08:52+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
+   "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
+   "summary": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC.",
+   "published": "2026-12-17T07:37:37+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25/": {
+   "source": "CryptoPotato",
+   "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
+   "url": "https://cryptopotato.com/third-hack-in-54-days-initia-loses-about-3-5m-usdc-but-init-jumps-25/",
+   "summary": "The native token has soared by double digits despite the latest security incident.",
+   "published": "2026-12-17T06:52:25+00:00",
+   "coverage": 1,
+   "coins": [
+    "USDC"
+   ]
+  },
+  "https://cryptopotato.com/coinbase-users-face-major-disruptions-this-weekend-heres-whats-happening/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase Users Face Major Disruptions This Weekend: Here’s What’s Happening",
+   "url": "https://cryptopotato.com/coinbase-users-face-major-disruptions-this-weekend-heres-whats-happening/",
+   "summary": "Key services are expected to be unavailable for around four hours.",
+   "published": "2026-12-17T05:02:33+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180391?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘사면초가’ 비트코인 올해 49.8% 급락…2018년 약세장보다 더 떨어졌다",
+   "url": "https://www.blockmedia.co.kr/archives/1180391?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 올해 들어 약 50% 하락한 가운데 12월에도 26% 넘게 밀리며 연말 반등 기대를 꺾고 있다. 과거 16년간 12월 수익률이 상승과 하락으로 절반씩 나뉘었던 것과 달리 올해는 월중 낙폭이 역대 두 번째로 큰 수준까지 확대됐다. 특히 11월에 이어 12월에도 큰 폭의 하락이 이어지면서 연간 수익률도 마이너스 50%에 근접했다. 17일 디지털자산 거래소 비트파이넥스(Bitfinex)가 [...]",
+   "published": "2026-12-17T10:30:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180502?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "앱 하나에서 주식·디지털 자산·RWA 거래 지원하는 홍콩⋯반면 한국은?",
+   "url": "https://www.blockmedia.co.kr/archives/1180502?utm_source=general&utm_medium=rss",
+   "summary": "미래에셋증권 홍콩법인은 2026년 12월 16일 투자 앱 맵스(MAPS)에 실물연계자산(Real World Assets·RWA) 전용 마켓플레이스 ‘RWA 아레나’를 출시했다고 밝혔다. 지난 6월 홍콩에서 선보인 맵스는 주식과 디지털자산 현물 거래를 지원해 왔다. 이번 출시로 상품별 투자 요건을 충족한 고객은 같은 앱에서 토큰화 금융상품을 조회하고 청약·환매를 신청할 수 있게 됐다. 국내에서는 증권사가 일반투자자에게 디지털자산 현물 거래를 중개하고 토큰증권까지 한 앱에서 [...]",
+   "published": "2026-12-17T09:30:29+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180552?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 코스피 2.26% 반등⋯비트코인 4만5000달러 회복·ETF 3800억 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1180552?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 17일 코스피는 미국 반도체주 강세에 힘입어 2%대 상승 마감했다. 디지털자산 시장에서는 비트코인(BTC)이 4만5000달러대로 반등했지만, 미국 비트코인 현물 상장지수펀드(ETF)에서는 5거래일 연속 자금이 빠져나갔다. 공포·탐욕 지수는 5로 극단적 공포 수준을 나타냈다. 국내에서는 재정경제부가 발표한 12월 경제동향(그린북)이 주목받았다. 정부는 반도체를 중심으로 한 수출 호조와 투자 증가세에 힘입어 견조한 성장세가 이어지고 있다고 평가했지만, 소비는 다소 주춤한 [...]",
+   "published": "2026-12-17T09:18:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180450?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "BN254 보안 경고에…프라이버시 프로토콜 ‘레일건’, 암호체계 재정비",
+   "url": "https://www.blockmedia.co.kr/archives/1180450?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이더리움 생태계에서 사용되는 타원곡선 암호 BN254의 보안 취약성에 대한 우려가 확산되는 가운데 프라이버시 프로토콜 레일건(RAILGUN)이 암호체계 재정비에 나섰다. 단기적으로 기존 암호체계의 보안 수준을 높이고 중장기적으로는 양자컴퓨터와 인공지능(AI)의 암호 해독 위협에 대응할 수 있는 구조를 마련한다는 방침이다. 17일 레일건은 공식 X(옛 트위터)를 통해 기존 BN254 기반 암호체계를 BLS12 계열로 전환하고 차세대 프로토콜인 ‘레일건 [...]",
+   "published": "2026-12-17T08:30:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180515?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“악재는 나의 힘?” 이니시아, 세 번째 해킹·350만달러 유출에도 22% 급등",
+   "url": "https://www.blockmedia.co.kr/archives/1180515?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 레이어1 블록체인 프로젝트 이니시아(Initia)가 무브VM(MoveVM) 취약점 공격으로 약 350만달러 상당의 USDC를 탈취당해 네트워크 가동을 중단했다. 그러나 네이티브 토큰 INIT 가격은 오히려 22% 넘게 상승하면서 보안 악재와 엇갈린 움직임을 보였다. 무브VM 취약점 악용…54일 새 세 번째 보안 사고 17일(현지시각) 더블록(The Block)에 따르면 이니시아는 16일 무브VM 취약점을 악용한 공격을 받은 뒤 자 레이어1 네트워크 [...]",
+   "published": "2026-12-17T08:30:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "USDC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180463?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "고점서 40% 폭락한 美 반도체株…뱅크오브아메리카 “최대 15% 더 떨어질 수도”",
+   "url": "https://www.blockmedia.co.kr/archives/1180463?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 인공지능(AI) 열풍을 타고 미국 증시 상승을 주도했던 반도체주가 고점 대비 40% 가까이 하락한 가운데 최대 15% 더 떨어질 수 있다는 월가의 경고가 나왔다. 엔비디아를 둘러싼 경영 불확실성에 미국 연방준비제도(Fed·연준)의 긴축 부담까지 겹치면서 반도체주가 내년 1분기에야 바닥을 확인할 것이라는 전망이다. 16일(현지시각) 뱅크오브아메리카(BofA)는 ‘2027년 반도체 산업 전망’ 보고서를 통해 미국 반도체주가 향후 실적 전망치 [...]",
+   "published": "2026-12-17T08:05:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180444?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "국힘 보이콧에 정무위 파행…디지털자산법, 소위 일정도 못 잡아",
+   "url": "https://www.blockmedia.co.kr/archives/1180444?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 디지털자산(가상자산) 산업 전반을 규율하는 업권법이 국회 파행과 핵심 쟁점을 둘러싼 이견에 가로막혀 임시국회 처리마저 불투명해졌다. 여야가 개최에 합의한 별개 비쟁점 법안의 공청회까지 무산되면서 소관 상임위원회의 법안 심사 일정 자체가 멈춰 선 상황이다. 17일 정치권에 따르면 국민의힘의 국회 의사일정 보이콧 여파로 국회 정무위원회 법안심사제1소위원회 가동이 중단되면서 ‘디지털자산업의 혁신과 이용자 보호에 관한 법률안'(디지털자산법)의 연내 [...]",
+   "published": "2026-12-17T07:30:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180470?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "공정위, 16일 전원회의에서도 네이버+두나무 최종 판단 없어",
+   "url": "https://www.blockmedia.co.kr/archives/1180470?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합에 대한 결론을 또다시 내지 못하면서 심사 결과가 해를 넘길 가능성이 제기되고 있다. 17일 업계에 따르면 공정위는 지난 16일 전원회의를 열었으나 양사의 기업결합에 대한 최종 판단은 나오지 않았다. 앞서 지난달 18일 전원회의에서 해당 안건을 심의하고 이달 2일에도 추가 논의를 진행했으나 최종 의결에는 이르지 못했다. 올해 남은 전원회의가 한 차례뿐인 [...]",
+   "published": "2026-12-17T07:21:47+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180462?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "부테린 “내가 제안한 양자내성 방식 적용하면 사토시 비트코인 영원히 묶일 수도”",
+   "url": "https://www.blockmedia.co.kr/archives/1180462?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비탈릭 부테린 이더리움 공동창업자가 제시한 양자컴퓨터 공격 대응 방식을 비트코인에 적용할 경우 창시자 사토시 나카모토가 채굴한 비트코인이 영구 동결될 수 있다는 분석이 나왔다. 양자컴퓨터로부터 기존 투자자들의 자산을 보호하기 위해 마련한 보안 장치가 정작 비트코인 창시자의 자산을 묶어버리는 역설적인 상황이 벌어지는 셈이다. 부테린은 최근 팟캐스트 ‘비트코인 테이크오버’에 출연해 양자내성 암호 체계로 전환하는 과정에서 [...]",
+   "published": "2026-12-17T07:01:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180478?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "다리 꼬고 한 손으로 ‘스마트폰’… 권도형, 美 교도소 수감 모습 포착",
+   "url": "https://www.blockmedia.co.kr/archives/1180478?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 테라·루나 폭락 사태의 핵심 인물인 권도형 테라폼랩스 공동창업자가 미국 교도소에서 스마트폰을 사용하는 모습이 공개됐다. 일반 수감자와 달리 2인실에 머물며 인터넷 접속과 투자 활동까지 하고 있다는 의혹도 제기됐다. 16일(현지시각) 디지털자산 전문매체 프로토스(Protos)는 미국 뉴저지주 포트딕스 연방교도소(FCI Fort Dix) 내부 관계자로부터 권씨가 침대에 앉아 스마트폰을 들고 있는 영상을 입수했다고 보도했다. 매체에 따르면 해당 교도소 [...]",
+   "published": "2026-12-17T06:43:38+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-17 10:46",
+ "updated": "2026-12-17 19:38",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
