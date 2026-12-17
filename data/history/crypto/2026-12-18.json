@@ -87,7 +87,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
    "published": "2026-12-17T08:17:35+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -109,7 +109,7 @@
    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
    "published": "2026-12-17T00:44:15+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": []
   },
   "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -220,7 +220,7 @@
    "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
    "published": "2026-12-16T10:05:34+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -231,7 +231,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "published": "2026-12-16T08:43:09+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -311,7 +311,7 @@
    "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
    "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
    "published": "2026-12-16T18:19:29+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount": {
@@ -340,7 +340,7 @@
    "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
    "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
    "published": "2026-12-16T13:01:02+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953": {
@@ -369,7 +369,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
    "summary": "Kraken's parent unveils xPO, a platform for 1:1 share-backed tokens of private companies, with the first three offerings due in January 2027.",
    "published": "2026-12-17T15:09:30+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835": {
@@ -409,7 +409,7 @@
    "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896",
    "summary": "xStocks plans to tokenize additional Hong Kong-listed equities before expanding to South Korea and other Asia-Pacific markets.",
    "published": "2026-12-17T09:56:37+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887": {
@@ -449,7 +449,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
    "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
    "published": "2026-12-16T22:35:09+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": []
   },
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": {
@@ -467,7 +467,7 @@
    "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
    "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
    "published": "2026-12-16T18:12:13+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -529,7 +529,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
    "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
    "published": "2026-12-16T13:00:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755": {
@@ -569,7 +569,7 @@
    "url": "https://cryptopotato.com/bitcoin-price-analysis-is-btc-out-of-the-woods-after-surging-past-45k/",
    "summary": "Bitcoin has rebounded toward $45K after returning to the lower end of its recent consolidation range. The recovery comes as futures volume remains overheated, suggesting that volatility could persist while the market establishes its next direction. Bitcoin Price Analysis: The Daily Chart On the daily chart, Bitcoin rem",
    "published": "2026-12-17T15:30:21+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -591,7 +591,7 @@
    "url": "https://cryptopotato.com/this-is-what-peter-schiff-thinks-will-happen-to-bitcoin-and-strategy-in-2027/",
    "summary": "Schiff believes BTC ETF investors could begin selling heavily as they reassess losses and abandon hopes of prices reaching up to $500K.",
    "published": "2026-12-17T12:01:01+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -626,7 +626,7 @@
    "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
    "summary": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC.",
    "published": "2026-12-17T07:37:37+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -677,7 +677,7 @@
    "url": "https://cryptopotato.com/strategys-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount/",
    "summary": "Strategy made a massive transfer today, while BTC's price tanked as well.",
    "published": "2026-12-16T19:54:33+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -816,7 +816,7 @@
    "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
    "summary": "Bitcoin Magazine SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws The SEC’s Division of Corporation Finance said permissionless lending pools for bitcoin and other non-security crypto assets do not involve securities offerings when no one can change what lenders earn. This po",
    "published": "2026-12-17T14:58:00+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -838,7 +838,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-to-45800-from",
    "summary": "Bitcoin Magazine Bitcoin Price Rebounds to $45,800 From Wednesday’s $42,450 Low as Chip Stocks Rally The bitcoin price climbed to $45,800 at 6:10 a.m. ET Thursday, its highest level since Tuesday afternoon, after bouncing about 7.9% from Wednesday’s low of $42,450 as a chip-led stock rally extended into a second day. T",
    "published": "2026-12-17T14:00:50+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -849,7 +849,7 @@
    "url": "https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin",
    "summary": "Bitcoin Magazine CleanSpark (CLSK) Sells 7,442 Bitcoin for $372 Million to Fund Texas Data Centers CleanSpark (CLSK) sold about 7,442 BTC since Sept. 30 for about $372 million to fund data center development, leaving it with 7,543 BTC as of Dec. 15, with most of those coins covered by put protection near $45,000. This ",
    "published": "2026-12-17T13:53:40+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -882,7 +882,7 @@
    "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
    "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves ",
    "published": "2026-12-16T21:00:20+00:00",
-   "coverage": 1,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -893,7 +893,7 @@
    "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
    "summary": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2",
    "published": "2026-12-16T20:15:35+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -998,9 +998,449 @@
    "published": "2026-12-17T14:35:30+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+   "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+   "published": "2026-12-17T22:02:28+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+   "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+   "published": "2026-12-17T21:44:08+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Japan’s megabanks near stablecoin trading approval: Report",
+   "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
+   "published": "2026-12-17T20:55:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+   "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+   "published": "2026-12-17T20:05:06+00:00",
+   "coverage": 3,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Russia, Brazil move to close gaps in crypto regulation",
+   "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+   "published": "2026-12-17T18:45:33+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+   "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+   "published": "2026-12-17T17:35:38+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+   "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With sweeping crypto legislation unlikely to advance, advocacy groups are prioritizing lawmaker education, bipartisan engagement and federal rulemaking.",
+   "published": "2026-12-17T17:12:06+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach": {
+   "source": "Decrypt",
+   "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+   "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+   "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+   "published": "2026-12-17T22:59:41+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures": {
+   "source": "Decrypt",
+   "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+   "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+   "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+   "published": "2026-12-17T22:41:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china": {
+   "source": "Decrypt",
+   "title": "Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to China",
+   "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+   "summary": "Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a month ago as lawmakers investigate how restricted American AI chips reach China.",
+   "published": "2026-12-17T21:35:52+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack": {
+   "source": "Decrypt",
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+   "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+   "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+   "published": "2026-12-17T20:05:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule": {
+   "source": "Decrypt",
+   "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
+   "url": "https://decrypt.co/385310/sec-just-blessed-defi-lending-without-writing-rule",
+   "summary": "A Division of Corporation Finance statement says lending non-security crypto into permissionless pools isn't a securities transaction—the newest in a string of SEC staff memos reshaping crypto rules without binding force.",
+   "published": "2026-12-17T18:46:03+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming": {
+   "source": "Decrypt",
+   "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+   "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+   "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+   "published": "2026-12-17T18:01:58+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo": {
+   "source": "Decrypt",
+   "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
+   "url": "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
+   "summary": "The crypto exchange's parent is extending its xStocks tokenization push into private equity, issuing SPV-backed tokens that let global investors bet on pre-IPO companies—with the first three offerings due in January.",
+   "published": "2026-12-17T17:06:05+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin": {
+   "source": "Decrypt",
+   "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+   "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+   "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+   "published": "2026-12-17T16:26:58+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": {
+   "source": "The Block",
+   "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+   "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+   "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
+   "published": "2026-12-17T20:22:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008": {
+   "source": "The Block",
+   "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+   "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+   "summary": "Binance has set early 2027 deadlines for its post-quantum infrastructure and cold-wallet security upgrades.",
+   "published": "2026-12-17T19:08:48+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969": {
+   "source": "The Block",
+   "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+   "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+   "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
+   "published": "2026-12-17T18:05:02+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688": {
+   "source": "The Block",
+   "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+   "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated for a framework […]",
+   "published": "2026-12-17T17:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974": {
+   "source": "The Block",
+   "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+   "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
+   "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
+   "published": "2026-12-17T16:55:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943": {
+   "source": "The Block",
+   "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+   "summary": "S&P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+   "published": "2026-12-17T16:28:17+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966": {
+   "source": "The Block",
+   "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+   "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+   "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+   "published": "2026-12-17T16:20:22+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/": {
+   "source": "CryptoPotato",
+   "title": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
+   "url": "https://cryptopotato.com/us-democrats-put-anti-crypto-army-in-charge-of-key-committees/",
+   "summary": "Brown's new Agriculture role gives him oversight of the CFTC, putting crypto derivatives and prediction markets within his committee's reach.",
+   "published": "2026-12-17T22:37:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/": {
+   "source": "CryptoPotato",
+   "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
+   "url": "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/",
+   "summary": "The SEC distinguished permissionless lending pools from crypto yield programs where users are promised repayment and interest.",
+   "published": "2026-12-17T21:04:08+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/": {
+   "source": "CryptoPotato",
+   "title": "Quantum Fears Give Ethereum a Rare Edge Over Bitcoin: Here’s How Fast Both Are Moving",
+   "url": "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/",
+   "summary": "The Ethereum Foundation now wants post-quantum protection on mainnet by early 2027, against the December 2029 target it set in September.",
+   "published": "2026-12-17T19:38:30+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-slide/": {
+   "source": "CryptoPotato",
+   "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
+   "url": "https://cryptopotato.com/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-slide/",
+   "summary": "CZ converted the $2B USD1 received through MGX’s Binance investment into BTC and other assets before USD1’s market value plunged from $5.4B to $2B.",
+   "published": "2026-12-17T18:18:01+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/top-internet-computer-price-predictions-as-icp-collapses-42-monthly/": {
+   "source": "CryptoPotato",
+   "title": "Top Internet Computer Price Predictions as ICP Collapses 42% Monthly",
+   "url": "https://cryptopotato.com/top-internet-computer-price-predictions-as-icp-collapses-42-monthly/",
+   "summary": "\"ICP will reach $15 in the next 120 days,\" one analyst envisioned.",
+   "published": "2026-12-17T16:49:40+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin": {
+   "source": "Bitcoin Magazine",
+   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin",
+   "url": "https://bitcoinmagazine.com/videos/daniel-holbrook-why-distressed-real-estate-capital-could-flow-into-bitcoin",
+   "summary": "▶ Bitcoin Magazine Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin BitHedge founder and managing partner Daniel Holbrook explains why stress in commercial real estate could push capital toward Bitcoin. This post Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin firs",
+   "published": "2026-12-17T22:27:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027": {
+   "source": "Bitcoin Magazine",
+   "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+   "url": "https://bitcoinmagazine.com/videos/joe-consorti-fed-risks-massive-policy-error-bitcoin-to-be-the-fastest-horse-in-2027",
+   "summary": "▶ Bitcoin Magazine Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027 Theya head of growth Joe Consorti warns the Fed risks a massive policy error by hiking rates to fight oil-driven inflation. This post Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Hors",
+   "published": "2026-12-17T20:35:38+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+   "summary": "Bitcoin Magazine Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% The bitcoin price held above $46,000 Thursday afternoon after reaching $46,444.44 at 1:15 p.m. ET, as Strategy and Strive rose about 10% and a chip-led rally lifted the S&P 500 2.8%. This post Bitcoin Price Soars Above $46,",
+   "published": "2026-12-17T19:19:08+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block": {
+   "source": "Bitcoin Magazine",
+   "title": "Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds",
+   "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
+   "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the",
+   "published": "2026-12-17T19:09:08+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
+   "url": "https://bitcoinmagazine.com/videos/bitcoins-existential-crisis-is-a-buying-opportunity-frank-corva",
+   "summary": "▶ Bitcoin Magazine Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva Bitcoin journalist and Fedi content producer Frank Corva explains why the Bitcoin community feels like it is in an existential crisis. This post Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva first appeared on ",
+   "published": "2026-12-17T18:35:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england": {
+   "source": "Bitcoin Magazine",
+   "title": "European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
+   "summary": "Bitcoin Magazine European Central Bank Raises Rates and Bank of England Holds at 4%, Adding to Pressure on Bitcoin The European Central Bank raised its deposit rate to 2.75% on Thursday as staff lifted their inflation forecasts, while the Bank of England held at 4% but said a further increase “as soon as February is po",
+   "published": "2026-12-17T16:55:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180882?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 美 기술주와 동반 반등…글로벌 긴축 속 4.5만달러대",
+   "url": "https://www.blockmedia.co.kr/archives/1180882?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 미국 기술주 반등에 힘입어 4만5000달러선을 회복했다. 다만 주요국 중앙은행의 긴축 기조가 이어지는 가운데 미국 비트코인 현물 상장지수펀드(ETF)에서 5거래일 연속 자금이 빠져나가는 등 투자심리는 여전히 위축된 모습이다. 18일 오전 8시12분 기준 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 1.82% 상승한 6160만원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 대비 3.56% 오른 [...]",
+   "published": "2026-12-17T23:31:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180873?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“창펑자오, 너 마저 배신이냐!” 트럼프 USD1 유통량 반토막, 월드리버티 사면초가(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1180873?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령 일가가 지원하는 달러 스테이블코인 USD1의 발행잔액이 약 20억달러로 줄었다. 지난 2월 고점보다 약 63% 감소했다. 초기 성장을 이끈 바이낸스 지분 투자에서 20억달러어치의 USD1을 받은 창펑자오(CZ) 바이낸스 공동창업자는 최근 유통량이 급감하기 전에 이미 보유분을 처분한 것으로 전해졌다. 블룸버그는 17일(현지시각) 코인게코 데이터를 인용해 USD1의 유통 규모가 2월 54억달러에서 약 20억달러로 [...]",
+   "published": "2026-12-17T22:24:09+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180862?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "월가, 18일 사상 최대 옵션만기…관심 집중",
+   "url": "https://www.blockmedia.co.kr/archives/1180862?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 증시에서 18일(현지시각) 사상 최대인 7조6000억달러 규모의 옵션이 만기를 맞는다. 연말 들어 증시 변동성이 커진 가운데 월가는 개장 직후 수급에 주목하고 있다. 주요 옵션의 행사가가 현 지수와 멀어 만기 자체의 충격은 제한적일 수 있다는 분석도 나온다. 블룸버그는 17일(현지시각) 시티그룹 자료를 인용해 미국 주가지수, 개별 주식, 상장지수펀드(ETF)에 걸쳐 이 같은 규모의 옵션 만기가 [...]",
+   "published": "2026-12-17T22:17:28+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180863?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 미 10년물 5% 육박…달러-원 1339.52원·금 반등",
+   "url": "https://www.blockmedia.co.kr/archives/1180863?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 금융시장에서 반도체주가 이틀 연속 반등하자 안전자산 수요가 줄면서 미국 국채 가격과 달러가 함께 하락했다. 미 국채 10년물 금리는 5%에 육박했고 달러-원 환율은 1340원 아래로 내려갔다. 금은 달러 약세와 숏커버링에 힘입어 2주 만의 저점에서 반등했다. 미 10년물 4.989%…증시 반등에 국채 수요 둔화 17일(현지시각) 트레이딩뷰에 따르면 미 국채 10년물 금리는 전 거래일 대비 8.6bp(1bp=0.01%포인트) [...]",
+   "published": "2026-12-17T21:51:32+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180859?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "마이크론, 예상 웃돈 매출 전망에도 시간외 4% 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1180859?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 마이크론이 시장 평균을 웃도는 분기 실적 전망을 내놨지만 주가는 시간외 거래에서 4% 하락했다. 인공지능(AI) 수요에 힘입어 올해 주가가 세 배로 오른 만큼, 시장 일각에서는 더 높은 매출을 기대했다. 마이크론은 17일(현지시각) 내년 2월까지인 회계연도 2분기 매출을 680억달러로 전망했다. 애널리스트 평균 추정치인 673억달러를 웃돌았다. 일부 애널리스트의 추정치는 700억달러를 넘었다. 실적·가이던스 모두 평균 예상 상회 [...]",
+   "published": "2026-12-17T21:43:37+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180852?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "가치주가 성장주보다 더 비싸? 2008년 이후 처음, 월가도 갸우뚱",
+   "url": "https://www.blockmedia.co.kr/archives/1180852?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 증시에서 가치주와 성장주 평가가 역전되는 현상이 나타났다. S&P 500 가치지수의 12개월 선행 주가수익비율(PER)이 성장지수를 웃돌았다. 가치주가 성장주보다 더 비싼 것. 2008~2009년 글로벌 금융위기 이후 처음이다. 월스트리트저널(WSJ)은 17일(현지시각) S&P 500 가치지수의 선행 PER이 17.5배, 성장지수는 17.4배라고 보도했다. 선행 PER은 앞으로 12개월간 예상되는 이익에 비해 주가가 얼마나 높은지 보여주는 지표다. 애플·아마존이 가치지수 상위권에 [...]",
+   "published": "2026-12-17T21:34:04+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕증시 마감] 엔비디아 11%·AMD 10%↑…나스닥 4.1% 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1180837?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕증시 3대 지수가 이틀 연속 상승 마감했다. 최근 한 달간 이어진 하락으로 스탠더드앤드푸어스(S&P)500지수의 올해 상승분이 거의 사라진 뒤 매수세가 유입됐다. 엔비디아와 AMD가 두 자릿수 상승률을 기록하면서 나스닥종합지수는 4% 넘게 뛰었고 다우는 1000포인트 넘게 올랐다. 다우 4만8973…S&P500, 올해 두 번째로 큰 일일 상승률 17일(현지시각) CNBC에 따르면, 다우존스30산업평균지수는 전장보다 1057.37포인트(2.21%) 오른 4만8973.8에 거래를 마쳤다. S&P500지수는 [...]",
+   "published": "2026-12-17T21:16:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180834?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황/마감] 반도체주 랠리에 비트코인 4만6000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1180834?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 반도체주가 강세를 이어가면서 비트코인이 4만6000달러대로 반등하고 이더리움은 10% 넘게 올랐다. 17일(현지시각) 코인마켓캡에 따르면 전체 디지털자산 시가총액은 24시간 전보다 4.69% 늘어난 1조7000억달러를 기록했다. CMC20 지수는 5.55% 올랐고 ETF 자금은 2억9080만달러 순유출됐다. 주요 20개 종목을 추종하는 CMC20 지수는 5.55% 상승했고 알트코인 시즌 지수는 65를 기록했다. ETF 자금 흐름은 2억9080만달러 순유출이었다. 비트코인 4만6000달러 회복…알트코인 동반 [...]",
+   "published": "2026-12-17T21:07:01+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180815?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "EU, ‘미카 미이행’ 폴란드·루마니아에 최후통첩…제소 경고",
+   "url": "https://www.blockmedia.co.kr/archives/1180815?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 유럽연합(EU) 집행위원회가 디지털자산(가상자산) 시장 규정인 미카(MiCA) 관련 의무를 이행하지 않은 폴란드와 루마니아에 두 달의 시정 기간을 줬다. 두 나라가 기한 안에 미비점을 해소하지 않으면 집행위는 유럽사법재판소에 제소할 수 있다. 은행 자본 규정·행정제재 이행 지연 17일(현지시각) 크립토슬레이트에 따르면 EU 집행위는 전날 폴란드와 루마니아에 공식 경고를 보냈다고 밝혔다. 양국은 미카와 연계된 EU 자본요건지침 개정 사항을 [...]",
+   "published": "2026-12-17T20:16:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180811?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코인베이스 ‘베이스’, 33개사와 양자내성 전환 돌입",
+   "url": "https://www.blockmedia.co.kr/archives/1180811?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 코인베이스가 개발한 이더리움 레이어2 네트워크 베이스(Base)가 에이브·유니스왑 등 33곳과 양자컴퓨터 위협에 대응할 실무그룹을 꾸렸다. 베이스는 2027년 1분기 양자내성 서명을 지원하는 계정을 도입하고 기존 계정의 전환 방법도 제공할 계획이다. 33곳 참여⋯1월 서명 의존도 점검 17일(현지시각) 코인데스크에 따르면 베이스 실무그룹에는 탈중앙화금융(DeFi) 서비스인 에이브·유니스왑과 레저·팬텀·파이어블록스 등이 창립 멤버로 참여한다. 실무그룹은 지갑과 거래소, 디파이 앱이 양자내성 기술을 [...]",
+   "published": "2026-12-17T20:04:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
   }
  },
- "updated": "2026-12-18 01:08",
+ "updated": "2026-12-18 08:55",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
