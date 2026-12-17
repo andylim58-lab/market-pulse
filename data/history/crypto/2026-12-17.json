@@ -59,7 +59,7 @@
    "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
    "published": "2026-12-16T13:05:34+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -90,7 +90,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
    "published": "2026-12-16T08:43:09+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -101,7 +101,7 @@
    "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The foundation urged node operators to install Zebra 8.0.0 before Thursday’s NU8 upgrade, which will also halt new deposits into Sapling.",
    "published": "2026-12-16T08:07:29+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ZEC"
    ]
@@ -112,7 +112,7 @@
    "url": "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.",
    "published": "2026-12-16T04:32:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/news/ava-labs-ceo-denies-promoting-prediction-markets-amid-turkey-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -141,7 +141,7 @@
    "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
    "published": "2026-12-15T22:02:20+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -304,7 +304,7 @@
    "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
    "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
    "published": "2026-12-16T18:19:29+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount": {
@@ -485,7 +485,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
    "summary": "Robinhood Markets is seeking a federal bank charter from the Office of the Comptroller of the Currency to offer custody services.",
    "published": "2026-12-16T19:21:42+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839": {
@@ -545,7 +545,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
    "summary": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
    "published": "2026-12-16T13:55:46+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -946,7 +946,7 @@
    "url": "https://bitcoinmagazine.com/news/ai-built-paper-claims-new-method-bitcoin",
    "summary": "Bitcoin Magazine AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat Kaiyi Zhang of Tsinghua University posted a preprint, built with OpenAI’s Codex, claiming a classical algorithm for the math behind bitcoin's elliptic curve keys, and wrote that none of his new algorithm",
    "published": "2026-12-16T16:44:54+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -979,7 +979,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
    "summary": "Bitcoin Magazine Bitcoin Price Falls Near $43,000 as ETF Outflows Continue The bitcoin price fell to $43,359.64 at 4:18 a.m. ET Wednesday, breaking below Tuesday’s overnight low of $43,628.88, as spot bitcoin ETFs lost $250.8 million on Tuesday, their fourth straight day of withdrawals. This post Bitcoin Price Falls Ne",
    "published": "2026-12-16T14:07:18+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1138,9 +1138,282 @@
    "published": "2026-12-16T18:51:45+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "SEC staff says certain DeFi lending activities don’t require registration",
+   "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market.",
+   "published": "2026-12-17T00:44:15+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Robinhood joins crypto firms seeking US national bank charters",
+   "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.",
+   "published": "2026-12-16T23:54:23+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+   "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+   "published": "2026-12-16T21:44:46+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+   "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
+   "published": "2026-12-16T21:19:53+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+   "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
+   "published": "2026-12-16T20:20:56+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy": {
+   "source": "Decrypt",
+   "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+   "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+   "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+   "published": "2026-12-16T22:15:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography": {
+   "source": "Decrypt",
+   "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+   "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+   "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+   "published": "2026-12-16T20:36:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers": {
+   "source": "Decrypt",
+   "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+   "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+   "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+   "published": "2026-12-16T19:46:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": {
+   "source": "The Block",
+   "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+   "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+   "summary": "The SEC's statement on Wednesday comes as the industry is also contemplating how vaults should be regulated.",
+   "published": "2026-12-16T22:35:09+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/": {
+   "source": "CryptoPotato",
+   "title": "CFTC Plan for Leveraged Crypto Trading Wins Coinbase Support",
+   "url": "https://cryptopotato.com/cftc-plan-for-leveraged-crypto-trading-wins-coinbase-support/",
+   "summary": "Coinbase wants customers trading leveraged crypto products to receive the same asset protections as futures clients.",
+   "published": "2026-12-16T22:41:49+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/": {
+   "source": "CryptoPotato",
+   "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
+   "url": "https://cryptopotato.com/zebra-8-0-0-what-zcash-users-need-to-know-before-nu8/",
+   "summary": "Zebra node operators must back up their databases before upgrading, as the database conversion cannot be reversed once started.",
+   "published": "2026-12-16T21:08:32+00:00",
+   "coverage": 1,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/strategys-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount/": {
+   "source": "CryptoPotato",
+   "title": "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount",
+   "url": "https://cryptopotato.com/strategys-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount/",
+   "summary": "Strategy made a massive transfer today, while BTC's price tanked as well.",
+   "published": "2026-12-16T19:54:33+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade": {
+   "source": "Bitcoin Magazine",
+   "title": "Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+   "url": "https://bitcoinmagazine.com/videos/alex-thorn-people-will-be-shocked-at-speed-of-bitcoins-post-quantum-upgrade",
+   "summary": "▶ Bitcoin Magazine Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade Galaxy Digital head of firmwide research Alex Thorn says people will be shocked at how fast Bitcoin's post-quantum upgrade arrives. This post Alex Thorn: “People Will Be Shocked” at Speed of Bitcoin’s Post-Quantum Upgrade",
+   "published": "2026-12-16T21:30:12+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside": {
+   "source": "Bitcoin Magazine",
+   "title": "Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside”",
+   "url": "https://bitcoinmagazine.com/videos/willem-middelkoop-sees-bitcoin-bottom-at-35k-before-unbelievable-moves-to-the-upside",
+   "summary": "▶ Bitcoin Magazine Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves to the Upside” Commodity Discovery Fund founder Willem Middelkoop sees Bitcoin bottoming near $35,000 before a potential surge into hard assets. This post Willem Middelkoop Sees Bitcoin Bottom at $35K Before “Unbelievable Moves ",
+   "published": "2026-12-16T21:00:20+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown": {
+   "source": "Bitcoin Magazine",
+   "title": "Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC",
+   "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
+   "summary": "Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2",
+   "published": "2026-12-16T20:15:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event": {
+   "source": "Bitcoin Magazine",
+   "title": "Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event",
+   "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
+   "summary": "▶ Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written",
+   "published": "2026-12-16T20:10:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system": {
+   "source": "Bitcoin Magazine",
+   "title": "Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave",
+   "url": "https://bitcoinmagazine.com/news/justice-department-emergency-alert-system",
+   "summary": "Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw",
+   "published": "2026-12-16T20:03:36+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180282?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "위즈덤트리 “美 ETF 시장 2032년 50조달러로 성장…다음 성장 동력은 토큰화”",
+   "url": "https://www.blockmedia.co.kr/archives/1180282?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 글로벌 자산운용사 위즈덤트리가 미국 상장지수펀드(ETF) 시장 규모가 오는 2032년 50조달러에 이를 것으로 전망했다. 현재의 3배가 넘는 규모다. 기존 뮤추얼펀드에서 ETF로 자금이 이동하는 것만으로는 성장에 한계가 있는 만큼 블록체인 기반 자산 토큰화가 새로운 투자 수요를 창출할 것으로 내다봤다. 16일(현지시각) 윌 펙 위즈덤트리 온체인 대표는 공식 블로그를 통해 미국 ETF 시장의 운용자산(AUM)이 2016년 말 [...]",
+   "published": "2026-12-17T01:29:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180273?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인·엔비디아 동반 ‘200주 이평선’ 붕괴…2022년 이후 처음",
+   "url": "https://www.blockmedia.co.kr/archives/1180273?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인과 엔비디아가 나란히 장기 추세선인 200주 이동평균선을 밑돌고 있다. 두 자산이 동시에 200주 이동평균선을 하회한 것은 2022년 이후 처음이다. 비트코인은 장기 평균 가격과의 격차가 사상 최대 수준으로 벌어졌고 엔비디아는 닷컴버블 붕괴와 글로벌 금융위기 이후 가장 극심한 매도 압력에 직면했다. 16일(현지시각) 글래스노드와 비인크립토 등에 따르면 비트코인과 엔비디아의 주요 기술적 지표가 과거 대규모 약세장 [...]",
+   "published": "2026-12-17T00:57:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180276?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 美 반도체주 급등에 5100선 회복…삼전·닉스 동반 강세",
+   "url": "https://www.blockmedia.co.kr/archives/1180276?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국 반도체주 급등에 힘입어 5100선을 회복했다. 애플과 마이크론의 메모리 반도체 계약 체결 소식과 미국의 대중 반도체 수출 규제 완화 기대감에 국내 반도체 대형주도 동반 강세를 보이고 있다. 17일 한국거래소에 따르면 오전 9시8분 기준 코스피는 전 거래일보다 91.90포인트(1.82%) 오른 5131.59를 기록했다. 지수는 전 거래일보다 152.61포인트(3.03%) 오른 5192.30에 출발했다. 투자자별로는 개인이 602억원어치를 순매수했다. [...]",
+   "published": "2026-12-17T00:16:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180256?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 SEC 기업금융국 “운영자 개입 없는 디파이 대출, 증권 등록 필요 없다”",
+   "url": "https://www.blockmedia.co.kr/archives/1180256?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 증권거래위원회(SEC) 기업금융국이 스마트계약을 통해 자동으로 이뤄지는 탈중앙화금융(DeFi·디파이) 대출 거래에 대해 일정 요건을 충족하면 증권으로 등록할 필요가 없다는 해석을 내놨다. 운영 주체가 투자자의 수익률에 실질적인 영향을 미칠 수 있는 권한을 갖고 있는지가 증권성을 가르는 핵심 기준이 됐다. SEC 기업금융국은 16일(현지시각) ‘온체인 대출 풀에 관한 성명’을 통해 증권에 해당하지 않는 디지털자산을 누구나 별도의 [...]",
+   "published": "2026-12-16T23:51:35+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180261?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 美 기술주 반등에도 4.3만달러대…글로벌 긴축·ETF 자금 이탈 부담",
+   "url": "https://www.blockmedia.co.kr/archives/1180261?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 주요국 중앙은행의 추가 금리 인상 전망과 현물 상장지수펀드(ETF) 자금 유출 여파로 한때 4만3000달러 아래로 떨어졌다. 미국 기술주 강세에 힘입어 낙폭을 일부 줄였으나 주요국의 긴축 기조가 이어지는 데다 현물 매수세도 부진한 상황이다. 17일 오전 8시3분 기준 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 전날 오전 9시 대비 0.42% 상승한 6048만6000원에 거래됐다. 글로벌 거래소 바이낸스에서는 [...]",
+   "published": "2026-12-16T23:15:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180251?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 삼성전자 무기한 선물 4.9% 상승…17일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1180251?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 삼성전자 무기한 선물 가격이 직전 거래일 종가보다 4.9% 높은 수준에서 움직이고 있다. 17일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 삼성전자 무기한 선물의 원화 환산 가격은 18만2501원으로, 12월 16일 한국거래소(KRX) 종가 17만4000원 대비 +4.89%다. 최근 24시간 거래대금은 4080만달러, 미결제약정은 3410만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-16T22:46:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180250?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] SK하이닉스 무기한 선물 5.5% 상승…17일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1180250?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 SK하이닉스 무기한 선물 가격이 직전 거래일 종가보다 5.5% 높은 수준에서 움직이고 있다. 17일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 SK하이닉스 무기한 선물의 원화 환산 가격은 124만329원으로, 12월 16일 한국거래소(KRX) 종가 117만6000원 대비 +5.47%다. 최근 24시간 거래대금은 2억2600만달러, 미결제약정은 1억7800만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-16T22:45:15+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180237?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 2만5000달러 추락 vs 10만달러 회복…예측시장 베팅 ‘팽팽’",
+   "url": "https://www.blockmedia.co.kr/archives/1180237?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 10만달러를 회복하기 전에 2만5000달러까지 추락할 확률이 미국 예측시장에서 46%까지 높아졌다. 비트코인 가격이 4만달러 초반까지 밀리면서 추가 폭락과 10만달러 회복을 점치는 투자자들의 베팅이 팽팽하게 맞서고 있다. 16일(현지시각) 미국 경제매체 CNBC에 따르면 예측시장 칼시(Kalshi)에서 비트코인이 10만달러에 도달하기 전 2만5000달러까지 하락할 확률은 이날 46~48%로 집계됐다. 2만5000달러 추락 확률 닷새 만에 7%포인트 상승 해당 상품은 [...]",
+   "published": "2026-12-16T22:25:18+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1180232?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "머스크도 ‘엔비디아 독립’ 나섰다…스페이스X, 브로드컴과 자체 AI칩 개발",
+   "url": "https://www.blockmedia.co.kr/archives/1180232?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 일론 머스크가 이끄는 미국 우주기업 스페이스X가 반도체 기업 브로드컴과 손잡고 자체 인공지능(AI) 반도체 개발에 나섰다. 구글과 아마존 등 글로벌 빅테크에 이어 머스크까지 자체 AI칩 개발 경쟁에 뛰어들면서 엔비디아의 시장 지배력에 도전하는 기업이 늘고 있다. 16일(현지시각) 로이터통신은 사안에 정통한 소식통 2명을 인용해 스페이스X가 브로드컴과 맞춤형 AI 반도체를 공동 개발하고 있다고 보도했다. 2028년 생산 [...]",
+   "published": "2026-12-16T22:02:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180225?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 미 10년물 4.899%·달러 21개월 최고…금, 2주 만에 최저",
+   "url": "https://www.blockmedia.co.kr/archives/1180225?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 금융시장에서 미국 국채금리와 달러가 나란히 올랐다. 반도체주 반등과 국제유가 상승이 국채 매수세를 약화시킨 가운데 미 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 달러는 21개월 만에 최고치로 올라섰다. 달러-원 환율은 1355.70원으로 뛰었고 금은 장중 2주 만에 최저치를 기록했다. 반도체주·유가 반등에 미 10년물 4.899% 16일(현지시각) 트레이딩뷰에 따르면 미 10년물 국채금리는 전장보다 6.0bp(1bp=0.01%포인트) 오른 4.899%를 나타냈다. 장중 [...]",
+   "published": "2026-12-16T21:50:48+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-17 04:42",
+ "updated": "2026-12-17 10:39",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

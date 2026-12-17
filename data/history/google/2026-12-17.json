@@ -229,7 +229,216 @@
      "source": "뉴스핌"
     }
    ]
+  },
+  "한국경제": {
+   "q": "한국경제",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "예탁원, '자본시장 인프라의 이해' 발간…\"8년만 전면개정판\"",
+     "url": "https://www.yna.co.kr/view/AKR20261217039900008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "예탁결제원, 자본시장 인프라 안내서 8년 만에 개정…전자책 무료 공개",
+     "url": "https://www.viva100.com/article/20261217500232",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "예탁원, 8년 만에 '자본시장 인프라의 이해' 전면개정판 발간",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912575",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "채무": {
+   "q": "채무",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12236040",
+     "source": "매일경제"
+    },
+    {
+     "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912480",
+     "source": "뉴시스"
+    },
+    {
+     "title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "나는솔로 35기": {
+   "q": "나는솔로 35기",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "여자들의 첫인상 선택! 근데 이제 엇갈려버린.. #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
+     "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641354",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "‘나는 솔로’ 35기, 첫날부터 혼돈⋯‘몰표녀’ 정숙도 마음 바뀌었다",
+     "url": "https://www.etoday.co.kr/news/view/2661955",
+     "source": "이투데이"
+    },
+    {
+     "title": "'나는솔로' 35기 솔로남들, 입소 첫날부터 신경전…\"기분 안좋아, 확 짜증\"",
+     "url": "https://www.news1.kr/entertain/broadcast-tv/6388404",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "정청래": {
+   "q": "정청래",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
+     "url": "https://www.yna.co.kr/view/AKR20261217049600001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국힘, 정청래에 “내부 분열 수습하겠다고 헌정질서 무너뜨렸나”",
+     "url": "https://weekly.khan.co.kr/article/202612162024001",
+     "source": "주간경향"
+    }
+   ]
+  },
+  "인벤": {
+   "q": "인벤",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 16 Dec 2026 15:50:00 -0800",
+   "news": []
+  },
+  "카트라이더 cbt": {
+   "q": "카트라이더 cbt",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 16 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
+     "url": "https://www.yna.co.kr/view/AKR20261215056700017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"멈췄던 시간이 다시 흐릅니다\"…넥슨, 카트라이더 재출시 본격 시동",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893348",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "드디어 제대로 부활? 카트라이더 17일부터 CBT 모집 신청 받는다",
+     "url": "https://www.thisisgame.com/articles/434339",
+     "source": "디스이즈게임"
+    }
+   ]
+  },
+  "윤성한": {
+   "q": "윤성한",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 16 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121705530811264",
+     "source": "머니투데이"
+    },
+    {
+     "title": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
+     "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
+     "source": "뉴시스"
+    },
+    {
+     "title": "“갖고 있었으면 30억”…윤성한, 250억 단타 매매에 1억 넘게 날렸다",
+     "url": "https://www.mk.co.kr/news/hot-issues/12236288",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "스페이스 엑스 스타링크": {
+   "q": "스페이스 엑스 스타링크",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 16 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
+     "url": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
+     "url": "https://zdnet.co.kr/view/?no=20261215153758",
+     "source": "지디넷코리아"
+    }
+   ]
+  },
+  "제32보병사단": {
+   "q": "제32보병사단",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 16 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911762",
+     "source": "뉴시스"
+    },
+    {
+     "title": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
+     "url": "https://www.pressian.com/pages/articles/2026121614432103490",
+     "source": "프레시안"
+    },
+    {
+     "title": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
+     "url": "https://m.joongdo.co.kr/view.php?key=20261216010005863",
+     "source": "중도일보"
+    }
+   ]
+  },
+  "이혼": {
+   "q": "이혼",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 16 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
+     "url": "https://www.newsis.com/view/NISX20261217_0003912292",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'라디오스타' 황재균, 류현진·배지현 부부싸움 끼어든 사연",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620007248922",
+     "source": "머니투데이"
+    },
+    {
+     "title": "다이어트한 스타들|'건강 이상설' 황재균, 결국 몸에 문제 생겼다…20kg 감량 후 블랙아웃 \"몸이 이상해져\" ('라스')[종합]",
+     "url": "https://m.news.zum.com/photo/60493378/109474459?cm=news_edit&r=2&thumb=1",
+     "source": "ZUM 뉴스"
+    }
+   ]
   }
  },
- "updated": "2026-12-17 04:42"
+ "updated": "2026-12-17 10:39"
 }
