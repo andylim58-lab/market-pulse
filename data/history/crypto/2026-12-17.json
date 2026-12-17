@@ -1411,9 +1411,20 @@
    "published": "2026-12-16T21:50:48+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180310?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만5000달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1180310?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 12월 17일 장중 4만5000달러를 돌파하며 당일 5% 넘게 상승했다. 디지털자산 거래 플랫폼 코인마켓캡에서 이날 오전 비트코인은 4만5022.20달러에 거래되고 있다.",
+   "published": "2026-12-17T01:40:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-17 10:39",
+ "updated": "2026-12-17 10:46",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

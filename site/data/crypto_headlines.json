@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 10:39",
+ "updated": "2026-12-17 10:46",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,16 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만5000달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1180310?utm_source=general&utm_medium=rss",
+   "published": "2026-12-17T01:40:55+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "위즈덤트리 “美 ETF 시장 2032년 50조달러로 성장…다음 성장 동력은 토큰화”",
@@ -362,16 +372,6 @@
    "published": "2026-12-16T19:01:29+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-16T18:54:11+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
   }
  ]
 }

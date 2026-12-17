@@ -237,19 +237,19 @@
    "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
    "news": [
     {
-     "title": "예탁원, '자본시장 인프라의 이해' 발간…\"8년만 전면개정판\"",
-     "url": "https://www.yna.co.kr/view/AKR20261217039900008",
+     "title": "한국은행 노조 \"지방 이전 규탄, 파업 찬반 총투표 추진\"",
+     "url": "https://www.hankyung.com/article/2026121753967",
+     "source": "한국경제"
+    },
+    {
+     "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261217023551071",
      "source": "연합뉴스"
     },
     {
-     "title": "예탁결제원, 자본시장 인프라 안내서 8년 만에 개정…전자책 무료 공개",
-     "url": "https://www.viva100.com/article/20261217500232",
-     "source": "브릿지경제"
-    },
-    {
-     "title": "예탁원, 8년 만에 '자본시장 인프라의 이해' 전면개정판 발간",
-     "url": "https://www.newsis.com/view/NISX20261217_0003912575",
-     "source": "뉴시스"
+     "title": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
+     "url": "https://kr.investing.com/news/stock-market-news/article-2211120",
+     "source": "Investing.com 한국어"
     }
    ]
   },
@@ -260,9 +260,9 @@
    "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
    "news": [
     {
-     "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
-     "url": "https://www.mk.co.kr/news/hot-issues/12236040",
-     "source": "매일경제"
+     "title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
+     "source": "머니투데이"
     },
     {
      "title": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
@@ -270,9 +270,9 @@
      "source": "뉴시스"
     },
     {
-     "title": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
-     "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
-     "source": "머니투데이"
+     "title": "‘40억 빚 공방’ 이혜영, 이상민 사과 받아들였다…“더는 서로 상처 안 줬으면”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261216/135214959/1",
+     "source": "동아일보"
     }
    ]
   },
@@ -306,6 +306,11 @@
    "pub": "Wed, 16 Dec 2026 16:10:00 -0800",
    "news": [
     {
+     "title": "정청래 \"조희대 탄핵, 인용 안돼도 당 분위기 일신하는데 좋아\"",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/17/DXEKSAEVKRH5VL4B5G62VW2JEM/",
+     "source": "조선일보"
+    },
+    {
      "title": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
      "url": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
      "source": "동아일보"
@@ -314,11 +319,6 @@
      "title": "정점식 \"대법원장 탄핵이 與 단합대회 행사인가\"…정청래 비판",
      "url": "https://www.yna.co.kr/view/AKR20261217049600001",
      "source": "연합뉴스"
-    },
-    {
-     "title": "국힘, 정청래에 “내부 분열 수습하겠다고 헌정질서 무너뜨렸나”",
-     "url": "https://weekly.khan.co.kr/article/202612162024001",
-     "source": "주간경향"
     }
    ]
   },
@@ -341,9 +341,9 @@
      "source": "연합뉴스"
     },
     {
-     "title": "\"멈췄던 시간이 다시 흐릅니다\"…넥슨, 카트라이더 재출시 본격 시동",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893348",
-     "source": "SBS 뉴스"
+     "title": "넥슨 ‘카트라이더’, 17일부터 CBT 모집…스피드 엔진 5종 재편",
+     "url": "https://zdnet.co.kr/view/?no=20261215160433",
+     "source": "지디넷코리아"
     },
     {
      "title": "드디어 제대로 부활? 카트라이더 17일부터 CBT 모집 신청 받는다",
@@ -438,7 +438,25 @@
      "source": "ZUM 뉴스"
     }
    ]
+  },
+  "한웨": {
+   "q": "한웨",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 16 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "“안세영 못 따라간다고? 할 수 없는 부분 있어” 상대 전적 2승 11패 ‘세계 3위 출신’ 中 한웨, 27세에 은퇴설 급부상",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025522",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "'안세영과 올림픽 대결 포기합니다'…中 AG 金메달리스트 대표팀 '충격 은퇴'→AN 맞대결 2승11패 \"마귀와 싸우는 것\" 혹평까지 들었다",
+     "url": "https://m.news.nate.com/view/20261216n23532",
+     "source": "네이트"
+    }
+   ]
   }
  },
- "updated": "2026-12-17 10:39"
+ "updated": "2026-12-17 10:46"
 }
