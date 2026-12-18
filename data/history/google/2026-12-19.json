@@ -1,0 +1,230 @@
+{
+ "items": {
+  "gta": {
+   "q": "gta",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 06:30:00 -0800",
+   "news": [
+    {
+     "title": "'Break from everything': GTA gives Iranian gamers respite from war",
+     "url": "https://www.france24.com/en/live-news/20261218-break-from-everything-gta-gives-iranian-gamers-respite-from-war",
+     "source": "France 24"
+    },
+    {
+     "title": "GTA 6: Brainwashing quest guide for permanent Focus boost",
+     "url": "https://www.thebiglead.com/gta-6-brainwashing-quest-guide/",
+     "source": "The Big Lead"
+    },
+    {
+     "title": "GTA 6: All Presidential Bunker codes and locations",
+     "url": "https://www.newsbreak.com/the-big-lead-289607885/5078024435289-gta-6-all-presidential-bunker-codes-and-locations",
+     "source": "NewsBreak: Local News & Alerts"
+    }
+   ]
+  },
+  "roblox replay": {
+   "q": "roblox replay",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "title": "Roblox sees rapid growth in adult users, making up one-third",
+     "url": "https://www.gamemeca.com/en/view.php?gid=1785732",
+     "source": "게임메카"
+    },
+    {
+     "title": "Roblox’s 2026 Replay: Brookhaven RP leads playtime, ‘shawarma’ searches hit 56 million",
+     "url": "https://astig.ph/roblox-2026-replay-brookhaven-rp-shawarma-56-million/",
+     "source": "astig.ph"
+    },
+    {
+     "title": "‘Steal An Egg’ tops most-played Roblox games in PH in 2026",
+     "url": "https://newsbytes.ph/2026/12/17/steal-an-egg-tops-most-played-roblox-games-in-ph-in-2026/",
+     "source": "Newsbytes.PH"
+    }
+   ]
+  },
+  "해병대 교육훈련단": {
+   "q": "해병대 교육훈련단",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "news": [
+    {
+     "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
+     "url": "https://www.kbmaeil.com/article/20261216500492",
+     "source": "경북매일"
+    },
+    {
+     "title": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
+     "url": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "일본 지진": {
+   "q": "일본 지진",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생",
+     "url": "https://www.hankyung.com/article/2026121897947",
+     "source": "한국경제"
+    },
+    {
+     "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+     "url": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
+     "source": "YTN"
+    },
+    {
+     "title": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  "이하늬": {
+   "q": "이하늬",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 05:50:00 -0800",
+   "news": [
+    {
+     "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "패티 김·조용필 거친 미8군 무대… K팝 사관학교 였다",
+     "url": "https://www.chosun.com/culture-life/2026/12/15/UYNHA2LTCFHM3IASPI2WDETNUM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "아역 사이…'천천히 강렬하게' 이하늬, 파트1 이끈 존재감[김가영의 View]",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03450566645679832&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  "보그": {
+   "q": "보그",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 05:30:00 -0800",
+   "news": [
+    {
+     "title": "롱 코트 입는 날엔 ‘이 청바지’가 예쁩니다",
+     "url": "https://www.vogue.co.kr/2026/12/18/%EB%A1%B1-%EC%BD%94%ED%8A%B8-%EC%9E%85%EB%8A%94-%EB%82%A0%EC%97%94-%EC%9D%B4-%EC%B2%AD%EB%B0%94%EC%A7%80%EA%B0%80-%EC%98%88%EC%81%A9%EB%8B%88%EB%8B%A4/",
+     "source": "Vogue korea"
+    },
+    {
+     "title": "10년 뒤에도 멋있을 코트를 찾고 있다면",
+     "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/",
+     "source": "W Korea"
+    },
+    {
+     "title": "올겨울 롱코트는 이 남자들처럼만 입어보세요",
+     "url": "https://www.esquirekorea.co.kr/article/1915003",
+     "source": "에스콰이어 코리아"
+    }
+   ]
+  },
+  "나영희": {
+   "q": "나영희",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 05:10:00 -0800",
+   "news": [
+    {
+     "title": "배우 나영희 모친상…향년 90세",
+     "url": "https://www.newspim.com/news/view/20261216000081",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…“물의 일으켜 죄송”",
+     "url": "https://www.donga.com/news/Culture/article/all/20261217/135217413/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "url": "https://www.hankyung.com/article/202612175605H",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "스타필드 하남": {
+   "q": "스타필드 하남",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 18 Dec 2026 04:50:00 -0800",
+   "news": [
+    {
+     "title": "젠틀몬스터, 스타필드 하남점 리뉴얼 오픈",
+     "url": "https://www.mt.co.kr/living/2026/12/18/2026121822383681368",
+     "source": "머니투데이"
+    },
+    {
+     "title": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 체험 공간 마련",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612182008323414204ead0791_12",
+     "source": "로이슈"
+    },
+    {
+     "title": "[패션브리핑] 젠틀몬스터, 스타필드 하남점에 '인텔리전트 존' 선봬 외",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=646202",
+     "source": "서울파이낸스"
+    }
+   ]
+  },
+  "기성용": {
+   "q": "기성용",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 18 Dec 2026 04:40:00 -0800",
+   "news": [
+    {
+     "title": "‘기성용♥’ 한혜진, 축구선수 아내 14년 차인데…“오프사이드도 몰라”",
+     "url": "https://sports.khan.co.kr/article/202612181531003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "한혜진은 14년 마음고생, 야노 시호는 남편 은퇴에 뭉클…스포츠 스타 아내의 무게 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GQ4DMMRUME3TQNZZGUZDKMBWHA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "한혜진, ♥기성용과 결혼 14년차인데..\"축구 관심 無, 아직도 잘 몰라\"",
+     "url": "https://www.koreadaily.com/article/20261217221352211",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "포항시": {
+   "q": "포항시",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 04:20:00 -0800",
+   "news": [
+    {
+     "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+     "url": "https://www.newsis.com/view/NISX20261218_0003915500",
+     "source": "뉴시스"
+    },
+    {
+     "title": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
+     "source": "스트레이트뉴스"
+    },
+    {
+     "title": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차",
+     "url": "https://www.etoday.co.kr/news/view/2662900",
+     "source": "이투데이"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-19 00:59"
+}
