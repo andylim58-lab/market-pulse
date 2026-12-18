@@ -459,7 +459,232 @@
      "source": "Real Madrid CF | Web Oficial"
     }
    ]
+  },
+  "백정현": {
+   "q": "백정현",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 18 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "'삼성 원클럽맨' 백정현, 지도자 각오 밝혔다 \"질책·비판도 달게 받겠다→내 미숙함이 후배 아픔되지 않도록\"",
+     "url": "https://www.mt.co.kr/sports/2026/12/18/2026121817094057864",
+     "source": "머니투데이"
+    },
+    {
+     "title": "참 백정현다운 은퇴 인사, 지도자 새출발 \"후배들의 불행과 아픔으로 경험을 채우고 싶지 않다\"",
+     "url": "https://isplus.com/article/view/isp202612180081",
+     "source": "일간스포츠"
+    }
+   ]
+  },
+  "설날": {
+   "q": "설날",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "설날 연휴 기간 항공편이 제한되면서 가족들은 귀국 날짜를 다시 생각해 봐야 합니다.",
+     "url": "https://www.vietnam.vn/ko/ve-may-bay-tet-thu-hep-lua-chon-gia-dinh-phai-tinh-lai-ngay-ve-que",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "호치민시에서 단기 임대 아파트를 운영하는 사람들은 2027년 설 연휴 기간 동안 세입자 부족을 우려하고 있습니다.",
+     "url": "https://www.vietnam.vn/ko/chu-can-ho-cho-thue-ngan-han-o-tphcm-lo-vang-khach-dip-tet-2027",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "호치민시에서 베트남 중부 지역으로 가는 설 연휴 항공권: 많은 노선이 매진되었으며, 일부 노선의 항공권 가격은 편도 최대 660만 VND에 달합니다.",
+     "url": "https://www.vietnam.vn/ko/ve-may-bay-tet-tu-tphcm-ve-mien-trung-nhieu-chang-het-cho-co-noi-6-6-trieu-dong-chieu",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  "이청아": {
+   "q": "이청아",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 18 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "교통사고 두 번에 드라마 하차…이청아, 10개월 만에 '벌크업 인간' 근황",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121809260318235",
+     "source": "머니투데이"
+    },
+    {
+     "title": "이청아, 허리부상 후 근황… \"좌절과 슬픔 많았던 한 해\"",
+     "url": "https://www.hankookilbo.com/news/article/A2026121810370004097",
+     "source": "한국일보"
+    },
+    {
+     "title": "교통사고 이청아 “이제 걸을 수 있어” 10개월 만에 복귀",
+     "url": "https://www.donga.com/news/Culture/article/all/20261218/135223625/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "방시혁": {
+   "q": "방시혁",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 18 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 공소청, 방시혁 하이브 의장 곧 소환…최종 처분 해 넘길 듯",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8742637",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "공소청, ‘하이브 부정 거래’ 방시혁 하이브 의장 이달 말 소환",
+     "url": "https://www.chosun.com/national/national_general/2026/12/18/KIOXUR4E4VG5LJQNBZFT72I3XI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "공소청, ‘사기적 부정거래’ 의혹 하이브 방시혁 연말 소환조사",
+     "url": "https://www.sedaily.com/article/20128564",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "여론": {
+   "q": "여론",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 18 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "이 대통령 지지율 31%로 최저치‥3주 사이 10%p 하락 [한국갤럽]",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10001531_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
+     "url": "https://www.donga.com/news/Politics/article/all/20261218/135224026/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "“민심과 싸워 이긴 정권 없다”…자성론 속 계파 갈등 이어져",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8741927",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "세리나 윌리엄스": {
+   "q": "세리나 윌리엄스",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 17 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "‘코트 복귀’ 윌리엄스, 7년 만에 女선수 수입 1위 탈환…유해란 25위",
+     "url": "https://www.donga.com/news/Sports/article/all/20261218/135224942/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'테니스 전설' 윌리엄스, 올해 수입 540억 원…7년 만에 여자 선수 1위",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899174",
+     "source": "SBS 뉴스"
+    },
+    {
+     "title": "세리나 윌리엄스, 7년 만에 전세계 女 스포츠 선수 수입 1위",
+     "url": "https://www.mk.co.kr/news/sports/12237718",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "국가장학금": {
+   "q": "국가장학금",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 17 Dec 2026 23:40:00 -0800",
+   "news": [
+    {
+     "title": "주요 분야의 장학금 지급을 신속하게 처리하십시오.",
+     "url": "https://www.vietnam.vn/ko/day-nhanh-viec-cap-hoc-bong-nganh-mui-nhon",
+     "source": "Vietnam.vn"
+    },
+    {
+     "title": "교육훈련부, 정보 기술 과목을 장학금 심사 기준에 추가하자는 제안에 답변",
+     "url": "https://ko.laodong.vn/video-xa-hoi/bo-gddt-phan-hoi-kien-nghi-bo-sung-mon-tin-hoc-vao-tieu-chi-xet-hoc-bong-1818973.ldo",
+     "source": "Laodong.vn"
+    },
+    {
+     "title": "석사 및 박사 과정 학생들을 위한 연간 2억 VND 규모의 인재 장학금 지급 제안.",
+     "url": "https://www.vietnam.vn/ko/de-xuat-hoc-bong-tai-nang-200-trieu-dong-nam-cho-hoc-vien-thac-si-va-nghien-cuu-sinh",
+     "source": "Vietnam.vn"
+    }
+   ]
+  },
+  "골 때리는 그녀들": {
+   "q": "골 때리는 그녀들",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Thu, 17 Dec 2026 23:20:00 -0800",
+   "news": [
+    {
+     "title": "‘골때녀’, 3년 만에 NEW 팀 전격 공개..양지은X전유진X마이진X김태연",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GUZTGMTFGAYGMYJTMU2TAZJXGY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "진도의 두 스타, '골때녀'서 뭉쳤다…최진철 감독·마이진 주장 출격",
+     "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751176",
+     "source": "폴리뉴스 Polinews"
+    },
+    {
+     "title": "‘골때녀’ 3년만 FC히트트롯 창단, 양지은 전유진 마이진 김태연 출격[공식]",
+     "url": "https://m.newsen.com/news_view.php?uid=202612181402480310",
+     "source": "뉴스엔"
+    }
+   ]
+  },
+  "논현동빌딩": {
+   "q": "논현동빌딩",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Thu, 17 Dec 2026 23:10:00 -0800",
+   "news": [
+    {
+     "title": "배우 김지원이 63억원에 산 논현동 빌딩, 현 시세는 얼마?",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/18/2026121800955.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "김지원, 논현동 빌딩 63억원에 매입…현재 가치 72억~78억원",
+     "url": "https://news.jkn.co.kr/post/1176672",
+     "source": "재경일보"
+    },
+    {
+     "title": "김지원 논현동 빌딩 시세 10억 상승…70억대 평가",
+     "url": "https://news.jkn.co.kr/post/1176661",
+     "source": "재경일보"
+    }
+   ]
+  },
+  "uganda vs uae": {
+   "q": "uganda vs uae",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 17 Dec 2026 23:00:00 -0800",
+   "news": [
+    {
+     "title": "Short, Rauf set up Adelaide Strikers' narrow win",
+     "url": "https://www.cricbuzz.com/cricket-news/141318/matthew-short-haris-rauf-set-up-adelaide-strikers-narrow-win-over-sydney-thunder-cricbuzzcom",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "ICC Cricket World Cup Qualifiers Playoff: Uganda vs UAE",
+     "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-uganda-vs-uae--pxinr",
+     "source": "Decrypt"
+    },
+    {
+     "title": "Brain fade costs Stokes on BBL debut",
+     "url": "https://www.watoday.com.au/national/brain-fade-costs-stokes-on-bbl-debut-20261216-p61n3u.html",
+     "source": "WAtoday"
+    }
+   ]
   }
  },
- "updated": "2026-12-18 08:55"
+ "updated": "2026-12-18 19:06"
 }

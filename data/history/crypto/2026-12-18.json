@@ -178,7 +178,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
    "published": "2026-12-16T16:24:15+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -626,7 +626,7 @@
    "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
    "summary": "CryptoQuant founder and CEO Ki Young Ju explained why the next halving could push mining costs toward $124,000 per BTC.",
    "published": "2026-12-17T07:37:37+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -750,7 +750,7 @@
    "url": "https://cryptopotato.com/bitcoin-safe-for-279-trillion-years-new-report-dismisses-ai-and-quantum-threats/",
    "summary": "How real is the quantum threat to Bitcoin?",
    "published": "2026-12-16T10:40:43+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -783,7 +783,7 @@
    "url": "https://cryptopotato.com/bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns/",
    "summary": "Spot BTC ETF holders are 42% underwater, and public Bitcoin miners are down 27% per BTC mined at current market prices.",
    "published": "2026-12-16T07:10:29+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -904,7 +904,7 @@
    "url": "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
    "summary": "▶ Bitcoin Magazine Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event Strive Chairman and CEO Matt Cole explains why Bitcoin's quantum-resistant upgrade will be a \"buy the news\" event rather than a sell-off. This post Matt Cole: Bitcoin’s Upgrade a “Buy The News” Event first appeared on Bitcoin Magazine and is written",
    "published": "2026-12-16T20:10:37+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1005,7 +1005,7 @@
    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
    "published": "2026-12-17T22:02:28+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -1086,7 +1086,7 @@
    "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
    "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
    "published": "2026-12-17T22:41:13+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -1160,7 +1160,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
    "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
    "published": "2026-12-17T20:22:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1250,7 +1250,7 @@
    "url": "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/",
    "summary": "The Ethereum Foundation now wants post-quantum protection on mainnet by early 2027, against the December 2029 target it set in September.",
    "published": "2026-12-17T19:38:30+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC",
     "ETH"
@@ -1315,7 +1315,7 @@
    "url": "https://bitcoinmagazine.com/news/solo-bitcoin-miner-wins-3-1379-btc-block",
    "summary": "Bitcoin Magazine Solo Bitcoin Miner Wins 3.1379 BTC Block as Bitcoin’s Smallest Rigs Beat Long Odds A solo miner running a Bitaxe, an open-source home mining device, found Bitcoin block 980,373 through Public Pool at 12:56 a.m. ET on Wednesday and collected the full reward of 3.13790601 BTC, worth about $141,000 at the",
    "published": "2026-12-17T19:09:08+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1438,9 +1438,267 @@
    "coins": [
     "ETH"
    ]
+  },
+  "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+   "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+   "published": "2026-12-18T09:54:19+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+   "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+   "published": "2026-12-18T07:24:15+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+   "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+   "published": "2026-12-18T04:43:46+00:00",
+   "coverage": 3,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+   "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
+   "published": "2026-12-18T01:45:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+   "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+   "published": "2026-12-18T00:18:02+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": {
+   "source": "The Block",
+   "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+   "summary": "North Korean hackers used fake recruitment drives and malicious coding tests to breach crypto firms amid record cryptocurrency thefts.",
+   "published": "2026-12-18T09:19:56+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": {
+   "source": "The Block",
+   "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+   "url": "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
+   "summary": "The DOJ will defer prosecution for three years and seek to dismiss the charges if Block complies with the terms of the agreement.",
+   "published": "2026-12-18T06:12:39+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": {
+   "source": "The Block",
+   "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+   "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+   "published": "2026-12-18T05:40:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": {
+   "source": "The Block",
+   "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+   "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+   "published": "2026-12-18T04:44:13+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": {
+   "source": "The Block",
+   "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+   "url": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
+   "summary": "Coinbase has already rolled out its in-app AI agents and a feature allowing users to connect their agents to the trading app.",
+   "published": "2026-12-18T02:36:49+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/": {
+   "source": "CryptoPotato",
+   "title": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
+   "url": "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/",
+   "summary": "In a 7-2 vote, the Bank of Japan raised its policy rate to a 31-year high of 1.5%.",
+   "published": "2026-12-18T09:41:48+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/crypto-price-analysis-dec-18-eth-xrp-ada-bnb-and-hype/": {
+   "source": "CryptoPotato",
+   "title": "Crypto Price Analysis Dec-18: ETH, XRP, ADA, BNB, and HYPE",
+   "url": "https://cryptopotato.com/crypto-price-analysis-dec-18-eth-xrp-ada-bnb-and-hype/",
+   "summary": "Today, we examine Ethereum, Ripple, Cardano, Binance Coin, and Hyperliquid in greater detail. Ethereum (ETH) Ethereum has been flat this week as the price moved sideways below the key resistance at $1,500. Sellers also tested the support at $1,300 most recently and were unable to break below it. As long as $1,300 holds",
+   "published": "2026-12-18T09:00:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "ADA",
+    "BNB",
+    "ETH",
+    "HYPE",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Investors Face Worst Month of Losses Since FTX Collapse",
+   "url": "https://cryptopotato.com/bitcoin-investors-face-worst-month-of-losses-since-ftx-collapse/",
+   "summary": "Holders who bought BTC months ago are now selling under cost, and December's losses have already doubled November's full month total.",
+   "published": "2026-12-18T06:51:25+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/": {
+   "source": "CryptoPotato",
+   "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+   "url": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
+   "summary": "\"Once the panic selling is over, Bitcoin will still be Bitcoin,\" Perplexity said.",
+   "published": "2026-12-18T05:11:35+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181120?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 일본은행, 31년 만에 금리 1.5%로 인상…비트코인 투자심리 ‘극도의 공포’",
+   "url": "https://www.blockmedia.co.kr/archives/1181120?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 18일 코스피는 외국인 매도세와 반도체주 약세에 0.06% 하락 마감했다. 코스닥은 0.47% 상승했다. 디지털자산 시장에서는 비트코인(BTC)이 4만4000달러대에서 약세를 보였고, 현물 상장지수펀드(ETF) 시장에선 비트코인과 이더리움의 희비가 엇갈렸다. 국내에서는 금융감독원이 발표한 11월 외국인 증권투자 동향이 주목받았다. 외국인은 지난달 국내 상장주식 19조9210억원어치를 순매도하며 3개월 연속 매도 우위를 이어갔다. 미국과 영국 투자자가 각각 7조3000억원, 5조9000억원을 순매도했다. 디지털자산 [...]",
+   "published": "2026-12-18T09:00:22+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181071?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "루미스, ‘디지털자산 무용론’ 재차 반박…”우크라이나 구호금 비트코인으로 보내져”",
+   "url": "https://www.blockmedia.co.kr/archives/1181071?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 의회 내 대표적인 친디지털자산 인사인 신시아 루미스 연방 상원의원이 비트코인(BTC)의 실질적 효용을 재차 강조했다. 러시아·우크라이나 전쟁 과정에서 비트코인이 민간인에 대한 구호자금 전달 수단으로 활용된 사례를 들어 디지털자산이 실물경제에 기여하는 바가 없다는 이른바 ‘디지털자산 무용론’에 반박하는 취지다. 17일(현지시각) 비트코인매거진이 엑스(X)를 통해 공개한 인터뷰 영상에서 루미스 의원은 “미국의 평범한 시민들이 우크라이나 시민들에게 비트코인을 [...]",
+   "published": "2026-12-18T08:00:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181029?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "유에스디에이아이, GPU 담보대출 6억달러 돌파⋯대출 후보 19건",
+   "url": "https://www.blockmedia.co.kr/archives/1181029?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 황효준 에디터] 온체인 기반 그래픽처리장치(GPU) 담보대출 인프라를 구축하는 유에스디에이아이(USD.AI)가 운영 첫해 GPU 담보대출 22건을 취급했다. 총 취급액은 6억100만달러(약 8082억원)다. 진행 중인 대출 후보 19건은 21억8000만달러(약 2조9317억원) 규모다. 유에스디에이아이는 17일(현지시각) 연간 결산 보고서 ‘라이트하우스 2026’을 공개했다. 담보 평가액은 8억2700만달러(약 1조1121억원)다. 가중평균 연이율(APR)은 11.5%, 가중평균 담보인정비율(LTV)은 73.5%다. 회사는 보고서 집계 시점까지 채무불이행",
+   "published": "2026-12-18T07:45:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181069?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘전 재산 코인 베팅’ 저스틴 선 “비트코인은 미래의 금, 100만달러 간다”",
+   "url": "https://www.blockmedia.co.kr/archives/1181069?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 저스틴 선 트론 창업자가 비트코인의 장기 목표가로 100만달러(약 13억4220만원)를 제시했다. 자신이 보유한 자산 100%를 디지털자산에 투자하고 있다는 그는 인공지능(AI)이 금융 거래와 자산 관리에 참여할수록 블록체인 기반 금융의 입지가 커질 것으로 내다봤다. 선은 17일(현지시각) 공개된 팟캐스트 ‘웬 시프트 해픈스(When Shift Happens)’와의 인터뷰에서 “보유한 자산 100%를 디지털자산으로 운용하고 있다”고 밝혔다. 주식과 부동산 등 전통 [...]",
+   "published": "2026-12-18T07:00:15+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181058?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[양자내성 전쟁③] 거세지는 암호 해독 위협, 단단해지는 방패…이더리움·비트코인·솔라나 속도전",
+   "url": "https://www.blockmedia.co.kr/archives/1181058?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 인공지능(AI)을 활용한 암호 해독 연구가 잇따라 공개되는 가운데 암호학계에서는 기존 블록체인의 보안이 무력화됐다고 판단하기에는 이르다는 평가가 나온다. 새로운 공격법이 이론적으로 의미 있는 진전을 보였지만 실제 암호체계를 해독할 수 있는 수준에는 도달하지 못했다는 것이다. 주요 블록체인 개발진도 잠재적 위협에 선제적으로 대응하고 있다. 이더리움(ETH)과 비트코인(BTC), 솔라나(SOL) 등은 암호체계 전환 일정을 앞당기거나 기술적 합의점을 모색하는 [...]",
+   "published": "2026-12-18T06:55:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181068?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 장중 5200선 넘었지만…외인 매도에 약보합 마감",
+   "url": "https://www.blockmedia.co.kr/archives/1181068?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국 반도체주 급등에도 외국인과 개인의 동반 매도에 약보합으로 마감했다. 장중 5200선을 웃돌았지만 차익실현 매물이 나오면서 상승분을 모두 반납했다. 18일 한국거래소에 따르면 코스피는 전 거래일보다 3.18포인트(0.06%) 내린 5150.48에 거래를 마쳤다. 지수는 전 거래일보다 8.09포인트(0.16%) 내린 5145.57에 출발해 장중 5236.44까지 올랐지만 이후 하락 전환했다. 투자자별로는 외국인과 개인이 각각 2966억원, 1986억원어치를 순매도했다. 기관은 4234억원어치를 [...]",
+   "published": "2026-12-18T06:36:54+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1180923?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "유에스디에이아이, 코벡스 GPU 대출금 3825만달러 예치 발표⋯두 번째 조달",
+   "url": "https://www.blockmedia.co.kr/archives/1180923?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 황효준 에디터] 코벡스의 대출금 3825만달러(약 517억원)가 에스크로에 예치됐다. 코벡스는그래픽처리장치(GPU)를 활용해 고객사에 인공지능(AI) 연산 용량을 제공하는 기업이다. 대출금은 GPU 서버 도입에 쓰인다. 지난 11월 약정한 자금이다. 코벡스가 온체인 금융 플랫폼 유에스디에이아이를 통해 자금을 조달한 건 두 번째다. 유에스디에이아이는 18일 X(옛 트위터)를 통해 예치 사실을 밝혔다. 코벡스의 미국 증권거래위원회(SEC) 공시상 예치일은 14일(현지시각)이다. 대출 만기는 3년이다. 담보는 [...]",
+   "published": "2026-12-18T05:30:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의",
+   "url": "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 트위터(현 엑스·X) 공동창립자 잭 도시가 이끄는 핀테크 기업 블록(Block)이 미국 은행비밀법(BSA) 위반 혐의와 관련해 미 법무부와 9억6443만달러(약 1조2959억원) 규모의 제재금 납부에 합의했다. 블록이 운영하는 모바일 결제 서비스 캐시앱(Cash App)이 비트코인(BTC)을 활용한 범죄수익 세탁 등에 광범위하게 악용된 것으로 드러났기 때문이다. 17일(현지시각) 미국 법무부는 블록이 자금세탁방지(AML) 체계를 고의로 부실하게 운영한 혐의를 인정하고 3년간의 기소유예 [...]",
+   "published": "2026-12-18T05:10:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181008?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "일본은행, 31년 만에 금리 1.5%까지 올렸다… ‘엔저와의 전면전’ 선언",
+   "url": "https://www.blockmedia.co.kr/archives/1181008?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 일본은행(BOJ)이 기준금리를 1.5%로 인상했다. 1995년 이후 31년 만의 최고 수준으로, 엔화 약세와 물가 상승에 대응해 통화정책 정상화에 속도를 내는 모습이다. 일본은행은 18일 이틀간의 금융정책결정회의를 마치고 단기 정책금리를 기존 1.25%에서 1.5%로 25베이시스포인트(bp, 1bp=0.01%포인트) 인상했다고 밝혔다. 이번 결정은 찬성 7표, 반대 2표로 통과됐다. 아사다 도이치로와 사토 아야노 위원은 금리 동결을 주장하며 반대표를 던졌다. 이번 [...]",
+   "published": "2026-12-18T04:59:06+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181005?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "올해에만 12조원 빠졌지만…발추나스 “비트코인 ETF 안 사라진다”",
+   "url": "https://www.blockmedia.co.kr/archives/1181005?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 올해 대규모 자금 유출을 겪은 비트코인 현물 상장지수펀드(ETF)에 대해 에릭 발추나스 블룸버그 선임 ETF 애널리스트가 낙관론을 내놨다. 과거 나스닥100 ETF와 금 ETF도 장기간 조정을 겪었지만 시장에서 사라지지 않았다는 점에서 비트코인 ETF 역시 회복 기반을 갖췄다는 평가다. 발추나스는 17일(현지시각) X를 통해 비트코인 ETF 시장이 전형적인 ‘소포모어 슬럼프(Sophomore Slump·2년 차 성장 둔화)’를 겪고 있다고 [...]",
+   "published": "2026-12-18T04:30:46+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-18 08:55",
+ "updated": "2026-12-18 19:06",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
