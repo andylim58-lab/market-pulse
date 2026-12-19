@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 00:14",
+ "updated": "2026-12-20 08:36",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,197 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "The Block",
+   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "published": "2026-12-19T23:08:53+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+   "url": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+   "published": "2026-12-19T22:48:12+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "사토시 추정 110만BTC⋯동결 놓고 논쟁",
+   "url": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T21:50:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "published": "2026-12-19T21:47:34+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T21:29:18+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+   "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+   "published": "2026-12-19T21:04:09+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
+   "url": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T20:58:24+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "맥글론 “S&P500 20% 하락세 길어지면 비트코인 1만달러 가능”(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1181556?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T20:45:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "젠슨 황 복귀, 엿새 사이 무슨 일이 있었나",
+   "url": "https://www.blockmedia.co.kr/archives/1181554?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T20:34:51+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "오픈AI·앤트로픽·구글서 AI 안전 인력 최소 24명 떠나",
+   "url": "https://www.blockmedia.co.kr/archives/1181552?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T20:19:29+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1181550?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T20:08:36+00:00",
+   "coins": [
+    "BTC",
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "엑스알피 0.79달러⋯0.80달러 회복이 첫 관문",
+   "url": "https://www.blockmedia.co.kr/archives/1181548?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T19:47:58+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 디지털자산주 20곳, 올해 낙폭 중간값 45%",
+   "url": "https://www.blockmedia.co.kr/archives/1181546?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T19:30:49+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "차기 대선 루비오·밴스 32% 접전…달러 패권 무기로 뜰 스테이블코인",
+   "url": "https://www.blockmedia.co.kr/archives/1181543?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T19:18:38+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
+   "url": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
+   "published": "2026-12-19T19:14:10+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "published": "2026-12-19T18:32:21+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "published": "2026-12-19T18:30:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+   "url": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
+   "published": "2026-12-19T17:11:35+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "published": "2026-12-19T16:00:11+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+   "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/",
+   "published": "2026-12-19T16:00:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
   {
    "source": "CryptoPotato",
    "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
@@ -202,185 +393,6 @@
    "published": "2026-12-18T21:48:28+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-   "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-   "published": "2026-12-18T21:36:02+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:31:21+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-   "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-   "published": "2026-12-18T21:16:29+00:00",
-   "coins": [
-    "USDC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕증시 마감] 미 소비심리 개선 속 3대 지수 사흘째 상승…보안주 강세",
-   "url": "https://www.blockmedia.co.kr/archives/1181382?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T21:11:33+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:09:22+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황/마감] 일 금리 1.5% 인상에 출렁인 코인시장…BTC, 4.6만달러 저항",
-   "url": "https://www.blockmedia.co.kr/archives/1181377?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T21:01:16+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-   "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-   "published": "2026-12-18T21:00:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Important Pi Network News and PI Price Update: Dec 18",
-   "url": "https://cryptopotato.com/important-pi-network-news-and-pi-price-update-dec-18/",
-   "published": "2026-12-18T20:49:25+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T20:49:01+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
-   "published": "2026-12-18T20:48:09+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-   "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T20:42:03+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "엔비디아 밀수 수사 ‘개입 의혹’…미 법무부, BIS 수장 조사 시도-로이터",
-   "url": "https://www.blockmedia.co.kr/archives/1181368?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T20:18:25+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "마이크론 장중 6.77%↓⋯월가 목표가 하향",
-   "url": "https://www.blockmedia.co.kr/archives/1181359?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T20:02:22+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-   "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-   "published": "2026-12-18T19:36:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-   "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-   "published": "2026-12-18T19:16:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
-   "url": "https://cryptopotato.com/ripple-cto-david-schwartz-backs-open-source-pioneers-attack-on-ai-coding-bans/",
-   "published": "2026-12-18T19:06:16+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Justin Sun Warns USD1 ‘Is Simply Not Safe’ as World Liberty CEO Hits Back",
-   "url": "https://cryptopotato.com/justin-sun-warns-usd1-is-simply-not-safe-as-world-liberty-ceo-hits-back/",
-   "published": "2026-12-18T18:37:56+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
-   "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-   "published": "2026-12-18T18:06:12+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-   "published": "2026-12-18T17:52:03+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-   "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T17:40:44+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
   }
  ]
 }
