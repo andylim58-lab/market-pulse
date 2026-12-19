@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19 08:56",
+ "generated": "2026-12-19 18:41",
  "demo": false,
  "sources": {
   "naver_trend": "2026-12-19 00:57",
   "naver_shopping": "2026-12-19 00:57",
-  "naver_keywords": "2026-12-19 08:56",
+  "naver_keywords": "2026-12-19 18:41",
   "keywords_prev_month": true,
-  "youtube": "2026-12-19 08:56",
-  "google": "2026-12-19 08:56"
+  "youtube": "2026-12-19 18:41",
+  "google": "2026-12-19 18:41"
  },
  "anchor": "날씨",
  "markets": [
@@ -3778,7 +3778,7 @@
     }
    ],
    "youtube": {
-    "count": 1,
+    "count": 2,
     "daily": [
      [
       "2026-12-11",
@@ -3814,21 +3814,33 @@
      ],
      [
       "2026-12-19",
-      1
+      2
      ]
     ],
     "top": [
+     {
+      "id": "EobLS61RW5E",
+      "title": "빨리 자수하시고 국밥값 돌려주시길 바랍니다. #cctv",
+      "channel": "뉴스한스푼",
+      "cat": "22",
+      "views": 6615903,
+      "likes": 92385,
+      "comments": 15584,
+      "published": "2026-12-04T03:30:19Z",
+      "vph": 18067,
+      "rank": 48
+     },
      {
       "id": "dMQBDR-JtxQ",
       "title": "맨홀에 갇힌 30대 여성, 무거운 뚜껑 들어 올린 남성 정체",
       "channel": "그순간뉴스",
       "cat": "22",
-      "views": 159753,
-      "likes": 4178,
-      "comments": 128,
+      "views": 368133,
+      "likes": 9430,
+      "comments": 388,
       "published": "2026-12-18T08:41:48Z",
-      "vph": 10477,
-      "rank": 22
+      "vph": 14730,
+      "rank": 5
      }
     ]
    },
@@ -8150,7 +8162,7 @@
     }
    ],
    "youtube": {
-    "count": 10,
+    "count": 13,
     "daily": [
      [
       "2026-12-11",
@@ -8186,7 +8198,7 @@
      ],
      [
       "2026-12-19",
-      10
+      13
      ]
     ],
     "top": [
@@ -8195,77 +8207,77 @@
       "title": "천재들이 개발한 휴대폰 꿀템 4가지 ㄷㄷ",
       "channel": "그래서리뷰",
       "cat": "24",
-      "views": 7197626,
-      "likes": 109637,
-      "comments": 358,
+      "views": 7244262,
+      "likes": 110193,
+      "comments": 360,
       "published": "2026-11-28T01:14:41Z",
-      "vph": 14318,
+      "vph": 14137,
       "rank": 20
-     },
-     {
-      "id": "YTiLnNHDnLw",
-      "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
-      "channel": "디테일극장",
-      "cat": "1",
-      "views": 1868393,
-      "likes": 24528,
-      "comments": 183,
-      "published": "2026-12-14T06:00:02Z",
-      "vph": 16397,
-      "rank": 37
-     },
-     {
-      "id": "4dSnwp8xnGs",
-      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
-      "channel": "무비띵크_Movie Think",
-      "cat": "1",
-      "views": 1760362,
-      "likes": 13984,
-      "comments": 10805,
-      "published": "2026-12-16T12:23:12Z",
-      "vph": 29557,
-      "rank": 2
-     },
-     {
-      "id": "Ni3Ma30MUxs",
-      "title": "동네 일진의 동생이 경찰이 된 이유 #shorts",
-      "channel": "리뷰 한사발",
-      "cat": "24",
-      "views": 983704,
-      "likes": 3956,
-      "comments": 89,
-      "published": "2026-12-17T11:00:34Z",
-      "vph": 26633,
-      "rank": 41
      },
      {
       "id": "-5gF0WOLTaU",
       "title": "VIP 손님으로 만난 친구..#천천히강렬하게",
       "channel": "라마의드라마",
       "cat": "1",
-      "views": 669755,
-      "likes": 5833,
-      "comments": 48,
+      "views": 2206920,
+      "likes": 17091,
+      "comments": 171,
       "published": "2026-12-18T12:28:37Z",
-      "vph": 58403,
-      "rank": 48
+      "vph": 104042,
+      "rank": 5
      },
      {
-      "id": "qs5Jmw29nUQ",
-      "title": "ㅋㅋㅋㅋㅋ이거 진짜 뭐에요? #오토바이 #리뷰",
-      "channel": "프리키🦊",
-      "cat": "22",
-      "views": 501443,
-      "likes": 3692,
-      "comments": 59,
-      "published": "2026-12-13T06:59:19Z",
-      "vph": 3661,
-      "rank": 39
+      "id": "YTiLnNHDnLw",
+      "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
+      "channel": "디테일극장",
+      "cat": "1",
+      "views": 1884225,
+      "likes": 24715,
+      "comments": 185,
+      "published": "2026-12-14T06:00:02Z",
+      "vph": 15234,
+      "rank": 44
+     },
+     {
+      "id": "4dSnwp8xnGs",
+      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
+      "channel": "무비띵크_Movie Think",
+      "cat": "1",
+      "views": 1827978,
+      "likes": 14488,
+      "comments": 10995,
+      "published": "2026-12-16T12:23:12Z",
+      "vph": 26377,
+      "rank": 2
+     },
+     {
+      "id": "vfDbC-n8xD4",
+      "title": "애니메이션 역사상 가장 완벽한 캐릭터",
+      "channel": "윤토리",
+      "cat": "1",
+      "views": 1222055,
+      "likes": 31557,
+      "comments": 392,
+      "published": "2026-12-18T09:00:25Z",
+      "vph": 49512,
+      "rank": 38
+     },
+     {
+      "id": "Ni3Ma30MUxs",
+      "title": "동네 일진의 동생이 경찰이 된 이유 #shorts",
+      "channel": "리뷰 한사발",
+      "cat": "24",
+      "views": 1082275,
+      "likes": 4271,
+      "comments": 98,
+      "published": "2026-12-17T11:00:34Z",
+      "vph": 23185,
+      "rank": 37
      }
     ]
    },
    "google": {
-    "count": 6,
+    "count": 7,
     "items": [
      {
       "q": "첼시",
@@ -8289,6 +8301,29 @@
       ],
       "n": 1,
       "last": "2026-12-13"
+     },
+     {
+      "q": "수원 kt 대 창원 lg",
+      "traffic": 500,
+      "news": [
+       {
+        "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853217",
+        "source": "제민일보"
+       },
+       {
+        "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막을까",
+        "url": "https://www.newspim.com/news/view/20261218001097",
+        "source": "뉴스핌"
+       },
+       {
+        "title": "[웜업터뷰] 배스도 까다로운데 김선형까지…조상현 감독 “머리가 아프다”",
+        "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065597638295470",
+        "source": "점프볼"
+       }
+      ],
+      "n": 1,
+      "last": "2026-12-19"
      },
      {
       "q": "트렌드",
@@ -12614,7 +12649,7 @@
     }
    ],
    "youtube": {
-    "count": 30,
+    "count": 33,
     "daily": [
      [
       "2026-12-11",
@@ -12650,7 +12685,7 @@
      ],
      [
       "2026-12-19",
-      30
+      33
      ]
     ],
     "top": [
@@ -12659,77 +12694,77 @@
       "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
       "channel": "Crafter Duck GARAGE",
       "cat": "24",
-      "views": 144880870,
-      "likes": 1745790,
-      "comments": 5197,
+      "views": 146274159,
+      "likes": 1759987,
+      "comments": 5231,
       "published": "2026-12-11T12:00:11Z",
-      "vph": 805154,
-      "rank": 14
+      "vph": 771140,
+      "rank": 18
      },
      {
       "id": "-lGOT67ckeI",
       "title": "Heavy-Duty Truck Jack with Broken Threads | Complete Rebuild & Restoration",
       "channel": "Torque Garage ",
       "cat": "2",
-      "views": 23351086,
-      "likes": 195551,
-      "comments": 315,
+      "views": 24271192,
+      "likes": 203810,
+      "comments": 327,
       "published": "2026-12-14T11:36:21Z",
-      "vph": 215537,
-      "rank": 47
+      "vph": 205544,
+      "rank": 46
      },
      {
       "id": "Vt-iCfowxfI",
       "title": "유령열차 (Ghost Train) / 하츠네 미쿠・카사네 테토",
       "channel": "TRAP CHICK 트랩칙",
       "cat": "10",
-      "views": 9825686,
-      "likes": 213884,
-      "comments": 10905,
+      "views": 10145082,
+      "likes": 217372,
+      "comments": 11140,
       "published": "2026-12-05T11:00:11Z",
-      "vph": 30238,
-      "rank": 24
-     },
-     {
-      "id": "jaTqXOh2FkU",
-      "title": "일론 머스크가 스마트폰 끝났다고 장담한 진짜 이유",
-      "channel": "와몰리",
-      "cat": "28",
-      "views": 2887578,
-      "likes": 21593,
-      "comments": 2018,
-      "published": "2026-11-29T00:00:21Z",
-      "vph": 6017,
-      "rank": 32
+      "vph": 30312,
+      "rank": 26
      },
      {
       "id": "RXPcgfGERhk",
       "title": "아이폰 듀오 사태를 지켜보던 삼성",
       "channel": "흥미로운 30초",
       "cat": "22",
-      "views": 2867046,
-      "likes": 43558,
-      "comments": 1099,
+      "views": 3166367,
+      "likes": 47977,
+      "comments": 1180,
       "published": "2026-12-15T14:24:56Z",
-      "vph": 35166,
+      "vph": 34691,
       "rank": 1
+     },
+     {
+      "id": "jaTqXOh2FkU",
+      "title": "일론 머스크가 스마트폰 끝났다고 장담한 진짜 이유",
+      "channel": "와몰리",
+      "cat": "28",
+      "views": 2906080,
+      "likes": 21746,
+      "comments": 2030,
+      "published": "2026-11-29T00:00:21Z",
+      "vph": 5935,
+      "rank": 33
      },
      {
       "id": "YTiLnNHDnLw",
       "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
       "channel": "디테일극장",
       "cat": "1",
-      "views": 1868393,
-      "likes": 24528,
-      "comments": 183,
+      "views": 1884225,
+      "likes": 24715,
+      "comments": 185,
       "published": "2026-12-14T06:00:02Z",
-      "vph": 16397,
-      "rank": 37
+      "vph": 15234,
+      "rank": 44
      }
     ]
    },
    "google": {
-    "count": 32,
+    "count": 33,
     "items": [
      {
       "q": "s&p 500",
@@ -17124,7 +17159,7 @@
     }
    ],
    "youtube": {
-    "count": 4,
+    "count": 3,
     "daily": [
      [
       "2026-12-11",
@@ -17160,7 +17195,7 @@
      ],
      [
       "2026-12-19",
-      4
+      3
      ]
     ],
     "top": [
@@ -17169,48 +17204,36 @@
       "title": "캠핑객을 얼어붙게 만든 텐트 밖 의문의 동물",
       "channel": "이거 볼만하네",
       "cat": "22",
-      "views": 1903718,
-      "likes": 16053,
-      "comments": 221,
+      "views": 1960718,
+      "likes": 16600,
+      "comments": 223,
       "published": "2026-12-14T13:45:02Z",
-      "vph": 17927,
-      "rank": 19
+      "vph": 16912,
+      "rank": 22
      },
      {
       "id": "gnAY5H8LUHg",
       "title": "곤란한 위치에 주차를...#주차 #등산 #트럭",
       "channel": "박사장의 트럭일기",
       "cat": "2",
-      "views": 1142097,
-      "likes": 2257,
-      "comments": 371,
+      "views": 1146502,
+      "likes": 2277,
+      "comments": 373,
       "published": "2026-12-09T05:00:03Z",
-      "vph": 4861,
-      "rank": 34
-     },
-     {
-      "id": "A3razZU8rKk",
-      "title": "장비 탓 금지! 137미터 파3를 말렛 퍼터로 핀 옆에 붙인 로리 매킬로이 #Shorts",
-      "channel": "쇼츠골프",
-      "cat": "27",
-      "views": 429728,
-      "likes": 1238,
-      "comments": 56,
-      "published": "2026-12-17T10:00:26Z",
-      "vph": 11327,
-      "rank": 50
+      "vph": 4686,
+      "rank": 39
      },
      {
       "id": "Gs1gLGiOuaI",
       "title": "해병대 지피티 vs 707 홍범석 vs 킵초게",
       "channel": "빨리타",
       "cat": "24",
-      "views": 406116,
-      "likes": 3965,
-      "comments": 169,
+      "views": 1012193,
+      "likes": 10200,
+      "comments": 339,
       "published": "2026-12-18T09:15:16Z",
-      "vph": 27645,
-      "rank": 44
+      "vph": 41425,
+      "rank": 8
      }
     ]
    },
@@ -21497,72 +21520,72 @@
       "title": "이게 바로 수신료의 가치구나.. #kbs #투어스 #연애의조건",
       "channel": "밍숭생숭 밍튜브",
       "cat": "22",
-      "views": 6831175,
-      "likes": 84297,
-      "comments": 888,
+      "views": 8046954,
+      "likes": 96148,
+      "comments": 1075,
       "published": "2026-12-16T06:13:14Z",
-      "vph": 103937,
+      "vph": 106627,
       "rank": 1
+     },
+     {
+      "id": "45Woc0kKJ4M",
+      "title": "결단을 내린 대한항공",
+      "channel": "숏또루",
+      "cat": "22",
+      "views": 6890210,
+      "likes": 76637,
+      "comments": 3120,
+      "published": "2026-12-03T22:00:28Z",
+      "vph": 18538,
+      "rank": 34
      },
      {
       "id": "iy-NtKnBuM4",
       "title": "조선의 황제를 무시한 일본군 대좌의 최후 | #미스터션샤인 #김남희",
       "channel": "편집자가 참지못함",
       "cat": "24",
-      "views": 4484398,
-      "likes": 44609,
-      "comments": 939,
+      "views": 4795643,
+      "likes": 48923,
+      "comments": 992,
       "published": "2026-12-13T12:00:07Z",
-      "vph": 33987,
-      "rank": 6
+      "vph": 33847,
+      "rank": 8
      },
      {
       "id": "VBmK8J49ErA",
       "title": "일본 예능만 나가면 레전드 찍고 오는 아일릿",
       "channel": "아이돌 에디션",
       "cat": "22",
-      "views": 3703776,
-      "likes": 27932,
-      "comments": 141,
+      "views": 3905378,
+      "likes": 29634,
+      "comments": 145,
       "published": "2026-12-15T10:04:17Z",
-      "vph": 43131,
-      "rank": 18
-     },
-     {
-      "id": "QzoofiR-vk0",
-      "title": "2년치 예약이 마감되었다는 나고야 초콜릿 케이크",
-      "channel": "공간 탐닉 Space Tamnik",
-      "cat": "19",
-      "views": 2663274,
-      "likes": 27130,
-      "comments": 692,
-      "published": "2026-12-14T12:00:05Z",
-      "vph": 24673,
-      "rank": 11
+      "vph": 40844,
+      "rank": 19
      },
      {
       "id": "T01V4Ced-Is",
       "title": "검정 대표에게 물을 뿌린 일본 선수를 참교육 한 티그로",
       "channel": "몬스타즈",
       "cat": "17",
-      "views": 2653711,
-      "likes": 26316,
-      "comments": 511,
+      "views": 2791541,
+      "likes": 28299,
+      "comments": 531,
       "published": "2026-12-17T03:00:08Z",
-      "vph": 59047,
-      "rank": 3
+      "vph": 51046,
+      "rank": 4
      },
      {
-      "id": "bEVu69MEzL4",
-      "title": "뉴욕공항에서 길막 시전한 대한항공",
-      "channel": "유무비 UMOVIE",
-      "cat": "24",
-      "views": 1344039,
-      "likes": 6687,
-      "comments": 123,
-      "published": "2026-12-13T07:33:44Z",
-      "vph": 9855,
-      "rank": 4
+      "id": "u3Z6qEEag5k",
+      "title": "제주도에서 센베를 주문하면 생기는 일",
+      "channel": "공간 탐닉 Space Tamnik",
+      "cat": "19",
+      "views": 1834178,
+      "likes": 15498,
+      "comments": 969,
+      "published": "2026-12-18T12:00:19Z",
+      "vph": 84589,
+      "rank": 5
      }
     ]
    },
@@ -25969,7 +25992,7 @@
     }
    ],
    "youtube": {
-    "count": 2,
+    "count": 1,
     "daily": [
      [
       "2026-12-11",
@@ -26005,7 +26028,7 @@
      ],
      [
       "2026-12-19",
-      2
+      1
      ]
     ],
     "top": [
@@ -26014,24 +26037,12 @@
       "title": "3억 벤츠 지바겐이 아무 의미 없는 이유",
       "channel": "쇼글쇼글",
       "cat": "24",
-      "views": 1406117,
-      "likes": 7473,
-      "comments": 436,
+      "views": 1511018,
+      "likes": 8006,
+      "comments": 481,
       "published": "2026-12-07T22:45:11Z",
-      "vph": 5302,
-      "rank": 15
-     },
-     {
-      "id": "b9Y5NKQYC2Y",
-      "title": "건강한 아침을 쉽고 빠르게 만들어보세요! 토마토 달걀 볶음",
-      "channel": "영건쿡 l 설탕 없는 집밥 연구소",
-      "cat": "27",
-      "views": 1181216,
-      "likes": 14491,
-      "comments": 119,
-      "published": "2026-12-13T09:00:02Z",
-      "vph": 8753,
-      "rank": 46
+      "vph": 5496,
+      "rank": 16
      }
     ]
    },
@@ -30360,11 +30371,11 @@
       "title": "중앙선 넘어 역주행으로 밀고 들어와 길까지 가로막은 현장 #안전운전 #교통안전 #사례교육 #블랙박스 #레전드",
       "channel": "당신의 안전에 건배",
       "cat": "25",
-      "views": 9034583,
-      "likes": 104728,
-      "comments": 6711,
+      "views": 9519101,
+      "likes": 110527,
+      "comments": 6967,
       "published": "2026-12-12T14:42:22Z",
-      "vph": 58958,
+      "vph": 58406,
       "rank": 2
      },
      {
@@ -30372,60 +30383,60 @@
       "title": "전쟁영웅이 손녀 앞에서 참교육당한 이유 #리멤버 #영화",
       "channel": "따따무비",
       "cat": "1",
-      "views": 3899576,
-      "likes": 43617,
-      "comments": 825,
+      "views": 4212143,
+      "likes": 47075,
+      "comments": 866,
       "published": "2026-12-14T09:30:03Z",
-      "vph": 35308,
-      "rank": 10
+      "vph": 35046,
+      "rank": 11
      },
      {
       "id": "gfIBCb73k2w",
       "title": "잔치비 낸 사돈 구박한 시어머니",
       "channel": "참교육TV",
       "cat": "24",
-      "views": 3081848,
-      "likes": 91529,
-      "comments": 789,
+      "views": 3116154,
+      "likes": 92510,
+      "comments": 795,
       "published": "2026-12-12T22:00:24Z",
-      "vph": 21117,
-      "rank": 22
+      "vph": 20016,
+      "rank": 26
      },
      {
       "id": "T01V4Ced-Is",
       "title": "검정 대표에게 물을 뿌린 일본 선수를 참교육 한 티그로",
       "channel": "몬스타즈",
       "cat": "17",
-      "views": 2653711,
-      "likes": 26316,
-      "comments": 511,
+      "views": 2791541,
+      "likes": 28299,
+      "comments": 531,
       "published": "2026-12-17T03:00:08Z",
-      "vph": 59047,
-      "rank": 3
+      "vph": 51046,
+      "rank": 4
      },
      {
       "id": "JSQRsm4O-Cc",
       "title": "진정한 교육은 말로하는게 아닌 이유",
       "channel": "명작 극장",
       "cat": "22",
-      "views": 2405948,
-      "likes": 17447,
-      "comments": 632,
+      "views": 2538741,
+      "likes": 19244,
+      "comments": 709,
       "published": "2026-12-17T11:00:14Z",
-      "vph": 65130,
-      "rank": 5
+      "vph": 54380,
+      "rank": 7
      },
      {
       "id": "aLhgFm8JkI0",
       "title": "엄마 무시하는 악독한 시어머니",
       "channel": "참교육TV",
       "cat": "24",
-      "views": 696440,
-      "likes": 16119,
-      "comments": 236,
+      "views": 706286,
+      "likes": 16325,
+      "comments": 240,
       "published": "2026-12-15T22:00:34Z",
-      "vph": 9420,
-      "rank": 26
+      "vph": 8440,
+      "rank": 29
      }
     ]
    },
@@ -32663,18 +32674,18 @@
  },
  "youtube": {
   "date": "2026-12-19",
-  "updated": "2026-12-19 08:56",
+  "updated": "2026-12-19 18:41",
   "top": [
    {
     "id": "cCpBqHKPh-E",
     "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
     "channel": "AnythingBecomeMoe",
     "cat": "10",
-    "views": 991484,
-    "likes": 66200,
-    "comments": 5554,
+    "views": 1648619,
+    "likes": 87826,
+    "comments": 6860,
     "published": "2026-12-18T09:00:08Z",
-    "vph": 66353,
+    "vph": 66782,
     "rank": 1
    },
    {
@@ -32682,11 +32693,11 @@
     "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
     "channel": "무비띵크_Movie Think",
     "cat": "1",
-    "views": 1760362,
-    "likes": 13984,
-    "comments": 10805,
+    "views": 1827978,
+    "likes": 14488,
+    "comments": 10995,
     "published": "2026-12-16T12:23:12Z",
-    "vph": 29557,
+    "vph": 26377,
     "rank": 2
    },
    {
@@ -32694,23 +32705,23 @@
     "title": "미드 김민교 대신 나와서 양학 해버리는 쇼메이커ㄷㄷ｜SLL EP.14",
     "channel": "튜브김민교",
     "cat": "20",
-    "views": 622843,
-    "likes": 1960,
-    "comments": 188,
+    "views": 736294,
+    "likes": 2191,
+    "comments": 211,
     "published": "2026-12-18T06:46:39Z",
-    "vph": 36281,
+    "vph": 27360,
     "rank": 3
    },
    {
-    "id": "R7cHKQ2rw7w",
-    "title": "Good night (Feat. ASH ISLAND)",
-    "channel": "BE'O - Topic",
+    "id": "M3ubvEQqq-o",
+    "title": "영원을 너와 함께",
+    "channel": "정 점 - Topic",
     "cat": "10",
-    "views": 288009,
-    "likes": 2054,
-    "comments": 36,
-    "published": "2026-12-16T09:04:16Z",
-    "vph": 4581,
+    "views": 56651,
+    "likes": 3406,
+    "comments": 0,
+    "published": "2026-12-15T03:05:12Z",
+    "vph": 552,
     "rank": 4
    },
    {
@@ -32718,35 +32729,35 @@
     "title": "✔️ 진짜 끝났다. 어벤져스 : 둠스데이 리뷰 | 메피셜 트레일러",
     "channel": "메탈킴",
     "cat": "1",
-    "views": 170516,
-    "likes": 1414,
-    "comments": 520,
+    "views": 206664,
+    "likes": 1618,
+    "comments": 586,
     "published": "2026-12-18T09:00:10Z",
-    "vph": 11412,
+    "vph": 8372,
     "rank": 5
    },
    {
-    "id": "M8NJA2CUxQ0",
-    "title": "\"허수야 도망쳐!\" 이왜진?!? 찐 쇼메이커 미드로 투입 ㄷㄷ | SLL EP.11",
+    "id": "GtgBNES46bc",
+    "title": "\"그냥 밸붕입니다\" 대회에서 전라인 터트리고 다니는 쇼메이커 ㄷㄷ | SLL 8강 승자조 | SLL EP.13",
     "channel": "클리드",
     "cat": "20",
-    "views": 584912,
-    "likes": 1830,
-    "comments": 286,
-    "published": "2026-12-17T23:18:36Z",
-    "vph": 23743,
+    "views": 239117,
+    "likes": 939,
+    "comments": 187,
+    "published": "2026-12-19T01:29:39Z",
+    "vph": 29180,
     "rank": 6
    },
    {
-    "id": "TGPA37jWtJg",
-    "title": "참을 수 없는 건 이별뿐이라서",
-    "channel": "Lee yoon hee - Topic",
+    "id": "R7cHKQ2rw7w",
+    "title": "Good night (Feat. ASH ISLAND)",
+    "channel": "BE'O - Topic",
     "cat": "10",
-    "views": 455484,
-    "likes": 3336,
-    "comments": 18,
-    "published": "2026-12-13T03:03:04Z",
-    "vph": 3233,
+    "views": 347891,
+    "likes": 2349,
+    "comments": 37,
+    "published": "2026-12-16T09:04:16Z",
+    "vph": 4791,
     "rank": 7
    },
    {
@@ -32754,23 +32765,23 @@
     "title": "《CALL MY BLUFF》 크리스마스 특별편 예고편 | CHRISTMAS SPECIAL TRAILER | BL AI Drama",
     "channel": "CLIFF STUDIO",
     "cat": "24",
-    "views": 81426,
-    "likes": 2998,
-    "comments": 326,
+    "views": 98502,
+    "likes": 3277,
+    "comments": 346,
     "published": "2026-12-18T09:00:14Z",
-    "vph": 5450,
+    "vph": 3990,
     "rank": 8
    },
    {
-    "id": "ua3w3gc9wa8",
-    "title": "*1000조*개의 당근이 심어져 있는 밭의 비밀을 밝히는 게임",
-    "channel": "YouTube지누",
+    "id": "mImubfnOMHg",
+    "title": "\"재앙 그 자체\" LCK 4대 미드 쇼메이커가 SLL에 나오면 벌어지는 일｜2026 SLL 8강 승자전",
+    "channel": "저라뎃 JUSTLIKETHAT",
     "cat": "20",
-    "views": 361617,
-    "likes": 3015,
-    "comments": 250,
-    "published": "2026-12-18T03:44:01Z",
-    "vph": 17892,
+    "views": 295642,
+    "likes": 783,
+    "comments": 293,
+    "published": "2026-12-18T16:46:59Z",
+    "vph": 17488,
     "rank": 9
    },
    {
@@ -32778,11 +32789,11 @@
     "title": "Words I Didn′t Mean",
     "channel": "RYU MIN HEE - Topic",
     "cat": "10",
-    "views": 343420,
-    "likes": 9375,
+    "views": 403025,
+    "likes": 11464,
     "comments": 16,
     "published": "2026-12-14T09:00:19Z",
-    "vph": 3096,
+    "vph": 3340,
     "rank": 10
    },
    {
@@ -32790,35 +32801,35 @@
     "title": "[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개",
     "channel": "ABOentertainment",
     "cat": "24",
-    "views": 617389,
-    "likes": 2838,
-    "comments": 487,
+    "views": 621762,
+    "likes": 2852,
+    "comments": 488,
     "published": "2026-12-13T23:00:18Z",
-    "vph": 5105,
+    "vph": 4758,
     "rank": 11
    },
    {
-    "id": "zrTOztpL0F0",
-    "title": "\"오더 클래스가 다르다...\" 롤도사 듀로 등장 ㄷㄷㄷ｜2026 SLL EP.15",
-    "channel": "저라뎃 JUSTLIKETHAT",
+    "id": "JC6KggKDu2k",
+    "title": "*1,574,685,110,879*알의 모래를 한 톨씩 줍는 게임",
+    "channel": "YouTube지누",
     "cat": "20",
-    "views": 353315,
-    "likes": 1054,
-    "comments": 150,
-    "published": "2026-12-17T12:14:55Z",
-    "vph": 9898,
+    "views": 231677,
+    "likes": 2292,
+    "comments": 151,
+    "published": "2026-12-19T02:57:23Z",
+    "vph": 34413,
     "rank": 12
    },
    {
-    "id": "GloRdus61bw",
-    "title": "A Beautiful Farewell",
-    "channel": "slowly - Topic",
+    "id": "vzs2oZKzUAQ",
+    "title": "Baby, can’t you see?",
+    "channel": "Chan - Topic",
     "cat": "10",
-    "views": 397029,
-    "likes": 5410,
-    "comments": 0,
-    "published": "2026-12-15T09:03:04Z",
-    "vph": 4569,
+    "views": 51486,
+    "likes": 1009,
+    "comments": 27,
+    "published": "2026-12-18T03:01:36Z",
+    "vph": 1679,
     "rank": 13
    },
    {
@@ -32826,462 +32837,462 @@
     "title": "[어벤져스: 둠스데이] 둠의 위협에 맞서는 비장한 결집",
     "channel": "MarvelKorea",
     "cat": "24",
-    "views": 295462,
-    "likes": 1284,
-    "comments": 662,
+    "views": 316111,
+    "likes": 1291,
+    "comments": 666,
     "published": "2026-12-16T09:00:33Z",
-    "vph": 4695,
+    "vph": 4349,
     "rank": 14
-   },
-   {
-    "id": "wRO_7E7tcQw",
-    "title": "아 줴줴이야~ | [교톰사고 vs 정글창이] 8강 A조 승자전 | Whiff 2026 SLL WINTER 하이라이트",
-    "channel": "SOOP 게임&e스포츠",
-    "cat": "20",
-    "views": 132013,
-    "likes": 419,
-    "comments": 195,
-    "published": "2026-12-18T11:14:30Z",
-    "vph": 10392,
-    "rank": 15
-   },
-   {
-    "id": "6qz_nkDlcQo",
-    "title": "Irreplaceable",
-    "channel": "Stray Kids - Topic",
-    "cat": "10",
-    "views": 265839,
-    "likes": 17094,
-    "comments": 469,
-    "published": "2026-12-17T05:02:52Z",
-    "vph": 6197,
-    "rank": 16
-   },
-   {
-    "id": "8OKj5R-9u_c",
-    "title": "현혹 | 메인 예고편 | 디즈니+",
-    "channel": "Disney Plus Korea 디즈니 플러스 코리아",
-    "cat": "1",
-    "views": 1670795,
-    "likes": 5591,
-    "comments": 812,
-    "published": "2026-12-15T00:00:08Z",
-    "vph": 17415,
-    "rank": 17
-   },
-   {
-    "id": "nuLEVjwp480",
-    "title": "\"우린 여기서 이런 선택을 해버려\", 모든 팀들이 피하고 싶어했던 대처 불가능한 밴픽  | 2026 SLL WINTER 8강",
-    "channel": "스맵",
-    "cat": "20",
-    "views": 540347,
-    "likes": 1610,
-    "comments": 351,
-    "published": "2026-12-17T05:55:41Z",
-    "vph": 12860,
-    "rank": 18
-   },
-   {
-    "id": "cMBrSfn_-lI",
-    "title": "Maybe It′s Love (Nine to Six : Original Television Soundtrack)",
-    "channel": "YOOK SUNGJAE - Topic",
-    "cat": "10",
-    "views": 48871,
-    "likes": 392,
-    "comments": 19,
-    "published": "2026-12-17T09:03:47Z",
-    "vph": 1257,
-    "rank": 19
-   },
-   {
-    "id": "RrxGnDapFkI",
-    "title": "김민교는 나가있어 | SLL 2026 8강 승자조 교톰사고 vs 정글창이",
-    "channel": "톰튜브",
-    "cat": "20",
-    "views": 209874,
-    "likes": 692,
-    "comments": 89,
-    "published": "2026-12-18T12:54:07Z",
-    "vph": 19005,
-    "rank": 20
-   },
-   {
-    "id": "M3ubvEQqq-o",
-    "title": "영원을 너와 함께",
-    "channel": "정 점 - Topic",
-    "cat": "10",
-    "views": 19578,
-    "likes": 3387,
-    "comments": 0,
-    "published": "2026-12-15T03:05:12Z",
-    "vph": 211,
-    "rank": 21
    },
    {
     "id": "Ojbn5cb4btg",
     "title": "19시즌 맛보기 [롤토체스]",
     "channel": "PAKA",
     "cat": "20",
-    "views": 303076,
-    "likes": 874,
-    "comments": 165,
+    "views": 394101,
+    "likes": 1075,
+    "comments": 180,
     "published": "2026-12-18T08:30:31Z",
-    "vph": 19634,
-    "rank": 22
+    "vph": 15651,
+    "rank": 15
    },
    {
-    "id": "o9mHZXcwd7k",
-    "title": "XOXO",
-    "channel": "DEAN - Topic",
+    "id": "GloRdus61bw",
+    "title": "A Beautiful Farewell",
+    "channel": "slowly - Topic",
     "cat": "10",
-    "views": 92265,
-    "likes": 2717,
-    "comments": 97,
-    "published": "2026-12-17T09:00:00Z",
-    "vph": 2369,
-    "rank": 23
+    "views": 426707,
+    "likes": 7487,
+    "comments": 0,
+    "published": "2026-12-15T09:03:04Z",
+    "vph": 4416,
+    "rank": 16
    },
    {
-    "id": "VuNsQdd6Nao",
-    "title": "[빅보스 12. 18 ] 2부 템빨 : 누리가 존나게 견제를하네요?? / 1부 리니지m : 전설 연금 60개 준비했어요",
-    "channel": "빅보스",
+    "id": "ZILOdDsEn6Q",
+    "title": "올 겨울 최고의 선택, 메이플스토리 [셀렉션 쇼케이스 / 챌린저스 월드 리뷰]",
+    "channel": "메이플 이득충",
     "cat": "20",
-    "views": 232078,
-    "likes": 2944,
-    "comments": 12,
-    "published": "2026-12-18T19:44:58Z",
-    "vph": 55317,
-    "rank": 24
+    "views": 272126,
+    "likes": 1667,
+    "comments": 338,
+    "published": "2026-12-18T15:45:35Z",
+    "vph": 15178,
+    "rank": 17
    },
    {
-    "id": "vzs2oZKzUAQ",
-    "title": "Baby, can’t you see?",
-    "channel": "Chan - Topic",
+    "id": "TGPA37jWtJg",
+    "title": "참을 수 없는 건 이별뿐이라서",
+    "channel": "Lee yoon hee - Topic",
     "cat": "10",
-    "views": 26791,
-    "likes": 728,
-    "comments": 24,
-    "published": "2026-12-18T03:01:36Z",
-    "vph": 1281,
-    "rank": 25
+    "views": 478997,
+    "likes": 4130,
+    "comments": 23,
+    "published": "2026-12-13T03:03:04Z",
+    "vph": 3180,
+    "rank": 18
    },
    {
-    "id": "vfkj-GG2sQ4",
-    "title": "\"애황이시여..\" 드디어 상호팀 SLL 첫경기 시작! 대회에서 결국 고점이 폭발해버리는 애디..!    【2026 SLL Winter Ep.07】",
-    "channel": "이상호",
+    "id": "RrxGnDapFkI",
+    "title": "김민교는 나가있어 | SLL 2026 8강 승자조 교톰사고 vs 정글창이",
+    "channel": "톰튜브",
     "cat": "20",
-    "views": 362685,
-    "likes": 993,
-    "comments": 327,
-    "published": "2026-12-17T12:56:42Z",
-    "vph": 10362,
-    "rank": 26
+    "views": 252107,
+    "likes": 804,
+    "comments": 99,
+    "published": "2026-12-18T12:54:07Z",
+    "vph": 12128,
+    "rank": 19
    },
    {
-    "id": "qP20M0X2JyE",
-    "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
-    "channel": "blueberryclub",
+    "id": "6qz_nkDlcQo",
+    "title": "Irreplaceable",
+    "channel": "Stray Kids - Topic",
     "cat": "10",
-    "views": 29967,
-    "likes": 0,
-    "comments": 15,
-    "published": "2026-12-12T03:05:43Z",
-    "vph": 182,
-    "rank": 27
+    "views": 298634,
+    "likes": 18101,
+    "comments": 479,
+    "published": "2026-12-17T05:02:52Z",
+    "vph": 5673,
+    "rank": 20
    },
    {
     "id": "WF8CoqEqI5s",
     "title": "저는 축구밖에 모릅니다【80억분의 1 & 벤치부터 발롱까지】",
     "channel": "윤가놈",
     "cat": "20",
-    "views": 286607,
-    "likes": 2099,
-    "comments": 157,
+    "views": 369082,
+    "likes": 2522,
+    "comments": 165,
     "published": "2026-12-18T09:00:12Z",
-    "vph": 19182,
-    "rank": 28
+    "vph": 14951,
+    "rank": 21
    },
    {
-    "id": "eTxZAJ_CT54",
-    "title": "[COVER] ISEGYE IDOL (이세계아이돌) 'ゆめのかたち (Yumeno Katachi)' (원곡: ふわりP)",
-    "channel": "ISEGYE IDOL",
+    "id": "cMBrSfn_-lI",
+    "title": "Maybe It′s Love (Nine to Six : Original Television Soundtrack)",
+    "channel": "YOOK SUNGJAE - Topic",
     "cat": "10",
-    "views": 315309,
-    "likes": 17648,
-    "comments": 2643,
-    "published": "2026-12-17T12:54:11Z",
-    "vph": 8998,
-    "rank": 29
+    "views": 60955,
+    "likes": 422,
+    "comments": 20,
+    "published": "2026-12-17T09:03:47Z",
+    "vph": 1254,
+    "rank": 22
    },
    {
-    "id": "BgL4UBmyLbg",
-    "title": "자기가 죽여놓고 웃고 있어요",
-    "channel": "괴물쥐 유튜브",
+    "id": "wRO_7E7tcQw",
+    "title": "아 줴줴이야~ | [교톰사고 vs 정글창이] 8강 A조 승자전 | Whiff 2026 SLL WINTER 하이라이트",
+    "channel": "SOOP 게임&e스포츠",
     "cat": "20",
-    "views": 703848,
-    "likes": 1982,
-    "comments": 254,
-    "published": "2026-12-16T14:01:01Z",
-    "vph": 12150,
-    "rank": 30
+    "views": 157399,
+    "likes": 446,
+    "comments": 214,
+    "published": "2026-12-18T11:14:30Z",
+    "vph": 7012,
+    "rank": 23
    },
    {
-    "id": "wMGpj3HZjHE",
-    "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
-    "channel": "ILLIT",
+    "id": "qP20M0X2JyE",
+    "title": "blueberryclub - youngboi (feat. LEY) (Official Lyrics Video)",
+    "channel": "blueberryclub",
     "cat": "10",
-    "views": 3139720,
-    "likes": 38366,
-    "comments": 1400,
-    "published": "2026-12-16T11:00:00Z",
-    "vph": 51517,
-    "rank": 31
+    "views": 40492,
+    "likes": 0,
+    "comments": 17,
+    "published": "2026-12-12T03:05:43Z",
+    "vph": 232,
+    "rank": 24
    },
    {
-    "id": "nSyf4uI2Wwc",
-    "title": "도망자들 :: 과거에 머무른 빛바랜 폴라로이드",
-    "channel": "잠뜰 TV",
+    "id": "nuLEVjwp480",
+    "title": "\"우린 여기서 이런 선택을 해버려\", 모든 팀들이 피하고 싶어했던 대처 불가능한 밴픽  | 2026 SLL WINTER 8강",
+    "channel": "스맵",
     "cat": "20",
-    "views": 184441,
-    "likes": 9860,
-    "comments": 1082,
-    "published": "2026-12-18T08:01:43Z",
-    "vph": 11588,
-    "rank": 32
+    "views": 555513,
+    "likes": 1644,
+    "comments": 345,
+    "published": "2026-12-17T05:55:41Z",
+    "vph": 10732,
+    "rank": 25
    },
    {
-    "id": "LXIh4lp6t9o",
-    "title": "Break The Silence",
-    "channel": "Kim Sung Kyu - Topic",
+    "id": "o9mHZXcwd7k",
+    "title": "XOXO",
+    "channel": "DEAN - Topic",
     "cat": "10",
-    "views": 50510,
-    "likes": 902,
-    "comments": 42,
-    "published": "2026-12-17T09:00:24Z",
-    "vph": 1297,
-    "rank": 33
+    "views": 114809,
+    "likes": 3100,
+    "comments": 106,
+    "published": "2026-12-17T09:00:00Z",
+    "vph": 2358,
+    "rank": 26
    },
    {
-    "id": "d6bVpuSbQ1M",
-    "title": "쓰레기 패치에 개빡친 팔협지의 진심체스",
-    "channel": "팔차선 [8LJAYWALKING]",
+    "id": "VuNsQdd6Nao",
+    "title": "[빅보스 12. 18 ] 2부 템빨 : 누리가 존나게 견제를하네요?? / 1부 리니지m : 전설 연금 60개 준비했어요",
+    "channel": "빅보스",
     "cat": "20",
-    "views": 423971,
-    "likes": 1071,
-    "comments": 270,
-    "published": "2026-12-17T09:00:35Z",
-    "vph": 10889,
-    "rank": 34
-   },
-   {
-    "id": "pYhbFj-nMuA",
-    "title": "Love isn't a weapon",
-    "channel": "Yountoven - Topic",
-    "cat": "10",
-    "views": 199045,
-    "likes": 9381,
-    "comments": 23,
-    "published": "2026-12-14T09:04:21Z",
-    "vph": 1795,
-    "rank": 35
-   },
-   {
-    "id": "jdqfaBMGTws",
-    "title": "제발 지는게 소원이라는 래더S 초고수 상대를 만났습니다ㄷㄷ",
-    "channel": "[ALTUBE] 김성현TV",
-    "cat": "20",
-    "views": 192551,
-    "likes": 1033,
-    "comments": 125,
-    "published": "2026-12-18T09:30:06Z",
-    "vph": 13332,
-    "rank": 36
+    "views": 253615,
+    "likes": 3049,
+    "comments": 20,
+    "published": "2026-12-18T19:44:58Z",
+    "vph": 18194,
+    "rank": 27
    },
    {
     "id": "YWtsMWYu5bA",
     "title": "Dear Sleepless Me",
     "channel": "Jin Min Ho - Topic",
     "cat": "10",
-    "views": 425368,
-    "likes": 1548,
+    "views": 530821,
+    "likes": 1630,
     "comments": 3,
     "published": "2026-12-17T09:01:40Z",
-    "vph": 10930,
-    "rank": 37
+    "vph": 10909,
+    "rank": 28
    },
    {
-    "id": "QWqgYER30Sc",
-    "title": "LimbusCompany [000] 오트쿠튀르:: 르누아르 B2F 염색실 이스마엘 / [HE] 특별 편성 : 크리스마스의 노동 돈키호테 / 신규 외형 투영",
-    "channel": "ProjectMoon Official",
+    "id": "nSyf4uI2Wwc",
+    "title": "도망자들 :: 과거에 머무른 빛바랜 폴라로이드",
+    "channel": "잠뜰 TV",
     "cat": "20",
-    "views": 515831,
-    "likes": 20966,
-    "comments": 1774,
-    "published": "2026-12-18T09:00:06Z",
-    "vph": 34520,
-    "rank": 38
+    "views": 245964,
+    "likes": 11485,
+    "comments": 1172,
+    "published": "2026-12-18T08:01:43Z",
+    "vph": 9585,
+    "rank": 29
    },
    {
-    "id": "NjBqFGzxWYs",
-    "title": "One and a Half (feat. Joo Woojae)",
-    "channel": "YENA - Topic",
+    "id": "eTxZAJ_CT54",
+    "title": "[COVER] ISEGYE IDOL (이세계아이돌) 'ゆめのかたち (Yumeno Katachi)' (원곡: ふわりP)",
+    "channel": "ISEGYE IDOL",
     "cat": "10",
-    "views": 180515,
-    "likes": 768,
-    "comments": 15,
-    "published": "2026-12-12T09:04:36Z",
-    "vph": 1136,
-    "rank": 39
+    "views": 353240,
+    "likes": 18290,
+    "comments": 2719,
+    "published": "2026-12-17T12:54:11Z",
+    "vph": 7887,
+    "rank": 30
+   },
+   {
+    "id": "vfkj-GG2sQ4",
+    "title": "\"애황이시여..\" 드디어 상호팀 SLL 첫경기 시작! 대회에서 결국 고점이 폭발해버리는 애디..!    【2026 SLL Winter Ep.07】",
+    "channel": "이상호",
+    "cat": "20",
+    "views": 386710,
+    "likes": 1048,
+    "comments": 338,
+    "published": "2026-12-17T12:56:42Z",
+    "vph": 8643,
+    "rank": 31
+   },
+   {
+    "id": "wMGpj3HZjHE",
+    "title": "ILLIT (아일릿) ‘체포하겠어 (You’re Under Arrest)’ @TBS「CDTV LIVE! LIVE!」",
+    "channel": "ILLIT",
+    "cat": "10",
+    "views": 3414827,
+    "likes": 39953,
+    "comments": 1443,
+    "published": "2026-12-16T11:00:00Z",
+    "vph": 48308,
+    "rank": 32
    },
    {
     "id": "WORbPQiBUtM",
     "title": "AI 딸깍 팬 게임 공모전. 퀄리티 미쳤습니다 ㄷㄷㄷ",
     "channel": "말왕TV",
     "cat": "20",
-    "views": 151986,
-    "likes": 1350,
-    "comments": 127,
+    "views": 211990,
+    "likes": 1661,
+    "comments": 143,
     "published": "2026-12-18T10:31:10Z",
-    "vph": 11321,
-    "rank": 40
+    "vph": 9150,
+    "rank": 33
+   },
+   {
+    "id": "LXIh4lp6t9o",
+    "title": "Break The Silence",
+    "channel": "Kim Sung Kyu - Topic",
+    "cat": "10",
+    "views": 62648,
+    "likes": 1005,
+    "comments": 47,
+    "published": "2026-12-17T09:00:24Z",
+    "vph": 1287,
+    "rank": 34
+   },
+   {
+    "id": "jdqfaBMGTws",
+    "title": "제발 지는게 소원이라는 래더S 초고수 상대를 만났습니다ㄷㄷ",
+    "channel": "[ALTUBE] 김성현TV",
+    "cat": "20",
+    "views": 266280,
+    "likes": 1277,
+    "comments": 145,
+    "published": "2026-12-18T09:30:06Z",
+    "vph": 11009,
+    "rank": 35
    },
    {
     "id": "0-3wsjZTHQg",
     "title": "Catallena",
     "channel": "Orange Caramel - Topic",
     "cat": "10",
-    "views": 35788,
-    "likes": 256,
+    "views": 52081,
+    "likes": 329,
     "comments": 0,
     "published": "2026-12-17T22:50:15Z",
-    "vph": 1425,
+    "vph": 1494,
+    "rank": 36
+   },
+   {
+    "id": "rMGvuuV6eIE",
+    "title": "압도적 체급으로 상대를 갈아마시는 여명 문두 드레이븐",
+    "channel": "팔차선 [8LJAYWALKING]",
+    "cat": "20",
+    "views": 199591,
+    "likes": 542,
+    "comments": 51,
+    "published": "2026-12-18T09:00:01Z",
+    "vph": 8084,
+    "rank": 37
+   },
+   {
+    "id": "pYhbFj-nMuA",
+    "title": "Love isn't a weapon",
+    "channel": "Yountoven - Topic",
+    "cat": "10",
+    "views": 226145,
+    "likes": 9398,
+    "comments": 23,
+    "published": "2026-12-14T09:04:21Z",
+    "vph": 1875,
+    "rank": 38
+   },
+   {
+    "id": "vPZA03EnRQo",
+    "title": "무과금 1황 되는법 발견한 두발장전",
+    "channel": "레고77",
+    "cat": "20",
+    "views": 155636,
+    "likes": 304,
+    "comments": 76,
+    "published": "2026-12-19T01:00:39Z",
+    "vph": 17935,
+    "rank": 39
+   },
+   {
+    "id": "NjBqFGzxWYs",
+    "title": "One and a Half (feat. Joo Woojae)",
+    "channel": "YENA - Topic",
+    "cat": "10",
+    "views": 217294,
+    "likes": 877,
+    "comments": 17,
+    "published": "2026-12-12T09:04:36Z",
+    "vph": 1289,
+    "rank": 40
+   },
+   {
+    "id": "SxIIf33qdsI",
+    "title": "나이 41살 메이플 첫 시작! 챌섭 메린이 새로운 오리진 발견",
+    "channel": "두치와뿌꾸",
+    "cat": "20",
+    "views": 139026,
+    "likes": 791,
+    "comments": 247,
+    "published": "2026-12-19T03:00:32Z",
+    "vph": 20813,
     "rank": 41
    },
    {
-    "id": "M9uKlxS0uKg",
-    "title": "마딱이 기강다지기",
-    "channel": "랄로",
-    "cat": "20",
-    "views": 924276,
-    "likes": 3696,
-    "comments": 475,
-    "published": "2026-12-16T09:20:37Z",
-    "vph": 14765,
+    "id": "eOTDLJYFHNU",
+    "title": "최유리, 로이킴 - 잘 지내자, 우리 (Live from 최유리 콘서트 2026 : 머무름 ENCORE)",
+    "channel": "최유리 Choi Yu Ree",
+    "cat": "10",
+    "views": 93780,
+    "likes": 1137,
+    "comments": 76,
+    "published": "2026-12-18T11:00:00Z",
+    "vph": 4133,
     "rank": 42
    },
    {
-    "id": "zzN6dZru3bs",
-    "title": "Direction",
-    "channel": "O.WHEN - Topic",
-    "cat": "10",
-    "views": 17012,
-    "likes": 90,
-    "comments": 1,
-    "published": "2026-12-17T09:04:56Z",
-    "vph": 438,
+    "id": "BgL4UBmyLbg",
+    "title": "자기가 죽여놓고 웃고 있어요",
+    "channel": "괴물쥐 유튜브",
+    "cat": "20",
+    "views": 726417,
+    "likes": 2025,
+    "comments": 259,
+    "published": "2026-12-16T14:01:01Z",
+    "vph": 10734,
     "rank": 43
-   },
-   {
-    "id": "DO_tppakMXQ",
-    "title": "CK 전패 중인 트롤야 구하러 온 노령진ㅋㅋ",
-    "channel": "샤코타임 Shacotime",
-    "cat": "20",
-    "views": 144314,
-    "likes": 763,
-    "comments": 206,
-    "published": "2026-12-18T09:00:23Z",
-    "vph": 9661,
-    "rank": 44
-   },
-   {
-    "id": "EjcP7B2FyXU",
-    "title": "hayawn day (Prod. hayawn)",
-    "channel": "E.ul - Topic",
-    "cat": "10",
-    "views": 267933,
-    "likes": 5786,
-    "comments": 15,
-    "published": "2026-12-13T03:02:38Z",
-    "vph": 1902,
-    "rank": 45
-   },
-   {
-    "id": "sTEgx6FQV0I",
-    "title": "몰이사냥을 이길 도적 최고의 칼사냥? 리니지클래식【 똘끼 】",
-    "channel": "똘끼100%",
-    "cat": "20",
-    "views": 255739,
-    "likes": 927,
-    "comments": 118,
-    "published": "2026-12-18T06:54:54Z",
-    "vph": 15017,
-    "rank": 46
    },
    {
     "id": "Y8hm97Bc7Og",
     "title": "어떤 말도 어떤 단어로도",
     "channel": "NaBin - Topic",
     "cat": "10",
-    "views": 314171,
-    "likes": 4943,
+    "views": 332419,
+    "likes": 5979,
     "comments": 0,
     "published": "2026-12-13T03:02:13Z",
-    "vph": 2230,
+    "vph": 2207,
+    "rank": 44
+   },
+   {
+    "id": "DO_tppakMXQ",
+    "title": "CK 전패 중인 트롤야 구하러 온 노령진ㅋㅋ",
+    "channel": "샤코타임 Shacotime",
+    "cat": "20",
+    "views": 177335,
+    "likes": 859,
+    "comments": 233,
+    "published": "2026-12-18T09:00:23Z",
+    "vph": 7185,
+    "rank": 45
+   },
+   {
+    "id": "EjcP7B2FyXU",
+    "title": "hayawn day (Prod. hayawn)",
+    "channel": "E.ul - Topic",
+    "cat": "10",
+    "views": 300950,
+    "likes": 5874,
+    "comments": 15,
+    "published": "2026-12-13T03:02:38Z",
+    "vph": 1998,
+    "rank": 46
+   },
+   {
+    "id": "hLr4CzOuJHU",
+    "title": "챌린저스 시즌 5 오픈런! 리마스터 메카닉 진심 육성 가즈아ㅏㅏㅏ",
+    "channel": "청묘",
+    "cat": "20",
+    "views": 91512,
+    "likes": 281,
+    "comments": 73,
+    "published": "2026-12-19T00:00:28Z",
+    "vph": 9453,
     "rank": 47
    },
    {
-    "id": "DM6vh6W7d5U",
-    "title": "진짜 개웃긴 백룸 속에서 진짜 사람 찾기ㅋㅋㅋㅋㅋ",
-    "channel": "김재원의 즐거운 세상",
-    "cat": "20",
-    "views": 268702,
-    "likes": 3593,
-    "comments": 207,
-    "published": "2026-12-17T07:00:38Z",
-    "vph": 6564,
+    "id": "zzN6dZru3bs",
+    "title": "Direction",
+    "channel": "O.WHEN - Topic",
+    "cat": "10",
+    "views": 21591,
+    "likes": 102,
+    "comments": 1,
+    "published": "2026-12-17T09:04:56Z",
+    "vph": 444,
     "rank": 48
    },
    {
-    "id": "T5zDIlnqaB8",
-    "title": "Snowman",
-    "channel": "Jeong Dong Won - Topic",
-    "cat": "10",
-    "views": 137905,
-    "likes": 2903,
-    "comments": 729,
-    "published": "2026-12-15T09:01:22Z",
-    "vph": 1587,
+    "id": "VAj9iimiPr0",
+    "title": "또 다시 시작된 방종을 하기 위한 후열의 밤...!",
+    "channel": "하우카우",
+    "cat": "20",
+    "views": 108185,
+    "likes": 1521,
+    "comments": 162,
+    "published": "2026-12-18T09:00:20Z",
+    "vph": 4383,
     "rank": 49
    },
    {
-    "id": "o_1taNABxqs",
-    "title": "[리니지클래식] 리니지 역사상 이런 러쉬는 없었습니다!! (ft.수삼, 누리형, 고고동생 합류?!)",
-    "channel": "불도그",
-    "cat": "20",
-    "views": 440906,
-    "likes": 2006,
-    "comments": 177,
-    "published": "2026-12-17T09:15:09Z",
-    "vph": 11395,
+    "id": "BNTZXP7r2j0",
+    "title": "クリスマスソング (back number) ／ダズビー COVER -Re:make-",
+    "channel": "DAZBEE official",
+    "cat": "10",
+    "views": 233904,
+    "likes": 8224,
+    "comments": 359,
+    "published": "2026-12-18T11:00:10Z",
+    "vph": 10311,
     "rank": 50
    }
   ],
   "cat_share": [
    [
     "음악",
-    22
+    23
    ],
    [
     "게임",
     22
    ],
    [
-    "영화/애니",
+    "엔터테인먼트",
     3
    ],
    [
-    "엔터테인먼트",
-    3
+    "영화/애니",
+    2
    ]
   ],
   "velocity": [
@@ -33290,193 +33301,223 @@
     "title": "I Cut Off Her Stuck Bracelet and Turned It Into a Silver Chain!",
     "channel": "Crafter Duck GARAGE",
     "cat": "24",
-    "views": 144880870,
-    "likes": 1745790,
-    "comments": 5197,
+    "views": 146274159,
+    "likes": 1759987,
+    "comments": 5231,
     "published": "2026-12-11T12:00:11Z",
-    "vph": 805154,
-    "rank": 14
-   },
-   {
-    "id": "DBQT056Q2-M",
-    "title": "1부 플래시 게임, 2부 카스온라인 오프라인 행사 준비",
-    "channel": "케드",
-    "cat": "20",
-    "views": 651774,
-    "likes": 304,
-    "comments": 1,
-    "published": "2026-12-18T22:16:02Z",
-    "vph": 388512,
-    "rank": 46
-   },
-   {
-    "id": "VPlMOXbyJ5c",
-    "title": "skibidi toilet 83 (full episode)",
-    "channel": "skibidi",
-    "cat": "24",
-    "views": 2878282,
-    "likes": 119583,
-    "comments": 18288,
-    "published": "2026-12-18T15:00:06Z",
-    "vph": 321841,
-    "rank": 35
+    "vph": 771140,
+    "rank": 18
    },
    {
     "id": "KejTmSxnX3k",
     "title": "Samsung vs iPhone",
     "channel": "Marvin Blend 2",
     "cat": "24",
-    "views": 14062694,
-    "likes": 126442,
-    "comments": 1139,
+    "views": 16421643,
+    "likes": 149133,
+    "comments": 1339,
     "published": "2026-12-16T16:49:40Z",
-    "vph": 255142,
-    "rank": 16
+    "vph": 253182,
+    "rank": 12
+   },
+   {
+    "id": "VPlMOXbyJ5c",
+    "title": "skibidi toilet 83 (full episode)",
+    "channel": "skibidi",
+    "cat": "24",
+    "views": 4247777,
+    "likes": 143288,
+    "comments": 19852,
+    "published": "2026-12-18T15:00:06Z",
+    "vph": 227311,
+    "rank": 23
    },
    {
     "id": "-lGOT67ckeI",
     "title": "Heavy-Duty Truck Jack with Broken Threads | Complete Rebuild & Restoration",
     "channel": "Torque Garage ",
     "cat": "2",
-    "views": 23351086,
-    "likes": 195551,
-    "comments": 315,
+    "views": 24271192,
+    "likes": 203810,
+    "comments": 327,
     "published": "2026-12-14T11:36:21Z",
-    "vph": 215537,
-    "rank": 47
+    "vph": 205544,
+    "rank": 46
    },
    {
     "id": "gfnHKzSMN14",
     "title": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
     "channel": "플러티 [FLIRTY]",
     "cat": "10",
-    "views": 11471723,
-    "likes": 87635,
-    "comments": 276,
+    "views": 12301765,
+    "likes": 93275,
+    "comments": 289,
     "published": "2026-12-16T10:10:29Z",
-    "vph": 185716,
-    "rank": 13
+    "vph": 172019,
+    "rank": 15
+   },
+   {
+    "id": "eD5AlZX22pc",
+    "title": "[선공개] 네 번째 핑계고 시상식 시작 10분 전ㅣ12/20 (일) 오전 9시 업로드",
+    "channel": "뜬뜬 DdeunDdeun",
+    "cat": "23",
+    "views": 1425671,
+    "likes": 34873,
+    "comments": 5748,
+    "published": "2026-12-19T00:00:21Z",
+    "vph": 147236,
+    "rank": 27
    },
    {
     "id": "qzMv9UsS-A4",
     "title": "새끼손가락을 절대 펴면 안 되는 이유",
     "channel": "취향과부하",
     "cat": "24",
-    "views": 2183503,
-    "likes": 24671,
-    "comments": 213,
+    "views": 3345607,
+    "likes": 42491,
+    "comments": 333,
     "published": "2026-12-18T10:00:04Z",
-    "vph": 156594,
-    "rank": 7
-   },
-   {
-    "id": "AUTGfCA1fHM",
-    "title": "정말 큰일날뻔 했네요..#블랙박스",
-    "channel": "뉴스한스푼",
-    "cat": "22",
-    "views": 2296750,
-    "likes": 21224,
-    "comments": 2519,
-    "published": "2026-12-18T03:30:36Z",
-    "vph": 112394,
+    "vph": 141239,
     "rank": 1
-   },
-   {
-    "id": "iBUU-y4fWnk",
-    "title": "대한민국의 힘든 알바 해보기",
-    "channel": "고재영",
-    "cat": "24",
-    "views": 1566172,
-    "likes": 12885,
-    "comments": 1093,
-    "published": "2026-12-18T09:01:11Z",
-    "vph": 104935,
-    "rank": 41
    },
    {
     "id": "0sLRKTiNUF8",
     "title": "이게 바로 수신료의 가치구나.. #kbs #투어스 #연애의조건",
     "channel": "밍숭생숭 밍튜브",
     "cat": "22",
-    "views": 6831175,
-    "likes": 84297,
-    "comments": 888,
+    "views": 8046954,
+    "likes": 96148,
+    "comments": 1075,
     "published": "2026-12-16T06:13:14Z",
-    "vph": 103937,
+    "vph": 106627,
     "rank": 1
    },
    {
-    "id": "r44nwfu18Nc",
-    "title": "Q가 없는 QnA 그리고 구독자 이벤트",
-    "channel": "이순채",
+    "id": "AUTGfCA1fHM",
+    "title": "정말 큰일날뻔 했네요..#블랙박스",
+    "channel": "뉴스한스푼",
     "cat": "22",
-    "views": 3399339,
-    "likes": 51670,
-    "comments": 31374,
-    "published": "2026-12-17T11:30:04Z",
-    "vph": 93276,
-    "rank": 47
-   },
-   {
-    "id": "cNfCWOMfOGE",
-    "title": "야구에 모든 능력치를 올인하면 생기는 일",
-    "channel": "엠빅뉴스",
-    "cat": "17",
-    "views": 3308832,
-    "likes": 18448,
-    "comments": 2225,
-    "published": "2026-12-17T09:30:17Z",
-    "vph": 86078,
+    "views": 3176952,
+    "likes": 28543,
+    "comments": 3034,
+    "published": "2026-12-18T03:30:36Z",
+    "vph": 105271,
     "rank": 1
    },
    {
-    "id": "pZGKDDAh-oU",
-    "title": "반장 때린 중학생이 알게 된 그의 정체",
-    "channel": "시네마",
-    "cat": "22",
-    "views": 4988965,
-    "likes": 54481,
-    "comments": 647,
-    "published": "2026-12-16T13:15:20Z",
-    "vph": 85006,
-    "rank": 1
-   },
-   {
-    "id": "owh0LCYyj8U",
-    "title": "아픈 여자친구 버리고 가는 찌질남의 마지막 모습 #낭만닥터김사부 #김사부 #한석규 #유연석 #서현진 #변우민",
-    "channel": "아워무비",
-    "cat": "22",
-    "views": 3915457,
-    "likes": 39446,
-    "comments": 562,
-    "published": "2026-12-16T22:00:07Z",
-    "vph": 78399,
-    "rank": 4
-   },
-   {
-    "id": "OD8tFDovIfs",
-    "title": "장갑 낀 손에 첫사랑 재관이 건넨 고백 #천천히강렬하게",
-    "channel": "얼뚱숏",
+    "id": "-5gF0WOLTaU",
+    "title": "VIP 손님으로 만난 친구..#천천히강렬하게",
+    "channel": "라마의드라마",
     "cat": "1",
-    "views": 1085752,
-    "likes": 9119,
-    "comments": 106,
-    "published": "2026-12-18T09:57:30Z",
-    "vph": 77629,
-    "rank": 21
+    "views": 2206920,
+    "likes": 17091,
+    "comments": 171,
+    "published": "2026-12-18T12:28:37Z",
+    "vph": 104042,
+    "rank": 5
+   },
+   {
+    "id": "ykNrhE6-sH4",
+    "title": "여친의 퇴근길이 신경쓰이는 이유 #스케치코미디",
+    "channel": "뭉뭉이",
+    "cat": "24",
+    "views": 888132,
+    "likes": 9682,
+    "comments": 487,
+    "published": "2026-12-19T01:00:14Z",
+    "vph": 102262,
+    "rank": 22
+   },
+   {
+    "id": "iBUU-y4fWnk",
+    "title": "대한민국의 힘든 알바 해보기",
+    "channel": "고재영",
+    "cat": "24",
+    "views": 2418816,
+    "likes": 16634,
+    "comments": 1290,
+    "published": "2026-12-18T09:01:11Z",
+    "vph": 98051,
+    "rank": 26
+   },
+   {
+    "id": "kjIW7S0VR74",
+    "title": "질문 하나로 대통령 받쳐 준 / 한국 기자의 배짱 #이재명 #조희대#트럼프",
+    "channel": "오늘의 1분 정치 ",
+    "cat": "25",
+    "views": 661342,
+    "likes": 38284,
+    "comments": 1990,
+    "published": "2026-12-19T02:55:07Z",
+    "vph": 97686,
+    "rank": 2
+   },
+   {
+    "id": "W4oDv5wzcoY",
+    "title": "진실이 밝혀졌다는 논란의 동물병원 근황",
+    "channel": "짧주",
+    "cat": "20",
+    "views": 827646,
+    "likes": 11065,
+    "comments": 451,
+    "published": "2026-12-19T01:00:38Z",
+    "vph": 95371,
+    "rank": 26
+   },
+   {
+    "id": "u3Z6qEEag5k",
+    "title": "제주도에서 센베를 주문하면 생기는 일",
+    "channel": "공간 탐닉 Space Tamnik",
+    "cat": "19",
+    "views": 1834178,
+    "likes": 15498,
+    "comments": 969,
+    "published": "2026-12-18T12:00:19Z",
+    "vph": 84589,
+    "rank": 5
    }
   ],
   "rising": [
    {
-    "term": "예능",
+    "term": "ai",
     "today": 13,
+    "base": 5.6,
+    "new": false
+   },
+   {
+    "term": "예능",
+    "today": 12,
     "base": 6.6,
     "new": false
    },
    {
-    "term": "ai",
+    "term": "영화",
     "today": 11,
-    "base": 5.6,
+    "base": 5.8,
+    "new": false
+   },
+   {
+    "term": "한국",
+    "today": 9,
+    "base": 4.1,
+    "new": false
+   },
+   {
+    "term": "쇼메이커",
+    "today": 5,
+    "base": 0.4,
+    "new": false
+   },
+   {
+    "term": "둠스데이",
+    "today": 7,
+    "base": 2.5,
+    "new": false
+   },
+   {
+    "term": "추천",
+    "today": 6,
+    "base": 1.6,
     "new": false
    },
    {
@@ -33486,13 +33527,13 @@
     "new": false
    },
    {
-    "term": "만난",
-    "today": 6,
-    "base": 2.4,
+    "term": "이건",
+    "today": 5,
+    "base": 1.1,
     "new": false
    },
    {
-    "term": "둠스데이",
+    "term": "어벤져스",
     "today": 6,
     "base": 2.5,
     "new": false
@@ -33504,34 +33545,34 @@
     "new": false
    },
    {
-    "term": "강아지",
-    "today": 12,
-    "base": 8.6,
+    "term": "사람",
+    "today": 4,
+    "base": 0.6,
     "new": false
    },
    {
-    "term": "자동차",
+    "term": "가지",
     "today": 7,
-    "base": 3.6,
+    "base": 3.8,
     "new": false
    },
    {
-    "term": "추천",
+    "term": "g20",
     "today": 5,
-    "base": 1.6,
+    "base": 1.9,
     "new": false
    },
    {
-    "term": "영화",
-    "today": 9,
-    "base": 5.8,
-    "new": false
+    "term": "승자전",
+    "today": 3,
+    "base": 0.0,
+    "new": true
    },
    {
-    "term": "한국",
-    "today": 7,
-    "base": 4.1,
-    "new": false
+    "term": "상대를",
+    "today": 3,
+    "base": 0.0,
+    "new": true
    },
    {
     "term": "아이폰",
@@ -33543,6 +33584,24 @@
     "term": "kim",
     "today": 6,
     "base": 3.2,
+    "new": false
+   },
+   {
+    "term": "트위치",
+    "today": 4,
+    "base": 1.2,
+    "new": false
+   },
+   {
+    "term": "만들기",
+    "today": 4,
+    "base": 1.2,
+    "new": false
+   },
+   {
+    "term": "만난",
+    "today": 5,
+    "base": 2.4,
     "new": false
    },
    {
@@ -33570,9 +33629,21 @@
     "new": false
    },
    {
-    "term": "쇼메이커",
-    "today": 3,
-    "base": 0.4,
+    "term": "sll",
+    "today": 9,
+    "base": 6.4,
+    "new": false
+   },
+   {
+    "term": "역대급",
+    "today": 8,
+    "base": 5.5,
+    "new": false
+   },
+   {
+    "term": "축구",
+    "today": 6,
+    "base": 3.5,
     "new": false
    },
    {
@@ -33582,78 +33653,41 @@
     "new": false
    },
    {
-    "term": "어벤져스",
-    "today": 5,
-    "base": 2.5,
-    "new": false
-   },
-   {
     "term": "가는",
     "today": 4,
     "base": 1.5,
     "new": false
-   },
-   {
-    "term": "분노",
-    "today": 3,
-    "base": 0.5,
-    "new": false
-   },
-   {
-    "term": "꺼낸",
-    "today": 3,
-    "base": 0.5,
-    "new": false
-   },
-   {
-    "term": "챌섭",
-    "today": 4,
-    "base": 1.6,
-    "new": false
-   },
-   {
-    "term": "idol",
-    "today": 3,
-    "base": 0.6,
-    "new": false
-   },
-   {
-    "term": "사람",
-    "today": 3,
-    "base": 0.6,
-    "new": false
-   },
-   {
-    "term": "개웃긴",
-    "today": 3,
-    "base": 0.6,
-    "new": false
-   },
-   {
-    "term": "가지",
-    "today": 6,
-    "base": 3.8,
-    "new": false
-   },
-   {
-    "term": "오토바이",
-    "today": 5,
-    "base": 2.8,
-    "new": false
-   },
-   {
-    "term": "역사상",
-    "today": 4,
-    "base": 1.9,
-    "new": false
    }
   ],
-  "total_unique": 498
+  "total_unique": 501
  },
  "google": {
   "date": "2026-12-19",
-  "updated": "2026-12-19 08:56",
+  "updated": "2026-12-19 18:41",
   "today": [
+   {
+    "q": "치지직",
+    "traffic": 10000,
+    "traffic_label": "10000+",
+    "pub": "Fri, 18 Dec 2026 22:50:00 -0800",
+    "news": [
+     {
+      "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
+      "url": "https://www.etnews.com/20261217000197",
+      "source": "전자신문"
+     },
+     {
+      "title": "네이버페이, 풍성한 연말 프로모션…포인트 50% 적립·추첨 등",
+      "url": "https://www.newsis.com/view/NISX20261218_0003915572",
+      "source": "뉴시스"
+     },
+     {
+      "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인·50% 적립",
+      "url": "https://www.news1.kr/it-science/internet-platform/6391385",
+      "source": "뉴스1"
+     }
+    ]
+   },
    {
     "q": "연금",
     "traffic": 5000,
@@ -33747,6 +33781,52 @@
     ]
    },
    {
+    "q": "sri lanka vs india",
+    "traffic": 2000,
+    "traffic_label": "2000+",
+    "pub": "Sat, 19 Dec 2026 00:00:00 -0800",
+    "news": [
+     {
+      "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+      "source": "Cricinfo"
+     },
+     {
+      "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
+      "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
+      "source": "cwibc.co.id"
+     },
+     {
+      "title": "Cricbuzz Live: India opt to bowl | India vs Sri Lanka, 3rd ODI",
+      "url": "https://www.cricbuzz.com/cricket-videos/225036/cricbuzz-live-india-opt-to-bowl-india-vs-sri-lanka-3rd-odi",
+      "source": "Cricbuzz"
+     }
+    ]
+   },
+   {
+    "q": "방어진",
+    "traffic": 1000,
+    "traffic_label": "1000+",
+    "pub": "Fri, 18 Dec 2026 22:40:00 -0800",
+    "news": [
+     {
+      "title": "울산 방어진 앞바다서 북한 추정 목선 발견",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742872",
+      "source": "KBS 뉴스"
+     },
+     {
+      "title": "울산 앞바다서 북한 선박 추정 목선 발견…대공용의점 낮아",
+      "url": "https://www.news1.kr/local/ulsan/6391191",
+      "source": "뉴스1"
+     },
+     {
+      "title": "울산 앞바다서 북한 배 추정 목선 발견…“대공 용의점 없어”",
+      "url": "https://www.donga.com/news/Society/article/all/20261218/135224014/1",
+      "source": "동아일보"
+     }
+    ]
+   },
+   {
     "q": "기성용",
     "traffic": 500,
     "traffic_label": "500+",
@@ -33812,6 +33892,75 @@
       "title": "US stocks rise as chip and tech shares rebound",
       "url": "https://biz.chosun.com/en/en-international/2026/12/18/4LETBBZZDRDUBE24RTGHDT6NR4/",
       "source": "Chosunbiz"
+     }
+    ]
+   },
+   {
+    "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+    "traffic": 500,
+    "traffic_label": "500+",
+    "pub": "Sat, 19 Dec 2026 00:10:00 -0800",
+    "news": [
+     {
+      "title": "Rohit Sharma, unshackled",
+      "url": "https://www.cricinfo.com/story/ind-vs-sl-2nd-odi-the-six-hitting-powerplay-controlling-rohit-sharma-was-on-show-at-the-chinnaswamy-1567402",
+      "source": "Cricinfo"
+     },
+     {
+      "title": "Rohit’s blistering 179 is a testament to years of mastery: Manoj Tiwary",
+      "url": "https://www.cricbuzz.com/cricket-videos/224413/rohit%E2%80%99s-blistering-179-is-a-testament-to-years-of-mastery-manoj-tiwary",
+      "source": "Cricbuzz"
+     },
+     {
+      "title": "Men's Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+      "url": "https://firstdespatch.com/fdn/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru-31149.html",
+      "source": "First Despatch"
+     }
+    ]
+   },
+   {
+    "q": "수원 kt 대 창원 lg",
+    "traffic": 500,
+    "traffic_label": "500+",
+    "pub": "Fri, 18 Dec 2026 23:30:00 -0800",
+    "news": [
+     {
+      "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=853217",
+      "source": "제민일보"
+     },
+     {
+      "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막을까",
+      "url": "https://www.newspim.com/news/view/20261218001097",
+      "source": "뉴스핌"
+     },
+     {
+      "title": "[웜업터뷰] 배스도 까다로운데 김선형까지…조상현 감독 “머리가 아프다”",
+      "url": "http://www.jumpball.co.kr/news/newsview.php?ncode=1065597638295470",
+      "source": "점프볼"
+     }
+    ]
+   },
+   {
+    "q": "서든어택",
+    "traffic": 500,
+    "traffic_label": "500+",
+    "pub": "Fri, 18 Dec 2026 22:40:00 -0800",
+    "news": [
+     {
+      "title": "상금 4000만 원 걸린 마지막 승부…‘서든어택’ 최강팀 가린다[오늘의 게임 업데이트]",
+      "url": "https://www.sedaily.com/article/20128635",
+      "source": "서울경제"
+     },
+     {
+      "title": "넥슨, '서든어택' 챔피언십 시즌2 결승·쇼케이스 19일 개최",
+      "url": "https://zdnet.co.kr/view/?no=20261218171641",
+      "source": "지디넷코리아"
+     },
+     {
+      "title": "넥슨, '2026 서든어택 챔피언십 시즌2' 결승전 19일 개최",
+      "url": "https://www.newspim.com/news/view/20261218000769",
+      "source": "뉴스핌"
      }
     ]
    },
@@ -33945,6 +34094,29 @@
       "title": "Is the Chip Rally Pausing After a Record Micron (NASDAQ:MU) Quarter, and How Do Invesco QQQ Trust (NASDAQ:QQQ), iShares Semiconductor ETF (NASDAQ:SOXX), Sandisk (NASDAQ:SNDK) and Direxion Daily Semiconductor Bull 3X Shares (NYSEAR",
       "url": "https://kalkine.com/news/technology/is-the-chip-rally-pausing-after-a-record-micron-nasdaqmu-quarter-and-how-do-invesco-qqq-trust-nasdaqqqq-ishares-semiconductor-etf-nasdaqsoxx-sandisk-nasdaqsndk-and-direxion-daily-semiconductor-bull-3x-shares-nysearcasoxl-fit",
       "source": "kalkine.com"
+     }
+    ]
+   },
+   {
+    "q": "대구 도시철도 1호선",
+    "traffic": 200,
+    "traffic_label": "200+",
+    "pub": "Fri, 18 Dec 2026 23:10:00 -0800",
+    "news": [
+     {
+      "title": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?",
+      "url": "https://andongmbc.co.kr/main/news/news_view.php?num=86300",
+      "source": "안동MBC"
+     },
+     {
+      "title": "영천 연장 노선, 예타안에 가깝게 조정…사업비 분담도 진전",
+      "url": "https://www.tbc.co.kr/news/view?pno=20261218175011AE00392&id=214745",
+      "source": "Tbc.co.kr"
+     },
+     {
+      "title": "대구도시철도 1호선 영천 연장 노선 조정…마을 단절 우려 줄인다",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094833",
+      "source": "경북일보"
      }
     ]
    },
@@ -34106,6 +34278,75 @@
       "title": "\"이현중 슈팅 능력, 의심할 여지 없이 NBA에서도 최상급\" G리그 감독도 극찬... \"수비 능력도 갖췄다\"",
       "url": "https://www.mt.co.kr/sports/2026/12/18/2026121817073824532",
       "source": "머니투데이"
+     }
+    ]
+   },
+   {
+    "q": "메르스",
+    "traffic": 100,
+    "traffic_label": "100+",
+    "pub": "Fri, 18 Dec 2026 23:10:00 -0800",
+    "news": [
+     {
+      "title": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
+      "url": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html",
+      "source": "MBC 뉴스"
+     },
+     {
+      "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
+      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160",
+      "source": "마켓인"
+     },
+     {
+      "title": "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’",
+      "url": "https://www.sedaily.com/article/20128752",
+      "source": "서울경제"
+     }
+    ]
+   },
+   {
+    "q": "태양광 발전",
+    "traffic": 100,
+    "traffic_label": "100+",
+    "pub": "Fri, 18 Dec 2026 23:00:00 -0800",
+    "news": [
+     {
+      "title": "충남도, 도유지에 태양광 발전단지…20년간 360억원 수입 기대",
+      "url": "https://www.yna.co.kr/view/AKR20261218076100063",
+      "source": "연합뉴스"
+     },
+     {
+      "title": "\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"",
+      "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218110255qvq",
+      "source": "연합뉴스TV"
+     },
+     {
+      "title": "농지에 태양광 깔아 수입 10배로···충남도, 주민에겐 ‘햇빛연금’",
+      "url": "https://www.khan.co.kr/article/202612181041001",
+      "source": "경향신문"
+     }
+    ]
+   },
+   {
+    "q": "테니스 선수",
+    "traffic": 100,
+    "traffic_label": "100+",
+    "pub": "Fri, 18 Dec 2026 22:30:00 -0800",
+    "news": [
+     {
+      "title": "'승부조작' 테니스 선수에 18년 자격 정지…2043년까지 대회 관람도 불",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02033606645680160&mediaCodeNo=257",
+      "source": "이데일리"
+     },
+     {
+      "title": "테니스 승부 조작으로 중징계",
+      "url": "https://ko.laodong.vn/tennis/an-phat-nang-vi-dan-xep-ti-so-trong-quan-vot-1819469.ldo",
+      "source": "Laodong.vn"
+     },
+     {
+      "title": "올해 540억원 번 '여제' 윌리엄스, 7년 만에 여자 선수 수입 1위",
+      "url": "https://www.yna.co.kr/view/AKR20261218053800007",
+      "source": "연합뉴스"
      }
     ]
    }
@@ -34324,6 +34565,29 @@
     ],
     "n": 1,
     "last": "2026-12-18"
+   },
+   {
+    "q": "치지직",
+    "traffic": 10000,
+    "news": [
+     {
+      "title": "네이버 치지직 출범 3주년…내년 오리지널 콘텐츠 강화한다",
+      "url": "https://www.etnews.com/20261217000197",
+      "source": "전자신문"
+     },
+     {
+      "title": "네이버페이, 풍성한 연말 프로모션…포인트 50% 적립·추첨 등",
+      "url": "https://www.newsis.com/view/NISX20261218_0003915572",
+      "source": "뉴시스"
+     },
+     {
+      "title": "네이버페이, 연말 맞아 케이크 최대 40% 할인·50% 적립",
+      "url": "https://www.news1.kr/it-science/internet-platform/6391385",
+      "source": "뉴스1"
+     }
+    ],
+    "n": 1,
+    "last": "2026-12-19"
    },
    {
     "q": "박현호",
@@ -34878,6 +35142,29 @@
     "last": "2026-12-19"
    },
    {
+    "q": "sri lanka vs india",
+    "traffic": 2000,
+    "news": [
+     {
+      "title": "IND vs SL 2026/27, IND vs SL 3rd ODI Match Preview - Sri Lanka seek a slice of history in Ahmedabad decider",
+      "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/match-preview",
+      "source": "Cricinfo"
+     },
+     {
+      "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
+      "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
+      "source": "cwibc.co.id"
+     },
+     {
+      "title": "Cricbuzz Live: India opt to bowl | India vs Sri Lanka, 3rd ODI",
+      "url": "https://www.cricbuzz.com/cricket-videos/225036/cricbuzz-live-india-opt-to-bowl-india-vs-sri-lanka-3rd-odi",
+      "source": "Cricbuzz"
+     }
+    ],
+    "n": 1,
+    "last": "2026-12-19"
+   },
+   {
     "q": "폐기물",
     "traffic": 1000,
     "news": [
@@ -35329,6 +35616,29 @@
     "last": "2026-12-18"
    },
    {
+    "q": "방어진",
+    "traffic": 1000,
+    "news": [
+     {
+      "title": "울산 방어진 앞바다서 북한 추정 목선 발견",
+      "url": "https://news.kbs.co.kr/news/view.do?ncd=8742872",
+      "source": "KBS 뉴스"
+     },
+     {
+      "title": "울산 앞바다서 북한 선박 추정 목선 발견…대공용의점 낮아",
+      "url": "https://www.news1.kr/local/ulsan/6391191",
+      "source": "뉴스1"
+     },
+     {
+      "title": "울산 앞바다서 북한 배 추정 목선 발견…“대공 용의점 없어”",
+      "url": "https://www.donga.com/news/Society/article/all/20261218/135224014/1",
+      "source": "동아일보"
+     }
+    ],
+    "n": 1,
+    "last": "2026-12-19"
+   },
+   {
     "q": "류현진",
     "traffic": 500,
     "news": [
@@ -35369,75 +35679,6 @@
       "title": "고금리에 매수·매도 모두 위축…11월 美 기존주택 판매, 16년 만 최저",
       "url": "https://www.mt.co.kr/world/2026/12/10/2026121010174326633",
       "source": "머니투데이"
-     }
-    ],
-    "n": 1,
-    "last": "2026-12-12"
-   },
-   {
-    "q": "김경수",
-    "traffic": 500,
-    "news": [
-     {
-      "title": "김경수 청와대 정무특보, 창원서 진주로 이사…“서부경남 발전에 힘 보탤 것”",
-      "url": "https://www.idomin.com/news/articleView.html?idxno=2022024",
-      "source": "경남도민일보"
-     },
-     {
-      "title": "김경수 전 지사, 진주갑 출마 시사…4선 박대출 의원과 빅매치 주목",
-      "url": "https://www.news1.kr/local/busan-gyeongnam/6383708",
-      "source": "뉴스1"
-     },
-     {
-      "title": "김경수, 41년만 진주로 \"盧대통령이 진주 출마 권유\"…고향서 정치 도전 시사",
-      "url": "https://www.imaeil.com/page/view/2026121110114068595",
-      "source": "매일신문"
-     }
-    ],
-    "n": 1,
-    "last": "2026-12-12"
-   },
-   {
-    "q": "icc cwc qualifiers playoff",
-    "traffic": 500,
-    "news": [
-     {
-      "title": "ICC Cricket World Cup Qualifier play-off - Can Jersey earn ODI status?",
-      "url": "https://www.bbc.com/sport/cricket/articles/c6n831e42z04o",
-      "source": "BBC"
-     },
-     {
-      "title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
-      "url": "https://kathmandupost.com/sports/2026/12/11/sixteen-years-after-division-5-nepal-and-jersey-face-off-in-kirtipur",
-      "source": "The Kathmandu Post"
-     },
-     {
-      "title": "Nepal taking on Jersey today; Batting performance a key challenge",
-      "url": "https://radionepalonline.com/en/2026/12/12/439905.html",
-      "source": "radionepalonline.com"
-     }
-    ],
-    "n": 1,
-    "last": "2026-12-12"
-   },
-   {
-    "q": "이지호",
-    "traffic": 500,
-    "news": [
-     {
-      "title": "이재용 장남 이지호, UAE 아크부대 해외 파병 자원",
-      "url": "https://www.chosun.com/economy/industry-company/2026/12/11/5FORTDX6W5H3RCEIMEK527HV5U/",
-      "source": "조선일보"
-     },
-     {
-      "title": "아들은 해군 장교로 중동행, 딸은 데이터 과학자로 구글행…이재용 두 자녀의 선택",
-      "url": "https://www.greened.kr/news/articleView.html?idxno=357278",
-      "source": "녹색경제신문"
-     },
-     {
-      "title": "해외파 재계 3·4세, 외국어 '특기' 살려 통역장교로…美 시민권 포기·파병 자원도 잇따라",
-      "url": "https://www.newsis.com/view/NISX20261211_0003906011",
-      "source": "뉴시스"
      }
     ],
     "n": 1,

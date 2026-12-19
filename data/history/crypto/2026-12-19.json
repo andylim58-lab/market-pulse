@@ -1092,7 +1092,7 @@
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
    "published": "2026-12-18T21:31:21+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -1417,9 +1417,76 @@
    "published": "2026-12-18T19:15:10+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": {
+   "source": "The Block",
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+   "published": "2026-12-19T05:30:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+   "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+   "summary": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake.",
+   "published": "2026-12-19T08:40:10+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/": {
+   "source": "CryptoPotato",
+   "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
+   "url": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
+   "summary": "Is it finally coming to fruition or is this just another classic Robert Kiyosaki rant?",
+   "published": "2026-12-19T07:36:58+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": {
+   "source": "CryptoPotato",
+   "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
+   "url": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
+   "summary": "The bear market now is slightly shallower, but the upcoming weeks could be key.",
+   "published": "2026-12-19T05:20:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181492?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 4만7000달러 회복⋯14일간의 극단적 공포 진정",
+   "url": "https://www.blockmedia.co.kr/archives/1181492?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 19일 주말 오후 들어 4만7000달러 선을 회복했다. 디지털자산 시장에서 역대 최장 기간 이어졌던 한 자릿수 공포·탐욕 지수 기록도 끝났다. 미국 비트코인 현물 상장지수펀드(ETF)가 순유입으로 돌아서는 등 투자 심리가 개선됐다. 이날 오후 5시23분 현재 비트코인은 코인마켓캡 기준 4만7322달러로 24시간 전보다 5.71% 상승했다. 이더리움(ETH)은 10.55% 오른 1581달러에 거래됐다. 엑스알피(XRP)는 5.30% 오른 0.7994달러, 솔라나(SOL)는 [...]",
+   "published": "2026-12-19T08:27:51+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181479?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 현물 ETF 6일 만에 순유입 전환…1255만달러 유입",
+   "url": "https://www.blockmedia.co.kr/archives/1181479?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 비트코인 현물 상장지수펀드(ETF)에서 6거래일 연속 빠져나갔던 자금이 순유입으로 전환됐다. 코인텔레그래프에 따르면 미국 현지시간 18일 기준 비트코인 현물 ETF 12개 상품은 합산 1255만달러의 순유입을 기록했다. 이날 개별 상품별로는 블랙록의 아이비트(IBIT)가 1857만달러를 끌어모으며 유입세를 주도했다. 피델리티의 에프비티씨(FBTC)를 비롯해 발키리와 반에크 등이 운용하는 상품에도 자금이 유입되면서 하락 압력을 완화했다. 위즈덤트리의 비티시더블유(BTCW)는 1323만달러의 순유출을 나타냈다. 비트코인 [...]",
+   "published": "2026-12-19T07:05:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-19 08:56",
+ "updated": "2026-12-19 18:41",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

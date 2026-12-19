@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:56",
+ "updated": "2026-12-19 18:41",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,67 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+   "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+   "published": "2026-12-19T08:40:10+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 4만7000달러 회복⋯14일간의 극단적 공포 진정",
+   "url": "https://www.blockmedia.co.kr/archives/1181492?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T08:27:51+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
+   "url": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
+   "published": "2026-12-19T07:36:58+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 현물 ETF 6일 만에 순유입 전환…1255만달러 유입",
+   "url": "https://www.blockmedia.co.kr/archives/1181479?utm_source=general&utm_medium=rss",
+   "published": "2026-12-19T07:05:57+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "published": "2026-12-19T05:30:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
+   "url": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
+   "published": "2026-12-19T05:20:30+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
   {
    "source": "CryptoPotato",
    "title": "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring",
@@ -65,7 +126,7 @@
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-18T21:31:21+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "The Block",
@@ -315,64 +376,6 @@
     "LINK"
    ],
    "coverage": 2
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
-   "url": "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
-   "published": "2026-12-18T15:45:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 12월 20% 넘게 하락⋯반등 지지선 못 찾아",
-   "url": "https://www.blockmedia.co.kr/archives/1181279?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T15:31:23+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "4 Reasons Why Bitcoin (BTC) Has Already Bottomed: Analyst",
-   "url": "https://cryptopotato.com/4-reasons-why-bitcoin-btc-has-already-bottomed-analyst/",
-   "published": "2026-12-18T15:05:45+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "VanEck Says Bitcoin Whale Buying Is Address Migration, Not Accumulation",
-   "url": "https://bitcoinmagazine.com/news/vaneck-says-bitcoin-whale-buying",
-   "published": "2026-12-18T14:49:21+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T14:43:56+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitget secures Dubai license for spot and margin crypto trading",
-   "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T14:35:31+00:00",
-   "coins": [],
-   "coverage": 0
   }
  ]
 }
