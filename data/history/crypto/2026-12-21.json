@@ -1,0 +1,465 @@
+{
+ "items": {
+  "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "How the fight against financial crime is helping criminals",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+   "published": "2026-12-20T14:00:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-20T12:15:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+   "published": "2026-12-20T11:53:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+   "published": "2026-12-20T09:05:00+00:00",
+   "coverage": 3,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+   "published": "2026-12-20T07:43:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months": {
+   "source": "Decrypt",
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+   "published": "2026-12-20T15:01:04+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027": {
+   "source": "Decrypt",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+   "published": "2026-12-19T15:01:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": {
+   "source": "The Block",
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC.",
+   "published": "2026-12-20T14:53:50+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221": {
+   "source": "The Block",
+   "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+   "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+   "published": "2026-12-19T23:08:53+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": {
+   "source": "The Block",
+   "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+   "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+   "published": "2026-12-19T21:47:34+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": {
+   "source": "The Block",
+   "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+   "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+   "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+   "published": "2026-12-19T18:32:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197": {
+   "source": "The Block",
+   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+   "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+   "published": "2026-12-19T05:30:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/we-asked-chatgpt-if-openais-latest-math-breakthrough-could-break-bitcoin-the-answer-was-bullish/": {
+   "source": "CryptoPotato",
+   "title": "We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish",
+   "url": "https://cryptopotato.com/we-asked-chatgpt-if-openais-latest-math-breakthrough-could-break-bitcoin-the-answer-was-bullish/",
+   "summary": "The laetst math breakthrough involves the same curves used in BTC's cryptography. That's why we asked its OpenAI's brainchild about its thoughts.",
+   "published": "2026-12-20T14:11:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/": {
+   "source": "CryptoPotato",
+   "title": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
+   "url": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/",
+   "summary": "The quantum panic became the talk in crypto land, with almost 70% of conversations related to it. How are things changing now?",
+   "published": "2026-12-20T11:37:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
+   "url": "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/",
+   "summary": "BTC's price dipped again but there's no immediate danger.",
+   "published": "2026-12-20T09:44:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/is-strategy-holding-bitcoin-back-critics-attack-mstrs-2022-comeback-pitch/": {
+   "source": "CryptoPotato",
+   "title": "Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch",
+   "url": "https://cryptopotato.com/is-strategy-holding-bitcoin-back-critics-attack-mstrs-2022-comeback-pitch/",
+   "summary": "Is the over $18 billion in combined debt and preferred stock alongside $1.3 billion in annual payouts a massive BTC problem?",
+   "published": "2026-12-20T07:58:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/openai-claims-to-solve-a-decades-old-math-problem-is-bitcoins-cryptography-in-danger/": {
+   "source": "CryptoPotato",
+   "title": "OpenAI Claims to Solve a Decades-Old Math Problem: Is Bitcoin’s Cryptography in Danger?",
+   "url": "https://cryptopotato.com/openai-claims-to-solve-a-decades-old-math-problem-is-bitcoins-cryptography-in-danger/",
+   "summary": "The company behind ChatGPT just published a proposed solution to one of math's most famous unsolved problems. What does it mean for Bitcoin?",
+   "published": "2026-12-20T06:53:59+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/": {
+   "source": "CryptoPotato",
+   "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+   "url": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
+   "summary": "Terra's founder is expected to be released in 2031, according to Federal records. But here's his life in prison now.",
+   "published": "2026-12-20T04:50:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/": {
+   "source": "CryptoPotato",
+   "title": "Names, Emails, and Order Details: Ledger Warns Customers of Another Security Incident",
+   "url": "https://cryptopotato.com/names-emails-and-order-details-ledger-warns-customers-of-another-security-incident/",
+   "summary": "This company statement came just after another warning from a week ago.",
+   "published": "2026-12-19T22:48:12+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/": {
+   "source": "CryptoPotato",
+   "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+   "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+   "summary": "North Korean-linked hackers accounted for nearly 86% of stolen crypto value in 2026, despite being connected to only 41 of 350 attacks.",
+   "published": "2026-12-19T21:04:09+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/": {
+   "source": "CryptoPotato",
+   "title": "Another Fake Interview Trap Hits Crypto: What the FBI Found",
+   "url": "https://cryptopotato.com/another-fake-interview-trap-hits-crypto-what-the-fbi-found/",
+   "summary": "The FBI identified four CITA Lab domains and urged crypto companies to check whether employees had interacted with the fake recruiters.",
+   "published": "2026-12-19T19:14:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/": {
+   "source": "CryptoPotato",
+   "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
+   "url": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
+   "summary": "Ethereum has rallied toward $1.57K after breaking above a descending channel and moving past a recent daily high. The recovery has improved the short-term structure, with a major supply zone and a concentration of estimated liquidations now sitting overhead. Ethereum Price Analysis: The Daily Chart On the daily chart, ",
+   "published": "2026-12-19T17:11:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/": {
+   "source": "CryptoPotato",
+   "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
+   "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/",
+   "summary": "Snetiment has barely budged from the recent 10-year low, and traders remain split on what's next for BTC despite today's impressive rebound.",
+   "published": "2026-12-19T16:00:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
+   "url": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
+   "summary": "BTC tanked by $20,000 in days amid quantum security concerns, while gold posted some gains. However, Citi questioned the precious metal's capabilities.",
+   "published": "2026-12-19T15:06:49+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/": {
+   "source": "CryptoPotato",
+   "title": "Paybis Review 2026: Fees and Limits for Small Ethereum Purchases",
+   "url": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/",
+   "summary": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution. It allows users to buy Ethereum (ETH) on Paybis with relatively small amounts of money. But how much ",
+   "published": "2026-12-19T14:53:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/": {
+   "source": "CryptoPotato",
+   "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+   "url": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+   "summary": "One of the new wallets was funded in the same 2016 blocks as addresses that moved hours earlier.",
+   "published": "2026-12-19T14:38:13+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
+   "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
+   "summary": "Alts like SOL and DOGE have marked also massive gains today.",
+   "published": "2026-12-19T12:18:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "DOGE",
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
+   "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
+   "summary": "The greenback has surged to a 21-month high while BTC continues to struggle below $50,000. History points to a reversal, though.",
+   "published": "2026-12-19T10:19:12+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+   "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+   "summary": "Bittensor's validators already sign blocks with post-quantum keys, while regular wallet stay classical, backed by an emergency brake.",
+   "published": "2026-12-19T08:40:10+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/": {
+   "source": "CryptoPotato",
+   "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
+   "url": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
+   "summary": "Is it finally coming to fruition or is this just another classic Robert Kiyosaki rant?",
+   "published": "2026-12-19T07:36:58+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/": {
+   "source": "CryptoPotato",
+   "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
+   "url": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
+   "summary": "The bear market now is slightly shallower, but the upcoming weeks could be key.",
+   "published": "2026-12-19T05:20:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic": {
+   "source": "Bitcoin Magazine",
+   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
+   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+   "summary": "▶ Bitcoin Magazine America’s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland. This post America’s Energy Bottleneck is Forcing a Race for the Arctic first appeared on Bitcoin Magazine and is wr",
+   "published": "2026-12-19T18:30:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum": {
+   "source": "Bitcoin Magazine",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "summary": "▶ Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates. This post Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum first appe",
+   "published": "2026-12-19T16:00:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "오픈엑소 창립자 “비트코인, 내년 20만달러 도달할 것…금융 시스템 충격 예상”",
+   "url": "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 2027년 말 20만달러에 도달할 수 있다는 전망이 나왔다. 20일 기준 시세인 4만6000달러와 비교하면 약 4.3배 수준이다. 살림 이스마일 오픈엑소(OpenExO) 창립자는 지난 17일(현지시각) 공개된 팟캐스트 ‘문샷스(Moonshots)’에 출연해 2027년 주요 전망을 내놓으며 이같이 말했다. 문샷스는 엑스프라이즈(XPRIZE) 창립자 피터 디아만디스가 진행하는 미래 기술 전문 팟캐스트다. 통화 팽창·탈달러화가 상승 동력 이스마일은 비트코인 상승을 예상하는 배경으로 [...]",
+   "published": "2026-12-20T13:00:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
+   "url": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 연말 5만달러 재돌파를 노리는 가운데 4만6300달러 지지 여부가 반등의 분수령으로 꼽히고 있다. 20일(한국시간) 코인마켓캡에 따르면 비트코인은 이날 오후 3시45분 기준 4만6463달러에 거래됐다. 24시간 전보다 1.25% 하락했고, 최근 7일간 3.44% 내렸다. 비트코인은 주중 한때 4만2480달러까지 밀린 뒤 반등했지만 4만7000달러선을 넘어서지는 못했다. 연내 5만달러에 도달하려면 현재 가격에서 약 7.6% 올라야 한다. 4만6300달러 지키면 [...]",
+   "published": "2026-12-20T12:00:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인 크라임] 울릉도 앞바다서 발견된 ‘150조 보물선’?…수천명 울린 코인 사기의 전말",
+   "url": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 2018년 7월26일. 서울 종로구 세종문화회관 세종홀로 전국 취재진이 몰려들었다. 취재진의 카메라는 군함 모형 한 척으로 쏠렸다. 1905년 러일전쟁 당시 금괴 200t을 실은 채 울릉도 앞바다에 가라앉았다는 러시아 발틱함대 소속 순양함 ‘드미트리 돈스코이호'(이하 돈스코이호)였다. 기자회견 아흐레 전. 신일그룹은 “세계 최초로 돈스코이호를 발견했다”며 배 근처에서 여러 개의 철제 상자를 찾았다고 주장했다. 어쩌면 소문으로 [...]",
+   "published": "2026-12-20T10:00:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
+   "url": "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 프랑스가 2027년 예산안에서 디지털자산 규제안 3개를 제외했다. 스테이블코인 전환 차익 과세와 디지털자산 출국세, 고액 개인지갑 신고 의무가 대상이다. 투자자들의 세금 부담이 커질 수 있는 조치가 일단 무산됐지만, 별도 법안이 발의되면서 과세 논쟁은 새해에도 이어질 전망이다. 프랑스 하원은 지난 18일(현지시간) 2027년 국가 예산안을 채택했다. 세바스티앵 르코르뉘 총리가 헌법 제49조 3항을 발동해 예산안 처리를 [...]",
+   "published": "2026-12-20T09:00:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 2018년 ‘크리스마스 랠리’ 재현할까…”수요 회복 조짐 포착”",
+   "url": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC) 시장에서 2018년 크리스마스 랠리와 유사한 반등 신호가 포착됐다. 다만 당시 상승분 대부분을 이듬해 초 반납했던 만큼 이번에도 추세적인 상승으로 이어질지는 미지수다. 20일(한국시간) 코인마켓캡, 크립토퀀트 등에 따르면 비트코인은 지난 5일 4만1334달러까지 밀렸다. 이는 2025년 10월 기록한 사상 최고가 대비 약 67% 낮은 수준이다. 현재 손실 상태에 놓인 비트코인 유통 물량은 전체의 61.4%다. [...]",
+   "published": "2026-12-20T07:40:40+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이달 XRP ETF서 ‘역대 최대’ 순유출…자금 빠지는데 가격은 올랐다, 왜?",
+   "url": "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 엑스알피(XRP) 가격이 현물 상장지수펀드(ETF) 자금 유출이 이어지는 상황에서 역주행하며 배경에 관심이 쏠린다. 20일(현지시각) 소소밸류(SoSoValue) 집계에서 미국 현물 XRP ETF의 12월 누적 순유출액은 3612만달러(약 486억원)로 나타났다. 기존 월간 최대 기록이었던 지난 3월의 3100만달러(약 417억원)를 넘어섰다. 자금 이탈은 일부 거래일에 집중됐다. 지난 7일 1407만달러(약 189억원)가 빠져나간 데 이어 8일에도 1762만달러(약 237억원)가 유출됐다. 14일에는 500만달러(약 [...]",
+   "published": "2026-12-20T06:40:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181575?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 하루 새 10만BTC 거래소 이탈…1년 최대, 60%는 단 10건에 집중",
+   "url": "https://www.blockmedia.co.kr/archives/1181575?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 하루 만에 거래소에서 10만개 넘게 빠져나갔다. 최근 1년간 집계된 자료에서 상위 10건의 출금 규모가 가장 큰 규모로, 전체 유출량의 약 60%가 단 10건의 거래에 집중됐다. 소수의 대규모 자금 이동이 전체 지표를 끌어올렸을 가능성이 있어 신중한 해석이 필요하다는 분석이다. 20일(현지시각) 크립토퀀트(CryptoQuant)에 따르면 지난 17일 비트코인 거래소 총유출량은 10만5730BTC로 집계됐다. 이 가운데 상위 [...]",
+   "published": "2026-12-20T05:52:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181566?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "오픈AI, 밀레니엄 난제 또 풀었나…”버치·스위너턴다이어 추측 핵심 명제 증명”",
+   "url": "https://www.blockmedia.co.kr/archives/1181566?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 오픈AI가 60년 넘게 풀리지 않은 버치·스위너턴다이어(BSD) 추측의 핵심 명제를 증명했다고 주장했다. 해당 추측은 100만달러의 상금이 걸린 세계 7대 수학 난제 중 하나로 수십 년간 여러 수학자가 증명을 시도했지만 난제로 남아 있었다. 오픈AI는 19일(현지시각) 개발자 플랫폼 깃허브를 통해 BSD 추측에 관한 사전 공개 논문(프리프린트)을 발표했다. 논문에는 유리수 범위에서 정의된 모든 타원곡선에 대해 BSD [...]",
+   "published": "2026-12-20T04:46:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "사토시 추정 110만BTC⋯동결 놓고 논쟁",
+   "url": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC) 창시자 사토시 나카모토가 보유한 것으로 추정되는 약 110만BTC의 처리 방안을 놓고 논쟁이 다시 불붙었다. 비트코인닷오알지(bitcoin.org) 운영자 코브라는 기존 암호 체계의 장기 보안에 대한 우려가 커지는 가운데 사토시가 지갑에 접근할 수 있다면 직접 옮기는 게 가장 낫다고 봤다. 코브라 “접근할 수 있다면 사토시가 옮겨야” 19일(현지시각) 비트코인닷컴에 따르면 코브라는 X(옛 트위터)에서 수천 개 지갑에 [...]",
+   "published": "2026-12-19T21:50:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 일본은행이 기준금리를 1.50%로 올린 뒤 미국 증시가 반등한 흐름을 이어받아 주말 디지털자산(가상자산) 시장도 상승했다. 19일(현지시각) 코인마켓캡에 따르면 전체 시가총액은 전일 대비 4.86% 늘어난 1조7400억달러였다. 전체 24시간 거래량은 601억5000만달러로 9.32% 줄었고 공포·탐욕 지수는 8로 ‘극단적 공포’에 머물렀다. 비트코인 4만7202달러…솔라나 5.45% 상승 이날 코인마켓캡 기준 비트코인(BTC)은 3.70% 오른 4만7202.91달러, 이더리움(ETH)은 4.21% 오른 1556.28달러였다. 솔라나(SOL)",
+   "published": "2026-12-19T21:29:18+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  }
+ },
+ "updated": "2026-12-21 00:29",
+ "feeds_ok": [
+  "Cointelegraph",
+  "Decrypt",
+  "The Block",
+  "CryptoPotato",
+  "Bitcoin Magazine",
+  "블록미디어"
+ ]
+}

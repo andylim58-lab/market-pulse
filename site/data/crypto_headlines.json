@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 18:47",
+ "updated": "2026-12-21 00:29",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -10,6 +10,98 @@
  ],
  "items": [
   {
+   "source": "Decrypt",
+   "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+   "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+   "published": "2026-12-20T15:01:04+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+   "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+   "published": "2026-12-20T14:53:50+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish",
+   "url": "https://cryptopotato.com/we-asked-chatgpt-if-openais-latest-math-breakthrough-could-break-bitcoin-the-answer-was-bullish/",
+   "published": "2026-12-20T14:11:08+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "How the fight against financial crime is helping criminals",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T14:00:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "오픈엑소 창립자 “비트코인, 내년 20만달러 도달할 것…금융 시스템 충격 예상”",
+   "url": "https://www.blockmedia.co.kr/archives/1181603?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T13:00:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T12:15:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인, 연내 5만달러 돌파 가능성은…”4만6300달러 지지가 분수령”",
+   "url": "https://www.blockmedia.co.kr/archives/1181598?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T12:00:37+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T11:53:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
+   "url": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/",
+   "published": "2026-12-20T11:37:37+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[코인 크라임] 울릉도 앞바다서 발견된 ‘150조 보물선’?…수천명 울린 코인 사기의 전말",
+   "url": "https://www.blockmedia.co.kr/archives/1181445?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T10:00:21+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
    "source": "CryptoPotato",
    "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
    "url": "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/",
@@ -17,7 +109,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "Cointelegraph",
@@ -45,7 +137,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "Cointelegraph",
@@ -53,7 +145,7 @@
    "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-20T07:43:00+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "블록미디어",
@@ -73,7 +165,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "블록미디어",
@@ -117,7 +209,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "published": "2026-12-19T23:08:53+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -163,84 +255,7 @@
    "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
    "published": "2026-12-19T21:04:09+00:00",
    "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
-   "url": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T20:58:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "맥글론 “S&P500 20% 하락세 길어지면 비트코인 1만달러 가능”(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1181556?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T20:45:54+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "젠슨 황 복귀, 엿새 사이 무슨 일이 있었나",
-   "url": "https://www.blockmedia.co.kr/archives/1181554?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T20:34:51+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "오픈AI·앤트로픽·구글서 AI 안전 인력 최소 24명 떠나",
-   "url": "https://www.blockmedia.co.kr/archives/1181552?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T20:19:29+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1181550?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T20:08:36+00:00",
-   "coins": [
-    "BTC",
-    "USDT"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "엑스알피 0.79달러⋯0.80달러 회복이 첫 관문",
-   "url": "https://www.blockmedia.co.kr/archives/1181548?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T19:47:58+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미국 디지털자산주 20곳, 올해 낙폭 중간값 45%",
-   "url": "https://www.blockmedia.co.kr/archives/1181546?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T19:30:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "차기 대선 루비오·밴스 32% 접전…달러 패권 무기로 뜰 스테이블코인",
-   "url": "https://www.blockmedia.co.kr/archives/1181543?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T19:18:38+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -250,7 +265,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "The Block",
@@ -310,7 +325,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "Decrypt",
@@ -360,24 +375,6 @@
    "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
    "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
    "published": "2026-12-19T10:19:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "코인베이스 “해킹당하지 않았다”⋯외부 업체 보안 사고",
-   "url": "https://www.blockmedia.co.kr/archives/1181506?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T10:05:45+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[인터뷰] 천정희 교수, AI 암호공격 ‘신속대응’ 중요⋯비트코인 · 금융권 방패 준비해야",
-   "url": "https://www.blockmedia.co.kr/archives/1181501?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T09:57:05+00:00",
    "coins": [
     "BTC"
    ],
