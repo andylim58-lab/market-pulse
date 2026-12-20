@@ -28,7 +28,7 @@
    "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
    "published": "2026-12-20T11:53:00+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -86,7 +86,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
    "published": "2026-12-19T23:08:53+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225": {
@@ -451,9 +451,121 @@
     "ETH",
     "SOL"
    ]
+  },
+  "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+   "published": "2026-12-20T19:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249": {
+   "source": "The Block",
+   "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+   "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
+   "published": "2026-12-20T21:48:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": {
+   "source": "The Block",
+   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+   "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+   "summary": "The exploit joins a recent string of attacks on bridges that have seen attackers mint enormous quantities of unbacked tokens and sell them for real crypto.",
+   "published": "2026-12-20T21:13:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "DOGE"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": {
+   "source": "The Block",
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+   "published": "2026-12-20T18:12:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/": {
+   "source": "CryptoPotato",
+   "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
+   "url": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/",
+   "summary": "Will Coinbase become \"the trusted financial account for the agentic economy?\"",
+   "published": "2026-12-20T22:40:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/defi-faces-worst-year-on-record-with-111-project-exits/": {
+   "source": "CryptoPotato",
+   "title": "DeFi Faces Worst Year on Record With 111 Project Exits",
+   "url": "https://cryptopotato.com/defi-faces-worst-year-on-record-with-111-project-exits/",
+   "summary": "Some of the projects had raised tens of millions of dollars, including Drift, ThunderCore, and MonkeyTilt, before announcing closures.",
+   "published": "2026-12-20T21:03:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/": {
+   "source": "CryptoPotato",
+   "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
+   "url": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/",
+   "summary": "Taurus kept the keys in Thales hardware modules, saying MPC versions of SLH-DSA are still at an early research stage.",
+   "published": "2026-12-20T19:26:45+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/": {
+   "source": "CryptoPotato",
+   "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
+   "url": "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/",
+   "summary": "Tokens from World Liberty's first two public sales and AI Financial's purchase are down nearly $1.8 billion, CNBC estimated.",
+   "published": "2026-12-20T17:45:06+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+   "url": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
+   "summary": "ETH bulls finally have something to celebrate on the ETF front.",
+   "published": "2026-12-20T15:58:26+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
+   "url": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 주말 사이 6% 넘게 상승하며 4만7000달러선을 넘어섰던 비트코인이 상승분 일부를 반납하며 4만6000달러대로 내려왔다. 미국의 대중 반도체 수출 규제 강화로 기술주 반등세가 둔화할 수 있다는 우려가 나오는 가운데 미국 연방준비제도(Fed·연준)의 추가 긴축 가능성도 위험자산 시장에 부담으로 작용하고 있다. 21일 오전 8시5분 기준 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 전날 오전 9시 대비 1.88% 하락한 [...]",
+   "published": "2026-12-20T23:23:39+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 비트코인 4만7000달러 못 지켰다…매수세 실종에 공포지수 ‘5’",
+   "url": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 주말 한때 4만7000달러를 돌파했으나 현물 매수세가 둔화하면서 다시 4만6000달러대로 밀려났다. 세계 최대 디지털자산 거래소 바이낸스에 유입된 매수세를 다른 거래소의 매도 물량이 대부분 상쇄했다. 선물시장에서도 매도세가 우위를 보이면서 투자심리는 극도의 공포 수준에 머물렀다. 20일 오후 3시 13분(현지시각) 디지털자산 정보업체 코인마켓캡에 따르면 비트코인은 24시간 전보다 0.09% 하락한 4만6848달러에 거래됐다. 비트코인은 지난 주말 반등을 [...]",
+   "published": "2026-12-20T20:39:22+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-21 00:29",
+ "updated": "2026-12-21 08:54",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

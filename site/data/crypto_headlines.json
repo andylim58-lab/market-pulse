@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:29",
+ "updated": "2026-12-21 08:54",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,107 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
+   "url": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T23:23:39+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Armstrong Says Coinbase Is ‘No Longer Just a Crypto Company’ and Bets on AI Agents",
+   "url": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/",
+   "published": "2026-12-20T22:40:20+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+   "published": "2026-12-20T21:48:21+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
+   "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+   "published": "2026-12-20T21:13:10+00:00",
+   "coins": [
+    "DOGE"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "DeFi Faces Worst Year on Record With 111 Project Exits",
+   "url": "https://cryptopotato.com/defi-faces-worst-year-on-record-with-111-project-exits/",
+   "published": "2026-12-20T21:03:21+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 비트코인 4만7000달러 못 지켰다…매수세 실종에 공포지수 ‘5’",
+   "url": "https://www.blockmedia.co.kr/archives/1181615?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T20:39:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Swiss Bank Swissquote Signs Arc Mainnet Transactions With NIST Post-Quantum Algorithm",
+   "url": "https://cryptopotato.com/swiss-bank-swissquote-signs-arc-mainnet-transactions-with-nist-post-quantum-algorithm/",
+   "published": "2026-12-20T19:26:45+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T19:00:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+   "published": "2026-12-20T18:12:08+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
+   "url": "https://cryptopotato.com/trump-familys-crypto-holdings-shed-nearly-4b-in-2026-as-wlfi-hits-record-low/",
+   "published": "2026-12-20T17:45:06+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+   "url": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
+   "published": "2026-12-20T15:58:26+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 1
+  },
   {
    "source": "Decrypt",
    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
@@ -81,7 +182,7 @@
    "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-20T11:53:00+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -209,7 +310,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
    "published": "2026-12-19T23:08:53+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -276,119 +377,6 @@
     "ETH"
    ],
    "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "America’s Energy Bottleneck is Forcing a Race for the Arctic",
-   "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-   "published": "2026-12-19T18:30:04+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
-   "url": "https://cryptopotato.com/eth-price-analysis-ethereum-breaks-out-but-a-heavy-supply-wall-is-waiting-overhead/",
-   "published": "2026-12-19T17:11:35+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Bitcoin Magazine",
-   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-   "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-   "published": "2026-12-19T16:00:11+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
-   "url": "https://cryptopotato.com/is-bitcoins-jump-to-47k-a-relief-bounce-or-something-bigger-analysts-weigh-in/",
-   "published": "2026-12-19T16:00:05+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Loses Ground to Gold as Chinese Demand Hits a Multi-Year High",
-   "url": "https://cryptopotato.com/bitcoin-loses-ground-to-gold-as-chinese-demand-hits-a-multi-year-high/",
-   "published": "2026-12-19T15:06:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-   "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-   "published": "2026-12-19T15:01:03+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Paybis Review 2026: Fees and Limits for Small Ethereum Purchases",
-   "url": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/",
-   "published": "2026-12-19T14:53:54+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
-   "url": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
-   "published": "2026-12-19T14:38:13+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
-   "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
-   "published": "2026-12-19T12:18:23+00:00",
-   "coins": [
-    "BTC",
-    "DOGE",
-    "ETH",
-    "SOL"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
-   "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
-   "published": "2026-12-19T10:19:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
-   "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
-   "published": "2026-12-19T08:40:10+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 2
   }
  ]
 }
