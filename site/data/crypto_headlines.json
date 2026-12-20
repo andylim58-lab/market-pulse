@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 08:36",
+ "updated": "2026-12-20 18:47",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,108 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Slips After Fresh AI Security Scare as Altcoins Struggle: Weekend Watch",
+   "url": "https://cryptopotato.com/bitcoin-price-slips-after-fresh-ai-security-scare-as-altcoins-struggle-weekend-watch/",
+   "published": "2026-12-20T09:44:09+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T09:05:00+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
+   "url": "https://www.blockmedia.co.kr/archives/1181570?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T09:00:36+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Is Strategy Holding Bitcoin Back? Critics Attack MSTR’s 2022 Comeback Pitch",
+   "url": "https://cryptopotato.com/is-strategy-holding-bitcoin-back-critics-attack-mstrs-2022-comeback-pitch/",
+   "published": "2026-12-20T07:58:23+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-20T07:43:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인, 2018년 ‘크리스마스 랠리’ 재현할까…”수요 회복 조짐 포착”",
+   "url": "https://www.blockmedia.co.kr/archives/1181587?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T07:40:40+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "OpenAI Claims to Solve a Decades-Old Math Problem: Is Bitcoin’s Cryptography in Danger?",
+   "url": "https://cryptopotato.com/openai-claims-to-solve-a-decades-old-math-problem-is-bitcoins-cryptography-in-danger/",
+   "published": "2026-12-20T06:53:59+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "이달 XRP ETF서 ‘역대 최대’ 순유출…자금 빠지는데 가격은 올랐다, 왜?",
+   "url": "https://www.blockmedia.co.kr/archives/1181582?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T06:40:23+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 하루 새 10만BTC 거래소 이탈…1년 최대, 60%는 단 10건에 집중",
+   "url": "https://www.blockmedia.co.kr/archives/1181575?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T05:52:09+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+   "url": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
+   "published": "2026-12-20T04:50:25+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "오픈AI, 밀레니엄 난제 또 풀었나…”버치·스위너턴다이어 추측 핵심 명제 증명”",
+   "url": "https://www.blockmedia.co.kr/archives/1181566?utm_source=general&utm_medium=rss",
+   "published": "2026-12-20T04:46:07+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "The Block",
    "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
@@ -218,7 +320,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -238,7 +340,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -290,109 +392,6 @@
     "ETH"
    ],
    "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 4만7000달러 회복⋯14일간의 극단적 공포 진정",
-   "url": "https://www.blockmedia.co.kr/archives/1181492?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T08:27:51+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
-   "url": "https://cryptopotato.com/coming-true-now-kiyosaki-calls-another-crash-as-old-warnings-and-crypto-u-turns-resurface/",
-   "published": "2026-12-19T07:36:58+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 현물 ETF 6일 만에 순유입 전환…1255만달러 유입",
-   "url": "https://www.blockmedia.co.kr/archives/1181479?utm_source=general&utm_medium=rss",
-   "published": "2026-12-19T07:05:57+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-   "published": "2026-12-19T05:30:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 4
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
-   "url": "https://cryptopotato.com/longer-and-still-painful-why-xrps-518-day-bear-market-may-not-be-over-yet/",
-   "published": "2026-12-19T05:20:30+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Block Admits AML Violations in $964M DOJ Deal as Filings Flag Weak Bitcoin Monitoring",
-   "url": "https://cryptopotato.com/block-admits-aml-violations-in-964m-doj-deal-as-filings-flag-weak-bitcoin-monitoring/",
-   "published": "2026-12-18T22:26:01+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
-   "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-   "published": "2026-12-18T22:09:09+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Binance restricts KuCoin transactions following EU sanctions",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T22:05:48+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-18T21:58:56+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "앤트로픽 12.78% 상승…월가 “2031년 매출 1조달러 돌파 가능”",
-   "url": "https://www.blockmedia.co.kr/archives/1181389?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T21:52:28+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 금·채권·달러] 연준 추가 인상 전망에 달러 반등…금 3651.11",
-   "url": "https://www.blockmedia.co.kr/archives/1181387?utm_source=general&utm_medium=rss",
-   "published": "2026-12-18T21:48:28+00:00",
-   "coins": [],
-   "coverage": 0
   }
  ]
 }
