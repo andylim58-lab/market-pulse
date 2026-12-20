@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21 06:35",
+ "market_note": "전체 코인 시가총액은 약 1.72조 달러로 24시간 새 1.7% 줄었고, 비트코인은 약 4만 6,300달러(24시간 -2.2%)예요. 공포·탐욕 지수는 8(극도의 공포), 비트코인 점유율은 54.3%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "일본은행 금리 인상 뒤 증시 반등, 비트코인 4.7만 달러 회복",
+   "title_en": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
+   "summary": [
+    "일본은행이 기준금리를 1.50%로 올린 뒤 미국 증시가 반등했고, 주말 코인 시장도 따라 올랐어요. 19일 코인마켓캡 기준 전체 시가총액은 하루 새 4.86% 늘어난 1조 7,400억 달러, 비트코인은 3.70% 오른 4만 7,202달러였어요.",
+    "그래도 공포·탐욕 지수는 8로 '극단적 공포'에 머물렀고, 거래량은 오히려 9.32% 줄었어요."
+   ],
+   "why": "반등은 증시 흐름에 기댄 것이라 심리 회복으로 보기는 일러요. 투자·마케팅 일정은 거시 이벤트와 함께 점검하는 게 안전해요.",
+   "coins": ["BTC", "ETH", "SOL"],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1181561",
+   "published": "2026-12-20T06:29:00+09:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "이더리움, 2027년 포크로 지갑 이동 없이 양자 보안 대비",
+   "title_en": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "summary": [
+    "이더리움 개발자들이 내년 '헤고타(Hegótá)' 포크에 업그레이드 두 건을 넣기로 일정을 잡았고, 이를 통해 자금을 옮기지 않고도 지갑이 양자 공격에 안전해지는 것을 목표로 해요.",
+    "같은 주제로 베이스·아비트럼의 양자 내성 업그레이드 추진, 마이크로소프트의 하이브리드 암호 전환 시점 앞당김(2029년→2027년 말) 보도도 이어졌어요."
+   ],
+   "why": "양자 보안이 코인 업계의 공통 과제가 되면서, 지갑·수탁 서비스는 대응 로드맵 공개 여부가 신뢰 요소가 되고 있어요.",
+   "coins": ["ETH"],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+   "published": "2026-12-20T18:05:00+09:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/ethereum/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "프랑스, 2027 예산안에서 디지털자산 과세안 3건 제외",
+   "title_en": "프랑스 하원, 디지털자산 과세안 3개 ‘급제동’… 투자자 숨통 트이나",
+   "summary": [
+    "프랑스가 2027년 예산안에서 스테이블코인 전환 차익 과세, 디지털자산 출국세, 고액 개인지갑 신고 의무 3건을 뺐어요. 하원은 18일 예산안을 채택했어요.",
+    "다만 별도 법안이 발의돼 과세 논쟁은 새해에도 이어질 전망이에요."
+   ],
+   "why": "유럽 사업자와 투자자의 세금 불확실성이 당장은 줄었지만 재추진 가능성이 남아 있어, 현지 서비스 기획은 규정 변화를 계속 확인해야 해요.",
+   "coins": [],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1181570",
+   "published": "2026-12-20T18:00:00+09:00",
+   "coverage": 0,
+   "cmc_url": ""
+  },
+  {
+   "rank": 4,
+   "title_ko": "테더, BTC·금 하락 속 '초과 준비금 60억 달러 유지' 강조",
+   "title_en": "BTC·금 하락에 흔들리는 테더 준비금…“초과분 60억달러 유지”(종합)",
+   "summary": [
+    "비트코인과 금 가격이 내리자 USDT 준비금이 추가 손실을 버틸 수 있는지 관심이 커졌어요. 테더는 부채를 뺀 초과 준비금이 60억 달러를 넘고, 필요하면 약 200억 달러 규모의 별도 투자 포트폴리오에서 자본을 투입할 수 있다고 밝혔어요.",
+    "BDO이탈리아가 검증한 9월 말 준비금에서는 현금성 자산 비중이 85%에서 73%로 낮아졌다고 코인데스크를 인용해 전했어요."
+   ],
+   "why": "스테이블코인은 결제·정산 사업의 기반이라, 발행사의 준비금 구성과 공시 수준이 제휴·거래소 리스크 평가에 직접 쓰여요.",
+   "coins": ["USDT", "BTC"],
+   "source": "블록미디어",
+   "url": "https://www.blockmedia.co.kr/archives/1181550",
+   "published": "2026-12-20T05:08:00+09:00",
+   "coverage": 0,
+   "cmc_url": "https://coinmarketcap.com/currencies/tether/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "올해 코인 도난 사상 최대, 북한 연계가 피해액의 약 86%",
+   "title_en": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
+   "summary": [
+    "보고서에 따르면 올해 코인 도난 규모가 사상 최대이고, 북한 연계 해커가 80억 달러를 가져갔다고 해요. 이들은 전체 공격 350건 중 41건에만 연관됐는데도 도난 금액의 약 86%를 차지했어요.",
+    "체이널리시스는 북한이 훔친 스테이블코인을 브리지·믹서·자동화로 몇 분 만에 옮기지만, 동결이 빨라져 10월 바이낸스 피해금의 역대 최대 비중이 묶였다고 밝혔어요."
+   ],
+   "why": "소수의 대형 공격이 피해 대부분을 만들고 있어, 거래소·지갑 사업자는 건수보다 대형 사고 대응 속도와 자금 동결 협력 체계를 점검해야 해요.",
+   "coins": [],
+   "source": "CryptoPotato",
+   "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
+   "published": "2026-12-20T06:04:00+09:00",
+   "coverage": 1,
+   "cmc_url": ""
+  }
+ ]
+}
