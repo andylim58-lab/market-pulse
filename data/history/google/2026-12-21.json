@@ -454,7 +454,205 @@
      "source": "동아일보"
     }
    ]
+  },
+  "한국": {
+   "q": "한국",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "임업진흥원, 산양삼 온라인 불법 유통 차단 공로 인정받아",
+     "url": "http://www.amnews.co.kr/news/articleView.html?idxno=76208",
+     "source": "농축유통신문"
+    },
+    {
+     "title": "한전, 「한국행정학회 공공기관 혁신성과 경진대회」최우수상 수상 > 뉴스",
+     "url": "https://www.thekorea.kr/news/579149",
+     "source": "더코리아"
+    },
+    {
+     "title": "케이메디허브, 공공혁신 경진대회 우수상 수상",
+     "url": "https://gyeongnampost.com/post/JcB5ghqQ",
+     "source": "경남포스트"
+    }
+   ]
+  },
+  "부산 kcc 대 창원 lg": {
+   "q": "부산 kcc 대 창원 lg",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Mon, 21 Dec 2026 01:40:00 -0800",
+   "news": []
+  },
+  "사형수": {
+   "q": "사형수",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "여대생 실종으로 드러난 연쇄살인…17년째 사형수 강호순 [뉴스속오늘]",
+     "url": "https://www.mt.co.kr/society/2026/12/19/2026121712573849330",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'벌거벗은 세계사' 모세, 사형수·도망자에서 43억 지도자 된 비밀",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788936",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "유영철·강호순 등 사형수 52명…한 명당 수용 비용 7억 5000만원꼴",
+     "url": "https://www.twig24.com/news/world/2026/12/21/20261221500010",
+     "source": "TWIG"
+    }
+   ]
+  },
+  "국가장학금": {
+   "q": "국가장학금",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 01:40:00 -0800",
+   "news": []
+  },
+  "앤트로픽": {
+   "q": "앤트로픽",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Mon, 21 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+     "source": "AI타임스"
+    },
+    {
+     "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
+     "url": "https://www.yna.co.kr/view/AKR20261221113700009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"기술 공유로 성장해놓고 사다리 걷어 차\"…앤스로픽에 뿔난 실리콘밸리",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/21/PUJYTGUFUJG2ZMNB5PWJWBPQW4/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "천대엽": {
+   "q": "천대엽",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 21 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "대법원장 권한대행 \"전원합의체 심리 진행 가능…법원장 인사 유보\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/21/PFOA6LRZQZCPLEGPNQHYYEICGA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "휘날리는 대법 깃발",
+     "url": "https://www.yna.co.kr/view/PYH20261221105500013",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "천대엽 대행, 권한범위 '현상유지' 초점...전원합의체 심리 가능",
+     "url": "https://www.ytn.co.kr/_ln/0103_202612211754086329",
+     "source": "YTN"
+    }
+   ]
+  },
+  "진중권": {
+   "q": "진중권",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "“지금은 너희들이 전두환” 진중권, 고대생 비판 진보 인사 직격",
+     "url": "https://www.munhwa.com/article/11639938",
+     "source": "문화일보"
+    },
+    {
+     "title": "고려대 시국선언에 딱지 붙이기 바빴던 ‘운동권 문법’…골동품 이념과 선진국 청년의 현주소 [이슈픽]",
+     "url": "https://www.seoul.co.kr/news/society/accident/2026/12/20/20261220500055",
+     "source": "서울신문"
+    },
+    {
+     "title": "대학가 시국선언 두고 “출신 계급의 결과”?",
+     "url": "https://ichannela.com/program/clip/000000565442.do",
+     "source": "채널A"
+    }
+   ]
+  },
+  "염경엽": {
+   "q": "염경엽",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "‘역할 야구’ 한시 중단…염경엽 감독은 ‘LG 2027’ 캐스팅을 스프링캠프 이후로 미뤘다",
+     "url": "https://sports.khan.co.kr/article/202612211031003",
+     "source": "스포츠경향"
+    },
+    {
+     "title": "국민의힘 최고위원회의",
+     "url": "https://www.mk.co.kr/news/politics/12238995",
+     "source": "매일경제"
+    },
+    {
+     "title": "[부고] 허연(매경출판 대표)씨 부친상",
+     "url": "https://www.yna.co.kr/view/AKR20261211099100505",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "이종섭": {
+   "q": "이종섭",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 특검, '이종섭 호주 도피' 윤석열 2심서 징역 5년 구형",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612211445330220_005.html",
+     "source": "YTN"
+    },
+    {
+     "title": "'이종섭 호주도피' 尹에 항소심서 징역 5년 구형…1심은 무죄",
+     "url": "https://www.yna.co.kr/view/AKR20261221110900004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "특검, '이종섭 도피' 尹 2심도 징역 5년 구형…\"수사 피하려 임명\"",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917793",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "최민희": {
+   "q": "최민희",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "최민희의 역습 “김민석·송영길 징계 청원”…민주 내부 갈등 격화",
+     "url": "https://www.hani.co.kr/arti/politics/politics_general/1292984.html",
+     "source": "한겨레"
+    },
+    {
+     "title": "최민희 당원권 정지 2년 확정‥민주 윤리심판원, 재심신청 기각",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10002135_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] 민주당 윤리심판원, 최민희 재심 기각…‘당원권 2년 정지’ 확정·최고위원직 상실",
+     "url": "https://www.khan.co.kr/article/202612211832001",
+     "source": "경향신문"
+    }
+   ]
   }
  },
- "updated": "2026-12-21 08:54"
+ "updated": "2026-12-21 20:16"
 }
