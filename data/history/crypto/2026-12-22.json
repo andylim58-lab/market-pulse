@@ -187,7 +187,7 @@
    "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
    "published": "2026-12-20T09:05:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ETH"
    ]
@@ -643,7 +643,7 @@
    "url": "https://cryptopotato.com/bitcoin-etfs-turn-red-again-but-ethereum-funds-finally-break-11-week-slump/",
    "summary": "ETH bulls finally have something to celebrate on the ETF front.",
    "published": "2026-12-20T15:58:26+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "ETH"
@@ -935,7 +935,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
    "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
    "published": "2026-12-21T21:46:39+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": {
@@ -1130,9 +1130,227 @@
    "published": "2026-12-21T22:27:03+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+   "published": "2026-12-22T10:14:15+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+   "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+   "published": "2026-12-22T09:27:56+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+   "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Ondo Finance acting chair Kathleen Allman plans to ask the board to search for a permanent CEO following a Delaware court ruling on corporate control.",
+   "published": "2026-12-22T07:55:40+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Delaware judge rejected Galaxy’s argument that BitGo’s financial statements failed to comply with SEC accounting guidance.",
+   "published": "2026-12-22T03:36:21+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme": {
+   "source": "Decrypt",
+   "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+   "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+   "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
+   "published": "2026-12-22T10:05:07+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490": {
+   "source": "The Block",
+   "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+   "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+   "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements.",
+   "published": "2026-12-22T07:43:19+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": {
+   "source": "The Block",
+   "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+   "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+   "published": "2026-12-22T04:45:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/us-congress-takes-aim-at-chinas-ai-ambitions-with-sweeping-new-tech-restrictions/": {
+   "source": "CryptoPotato",
+   "title": "US Congress Takes Aim at China’s AI Ambitions With Sweeping New Tech Restrictions",
+   "url": "https://cryptopotato.com/us-congress-takes-aim-at-chinas-ai-ambitions-with-sweeping-new-tech-restrictions/",
+   "summary": "The legislation raises penalties for export violations while giving US authorities more time to prosecute companies and individuals breaking the rules.",
+   "published": "2026-12-22T09:21:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/btc-eth-and-xrp-whales-are-buying-big-is-a-rally-on-the-horizon/": {
+   "source": "CryptoPotato",
+   "title": "BTC, ETH, and XRP Whales Are Buying Big: Is a Rally on the Horizon?",
+   "url": "https://cryptopotato.com/btc-eth-and-xrp-whales-are-buying-big-is-a-rally-on-the-horizon/",
+   "summary": "Do they know something we don't?",
+   "published": "2026-12-22T09:02:13+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-price-analysis-eths-rejection-at-1-55k-puts-1-25k-on-the-map/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: ETH’s Rejection at $1.55K Puts $1.25K on the Map",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eths-rejection-at-1-55k-puts-1-25k-on-the-map/",
+   "summary": "Ethereum is pulling back to around $1.47K after its rebound failed once again at the $1.55K resistance, the level that has capped the price for most of December. The rejection comes days after Glamsterdam went live on Hoodi, Ethereum’s last testnet before mainnet. Meanwhile, the Coinbase Premium Index suggests US spot ",
+   "published": "2026-12-22T06:51:22+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/": {
+   "source": "CryptoPotato",
+   "title": "XRP Whales Go Quiet on Binance, but Does It Mean Less Selling?",
+   "url": "https://cryptopotato.com/xrp-whales-go-quiet-on-binance-but-does-it-mean-less-selling/",
+   "summary": "Binance whale inflows once topped 1 billion XRP in 30 days; the latest total is about 159 million, with some daily readings at zero.",
+   "published": "2026-12-22T05:11:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182237?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 10년 만의 ‘2년 연속 하락’ 코앞… “4년 주기설도 깨졌다”",
+   "url": "https://www.blockmedia.co.kr/archives/1182237?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인 가격이 4만5000달러 선 아래로 주저앉으며 10년 이상의 거래 기록상 한 번도 없었던 ‘2년 연속 연간 하락’을 눈앞에 뒀다. 통상 4년 주기의 반감기에 맞춰 상승과 하락을 반복하던 공식이 깨지고, 거시경제 환경과 보안 우려가 가격을 좌우하는 새로운 국면에 접어들었다는 분석이 나온다. 22일 트레이딩뷰에 따르면 비트코인은 이날 오후 4만5589달러에 거래됐다. 올해 들어서만 약 50% [...]",
+   "published": "2026-12-22T10:30:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182228?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 지갑 업체 ‘카사’ 고객 정보 유출… “표적 피싱 공격 주의보”",
+   "url": "https://www.blockmedia.co.kr/archives/1182228?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인 자체 수탁(셀프 커스터디) 지갑 서비스 업체 카사(Casa)가 고객 데이터 유출 사고를 인정하고, 표적 피싱 공격에 대한 주의를 당부했다. 최근 트레저(Trezor) 등 주요 지갑 업체에서 정보 유출이 잇따르며 디지털자산 업계 전반에 보안 비상이 걸렸다. 21일(현지시각) 코인텔레그래프 등 주요 외신에 따르면 닉 뉴먼 카사 공동창업자 겸 최고경영자(CEO)는 이날 자사 블로그를 통해 “지난 13일 [...]",
+   "published": "2026-12-22T09:11:45+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 코스피, 美 반도체 수출규제에 2.2% 하락⋯비트코인 4만5000달러 버티기",
+   "url": "https://www.blockmedia.co.kr/archives/1182273?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 22일 코스피는 미국의 대중국 반도체 수출규제 강화와 외국인·기관의 매도세에 2% 넘게 하락했다. 전날 대규모 순매수에 나섰던 기관마저 장 초반 매도 우위로 돌아서면서 지수 하방 압력이 커졌다. 디지털자산 시장에서는 비트코인이 4만5000달러선에서 등락을 거듭하고 있다. 이더리움도 3% 넘게 하락했다. 파생상품 시장에서는 24시간 동안 3억1862만달러(약 4245억원) 규모의 포지션이 청산됐다. 이날 국내 증시에서는 미국의 대중국 반도체 [...]",
+   "published": "2026-12-22T08:33:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182235?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아서 헤이즈, 알트코인 매도 두 달 만에 강세론…”내년 2월 말까지 롱 포지션 유효”",
+   "url": "https://www.blockmedia.co.kr/archives/1182235?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 지난 10월 알트코인 보유 물량을 대거 처분했던 아서 헤이즈 비트멕스 공동창업자가 다시 강세론으로 돌아섰다. 미국 연방준비제도(Fed·연준)의 단기 국채 매입 재개와 내년 초 미국 정부의 부채한도 도달에 따른 유동성 확대를 근거로 내년 2월 말에서 3월 초까지 위험자산의 가격 상승에 베팅할 만한 환경이 조성됐다는 판단이다. 헤이즈는 최근 유명 투자자 카일 샤시(Kyle Chassé)와의 인터뷰에서 “향후 [...]",
+   "published": "2026-12-22T08:00:48+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182225?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“AI에 고삐 채워야”… 워런 상원의원, 디지털자산 이어 AI 규제 칼 빼든다",
+   "url": "https://www.blockmedia.co.kr/archives/1182225?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 민주당의 대표적 디지털자산 규제론자인 엘리자베스 워런 상원의원(매사추세츠)이 인공지능(AI) 규제를 다음 표적으로 삼았다. 내년 1월 미 상원 은행위원장에 오르는 워런 의원이 디지털자산과 AI를 동시에 정조준하면서 두 산업을 둘러싼 규제 불확실성이 커지고 있다. 22일(현지시각) 스톡트윗츠에 따르면 워런 의원은 이날 소셜미디어 X(옛 트위터)에 “AI에 고삐를 채워야 한다”며 “이를 실행할 계획이 있다”고 밝혔다. 앞서 배우 [...]",
+   "published": "2026-12-22T07:43:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182220?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코인베이스 “수탁 비트코인 92% 양자 공격 방어 가능”…내년 1월 전환 완료",
+   "url": "https://www.blockmedia.co.kr/archives/1182220?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 디지털자산(가상자산) 거래소 코인베이스가 수탁 중인 비트코인(BTC)의 92%에 대해 양자컴퓨터 및 알려진 암호학적 공격에 대한 방어 조치를 마쳤다고 밝혔다. 내년 1월19일까지 나머지 비트코인의 지갑 이전을 완료하고, 2월 말까지 전체 수탁 디지털자산의 85%에 대한 보안 강화를 마무리한다는 계 획이다. 21일(현지시각) 제프 룽호퍼(Jeff Lunglhofer) 코인베이스 최고정보보안책임자(CISO)는 엑스(X·옛 트위터)를 통해 이 같은 암호체계 개선 작업의 진행 [...]",
+   "published": "2026-12-22T07:00:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182264?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 美 반도체 수출 규제 우려에 5100선 후퇴…하이닉스 5% 급락",
+   "url": "https://www.blockmedia.co.kr/archives/1182264?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국의 대중국 반도체 수출 규제 강화 우려에 2% 넘게 하락하며 5100선으로 밀려났다. 외국인이 1조원 넘는 매물을 쏟아낸 가운데 삼성전자와 SK하이닉스 등 반도체 대형주가 동반 급락했다. 22일 한국거래소에 따르면 코스피는 전 거래일보다 116.93포인트(2.21%) 내린 5173.41에 거래를 마쳤다. 지수는 전 거래일보다 28.71포인트(0.54%) 내린 5261.63에 출발해 장중 5152.49까지 밀렸다. 투자자별로는 외국인이 1조1319억원어치를 순매도하며 지수 [...]",
+   "published": "2026-12-22T06:42:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182207?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "아이겐레이어, 블록체인 인프라 축소하고 AI에 집중",
+   "url": "https://www.blockmedia.co.kr/archives/1182207?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이더리움(ETH) 기반 리스테이킹 프로토콜 아이겐레이어(EigenLayer)의 개발사 아이겐랩스(Eigen Labs)가 기존 블록체인 인프라 사업을 축소하고 인공지능(AI) 사업에 역량을 집중한다. 지난해 6월 아이겐클라우드(EigenCloud)를 출범시키며 AI 분야로 사업 영역을 확장한 지 약 1년 반 만이다. 블록체인 인프라 수요가 당초 기대에 미치지 못한 가운데 그동안 개발해 온 AI 서비스를 중심으로 수익 구조를 재편하려는 행보로 풀이된다. 17일(현지시각) 아이겐랩스는 [...]",
+   "published": "2026-12-22T06:30:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182188?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "양자 컴퓨터 공포에 비트코인 160만개 ‘대이동’… 공개키 노출 주소서 빠져나가",
+   "url": "https://www.blockmedia.co.kr/archives/1182188?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 양자 컴퓨터가 블록체인 암호 체계를 무력화할 수 있다는 우려가 커지면서 비트코인 보유자들이 공개키가 노출된 지갑 주소에서 대규모 자금 이동에 나서고 있다. 거래소뿐만 아니라 외부 개인 투자자들까지 동참하며 최근 한 달 새 약 160만 개에 달하는 비트코인이 새 주소로 옮겨졌다. 21일(현지시각) 온체인 데이터 분석업체 글래스노드에 따르면 지난 11월 말 이후 공개키가 외부에 노출된 [...]",
+   "published": "2026-12-22T06:05:22+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182246?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "법원, 갤럭시디지털에 비트고 인수 무산에 1억달러 배상 판결",
+   "url": "https://www.blockmedia.co.kr/archives/1182246?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 디지털자산 금융서비스 기업 갤럭시디지털이 디지털자산 수탁업체 비트고(BitGo)와의 인수합병(M&A) 계약을 일방적으로 파기한 데 대해 1억달러(약 1341억원)의 손해배상금을 지급하게 됐다. 디지털자산 시장 활황기에 추진됐던 대규모 인수합병이 시장 침체기에 무산된 지 약 4년4개월 만이다. 21일(현지시각) 더블록과 블룸버그 등에 따르면 미국 델라웨어주 형평법원은 갤럭시디지털이 비트고와 체결한 12억달러(약 1조6091억원) 규모의 인수합병 계약을 부당하게 파기했다고 판결했다. 법원은 갤럭시디지털에 [...]",
+   "published": "2026-12-22T05:50:04+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-22 11:27",
+ "updated": "2026-12-22 19:52",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

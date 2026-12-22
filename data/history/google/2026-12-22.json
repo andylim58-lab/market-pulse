@@ -443,7 +443,221 @@
      "source": "전자신문"
     }
    ]
+  },
+  "배임죄": {
+   "q": "배임죄",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
+     "url": "https://story.pay.naver.com/content/4293_3_C1",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "내년 3.9% 성장 전망…반도체 훈풍 이어간다",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261222185134yvL",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222137001003",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "디플러스 기아": {
+   "q": "디플러스 기아",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 22 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
+     "url": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+     "source": "르몽드디플로마티크"
+    },
+    {
+     "title": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
+     "source": "전남일보|진일보"
+    },
+    {
+     "title": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
+     "url": "https://www.kukinews.com/article/view/kuk202612220199",
+     "source": "쿠키뉴스"
+    }
+   ]
+  },
+  "이화 여대 학생 총회": {
+   "q": "이화 여대 학생 총회",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "pub": "Tue, 22 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
+     "url": "https://www.mk.co.kr/news/society/12240595",
+     "source": "매일경제"
+    },
+    {
+     "title": "[MBC 뉴스데스크 주요뉴스] 중앙대·부산대·연세대 등 대학가 탄핵 규탄 총회 확산, 내일은 대학생 총궐기대회‥탄핵 역풍에 민주당은 수습 난맥, 청와대는 불구경?",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002438_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "거리집회에 경찰도 ’비상’…내일 신촌·여의도 통제",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261222191004JXt",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  "에이블뉴스": {
+   "q": "에이블뉴스",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 01:10:00 -0800",
+   "news": []
+  },
+  "실종자": {
+   "q": "실종자",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Tue, 22 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "2022년 ‘잠옷 실종’ 10대女, 46개월 만에 찾았다…타인 명의로 생활",
+     "url": "https://www.donga.com/news/Society/article/all/20261222/135248351/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
+     "url": "https://www.yna.co.kr/view/AKR20261222118400060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "의정부 시설서 잠옷 입고 나간 10대, 4년 지나 부산서 찾았다",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919482",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "국민은행": {
+   "q": "국민은행",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "KB국민은행서 36억원 금융사고…직원 업무상 배임",
+     "url": "https://www.yna.co.kr/view/AKR20261222149200002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국민은행, 직원 업무상 배임으로 36억 금융사고…형사고소 예정",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450869",
+     "source": "연합인포맥스"
+    },
+    {
+     "title": "KB국민은행, 36억원 금융사고 자체 적발…직원 고소 예정",
+     "url": "https://www.etoday.co.kr/news/view/2664211",
+     "source": "이투데이"
+    }
+   ]
+  },
+  "lig 디펜스 & 에어로 스페이스": {
+   "q": "lig 디펜스 & 에어로 스페이스",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 22 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "LIG D&A 내부 감사조직… 감사위 직속 독립성 강화",
+     "url": "https://www.donga.com/news/Economy/article/all/20261221/135240655/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "LIG D&A, 준법감사실 신설 이어 내부감사 조직도 개편",
+     "url": "https://www.newsis.com/view/NISX20261221_0003918112",
+     "source": "뉴시스"
+    },
+    {
+     "title": "LIGD&A 내부 감사조직 '감사위원회 직속'으로 개편, 독립성 강화 취지",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454992",
+     "source": "비즈니스포스트"
+    }
+   ]
+  },
+  "다산 정약용함": {
+   "q": "다산 정약용함",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
+     "url": "https://www.yna.co.kr/view/AKR20261222154300704",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+     "url": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  "브라질": {
+   "q": "브라질",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 22 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 기아, 中 공세 맞서 브라질에 첫 생산공장 짓는다",
+     "url": "https://www.hankyung.com/article/202612225633i",
+     "source": "한국경제"
+    },
+    {
+     "title": "[단독] 기아, 공장 건설로 '브라질 稅분쟁' 돌파…중국車 공세에 맞불",
+     "url": "https://www.hankyung.com/article/2026122261431",
+     "source": "한국경제"
+    },
+    {
+     "title": "[단독] 기아, 中에 선전포고…30년 앓던 이까지 뽑았다",
+     "url": "https://www.hankyung.com/article/2026122262161",
+     "source": "한국경제"
+    }
+   ]
+  },
+  "가짜ai": {
+   "q": "가짜ai",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+     "source": "AI타임스"
+    },
+    {
+     "title": "Vite /_sw_rpc 임플란트: AI 코딩 로그인이 먼저였다",
+     "url": "https://www.orcarouter.ai/ko/blog/2026-12-12-vite-sw-rpc-implant-ai-agent-credential-theft",
+     "source": "OrcaRouter"
+    },
+    {
+     "title": "Pluto Security, 악성 폴더를 통한 원격 코드 실행에 취약한 AI IDE 3종 발견",
+     "url": "https://www.unite.ai/ko/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce/",
+     "source": "Unite.AI"
+    }
+   ]
   }
  },
- "updated": "2026-12-22 11:27"
+ "updated": "2026-12-22 19:51"
 }
