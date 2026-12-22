@@ -39,7 +39,7 @@
    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.",
    "published": "2026-12-21T16:48:15+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -106,7 +106,7 @@
    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.",
    "published": "2026-12-21T10:22:30+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -269,7 +269,7 @@
    "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
    "published": "2026-12-21T10:37:09+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -378,7 +378,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
    "summary": "The price of Ondo's token has fallen nearly 14% over the past 24 hours as the market reacts to the Delaware court's ruling.",
    "published": "2026-12-20T21:48:21+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245": {
@@ -398,7 +398,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
    "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
    "published": "2026-12-20T18:12:08+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -418,7 +418,7 @@
    "url": "https://cryptopotato.com/are-you-going-to-delist-them-brian-armstrongs-crypto-comments-trigger-awkward-questions/",
    "summary": "Brian Armstrong said that crypto must move beyond speculation, but critics argue Coinbase helped create the very problem he now condemns.",
    "published": "2026-12-21T18:23:22+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cryptopotato.com/ethereum-eth-flashes-bullish-signal-unseen-since-september-are-bears-finally-retreating/": {
@@ -607,7 +607,7 @@
    "url": "https://cryptopotato.com/armstrong-says-coinbase-is-no-longer-just-a-crypto-company-and-bets-on-ai-agents/",
    "summary": "Will Coinbase become \"the trusted financial account for the agentic economy?\"",
    "published": "2026-12-20T22:40:20+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cryptopotato.com/defi-faces-worst-year-on-record-with-111-project-exits/": {
@@ -861,9 +861,278 @@
    "published": "2026-12-21T19:05:42+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+   "published": "2026-12-22T00:25:54+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported.",
+   "published": "2026-12-21T23:56:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.",
+   "published": "2026-12-21T23:08:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US Congress passes bill to ban prediction market bets on war, death",
+   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.",
+   "published": "2026-12-21T21:40:33+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.",
+   "published": "2026-12-21T21:00:29+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+   "published": "2026-12-21T20:38:35+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+   "published": "2026-12-21T17:42:56+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": {
+   "source": "The Block",
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+   "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
+   "published": "2026-12-21T21:46:39+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": {
+   "source": "The Block",
+   "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+   "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+   "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree.",
+   "published": "2026-12-21T20:33:31+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/": {
+   "source": "CryptoPotato",
+   "title": "KuCoin Chaos: No Year-End Bonuses and 30% Pay Cut for Executives (Report)",
+   "url": "https://cryptopotato.com/kucoin-chaos-no-year-end-bonuses-and-30-pay-cut-for-executives-report/",
+   "summary": "KuCoin employees will miss their 2026 year-end bonuses as the exchange introduces cost-cutting measures amid a difficult operating environment.",
+   "published": "2026-12-21T22:45:54+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/ondo-token-plunges-15-after-delaware-court-backs-late-founders-mother-as-ceo/": {
+   "source": "CryptoPotato",
+   "title": "ONDO Token Plunges 15% After Delaware Court Backs Late Founder’s Mother as CEO",
+   "url": "https://cryptopotato.com/ondo-token-plunges-15-after-delaware-court-backs-late-founders-mother-as-ceo/",
+   "summary": "Nathan Allman died without a signed will, leaving a fight over company control after his mother challenged the appontment of his successor.",
+   "published": "2026-12-21T21:12:48+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cryptopotato.com/pi-network-pi-vs-cardano-ada-3-ais-speculate-which-is-more-likely-to-post-a-santa-rally/": {
+   "source": "CryptoPotato",
+   "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally",
+   "url": "https://cryptopotato.com/pi-network-pi-vs-cardano-ada-3-ais-speculate-which-is-more-likely-to-post-a-santa-rally/",
+   "summary": "\"PI has greater explosive upside potential,\" ChatGPT claimed.",
+   "published": "2026-12-21T19:44:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "ADA"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin": {
+   "source": "Bitcoin Magazine",
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’",
+   "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+   "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What ‘Actually Works,’ Calls Most Crypto Tokens ‘Noise’ Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noise and speculation, naming Bitcoin first among what he said works, and drew praise and criticism. This post Coinbase CEO",
+   "published": "2026-12-22T00:45:45+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2": {
+   "source": "Bitcoin Magazine",
+   "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+   "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+   "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first ap",
+   "published": "2026-12-21T23:46:24+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning": {
+   "source": "Bitcoin Magazine",
+   "title": "Former Bitcoin Core Dev Responds to Google’s Cryptography Warning",
+   "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
+   "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first ap",
+   "published": "2026-12-21T22:00:12+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff": {
+   "source": "Bitcoin Magazine",
+   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
+   "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+   "summary": "▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Wit",
+   "published": "2026-12-21T21:00:24+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world": {
+   "source": "Bitcoin Magazine",
+   "title": "David Zell: Anthropic’s Dangerous Power Games Risk the World",
+   "url": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
+   "summary": "▶ Bitcoin Magazine David Zell: Anthropic’s Dangerous Power Games Risk the World David Zell, president of the Finney Foundation, warns Anthropic's new policy shows how much power a few AI companies hold over the tools people rely on. This post David Zell: Anthropic’s Dangerous Power Games Risk the World first appeared o",
+   "published": "2026-12-21T20:18:06+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“연 5% 美 국채보다 비트코인”… 린 올든이 주목한 ‘순희석률’의 함정",
+   "url": "https://www.blockmedia.co.kr/archives/1182121?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 10년물 국채 금리가 연 5% 수준을 웃도는 반면 비트코인은 이자를 전혀 주지 않지만, 장기적인 통화 가치 하락(화폐 희석)을 감안하면 비트코인이 국채보다 유리하다는 글로벌 투자 전략가의 분석이 나왔다. 21일(현지시각) 벤징가에 따르면 글로벌 투자 전략가 린 올든은 최근 팟캐스트 ‘라이즈 앤 루인(Rise & Ruin)’에 출연해 자산의 수익률과 공급 증가 속도 간 격차를 뜻하는 [...]",
+   "published": "2026-12-22T02:02:01+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "어린이 1인당 304달러씩… 머스크·스페이스X, 최대 200억달러 ‘통 큰 기부’ 시동",
+   "url": "https://www.blockmedia.co.kr/archives/1182117?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 일론 머스크 최고경영자(CEO)와 그가 이끄는 우주기업 스페이스X(SPCX)가 미국 어린이 920만 명의 투자 계좌에 약 28억달러(약 4조원) 규모의 주식 배포를 시작했다. 도널드 트럼프 미국 대통령은 간판 정책으로 도입한 ‘트럼프 계좌(Trump Account)’의 신청률을 끌어올리기 위해 기업들과 함께 적극적인 독려에 나섰다. 21일(현지시각) 로이터통신에 따르면 스페이스X와 머스크 CEO는 이날부터 자격을 갖춘 미국 어린이들의 투자 계좌에 스페이스X [...]",
+   "published": "2026-12-22T01:31:30+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182109?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“돈 구하기 경쟁 시작됐다”… 내년 채권 22조달러 물량 폭탄에 고금리 장기화 우려",
+   "url": "https://www.blockmedia.co.kr/archives/1182109?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 내년 글로벌 정부와 기업들이 재정 적자 보전과 인공지능(AI) 인프라 투자를 위해 사상 최대 규모인 22조달러(약 3경2000조원)어치의 채권을 쏟아낼 전망이다. 대규모 채권 물량 부담 속에 고금리 기조가 장기화하고, 신용도가 낮은 한계 기업들의 자금 조달 압박이 한층 거세질 것이라는 우려가 나온다. 21일(현지시각) 로이터통신에 따르면 금융 데이터 제공업체 데트와이어는 2027년 전 세계 정부와 기업의 채권 [...]",
+   "published": "2026-12-22T00:56:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182119?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 美 반도체 규제 우려에 하락 출발…5200선 등락",
+   "url": "https://www.blockmedia.co.kr/archives/1182119?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국 증시의 연이은 상승에도 외국인과 기관의 동반 매도에 약세를 보이고 있다. 미국 국채금리 상승과 대중국 반도체 수출 규제 강화 우려가 투자심리에 부담으로 작용했다. 22일 한국거래소에 따르면 오전 9시6분 기준 코스피는 전 거래일보다 18.05포인트(0.34%) 내린 5272.29를 기록했다. 지수는 전 거래일보다 28.71포인트(0.54%) 내린 5261.63에 출발했다. 투자자별로는 개인이 347억원어치를 순매수했다. 반면 외국인과 기관은 각각 [...]",
+   "published": "2026-12-22T00:12:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182076?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“옥석 가리기 기회 왔다”… 월가 베테랑 가치투자자가 꼽은 ‘저평가 AI 수혜주’ 13선",
+   "url": "https://www.blockmedia.co.kr/archives/1182076?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 인공지능(AI) 투자 과열 우려로 미국 기술주가 4분기 들어 큰 폭의 조정을 겪은 가운데, 오히려 지금이 검증된 AI 인프라 수혜주를 저가에 담을 적기라는 월가 베테랑 가치투자자의 진단이 나왔다. 21일(현지시각) 마켓워치에 따르면 존 버킹엄 밸류87 인베스트먼트 파트너스 투자총괄이사는 최근 인터뷰에서 “AI 인프라 구축은 향후 10년 이상에 걸쳐 광범위한 산업군으로 확산될 것”이라며 저평가된 AI 수혜주 [...]",
+   "published": "2026-12-21T23:55:40+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182095?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 중동 긴장 고조에 4.5만달러선 위태…美 긴축 우려 확대",
+   "url": "https://www.blockmedia.co.kr/archives/1182095?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 미국과 이란 간 군사적 긴장이 고조되면서 한때 4만5000달러선 아래로 떨어졌다. 국제유가 상승에 따른 인플레이션 우려가 커지는 가운데 미국 연방준비제도(Fed·연준)가 내년 1월 기준금리를 추가 인상할 가능성도 80%를 넘어섰다. 22일 오전 8시5분 기준 국내 디지털자산 거래소 업비트에서 비트코인(BTC)은 전날 오전 9시 대비 3.12% 하락한 6112만원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 대비 2.40% [...]",
+   "published": "2026-12-21T23:18:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182086?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 현대차 무기한 선물 0.8% 상승…22일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182086?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 현대차 무기한 선물 가격이 직전 거래일 종가보다 0.8% 높은 수준에서 움직이고 있다. 22일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 현대차 무기한 선물의 원화 환산 가격은 31만6542원으로, 12월 21일 한국거래소(KRX) 종가 31만4000원 대비 +0.81%다. 최근 24시간 거래대금은 470만달러, 미결제약정은 174만달러 규모다. 거래 [...]",
+   "published": "2026-12-21T22:48:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182085?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 삼성전자 무기한 선물 1.6% 하락…22일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182085?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 삼성전자 무기한 선물 가격이 직전 거래일 종가보다 1.6% 낮은 수준에서 움직이고 있다. 22일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 삼성전자 무기한 선물의 원화 환산 가격은 18만2613원으로, 12월 21일 한국거래소(KRX) 종가 18만5600원 대비 -1.61%다. 최근 24시간 거래대금은 4980만달러, 미결제약정은 4620만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-21T22:47:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182083?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] SK하이닉스 무기한 선물 1.5% 하락…22일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182083?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 SK하이닉스 무기한 선물 가격이 직전 거래일 종가보다 1.5% 낮은 수준에서 움직이고 있다. 22일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 SK하이닉스 무기한 선물의 원화 환산 가격은 122만8769원으로, 12월 21일 한국거래소(KRX) 종가 124만7000원 대비 -1.46%다. 최근 24시간 거래대금은 1억1500만달러, 미결제약정은 1억6300만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-21T22:45:46+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182067?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엔비디아 ‘블랙웰’ 중국길 봉쇄… 美 의회, 초당적 AI 수출통제법 통과",
+   "url": "https://www.blockmedia.co.kr/archives/1182067?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 미국 의회가 엔비디아의 첨단 인공지능(AI) 칩이 중국으로 유입된 의혹에 대응해 초당적인 수출통제 강화 법안을 최종 통과시켰다. 지난 주말 상원 만장일치 가결에 이어 하원까지 압도적인 찬성표로 법안을 처리하면서, 이제 도널드 트럼프 대통령의 서명 절차만 남게 됐다. 21일(현지시각) AP통신에 따르면 미 연방 하원은 이날 본회의를 열고 중국 등 적대국에 대한 첨단 반도체 수출을 제한하는 [...]",
+   "published": "2026-12-21T22:27:03+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-22 04:31",
+ "updated": "2026-12-22 11:27",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

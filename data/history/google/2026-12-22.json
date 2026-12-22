@@ -229,7 +229,221 @@
      "source": "JTBC"
     }
    ]
+  },
+  "주한 미군": {
+   "q": "주한 미군",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Mon, 21 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "트럼프는 “미군 철수 가능성”…미 국방부는 한미 연합훈련 ‘홍보’",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744969",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "美, 장병 1000명 참가한 한미 훈련 소개… \"우리가 주둔하는 이유\"",
+     "url": "https://www.chosun.com/international/us/2026/12/22/FS7D7FP2GZHUFNLKNFPGTQOF4I/",
+     "source": "조선일보"
+    },
+    {
+     "title": "육군 55사단, 미8군과 연합 집중체력단련…전투체력 강화",
+     "url": "https://www.news1.kr/local/gyeonggi/6393404",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "청주시": {
+   "q": "청주시",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 17:10:00 -0800",
+   "news": []
+  },
+  "새벽배송": {
+   "q": "새벽배송",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
+     "url": "https://www.yna.co.kr/view/AKR20261221115300001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
+     "url": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "가디 아이젠코트": {
+   "q": "가디 아이젠코트",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "이스라엘 총리실 \"트럼프-아이젠코트 회담, 이란 핵 대응 집중\"",
+     "url": "https://www.yna.co.kr/view/AKR20261222004300079",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이스라엘·이집트 정상 통화... \"하마스 해체 협력 논의\"",
+     "url": "https://www.fnnews.com/news/202612220945068384",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "미·이스라엘 정상, 22일 플로리다서 회담… 하마스 무장 해제·가자 철수 의제",
+     "url": "https://www.voakorea.com/a/8238511.html",
+     "source": "VOA 한국어 홈페이지"
+    }
+   ]
+  },
+  "접종": {
+   "q": "접종",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 21 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "삼척시, 대상포진 접종 60세로 확대…예방 사각지대 축소",
+     "url": "https://www.yna.co.kr/view/AKR20261222049700062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "진주시, 12월 31일까지 '인플루엔자(독감) 예방접종' 당부",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788068",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "강북구, 내년부터 65세 이상 주민 대상포진 접종비 지원",
+     "url": "https://www.medifonews.com/news/article.html?no=220935",
+     "source": "메디포뉴스"
+    }
+   ]
+  },
+  "배우": {
+   "q": "배우",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "url": "https://www.yna.co.kr/view/AKR20261222005300075",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "‘에이리언 2’·‘밀레니엄’ 랜스 헨릭슨 별세…향년 86세",
+     "url": "https://www.donga.com/news/Culture/article/all/20261222/135243978/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "의원님이 보우하사": {
+   "q": "의원님이 보우하사",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 21 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "‘의원님이 보우하사’ 김윤석, 김선호에게만 보이는 귀신 된다",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12239092",
+     "source": "매일경제"
+    },
+    {
+     "title": "김윤석 사망→김선호 운명적 첫 만남…27년 1월 16일 첫방 (의보사)",
+     "url": "https://sports.donga.com/ent/article/all/20261221/135236009/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "tvN 판 키웠다…’1298만 관객→2주 연속 세계 1위’ 흥행 보증수표 집결한 韓 드라마",
+     "url": "https://tvreport.co.kr/broadcast/article/1100281/",
+     "source": "TV리포트"
+    }
+   ]
+  },
+  "동지팥죽": {
+   "q": "동지팥죽",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 21 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
+     "url": "https://www.yna.co.kr/view/AKR20261222033000030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "동지 팥죽, 혈관·대사 건강 지키는 겨울 보약…\"콩팥병 환자는 주의\"",
+     "url": "https://www.news1.kr/local/busan-gyeongnam/6394884",
+     "source": "뉴스1"
+    },
+    {
+     "title": "동지 앞두고 팥죽 뿌리며 액운 쫓는 동지고사 [뉴시스Pic]",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917694",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "서경석": {
+   "q": "서경석",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 21 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "\"나이 3살 차이인데 아들이 됐다\" 서경석·조혜련, 30년 만에 재회",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789251",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "조혜련·서경석, ‘울엄마’ 모자 인연 노래 무대로 이어",
+     "url": "https://www.jejutwn.com/news/article.html?no=465815",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "조혜련, 중학교 자퇴했던 아들 근황…워홀 마치고 귀국 \"집에 와서 울더라\" (아침마당)",
+     "url": "https://www.xportsnews.com/article/2231030",
+     "source": "www.xportsnews.com"
+    }
+   ]
+  },
+  "삼성중공업": {
+   "q": "삼성중공업",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 21 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "울산시, AX시대 맞춘 노동정책 수립 착수",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744599",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "울산 노사민정, 산업전환기 노동자 참여 확대 방안 논의",
+     "url": "https://www.yna.co.kr/view/AKR20261220028800057",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "애드테크, 생성형 AI 활용한 생산 공수·인건비 집계 자동화 기반 마련",
+     "url": "https://www.etnews.com/20261221000243",
+     "source": "전자신문"
+    }
+   ]
   }
  },
- "updated": "2026-12-22 04:30"
+ "updated": "2026-12-22 11:27"
 }
