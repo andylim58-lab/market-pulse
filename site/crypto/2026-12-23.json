@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23 06:30",
+ "market_note": "전체 코인 시가총액은 약 1.67조 달러로 24시간 새 0.2% 줄었고, 비트코인은 약 4만 5,100달러(24시간 +0.1%)예요. 공포·탐욕 지수는 7(극도의 공포), 비트코인 점유율은 54.4%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "비트코인 4만 5천 달러 부근, 선물·옵션 레버리지는 여전히 최고 수준이에요",
+   "title_en": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "summary": [
+    "분석 업체는 코인 수량 기준으로 선물·옵션 포지션이 기록적인 수준에 머물러 있다고 짚었어요. 비트코인 가격이 4만 5천 달러 안팎에서 버티는 동안에도 레버리지가 빠지지 않았다는 뜻이에요.",
+    "동시에 현재 유통 중인 비트코인 대부분이 매수가보다 낮은 가격에 있어, 보유자 대다수가 평가손실 상태라고 전했어요."
+   ],
+   "why": "레버리지가 높은 상태에서 크리스마스 옵션 만기 같은 일정이 겹치면 가격이 급하게 움직일 수 있어, 코인 관련 광고·프로모션은 변동성에 대비한 일정과 문구 점검이 필요해요.",
+   "coins": ["BTC"],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "published": "2026-12-23T00:18:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "이란 긴장에 유가 오르고, 비트코인은 1월 금리 인상 전망까지 떠안았어요",
+   "title_en": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+   "summary": [
+    "이란이 미국의 해상 봉쇄를 깨겠다고 밝히면서 유가가 올랐고, 비트코인은 4만 5천 달러 쪽으로 내려왔어요.",
+    "투자자들은 내년 1월 미국 금리가 한 차례 더 오를 가능성도 가격에 반영하고 있다고 해요."
+   ],
+   "why": "코인 가격이 지정학 변수와 금리 전망에 함께 묶여 있어, 연말 투자자 대상 콘텐츠는 거시 일정을 먼저 안내하는 편이 신뢰를 얻기 쉬워요.",
+   "coins": ["BTC"],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+   "published": "2026-12-22T02:42:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "양자컴퓨터 대비 비트코인 업그레이드, 2027년 실현 확률 60%로 기록 경신했어요",
+   "title_en": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
+   "summary": [
+    "비트워이즈는 예측시장 폴리마켓에서 2027년에 양자내성 비트코인 업그레이드가 이뤄질 확률이 사상 최고인 60%까지 올랐다고 전했어요.",
+    "같은 시기 스택스는 양자내성 서명 기능 목표를 2027년 1분기로 앞당겼고, 앱토스는 양자내성 서명 제안을 만장일치로 승인했어요. 반면 세일러는 강제 업그레이드에 반대하는 입장이에요."
+   ],
+   "why": "보안과 업그레이드 일정이 투자 판단과 수탁 서비스 홍보의 새 소재가 되고 있어, 관련 마케팅은 확정된 일정과 기대 수준을 구분해서 써야 해요.",
+   "coins": ["BTC", "STX", "APT"],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
+   "published": "2026-12-22T00:45:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "델라웨어 법원, 갤럭시디지털에 비트고 합병 무산 책임 물어 1억 달러 지급 명령했어요",
+   "title_en": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "summary": [
+    "델라웨어 법원은 갤럭시디지털이 12억 달러 규모 합병을 철회한 것에 대해 비트고에 1억 달러를 지급하라고 판단했어요. 갤럭시는 2022년 8월 비트고가 규정에 맞는 감사 재무제표를 내지 못했다며 계약을 끝냈지만, 법원은 이 주장을 받아들이지 않았어요.",
+    "법원은 갤럭시가 합병 조건을 다시 협상하던 중 SEC 집행 서한을 비트고에 알리지 않았다고도 판단했어요. 판결 뒤 비트고 주가는 8% 올랐다고 보도됐어요."
+   ],
+   "why": "코인 기업 M&A에서 재무제표와 규제 서한 공개 의무가 소송 쟁점이 된 사례라, 제휴·인수를 추진하는 기업은 계약 조건과 공시 책임을 점검해야 해요.",
+   "coins": [],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+   "published": "2026-12-22T12:36:00+09:00",
+   "coverage": 3,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "한국 비트코인 재무 기업 비트맥스, 보유 비트코인을 전부 USDt로 바꾸려 해요",
+   "title_en": "South Korea's top Bitcoin treasury firm plans to sell all its Bitcoin",
+   "summary": [
+    "국내 비트코인 보유 기업 비트맥스가 갖고 있는 비트코인(보도 주소 기준 약 551.5개)을 모두 테더(USDt)로 전환할 계획이라고 해요.",
+    "회사는 비트코인의 단기 회복이 불확실하다는 점을 이유로 들었어요."
+   ],
+   "why": "기업 재무용 비트코인 보유 전략이 약세장에서 흔들릴 수 있다는 신호라, 국내 코인 관련 기업의 IR·홍보도 보유 전략의 변화 가능성을 전제로 준비해야 해요.",
+   "coins": ["BTC", "USDT"],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+   "published": "2026-12-22T20:40:00+09:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
