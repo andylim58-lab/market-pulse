@@ -443,7 +443,221 @@
      "source": "Seeking Alpha"
     }
    ]
+  },
+  "고양 소노 대 대구 한국가스공사": {
+   "q": "고양 소노 대 대구 한국가스공사",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 23 Dec 2026 01:50:00 -0800",
+   "news": []
+  },
+  "목사": {
+   "q": "목사",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 23 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "공천 대가 금품 요구 혐의 전광훈 목사에 징역 5년 구형",
+     "url": "https://www.yna.co.kr/view/AKR20261223154300004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'자유통일당 공천 거래 의혹' 전광훈 목사 징역 5년·벌금 1000만원 구형",
+     "url": "https://www.news1.kr/society/court-prosecution/6396928",
+     "source": "뉴스1"
+    },
+    {
+     "title": "공소청, '비례대표 공천헌금 의혹' 전광훈 목사에 징역 5년 구형",
+     "url": "https://www.mt.co.kr/society/2026/12/23/2026122313493818415",
+     "source": "머니투데이"
+    }
+   ]
+  },
+  "중앙그룹": {
+   "q": "중앙그룹",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 23 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "중앙일보, 인수 후 내일 첫 이사회…이석준 대표 선임 예정",
+     "url": "https://www.yna.co.kr/view/AKR20261223150400008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "다우·CJ 23일 5200억 납입… 중앙일보·중앙그룹 61년 관계 정리 수순",
+     "url": "https://www.journalist.or.kr/m/m_article.html?no=62359",
+     "source": "한국기자협회"
+    },
+    {
+     "title": "공정위, '다우·CJ컨소시엄' 중앙일보 기업결합 승인",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/10002422_36932.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "이재 시": {
+   "q": "이재 시",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 23 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "역대급 메기녀 이동국 딸 이재시, 이승훈에 관심…난리 (내새끼의연애3)",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135252242/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "메기남 이승훈에 세 여자 몰렸다…‘내 새끼의 연애3’ 사각 데이트 예고",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854365",
+     "source": "제민일보"
+    },
+    {
+     "title": "이재시, 이승훈에게 대화 원했던 속마음 공개→최상문 “좀 당황했어요” (내연애)",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/23/G5RTMZTFGZRDONDEHFTGKMZQGM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "대탈출 도시괴담": {
+   "q": "대탈출 도시괴담",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 23 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "김종민, 의문의 저택서 극한 공포 “그 어느 때보다 무서워” (대탈출)",
+     "url": "https://sports.donga.com/ent/article/all/20261223/135252505/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'대탈출' 시즌6 7화, '저택 도시괴담' 공개일 D-day",
+     "url": "https://enter.etoday.co.kr/news/view/307088",
+     "source": "비즈엔터"
+    },
+    {
+     "title": "무서운데 자꾸 보게 되네…'대탈출', 티빙 구독자 홀린 비결",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GZRTINBYGE3TSNJRG5QTAMLFGU/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "휴머노이드 로봇": {
+   "q": "휴머노이드 로봇",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 23 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
+     "url": "https://www.donga.com/news/Physical+AI/article/all/20261223/135253117/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
+     "url": "http://www.inews24.com/view/9991103",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "설거지 영상 찍으면 1000원… 인간의 일상을 사들이는 로봇 기업들",
+     "url": "https://www.chosun.com/economy/weeklybiz/2026/12/22/FGW465MNDBFQPKLKEVEF46Y2BY/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "렉스턴": {
+   "q": "렉스턴",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Wed, 23 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "KGM, 렉스턴 PHEV 4390만원 승부수…\"글로벌 8만대 도전\"",
+     "url": "https://zdnet.co.kr/view/?no=20261223124756",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "팰리세이드보다 680만원 싼데 전기로 최대 141㎞⋯ ‘렉스턴 PHEV’ 가격표에 아빠들 ‘술렁’",
+     "url": "https://www.viva100.com/article/20261223500859",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "'전기차처럼 달리고 가격은 하이브리드' KGM, 렉스턴 PHEV로 승부수",
+     "url": "https://auto.danawa.com/news/6091387",
+     "source": "다나와 자동차"
+    }
+   ]
+  },
+  "이진숙": {
+   "q": "이진숙",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 23 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10002698_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "이진숙 헌법소원 448일 만에 각하…\"조희대 심판서도 같은 일 일어날 수 있어\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334476",
+     "source": "JTBC"
+    },
+    {
+     "title": "[속보]‘이진숙 자동 면직’ 방미통위법 헌법소원 각하…헌재 “이미 임기 끝났다”",
+     "url": "https://www.khan.co.kr/article/202612231519001",
+     "source": "경향신문"
+    }
+   ]
+  },
+  "유강남": {
+   "q": "유강남",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 23 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "'80억 포수' 였던 유강남 앞에 놓인 두 개의 길...1억원? 5000만원? 마지막 자존심 살릴 수 있을까",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1737427",
+     "source": "MHN스포츠"
+    },
+    {
+     "title": "유강남, 롯데 포수진 중심에 선 베테랑…신인들의 높은 벽",
+     "url": "https://news.jkn.co.kr/post/1190159",
+     "source": "재경일보"
+    },
+    {
+     "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
+     "source": "국제신문"
+    }
+   ]
+  },
+  "청년문화예술패스": {
+   "q": "청년문화예술패스",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 23 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "보은군, 청년문화예술패스 사업 활성화 전국 우수기관 선정",
+     "url": "https://www.yna.co.kr/view/RPR20261222003600353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "20만원 문화비 '안 쓰면 손해', 보은군 청년 독려 전국 우수",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/22/2026122250023.html",
+     "source": "뉴데일리 충청세종"
+    },
+    {
+     "title": "[보은소식]군, 청년문화예술패스 사업 우수기관 선정 등",
+     "url": "https://www.newsis.com/view/NISX20261222_0003919432",
+     "source": "뉴시스"
+    }
+   ]
   }
  },
- "updated": "2026-12-23 09:48"
+ "updated": "2026-12-23 19:59"
 }

@@ -28,7 +28,7 @@
    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
    "published": "2026-12-22T13:32:19+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": []
   },
   "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -37,7 +37,7 @@
    "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
    "published": "2026-12-22T13:00:00+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -227,7 +227,7 @@
    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.",
    "published": "2026-12-21T13:51:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -550,7 +550,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
    "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
    "published": "2026-12-21T13:01:10+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -634,7 +634,7 @@
    "url": "https://cryptopotato.com/us-congress-takes-aim-at-chinas-ai-ambitions-with-sweeping-new-tech-restrictions/",
    "summary": "The legislation raises penalties for export violations while giving US authorities more time to prosecute companies and individuals breaking the rules.",
    "published": "2026-12-22T09:21:41+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/btc-eth-and-xrp-whales-are-buying-big-is-a-rally-on-the-horizon/": {
@@ -940,7 +940,7 @@
    "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
    "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first ap",
    "published": "2026-12-21T23:46:24+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -951,7 +951,7 @@
    "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning",
    "summary": "▶ Bitcoin Magazine Former Bitcoin Core Dev Responds to Google’s Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting 256-bit elliptic curves in Chrome. This post Former Bitcoin Core Dev Responds to Google’s Cryptography Warning first ap",
    "published": "2026-12-21T22:00:12+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -962,7 +962,7 @@
    "url": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
    "summary": "▶ Bitcoin Magazine Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff Coinbase CTO Rob Witoff responds to the quantum and AI threats facing Bitcoin, saying the industry is not broken and people are panicking more than they should. This post Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Wit",
    "published": "2026-12-21T21:00:24+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -984,7 +984,7 @@
    "url": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
    "summary": "Bitcoin Magazine BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin BitGo said it plans automated migration in the first quarter of 2027 to help clients move bitcoin away from addresses with exposed public keys, and aims for 100% coverage. This post BitGo (BTGO) Publishes Post-Quant",
    "published": "2026-12-21T17:51:41+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1169,7 +1169,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
    "summary": "Zcash rallied",
    "published": "2026-12-22T21:25:07+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC",
     "ZEC"
@@ -1255,7 +1255,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
    "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography notes. This post Bitcoin Price Soars Past $48",
    "published": "2026-12-22T22:11:15+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1277,7 +1277,7 @@
    "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
    "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Wit",
    "published": "2026-12-22T21:45:00+00:00",
-   "coverage": 2,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1299,7 +1299,7 @@
    "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
    "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthrop",
    "published": "2026-12-22T21:02:05+00:00",
-   "coverage": 3,
+   "coverage": 4,
    "coins": [
     "BTC"
    ]
@@ -1429,9 +1429,268 @@
    "published": "2026-12-22T21:59:12+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+   "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain.",
+   "published": "2026-12-23T10:44:56+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
+   "published": "2026-12-23T09:38:14+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
+   "published": "2026-12-23T09:00:17+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Governments take services offline as AI hackers threaten Christmas",
+   "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+   "published": "2026-12-23T04:07:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis.",
+   "published": "2026-12-23T00:55:18+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts": {
+   "source": "Decrypt",
+   "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+   "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+   "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
+   "published": "2026-12-23T10:43:50+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632": {
+   "source": "The Block",
+   "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+   "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+   "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
+   "published": "2026-12-23T07:31:47+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": {
+   "source": "The Block",
+   "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+   "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+   "summary": "In today's newsletter, Anthropic's cryptography research sends Zcash soaring; Circle makes $300 million bet on onchain derivatives with Variational; and more.",
+   "published": "2026-12-23T06:00:00+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/how-this-defi-founder-lost-almost-everything-to-leverage-and-bad-decisions/": {
+   "source": "CryptoPotato",
+   "title": "How This DeFi Founder Lost Almost Everything to Leverage and Bad Decisions",
+   "url": "https://cryptopotato.com/how-this-defi-founder-lost-almost-everything-to-leverage-and-bad-decisions/",
+   "summary": "Christensen admits that borrowing against SKY holdings without accounting for rising interest rates contributed to his financial downfall.",
+   "published": "2026-12-23T10:20:32+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/zec-skyrockets-by-18-after-anthropic-research-btc-taps-2-week-peak-market-update/": {
+   "source": "CryptoPotato",
+   "title": "ZEC Skyrockets by 18% After Anthropic Research, BTC Taps 2-Week Peak: Market Update",
+   "url": "https://cryptopotato.com/zec-skyrockets-by-18-after-anthropic-research-btc-taps-2-week-peak-market-update/",
+   "summary": "ZEC is by far today's top performer as most of Anthropic's research was praising it.",
+   "published": "2026-12-23T08:29:22+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/trump-medias-sixth-exchange-deposit-in-two-weeks-lands-on-bybit-as-hut-8-moves-1623-btc/": {
+   "source": "CryptoPotato",
+   "title": "Trump Media’s Sixth Exchange Deposit in Two Weeks Lands on Bybit as Hut 8 Moves 1,623 BTC",
+   "url": "https://cryptopotato.com/trump-medias-sixth-exchange-deposit-in-two-weeks-lands-on-bybit-as-hut-8-moves-1623-btc/",
+   "summary": "Lookonchain concluded that the moves are with the likely intention to sell.",
+   "published": "2026-12-23T07:48:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/evernode-hack-drains-2k-accounts-in-active-private-key-theft/": {
+   "source": "CryptoPotato",
+   "title": "Evernode Hack Drains 2K Accounts in Active Private Key Theft",
+   "url": "https://cryptopotato.com/evernode-hack-drains-2k-accounts-in-active-private-key-theft/",
+   "summary": "Host operators have been told to preserve server logs and lease records, which could help investigators trace the attacker behind the theft.",
+   "published": "2026-12-23T07:29:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/": {
+   "source": "CryptoPotato",
+   "title": "Anthropic Just Shifted Bitcoin’s Quantum Debate: Here’s How BTC’s Price Reacted",
+   "url": "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/",
+   "summary": "Did Anthropic pour more oil on the already burning quantum fire?",
+   "published": "2026-12-23T05:52:36+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s On-Chain Signals Are Flashing a Major Bottom, But There’s a Catch",
+   "url": "https://cryptopotato.com/bitcoins-on-chain-signals-are-flashing-a-major-bottom-but-theres-a-catch/",
+   "summary": "On-chain valuation and long-term holder conviction indicate a historically attractive accumulation zone, but derivatives positioning suggests leverage has not been fully cleared.",
+   "published": "2026-12-23T05:02:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond": {
+   "source": "Bitcoin Magazine",
+   "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+   "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+   "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is wri",
+   "published": "2026-12-23T09:32:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182799?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 4년 만에 가장 싼 구간 진입… 바닥 확신한 개미들 ‘빚투’가 변수",
+   "url": "https://www.blockmedia.co.kr/archives/1182799?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인 가격이 4만7000달러대로 밀리면서 주요 온체인(블록체인 거래 기록) 지표가 과거 약세장 저점에서 나타났던 수준에 도달했다. 장기 보유자들마저 평균 매입가를 밑도는 손실 구간에 진입했지만 이들의 보유 의지는 여전히 강한 것으로 나타났다. 다만 개인 투자자를 중심으로 레버리지(차입 투자)를 활용한 상승 베팅이 늘면서 추가 하락 위험은 남아 있다는 분석이 나왔다. 23일(현지시각) 디지털자산 전문매체 크립토포테이토에 따르면 [...]",
+   "published": "2026-12-23T10:35:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 나스닥 내리자 비트코인 5% 반등… 코스피 5220선 회복, 美물가 주목",
+   "url": "https://www.blockmedia.co.kr/archives/1182874?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 23일 코스피가 기관의 1조원 가까운 순매수에 힘입어 5220선을 회복했다. 간밤 미국 반도체주 급락에도 국내 증시가 반등한 가운데 디지털자산 시장은 더 큰 폭으로 올랐다. 비트코인은 5% 넘게 상승하며 4만7000달러를 회복했고 지캐시는 양자 보안 관련 호재에 18% 가까이 급등했다. 최근 미국 기술주와 비트코인의 엇갈린 행보도 두드러졌다. 지난주 나스닥지수가 5% 넘게 오르는 동안 4% 하락했던 [...]",
+   "published": "2026-12-23T09:13:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[알쓸코법] 보이스피싱 피해금, 테더로 바꿔주면 공범일까…법원이 무죄를 선고한 이유",
+   "url": "https://www.blockmedia.co.kr/archives/1182870?utm_source=general&utm_medium=rss",
+   "summary": "“변호사님, 오픈채팅방에서 테더를 팔고 현금을 받았는데, 알고 보니 그 돈이 보이스피싱 피해금이었다네요. 저도 공범으로 처벌받을 수도 있나요?” 보이스피싱 조직이 범죄피해금을 세탁하는 수단으로 테더(USDT)나 다른 스테이블코인을 많이 쓰다 보니, OTC 거래를 하던 개인이 하루아침에 공범으로 수사를 받는 일도 생기고 있습니다. 먼저 결론부터 말씀드리면, 단순히 누군가의 돈을 테더뿐만 아니라 다른 디지털자산으로 바꿔 줬다는 사실만으로는 본인이 알지도 못하는 [...]",
+   "published": "2026-12-23T09:00:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "USDT"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182801?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "클로드 발 ‘새로운 공개키 암호체계’ 가능성에 비탈릭, “지나친 기대는 금물”",
+   "url": "https://www.blockmedia.co.kr/archives/1182801?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 앤트로픽의 인공지능(AI) 모델 클로드가 기존 타원곡선이나 격자 기반 암호체계에 직접 의존하지 않고도 공개키 암호체계를 구축할 수 있는 새로운 이론적 접근법을 제시했다. 이에 비탈릭 부테린 이더리움(ETH) 공동창업자는 해당 연구의 암호학적 난독화 기술을 두고 실용화 가능성에 지나친 기대를 걸어서는 안 된다고 지적했다. 22일(현지시각) 앤트로픽이 깃허브를 통해 공개한 222건의 암호학 연구 자료 가운데 클로드는 ‘세 [...]",
+   "published": "2026-12-23T08:35:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182860?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "블록비츠 “디지털자산 거래소, 전통 금융시장 가격 발견 기능 확대”",
+   "url": "https://www.blockmedia.co.kr/archives/1182860?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 황효준 에디터] 디지털자산 거래소가 전통 금융시장의 거래 공백을 메우며 가격 발견 기능을 수행하고 있다는 분석이 나왔다. 주식·원자재 등을 기초자산으로 하는 무기한 선물 시장이 성장하면서 전통 증시가 문을 닫은 야간과 주말에도 새로운 정보가 가격에 반영되고 있다는 것이다. 블록비츠(BlockBeats)가 발간한 2026년 심층 리포트에 따르면 중국 인공지능(AI) 기업 미니맥스(MiniMax)의 무기한 선물 가격은 지난 12월3일 홍콩 증시 폐장 [...]",
+   "published": "2026-12-23T08:05:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182777?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "유니스왑, 바이낸스 이어 세계 2위… 토큰화 주식 거래 66%는 장외 시간에",
+   "url": "https://www.blockmedia.co.kr/archives/1182777?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 탈중앙화 디지털자산 거래소(DEX) 유니스왑(Uniswap)이 올해 연간 현물 거래량 6900억달러를 돌파하며 글로벌 가상자산 거래소 순위에서 바이낸스에 이어 세계 2위에 올랐다. 실물자산(RWA) 토큰화와 스테이블코인 거래가 급증하며 몸집을 키운 결과다. 23일 헤이든 아담스(Hayden Adams) 유니스왑 창업자의 연말 결산 보고에 따르면, 올해 이더리움 가상머신(EVM) 체인과 솔라나(Solana) 생태계 내 탈중앙화 거래소 시장에서 유니스왑의 점유율은 기존 23%에서 31%로 [...]",
+   "published": "2026-12-23T08:01:31+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182749?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "앤트로픽 연구에 6% 뛴 비트코인… “ETF 유출·25일 옵션 만기 여전”",
+   "url": "https://www.blockmedia.co.kr/archives/1182749?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 최근 매도세에 시달리던 비트코인(BTC)이 인공지능(AI) 기업 앤트로픽(Anthropic)의 새로운 연구 결과에 힘입어 6% 가까이 반등했다. 양자컴퓨팅 기술 발전이 가상자산 보안을 위협할 수 있다는 공포가 일부 완화된 덕분이다. 하지만 미국 비트코인 현물 상장지수펀드(ETF)에서의 자금 이탈이 계속되고 있고, 오는 25일 100억달러 규모의 대규모 옵션 만기도 앞두고 있어 추격 매수에는 신중해야 한다는 지적이 나온다. 23일 CNBC [...]",
+   "published": "2026-12-23T07:35:24+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182752?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI가 봇 11개 더 고용하고 하루 6만건 결재 요청… 머스크 “인간이 통제하고 있나”",
+   "url": "https://www.blockmedia.co.kr/archives/1182752?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 일론 머스크 스페이스엑스 슈퍼인텔리전스(SpaceXSI) 최고경영자(CEO)가 인공지능(AI) 기업 앤트로픽의 기술 통제 능력에 의문을 제기했다. 앤트로픽 내부에서 AI 에이전트들이 스스로 조직을 확대하고 복잡한 결재 절차까지 만든 사례가 공개되면서다. 머스크 CEO는 22일(현지시각) 소셜미디어 엑스(X)를 통해 앤트로픽 내부에서 이미 인간이 AI를 완전히 통제하지 못하는 상황이 벌어지고 있다는 우려를 나타냈다. AI가 만든 관료주의… 하루 결재 요청만 6만건 [...]",
+   "published": "2026-12-23T06:57:13+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182861?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 기관 순매수에 5200선 회복…원전주 강세",
+   "url": "https://www.blockmedia.co.kr/archives/1182861?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 기관의 대규모 순매수에 힘입어 하루 만에 5200선을 회복했다. 장 초반 5300선을 웃돌기도 했지만 외국인이 매도세로 돌아서면서 상승 폭을 일부 반납했다. 23일 한국거래소에 따르면 코스피는 전 거래일보다 50.03포인트(0.97%) 오른 5223.44에 거래를 마쳤다. 지수는 전 거래일보다 27.23포인트(0.53%) 오른 5200.64에 출발해 장중 5312.77까지 상승했다. 투자자별로는 기관이 9596억원어치를 순매수하며 지수 상승을 이끌었다. 반면 개인과 외국인은 [...]",
+   "published": "2026-12-23T06:41:10+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182822?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "인젝티브: 금융에 필요한 조건을 갖춘 올인원 블록체인 – 타이거리서치",
+   "url": "https://www.blockmedia.co.kr/archives/1182822?utm_source=general&utm_medium=rss",
+   "summary": "요약 토큰화 시장은 글로벌 금융기관과 정부 기관, 중앙은행이 인프라 구축과 자산 유통 테스트에 직접 나서면서 본격적인 진입 단계에 들어섰다. 다만 자산을 토큰으로 만드는 것만으로는 실무에 쓰기 어렵다. 결제가 확정되고 장부가 하나로 모이는 네트워크 인프라, 발행부터 거래까지 규칙이 이어지는 금융 인프라, 법이 정한 방식으로 소유 기록을 관리하는 제도권 대응이 함께 갖춰져야 한다. 인젝티브(Injective)는 이 세 요건을 [...]",
+   "published": "2026-12-23T06:30:00+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-23 09:48",
+ "updated": "2026-12-23 19:59",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
