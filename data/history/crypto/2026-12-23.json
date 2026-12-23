@@ -66,7 +66,7 @@
    "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
    "published": "2026-12-22T11:40:44+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -129,7 +129,7 @@
    "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
    "published": "2026-12-22T00:25:54+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -393,7 +393,7 @@
    "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
    "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
    "published": "2026-12-21T13:35:36+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -550,7 +550,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
    "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
    "published": "2026-12-21T13:01:10+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -853,7 +853,7 @@
    "url": "https://cryptopotato.com/anthropic-to-block-claude-from-ai-pretraining-as-musk-and-hugging-face-ceo-push-back/",
    "summary": "The company's own research models will keep the capability, and the backlash came immediately.",
    "published": "2026-12-21T09:06:36+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/is-bitcoins-bottom-already-taking-shape-this-price-range-deserves-attention/": {
@@ -918,7 +918,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
    "summary": "Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitcoin 46% below its Oct. 1 level. This post Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 first a",
    "published": "2026-12-22T14:32:59+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1095,9 +1095,343 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.",
+   "published": "2026-12-22T23:02:28+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Gemini expands prediction market business as crypto trading slows",
+   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+   "published": "2026-12-22T20:29:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Nomura has scaled back crypto trading at Laser Digital following multimillion-dollar losses in late 2025 and is reportedly weighing a sale of the unit.",
+   "published": "2026-12-22T19:45:13+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt.",
+   "published": "2026-12-22T19:22:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements.",
+   "published": "2026-12-22T19:09:44+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+   "published": "2026-12-22T17:15:35+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026": {
+   "source": "Decrypt",
+   "title": "Five of the Best-Performing Crypto Stocks of 2026",
+   "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+   "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+   "published": "2026-12-22T19:01:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": {
+   "source": "The Block",
+   "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+   "summary": "Zcash rallied",
+   "published": "2026-12-22T21:25:07+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/okx-and-gcsa-clash-over-exchange-security-after-10-more-vulnerabilities-surface/": {
+   "source": "CryptoPotato",
+   "title": "OKX and GCSA Clash Over Exchange Security After 10 More Vulnerabilities Surface",
+   "url": "https://cryptopotato.com/okx-and-gcsa-clash-over-exchange-security-after-10-more-vulnerabilities-surface/",
+   "summary": "OKX has disputed most of GCSA's 10 additional vulnerability claims, while maintaining that several findings involved systems and code belonging elsewhere.",
+   "published": "2026-12-22T22:44:50+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/": {
+   "source": "CryptoPotato",
+   "title": "South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit",
+   "url": "https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/",
+   "summary": "The company will use prevailing BTC/USDT exchange prices rather than setting a fixed Bitcoin sale price before executing the transactions.",
+   "published": "2026-12-22T21:09:05+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/binances-e2-8-billion-profit-revealed-in-ireland-filing-but-thats-not-the-full-picture/": {
+   "source": "CryptoPotato",
+   "title": "Binance’s €2.8 Billion Profit Revealed in Ireland Filing, But That’s Not the Full Picture",
+   "url": "https://cryptopotato.com/binances-e2-8-billion-profit-revealed-in-ireland-filing-but-thats-not-the-full-picture/",
+   "summary": "Binance paid just €3.2 million in Irish tax despite reporting €2.8 billion in profit through its Dublin-based holding company.",
+   "published": "2026-12-22T19:51:12+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/santa-rally-for-ethereum-eth-hinges-on-a-critical-development-analyst/": {
+   "source": "CryptoPotato",
+   "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
+   "url": "https://cryptopotato.com/santa-rally-for-ethereum-eth-hinges-on-a-critical-development-analyst/",
+   "summary": "\"Ethereum needs to hold above $1,450 here, or else things could get ugly,\" X user Ted suggested.",
+   "published": "2026-12-22T18:36:27+00:00",
+   "coverage": 2,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Christmas Trading: What 5 Years of Data Tell Investors",
+   "url": "https://cryptopotato.com/bitcoin-christmas-trading-what-5-years-of-data-tell-investors/",
+   "summary": "A quiet deposit count is not automatically good news for bulls. It may only mean that fewer people are around to trade during the holiday.",
+   "published": "2026-12-22T17:28:04+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon": {
+   "source": "Bitcoin Magazine",
+   "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+   "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+   "summary": "▶ Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time Hi",
+   "published": "2026-12-22T22:30:34+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering": {
+   "source": "Bitcoin Magazine",
+   "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+   "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+   "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.8",
+   "published": "2026-12-22T22:30:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000",
+   "summary": "Bitcoin Magazine Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic’s Claude Notes on Quantum Defenses The bitcoin price climbed from $45,502.09 at 3:24 p.m. ET to over $48,000 at 5:00 p.m. ET, as traders tied the rally to Anthropic’s Claude-written cryptography notes. This post Bitcoin Price Soars Past $48",
+   "published": "2026-12-22T22:11:15+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand": {
+   "source": "Bitcoin Magazine",
+   "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+   "url": "https://bitcoinmagazine.com/videos/dhaval-joshi-ais-hidden-depreciation-risk-could-force-the-feds-hand",
+   "summary": "▶ Bitcoin Magazine Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand DVJ Macro global macro strategist Dhaval Joshi explains how the hidden cost of AI spending could force the Fed's hand in 2027. This post Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand first appeared on Bitc",
+   "published": "2026-12-22T21:45:28+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness": {
+   "source": "Bitcoin Magazine",
+   "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+   "url": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+   "summary": "Bitcoin Magazine Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy Alloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin. This post Alloc Init Releases EPOQUE Wit",
+   "published": "2026-12-22T21:45:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap": {
+   "source": "Bitcoin Magazine",
+   "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+   "url": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+   "summary": "▶ Bitcoin Magazine Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap Lyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world. This post Lyn Alden",
+   "published": "2026-12-22T21:11:02+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes": {
+   "source": "Bitcoin Magazine",
+   "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+   "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+   "summary": "Bitcoin Magazine Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade Anthropic published 222 cryptography notes marked “By Claude,” including a review that said disabling Bitcoin’s everyday signature option could let one party freeze funds in a payment channel. This post Anthrop",
+   "published": "2026-12-22T21:02:05+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins": {
+   "source": "Bitcoin Magazine",
+   "title": "Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins",
+   "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
+   "summary": "Bitcoin Magazine Stripe’s Bridge Wins Final OCC Approval for National Trust Bank to Issue Stablecoins Bridge National Trust Bank won final approval from the OCC to issue dollar-backed stablecoins and offer custodial wallets, with Bridge planning to move its issuance to the bank. This post Stripe’s Bridge Wins Final OCC",
+   "published": "2026-12-22T20:24:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on": {
+   "source": "Bitcoin Magazine",
+   "title": "KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027",
+   "url": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
+   "summary": "Bitcoin Magazine KBW Downgrades Coinbase (COIN) on ‘Cryptographic Uncertainty’ as Bitcoin Heads Into 2027 KBW cut Coinbase to market perform from outperform and lowered its price target to $104 from $221, while upgrading Bullish and trimming its BitGo target to $4 from $7. This post KBW Downgrades Coinbase (COIN) on ‘C",
+   "published": "2026-12-22T17:23:27+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182623?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 코스피, 美 증시 약세에도 1%대 상승…삼전·닉스 동반 강세",
+   "url": "https://www.blockmedia.co.kr/archives/1182623?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 미국의 대중국 반도체 수출 규제 우려에도 외국인과 기관의 동반 매수에 힘입어 2% 넘게 반등했다. 전날 급락했던 삼성전자와 SK하이닉스가 나란히 강세를 보이며 지수 상승을 이끌고 있다. 23일 한국거래소에 따르면 오전 9시8분 기준 코스피는 전 거래일보다 108.22포인트(2.09%) 오른 5281.63을 기록했다. 지수는 전 거래일보다 27.23포인트(0.53%) 오른 5200.64에 출발했다. 투자자별로는 외국인과 기관이 각각 557억원, 1082억원어치를 [...]",
+   "published": "2026-12-23T00:12:26+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182613?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "히바치, 기관용 외환시장 진출 본격화",
+   "url": "https://www.blockmedia.co.kr/archives/1182613?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 정윤재 에디터] 디지털자산계의 외환거래소 히바치(Hibachi)가 스테이블코인을 기반으로 글로벌 외환(FX)시장 진출에 나선다. 은행과 기관투자자 유치를 위해 거래 인프라도 전면 개편한다. 히바치는 22일 공식 X(옛 트위터)를 통해 이 같은 내용을 담은 중장기 사업 로드맵을 공개했다. 히바치는 향후 6~8주간 △계정 관리 △신규 고객 등록 △자금 입출금 △거래 시스템 연동 체계를 개편할 계획이다. 은행과 프라임브로커, 전문 트레이딩 업체 [...]",
+   "published": "2026-12-23T00:10:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1182595?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 앤트로픽 양자 보안 연구 공개에 7% 급등…한때 4.9만달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1182595?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 인공지능(AI) 기업 앤트로픽의 양자컴퓨팅 위협 대응 연구 공개에 힘입어 7% 넘게 급등했다. AI와 양자컴퓨팅 기술 발전에 따른 암호체계 붕괴 우려로 위축됐던 투자심리가 개선되면서 비트코인은 약 2주 만에 4만9000달러선을 넘어섰다. 23일 오전 8시4분 기준 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 7.01% 상승한 6535만3000원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 [...]",
+   "published": "2026-12-22T23:11:39+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182546?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "2017년 비트코인 고점 맞힌 마크 다우 “비트코인도 결국 소음과 투기일 뿐”",
+   "url": "https://www.blockmedia.co.kr/archives/1182546?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 2017년 비트코인 강세장 정점에서 하락에 베팅해 막대한 수익을 거둔 마크 다우 전 국제통화기금(IMF) 이코노미스트가 브라이언 암스트롱 코인베이스 최고경영자(CEO)를 정면으로 비판했다. 대부분의 디지털자산이 투기에 불과했다는 암스트롱 CEO의 발언을 비트코인에 그대로 돌려준 것이다. 22일(현지시각) 디지털자산 전문매체 유투데이에 따르면 다우는 이날 소셜미디어를 통해 “더 인정하기 어려운 진실은 비트코인 역시 약속했던 것 중 어느 하나도 이뤄내지 [...]",
+   "published": "2026-12-22T23:05:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182586?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 현대차 무기한 선물 0.7% 상승…23일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182586?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 23일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 현대차 무기한 선물 가격이 직전 거래일 종가보다 0.7% 높은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 30분 기준 현대차 무기한 선물의 원화 환산 가격은 31만8185원으로, 12월 22일 한국거래소(KRX) 종가 31만6000원 대비 +0.69%다. 최근 24시간 거래대금은 539만달러, 미결제약정은 109만달러 규모다. 거래 [...]",
+   "published": "2026-12-22T22:44:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182585?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] 삼성전자 무기한 선물 0.5% 상승…23일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182585?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 23일 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 삼성전자 무기한 선물 가격이 직전 거래일 종가보다 0.5% 높은 수준에서 움직이고 있다. 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 삼성전자 무기한 선물의 원화 환산 가격은 17만9884원으로, 12월 22일 한국거래소(KRX) 종가 17만8900원 대비 +0.55%다. 최근 24시간 거래대금은 3890만달러, 미결제약정은 5090만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-22T22:43:50+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182584?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장 전 시그널] SK하이닉스 무기한 선물 0.5% 상승…23일 시초가 방향은",
+   "url": "https://www.blockmedia.co.kr/archives/1182584?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 국내 증시 개장을 앞두고 탈중앙화 파생상품 거래소 하이퍼리퀴드(Hyperliquid)에서 거래되는 SK하이닉스 무기한 선물 가격이 직전 거래일 종가보다 0.5% 높은 수준에서 움직이고 있다. 23일 블록미디어 마켓랩에 따르면 이날 오전 7시 40분 기준 SK하이닉스 무기한 선물의 원화 환산 가격은 118만8157원으로, 12월 22일 한국거래소(KRX) 종가 118만2000원 대비 +0.52%다. 최근 24시간 거래대금은 1억2400만달러, 미결제약정은 1억7100만달러 규모다. 하이퍼리퀴드의 [...]",
+   "published": "2026-12-22T22:42:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182569?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 4만9000달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1182569?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자]",
+   "published": "2026-12-22T22:25:29+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182557?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 ‘양자 공포’ 잦아드나… 앤트로픽 연구 공개에 8% 급등, 4만9000달러 눈앞",
+   "url": "https://www.blockmedia.co.kr/archives/1182557?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 8% 넘게 급등하며 4만9000달러 돌파를 눈앞에 뒀다. 미국 인공지능(AI) 기업 앤트로픽이 양자컴퓨터 공격에 대비한 암호 기술 연구 결과를 공개하면서 그동안 디지털자산 시장을 짓눌렀던 양자컴퓨터 관련 우려가 완화됐다는 분석이 나온다. 23일 오전 7시 18분(한국시각) 트레이딩뷰에 따르면 비트코인은 24시간 전보다 8.19% 오른 4만8858.26달러에 거래됐다. 비트코인은 이날 새벽까지만 해도 4만5000달러대에서 횡보했으나 오전 5시 30분을 [...]",
+   "published": "2026-12-22T22:21:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1182552?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 유가 3%상승에도 미 국채금리 보합⋯금 3594달러로 밀려",
+   "url": "https://www.blockmedia.co.kr/archives/1182552?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 금융시장에서 미국 10년물 국채금리는 5%대 보합권에 머물렀다. 중동발 유가 급등으로 물가 우려가 커졌지만 반도체주 하락에 따른 안전자산 수요가 국채금리 상승을 제한했다. 오는 23일 미국 개인소비지출(PCE) 물가지수 발표를 앞두고 달러인덱스는 소폭 내렸으나 달러-원 환율은 1337원대로 올랐다. 금은 3거래일 연속 하락하며 장중 3주여 만에 최저치를 기록했다. 유가 급등에도 국채금리 보합권…기술주 하락에 매수 유입 22일(현지시각) [...]",
+   "published": "2026-12-22T21:59:12+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-23 02:17",
+ "updated": "2026-12-23 09:48",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

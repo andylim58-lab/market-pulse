@@ -229,7 +229,221 @@
      "source": "IT조선"
     }
    ]
+  },
+  "공공기관 지방이전": {
+   "q": "공공기관 지방이전",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 22 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "정부, 2차 공공기관 지방이전 발표…수도권 소재 350곳 대상",
+     "url": "https://www.yna.co.kr/view/AKR20261222168700001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "국토硏 \"지방 이전 공공기관 직원 59% 불만, 이전보단 정착이 관건\"",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/23/5YWPS44WDNH55IM4IYLXOSUZ5Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "공공기관 2차 이전 발표 D-1…‘한은 기대감’에 세종 부동산 시장 ‘들썩’",
+     "url": "https://www.mk.co.kr/news/realestate/12240467",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "재건축": {
+   "q": "재건축",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "노원구 상계한신1·2차 정비계획 재공람…최고 35층 1천140세대",
+     "url": "https://www.yna.co.kr/view/AKR20261223027100004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "목동 이어서 상계·창동 재건축 시동…서울 동북권 정비사업 활기",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/2026121809564964083d402397f_1",
+     "source": "글로벌이코노믹"
+    }
+   ]
+  },
+  "정미애": {
+   "q": "정미애",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 22 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "'가요무대' 1978회 문희옥·최유나·정미애·김국환 등 총출동",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
+     "source": "국제뉴스"
+    },
+    {
+     "title": "가요무대 1978회, 12월 신청곡 14곡 선보인다",
+     "url": "https://www.jejutwn.com/news/article.html?no=465810",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "오유진, 10대 감성 담은 ‘동창생’…세대 초월 무대 (‘가요무대’)",
+     "url": "https://www.sportsworldi.com/newsView/20261222505534",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  "인천e음": {
+   "q": "인천e음",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 22 Dec 2026 15:20:00 -0800",
+   "news": []
+  },
+  "강소휘": {
+   "q": "강소휘",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Tue, 22 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261222181751007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'연봉 퀸의 소신 발언' 강소휘, FA 규정 개편에 \"이러다 아무도 배구 안 할 듯... 제가 돈 조금 받았다면 가만히 있었을 것\" [장충 현장]",
+     "url": "https://www.mt.co.kr/sports/2026/12/23/2026122223124348181",
+     "source": "머니투데이"
+    },
+    {
+     "title": "김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질주",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854400",
+     "source": "제민일보"
+    }
+   ]
+  },
+  "ionq": {
+   "q": "ionq",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 22 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "IONQ Inc Stock (IONQ) Moved Down by 8.31% on Dec 22: Key Drivers Unveiled",
+     "url": "https://www.tradingkey.com/news/market-movers/262358286-market-movers-ionq-20261222",
+     "source": "TradingKey"
+    },
+    {
+     "title": "IonQ files prospectus supplement for resale of 3.45 million shares",
+     "url": "https://www.investing.com/news/sec-filings/ionq-files-prospectus-supplement-for-resale-of-345-million-shares-93CH-5099959",
+     "source": "Investing.com"
+    },
+    {
+     "title": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks",
+     "url": "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/",
+     "source": "24/7 Wall St."
+    }
+   ]
+  },
+  "보험": {
+   "q": "보험",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 22 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
+     "url": "https://www.yna.co.kr/view/AKR20261223024500003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "DB손해보험, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원",
+     "url": "https://www.etnews.com/20261223000051",
+     "source": "전자신문"
+    },
+    {
+     "title": "코트라, 수출 중소기업 해외 기술분쟁 소송보험료 지원",
+     "url": "https://www.ajunews.com/view/20261222140216295",
+     "source": "아주경제"
+    }
+   ]
+  },
+  "삼성sdi": {
+   "q": "삼성sdi",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 22 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+     "url": "https://www.fnnews.com/news/202612230836091533",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
+     "url": "https://www.etoday.co.kr/news/view/2664343",
+     "source": "이투데이"
+    },
+    {
+     "title": "[단독] 삼성SDI 헝가리 공장 증설 '제동' … 2개 건물 사용승인 절차 정지",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248783",
+     "source": "세이프타임즈"
+    }
+   ]
+  },
+  "불": {
+   "q": "불",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 22 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "군산 아파트 5층서 불…2명 연기흡입·11명 대피",
+     "url": "https://www.donga.com/news/Society/article/all/20261222/135243466/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "군산 한 아파트에서 화재…4명 경상",
+     "url": "https://www.yna.co.kr/view/AKR20261222001100055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "늦은 밤 전북 군산 아파트서 불…2명 부상",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222080423kVS",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  "nvda": {
+   "q": "nvda",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 22 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+     "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+     "source": "CNBC"
+    },
+    {
+     "title": "NVDU: Why NVIDIA Shares Can Rally Back To The Jensen Top At $170",
+     "url": "https://seekingalpha.com/article/4979528-nvdu-why-nvidia-shares-can-rally-back-to-the-jensen-top-at-170",
+     "source": "Seeking Alpha"
+    },
+    {
+     "title": "Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs",
+     "url": "https://seekingalpha.com/article/4977478-getting-positive-on-the-chips-trade-i-am-long-nvidia-and-chip-etfs",
+     "source": "Seeking Alpha"
+    }
+   ]
   }
  },
- "updated": "2026-12-23 02:17"
+ "updated": "2026-12-23 09:48"
 }
