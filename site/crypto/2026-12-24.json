@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-24 06:30",
+ "market_note": "전체 코인 시가총액은 약 1.72조 달러로 24시간 새 2.5% 늘었고, 비트코인은 약 4만 6,800달러(24시간 +3.2%)예요. 공포·탐욕 지수는 8(극도의 공포), 비트코인 점유율은 54.9%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "앤트로픽 AI의 비트코인 양자 업그레이드 검토 노트에 비트코인 4만 9천 달러, 제트캐시 25%대 급등했어요",
+   "title_en": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "summary": [
+    "앤트로픽이 비트코인 개발자들이 제안한 양자내성 백업 서명 방식을 AI로 검토한 노트를 공개하자, 비트코인이 4만 9천 달러를 넘어섰다가 상승분 일부를 반납했어요.",
+    "같은 소식에 프라이버시 코인 제트캐시는 25%가량 급등했다고 더블록이 전했어요."
+   ],
+   "why": "AI 기업의 검토 노트 하나가 코인 가격을 움직였다는 점에서, 보안·기술 이슈 콘텐츠와 광고는 확인되지 않은 급등 사유를 단정하지 않는 표현 관리가 필요해요.",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+   "published": "2026-12-23T18:38:00+09:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "미국 하원 지도부, 금융권에 양자 암호 대비를 '즉시' 시작하라고 촉구했어요",
+   "title_en": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography 'Immediately'",
+   "summary": [
+    "하원 금융서비스위원회와 정보위원회 위원장·간사들이 금융기관에 양자 이후 암호 체계로 옮겨 가라고 요청했어요.",
+    "이들은 이 전환이 경제와 국가안보를 위해 실패해서는 안 되는 과제라고 표현했고, 서한은 코인 단체를 포함한 금융 관련 기관들에 전달됐다고 해요."
+   ],
+   "why": "규제 당국이 보안 전환 시한을 압박하기 시작해, 수탁·거래소·핀테크 고객 대상 영업과 홍보는 양자 대비 로드맵을 제시하는 쪽이 설득력을 얻기 쉬워요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+   "published": "2026-12-24T01:38:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "이더리움 개발진, 양자내성 검증자 서명을 담은 'PQ 오르빗' 업그레이드안을 지지했어요",
+   "title_en": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "summary": [
+    "이더리움 개발자들이 합의 계층에 양자내성 검증자 서명을 도입하는 PQ 오르빗 방안에 힘을 실었어요.",
+    "다만 규모가 작은 검증자는 스테이킹 보상의 변동폭이 더 커질 수 있다는 점이 함께 언급됐어요."
+   ],
+   "why": "스테이킹 보상 구조가 바뀔 수 있는 업그레이드라, 스테이킹 서비스를 홍보하는 곳은 수익률 안내 문구와 약관 점검 일정을 미리 잡아야 해요.",
+   "coins": [
+    "ETH"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade",
+   "published": "2026-12-23T21:30:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/ethereum/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "중국, 채굴 규제 정의를 넓혀 채굴기 생산·보관·수리와 채굴풀까지 겨냥했어요",
+   "title_en": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "summary": [
+    "중국이 제안한 가상자산 채굴의 정의에는 채굴기 보관과 수리, 채굴풀 운영까지 포함돼 있다고 해요.",
+    "채굴 행위뿐 아니라 장비 공급망 쪽으로 규제 범위를 넓히려는 시도로 읽혀요."
+   ],
+   "why": "채굴 장비와 호스팅 사업은 중국 규제 변화에 민감해, 채굴 관련 기업·광고주는 해시레이트와 장비 공급 소식을 일정 단위로 점검해야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+   "published": "2026-12-23T18:00:00+09:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "서클, 파생상품 플랫폼 바리에이셔널에 3억 달러를 약속했어요",
+   "title_en": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "summary": [
+    "USDC 발행사 서클이 파생상품 플랫폼 바리에이셔널과 손잡고 3억 달러를 투입하기로 했어요. 여기에는 시리즈 B 투자 1억 달러가 들어 있어요.",
+    "양측은 자사 블록체인 아크를 기반으로 기관용 트레이딩 플랫폼을 개발할 계획이에요."
+   ],
+   "why": "스테이블코인 발행사가 파생상품 인프라까지 영역을 넓히고 있어, 금융사·핀테크의 제휴 제안과 상품 포지셔닝도 결제를 넘어 거래 서비스 관점으로 준비할 필요가 있어요.",
+   "coins": [
+    "USDC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal",
+   "published": "2026-12-22T23:04:00+09:00",
+   "coverage": 1,
+   "cmc_url": "https://coinmarketcap.com/currencies/usd-coin/"
+  }
+ ]
+}
