@@ -531,7 +531,7 @@
    "url": "https://cryptopotato.com/evernode-hack-drains-2k-accounts-in-active-private-key-theft/",
    "summary": "Host operators have been told to preserve server logs and lease records, which could help investigators trace the attacker behind the theft.",
    "published": "2026-12-23T07:29:17+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/anthropic-just-shifted-bitcoins-quantum-debate-heres-how-btcs-price-reacted/": {
@@ -1242,9 +1242,208 @@
    "published": "2026-12-23T21:37:55+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+   "published": "2026-12-24T09:08:08+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+   "published": "2026-12-24T04:27:05+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+   "published": "2026-12-24T02:53:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+   "published": "2026-12-24T01:28:26+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681": {
+   "source": "The Block",
+   "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+   "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+   "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+   "published": "2026-12-24T08:25:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/188-million-payday-under-fire-tom-lee-says-bitmine-bonus-depends-on-performance/": {
+   "source": "CryptoPotato",
+   "title": "$188 Million Payday Under Fire: Tom Lee Says Bitmine Bonus Depends on Performance",
+   "url": "https://cryptopotato.com/188-million-payday-under-fire-tom-lee-says-bitmine-bonus-depends-on-performance/",
+   "summary": "Facing criticism over his massive compensation, Tom Lee claims he will receive nothing unless Bitmine achieves its targets.",
+   "published": "2026-12-24T09:20:56+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/": {
+   "source": "CryptoPotato",
+   "title": "Is Your Altcoin on the List? Binance Tags 8 Tokens, Coinbase Lines Up 5 for a January Exit",
+   "url": "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/",
+   "summary": "Athough Binance's Monitoring Tag isn't necessarily a delisting move, history shows that a removal is what usually follows.",
+   "published": "2026-12-24T08:11:52+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4408-btc-swapped-in-a-month/": {
+   "source": "CryptoPotato",
+   "title": "Is a Mystery Whale Rotating From Bitcoin Into Ethereum? 4,408 BTC Swapped in a Month",
+   "url": "https://cryptopotato.com/is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4408-btc-swapped-in-a-month/",
+   "summary": "Meanwhile, early Solana investor appears to have sold almost $18 million worth of SOL just recently.",
+   "published": "2026-12-24T07:14:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
+   "url": "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/",
+   "summary": "At Christmas, liquidity is the wild card: with fewer participants around, the same order can move the price further it normally would.",
+   "published": "2026-12-24T06:32:59+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183327?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 채굴 수익 지표, 4년 만의 최저치… “과거엔 한 달 뒤 반등”",
+   "url": "https://www.blockmedia.co.kr/archives/1183327?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인 채굴 수익성 지표가 2022년 말 이후 4년 만에 가장 낮은 수준으로 떨어졌다. 가격 반등 흐름 속에서도 채굴 업계의 실적 압박이 커지고 있다는 신호다. 24일 온체인데이터 분석업체 크립토퀀트에 따르면 비트코인 퓨엘 멀티플(Puell Multiple) 7일 이동평균은 지난 22일 기준 0.5679(약 0.568)를 기록했다. 직전 주 평균치인 0.6375보다 10.9% 급락한 수치로, 비트코인 종가가 1만6000달러 선에 [...]",
+   "published": "2026-12-24T10:42:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183301?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "중국, 비트코인 채굴기 생산·수리까지 막는 규제안 발표",
+   "url": "https://www.blockmedia.co.kr/archives/1183301?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 중국 정부가 비트코인(BTC) 등 디지털자산(가상자산) 채굴에 대한 규제 범위를 채굴기 생산과 판매, 수리, 채굴풀 운영 등으로 확대한다. 지난 2021년 대대적인 채굴 금지 조치에도 중국이 여전히 세계 3위 비트코인 채굴국 지위를 유지하자 채굴 산업 공급망 전반으로 규제를 확대하는 모양새다. 22일(현지시각) 중국 국가발전개혁위원회(NDRC)는 디지털자산 채굴 활동의 정의를 확대하는 내용의 규제안 초안을 공개했다. NDRC는 디지털자산 [...]",
+   "published": "2026-12-24T09:40:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183348?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 비트코인 4만8000달러 돌파…산타랠리, 성탄절 오후 5시가 분수령",
+   "url": "https://www.blockmedia.co.kr/archives/1183348?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 명정선 기자] 비트코인이 크리스마스이브인 24일 4만8000달러를 돌파했다. 미국과 중국의 무역휴전 연장과 국제유가 하락으로 글로벌 금융시장에 위험자산 선호 심리가 살아나면서 뒤늦은 산타랠리에 대한 기대감도 고개를 들고 있다. 첫 시험대는 성탄절인 25일 오후 5시다. 미국 증시가 휴장한 가운데 대규모 비트코인 옵션이 만기를 맞는다. 연휴로 거래가 한산해진 상황에서 15조원 규모의 옵션 만기가 겹치면서 연말 비트코인 가격의 향방을 [...]",
+   "published": "2026-12-24T09:00:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183302?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "씨티그룹판 ‘비트코인 ELS’ 나온다… 연 39.7% 고금리에 ‘메모리 쿠폰’ 탑재",
+   "url": "https://www.blockmedia.co.kr/archives/1183302?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 대형 은행 씨티그룹이 세계 최대 자산운용사 블랙록의 비트코인 현물 상장지수펀드(ETF)에 연계한 파격적인 고금리 채권을 내놓는다. 연환산 기준 약 40%에 육박하는 높은 이자를 내건 만큼, 현물 투자 부담을 덜고 싶어 하는 월가 투자자들의 이목이 쏠리고 있다. 24일(현지시각) 씨티그룹이 미국 증권거래위원회(SEC)에 제출한 공시(예비 투자설명서)에 따르면, 씨티그룹 산하 씨티그룹 글로벌 마켓 홀딩스는 블랙록의 비트코인 [...]",
+   "published": "2026-12-24T08:20:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183259?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "토큰화 美 국채 발행량 1년 새 55% ‘껑충’… 보유자 수도 48% 급증",
+   "url": "https://www.blockmedia.co.kr/archives/1183259?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 전통 금융 자산을 블록체인 위로 옮기는 실물자산(RWA) 토큰화 시장이 빠르게 외연을 넓히고 있다. 특히 전통 금융의 대표 안전자산으로 꼽히는 미국 국채를 토큰화한 상품의 발행량이 1년 새 55% 급증하며 디지털 전환에 속도가 붙는 모습이다. 24일 플룸 네트워크(Plume Network)가 공개한 데이터에 따르면 주요 토큰화 미국 국채 상품의 발행량은 전년 동기 대비 55% 늘어났으며, 해당 [...]",
+   "published": "2026-12-24T07:14:19+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183317?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "‘웹3 회의론’ 카일 사마니, 한 달 새 147만SOL 처분 정황",
+   "url": "https://www.blockmedia.co.kr/archives/1183317?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 올해 초 디지털자산 투자업계 일선에서 물러난 카일 사마니 멀티코인캐피털 공동창업자가 자신이 초기부터 투자해 온 솔라나(SOL)마저 대거 처분하고 있는 정황이 포착됐다. 한때 솔라나가 이더리움(ETH)을 추월할 것이라고 주장했던 대표적인 솔라나 강세론자의 행보라는 점에서 시장의 관심이 쏠린다. 24일 온체인 데이터 분석업체 룩온체인에 따르면 사마니와 관련된 것으로 추정되는 지갑에서 솔라나 30만개(1792만달러·약 237억원)가 추가로 장외거래 업체 팔콘엑스로 [...]",
+   "published": "2026-12-24T07:00:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "로빈후드, 테네프 CEO에 ‘머스크식’ 파격 보상… “주가 10배 뛰면 24조원”",
+   "url": "https://www.blockmedia.co.kr/archives/1183258?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 온라인 브로커리지 플랫폼 로빈후드가 블라디미르 테네프 최고경영자(CEO)에게 최대 173억달러(약 24조2000억원)에 달하는 파격적인 성과 연동 주식 보상 패키지를 승인했다. 과거 테슬라가 일론 머스크 CEO에게 부여했던 대규모 성과 보상 구조와 유사한 방식으로 장기 리더십을 확보하고 주주 가치와 기업 성장을 일치시키겠다는 포석이다. 23일(현지시각) 미국 증권거래위원회(SEC) 공시에 따르면 로빈후드는 지난 17일 이사회 특별위원회를 열고 테네프 [...]",
+   "published": "2026-12-24T06:08:42+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 비트코인 현물 ETF 하루 만에 순유입… 블랙록 IBIT가 이끌었다",
+   "url": "https://www.blockmedia.co.kr/archives/1183326?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 비트코인 현물 상장지수펀드(ETF) 시장이 하루 만에 순유입세로 돌아섰다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 미국 비트코인 현물 ETF 전체로 총 1982만달러(약 277억원)가 순유입됐다. 종목별로는 블랙록의 ‘IBIT’가 5865만달러의 순유입을 기록하며 전체 유입세를 이끌었다. 이에 따라 IBIT의 누적 순유입액은 595억2200만달러로 불어났다. 이어 그레이스케일의 비트코인 미니 트러스트 ETF ‘BTC’가 520만달러의 순유입을 기록하며 누적 순유입액 [...]",
+   "published": "2026-12-24T05:41:43+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美 이더리움 현물 ETF, 하루 새 1372만달러 순유출… 블랙록 상품만 이탈",
+   "url": "https://www.blockmedia.co.kr/archives/1183322?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 이더리움(Ethereum) 현물 상장지수펀드(ETF) 시장에서 하루 만에 1300만달러가 넘는 자금이 빠져나갔다. 23일(현지시각) 디지털자산 데이터 플랫폼 소소밸류(SoSoValue)에 따르면 이날 미국 이더리움 현물 ETF 전체에서 총 1372만달러(약 192억원)가 순유출됐다. 최근 시장 변동성이 커지면서 투자 심리가 일시적으로 위축된 영향으로 풀이된다. 이날 자금 이탈은 블랙록의 이더리움 현물 ETF인 ‘ETHA’에 집중됐다. ETHA에서만 하루 동안 1372만달러가 순유출되며 전체 [...]",
+   "published": "2026-12-24T05:37:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "’15조원 평가손실’ 비트마인…톰 리 “2500억원 보상, 5년간 성과 연동”",
+   "url": "https://www.blockmedia.co.kr/archives/1183291?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 세계 최대 이더리움(ETH) 보유 기업 비트마인(BMNR)이 17개월간 이어온 이더리움 매집을 종료한 가운데 톰 리 비트마인 회장의 거액의 보상 규모를 둘러싼 논란이 불거졌다. 비트마인의 이더리움 평가손실이 15조원에 육박하는 상황에서 톰 리 회장에게 책정된 보상액이 2500억원을 웃도는 것으로 나타나면서다. 톰 리 회장은 자신의 보상 상당 부분이 이사회가 설정한 향후 5년간의 성과 목표와 연계돼 있다고 [...]",
+   "published": "2026-12-24T05:30:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
   }
  },
- "updated": "2026-12-24 09:55",
+ "updated": "2026-12-24 19:58",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
