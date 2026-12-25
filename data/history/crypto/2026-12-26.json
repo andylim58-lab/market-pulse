@@ -1,0 +1,629 @@
+{
+ "items": {
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "published": "2026-12-25T16:04:58+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-25T13:33:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "published": "2026-12-25T13:31:41+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "published": "2026-12-25T09:42:25+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "published": "2026-12-25T08:44:07+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "6 of the biggest crypto security questions this year",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
+   "published": "2026-12-25T01:49:00+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+   "published": "2026-12-24T18:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+   "published": "2026-12-24T17:31:54+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+   "published": "2026-12-24T16:26:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+   "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+   "published": "2026-12-24T12:24:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US Treasury finalizes rules for state oversight of stablecoins",
+   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+   "published": "2026-12-24T10:56:22+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+   "published": "2026-12-24T09:08:08+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking": {
+   "source": "Decrypt",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "published": "2026-12-25T16:01:04+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp": {
+   "source": "Decrypt",
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+   "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+   "published": "2026-12-25T14:01:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "DOGE"
+   ]
+  },
+  "https://decrypt.co/385403/best-ai-large-language-models-2026": {
+   "source": "Decrypt",
+   "title": "The Best AI Large Language Models of 2026",
+   "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+   "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.",
+   "published": "2026-12-24T18:01:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026": {
+   "source": "Decrypt",
+   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+   "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+   "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+   "published": "2026-12-24T16:01:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market": {
+   "source": "Decrypt",
+   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+   "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+   "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+   "published": "2026-12-24T14:01:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": {
+   "source": "The Block",
+   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+   "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+   "published": "2026-12-25T15:01:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": {
+   "source": "The Block",
+   "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+   "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+   "published": "2026-12-25T02:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": {
+   "source": "The Block",
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+   "published": "2026-12-24T20:01:02+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117": {
+   "source": "The Block",
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+   "published": "2026-12-24T17:01:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "HYPE",
+    "SOL",
+    "XRP",
+    "ZEC"
+   ]
+  },
+  "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598": {
+   "source": "The Block",
+   "title": "One Token Is a Third of Tokenized Commodities",
+   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+   "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
+   "published": "2026-12-24T17:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121": {
+   "source": "The Block",
+   "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+   "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said.",
+   "published": "2026-12-24T14:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681": {
+   "source": "The Block",
+   "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+   "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+   "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+   "published": "2026-12-24T08:25:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+   "summary": "The Bitcoin quantum threat also eased over the past week after Anthropic published cryptography notes for its network.",
+   "published": "2026-12-25T16:23:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
+   "url": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
+   "summary": "Initial reports suggested it was a whale purchase, but there's a lot more to the story.",
+   "published": "2026-12-25T14:02:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/": {
+   "source": "CryptoPotato",
+   "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+   "url": "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/",
+   "summary": "CZ and Devasini dominate the latest crypto wealth estimates, while falling Coinbase shares and Strategy's Bitcoin losses tell another story.",
+   "published": "2026-12-25T13:40:24+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
+   "summary": "BTC just tapped a 16-day peak, but is that another dead-cat bounce?",
+   "published": "2026-12-25T11:50:29+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+   "url": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
+   "summary": "On-chain data also reveals a rather suspicious swap involving 40 wallets.",
+   "published": "2026-12-25T11:03:53+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/": {
+   "source": "CryptoPotato",
+   "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
+   "url": "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/",
+   "summary": "ZEC is already among the top performers in the past 24 hours, so how long can this rally last?",
+   "published": "2026-12-25T10:03:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/": {
+   "source": "CryptoPotato",
+   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
+   "url": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
+   "summary": "X is going viral with posts about this so-called new Ripple filing concerning XRP, but it's not exactly \"new.\"",
+   "published": "2026-12-25T07:41:11+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+   "summary": "Bitcoin is trading above $49K, recovering modestly after December’s collapse from $60K to nearly $41K. The rebound is now approaching the $50K resistance zone, where buyers must prove that this is more than a pause within the broader downtrend. Meanwhile, the adjusted SOPR shows that holders have been realizing their h",
+   "published": "2026-12-25T05:55:31+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/": {
+   "source": "CryptoPotato",
+   "title": "Tether Steps In as Singapore Police Recover Nearly $3.84M From Crypto Theft",
+   "url": "https://cryptopotato.com/tether-steps-in-as-singapore-police-recover-nearly-3-84m-from-crypto-theft/",
+   "summary": "The theft involved multiple wallets and blockchain networks, but investigators managed to recover approximately 96% of the victim's reported losses.",
+   "published": "2026-12-24T23:07:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/": {
+   "source": "CryptoPotato",
+   "title": "Bloomberg Flags Zombie Crypto ETF Risk as Two-Thirds Earn Under $300K in Fees",
+   "url": "https://cryptopotato.com/bloomberg-flags-zombie-crypto-etf-risk-as-two-thirds-earn-under-300k-in-fees/",
+   "summary": "Fee revenue sits at the top: BlackRock's IBIT and Grayscale's GBTC take about half of the estimated $347 million, while 69 crypto ETFs earn under $50,000 each.",
+   "published": "2026-12-24T20:24:48+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/evernode-hack-update-developers-plan-new-network-and-evr-token/": {
+   "source": "CryptoPotato",
+   "title": "Evernode Hack Update: Developers Plan New Network and EVR Token",
+   "url": "https://cryptopotato.com/evernode-hack-update-developers-plan-new-network-and-evr-token/",
+   "summary": "The attacker has submitted an \"everdrain\" governance proposal that could transfer all EVR held in Evernode's hooks into their own account.",
+   "published": "2026-12-24T18:46:05+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears",
+   "url": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/",
+   "summary": "Coinbase faces a contradiction as its CEO promotes financial independence while critics point to the control CEXs exercise over users' funds.",
+   "published": "2026-12-24T16:58:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/": {
+   "source": "CryptoPotato",
+   "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
+   "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
+   "summary": "Naturally, most of the wiped-out positions were shorts.",
+   "published": "2026-12-24T15:41:45+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/december-bitcoin-miner-sales-hit-highest-level-since-2018-data-shows/": {
+   "source": "CryptoPotato",
+   "title": "December Bitcoin Miner Sales Hit Highest Level Since 2018, Data Shows",
+   "url": "https://cryptopotato.com/december-bitcoin-miner-sales-hit-highest-level-since-2018-data-shows/",
+   "summary": "Four days accounted for 85% of December's miner sales, suggesting that a small number of large transactions drove much of the monthly total.",
+   "published": "2026-12-24T15:30:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/": {
+   "source": "CryptoPotato",
+   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List",
+   "url": "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/",
+   "summary": "XRP has fallen well below its peak, while Ripple scored its biggest year yet. What's going on and is there hope for XRP?",
+   "published": "2026-12-24T13:29:47+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/": {
+   "source": "CryptoPotato",
+   "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
+   "url": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
+   "summary": "[PRESS RELEASE – Des Moines, Iowa, December 24th, 2026] Nx gives stablecoins safe passage across 30 blockchains, and gives ecosystems a design they can use Brale announced the launch of Nx, a protocol that clears stablecoin transfers in real time using post-quantum signatures. Nx is available to all Brale clients throu",
+   "published": "2026-12-24T13:01:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Reclaims $48K Despite PCE Data as Altcoins Pick Up Speed: Market Watch",
+   "url": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/",
+   "summary": "PUMP, VVV, and STRK have charted the most gains over the past 24 hours.",
+   "published": "2026-12-24T11:54:02+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/": {
+   "source": "CryptoPotato",
+   "title": "Whales Accumulate 80K BTC in Days as Bitcoin’s Largest Holders Change Course",
+   "url": "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/",
+   "summary": "Whale accumulation is picking up again, but Bitcoin still needs to reclaim $50,000 to improve its year-end recovery prospects.",
+   "published": "2026-12-24T11:31:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/188-million-payday-under-fire-tom-lee-says-bitmine-bonus-depends-on-performance/": {
+   "source": "CryptoPotato",
+   "title": "$188 Million Payday Under Fire: Tom Lee Says Bitmine Bonus Depends on Performance",
+   "url": "https://cryptopotato.com/188-million-payday-under-fire-tom-lee-says-bitmine-bonus-depends-on-performance/",
+   "summary": "Facing criticism over his massive compensation, Tom Lee claims he will receive nothing unless Bitmine achieves its targets.",
+   "published": "2026-12-24T09:20:56+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/": {
+   "source": "CryptoPotato",
+   "title": "Is Your Altcoin on the List? Binance Tags 8 Tokens, Coinbase Lines Up 5 for a January Exit",
+   "url": "https://cryptopotato.com/is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit/",
+   "summary": "Athough Binance's Monitoring Tag isn't necessarily a delisting move, history shows that a removal is what usually follows.",
+   "published": "2026-12-24T08:11:52+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4408-btc-swapped-in-a-month/": {
+   "source": "CryptoPotato",
+   "title": "Is a Mystery Whale Rotating From Bitcoin Into Ethereum? 4,408 BTC Swapped in a Month",
+   "url": "https://cryptopotato.com/is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4408-btc-swapped-in-a-month/",
+   "summary": "Meanwhile, early Solana investor appears to have sold almost $18 million worth of SOL just recently.",
+   "published": "2026-12-24T07:14:21+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
+   "url": "https://cryptopotato.com/bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry/",
+   "summary": "At Christmas, liquidity is the wild card: with fewer participants around, the same order can move the price further it normally would.",
+   "published": "2026-12-24T06:32:59+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-25T14:00:05+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays": {
+   "source": "Bitcoin Magazine",
+   "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+   "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+   "summary": "▶ Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick G",
+   "published": "2026-12-24T19:30:24+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027": {
+   "source": "Bitcoin Magazine",
+   "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+   "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+   "summary": "▶ Bitcoin Magazine Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile year. This post Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027 first appeared on Bitcoin Magazin",
+   "published": "2026-12-24T17:30:07+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183762?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "코인베이스 “회사 자금 일부 탈취, 고객 자산 안전” 8000만달러 이상 거래, 시스템 해킹은 부인",
+   "url": "https://www.blockmedia.co.kr/archives/1183762?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 최대 디지털자산 거래소 코인베이스에서 해킹으로 의심되는 대규모 자금 이동이 포착됐다. 코인베이스는 플랫폼의 버그를 통해 회사 자금 일부가 탈취됐다고 공식 확인했다. 고객 자산과 계정에는 피해가 없다고 밝혔다. 25일 온체인 분석가 MLM에 따르면 특정 지갑이 최근 수 시간 동안 코인베이스에서 약 8000만달러 규모의 디지털자산을 인출했다. MLM은 해당 자금 이동 패턴이 잭엑스비티(ZachXBT)가 밝혀낸 지난 [...]",
+   "published": "2026-12-25T13:08:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183731?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“비트코인 5만달러 뚫었다” 의미 있는 반등⋯22일 만에 민(MIN) 밴드 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1183731?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 5만달러를 웃돌면서, 온체인 지표상에서도 주요 저항선을 상향 돌파하는 등 의미 있는 기술적 반등을 보이고 있다. 12월 초 급락 이후 처음으로 트레이더 실현가격의 최하단 밴드인 민 밴드(Min Band)를 넘어섰다. 25일 크립토퀀트의 온체인 분석에 따르면 비트코인은 오후 7시 현재 5만259달러로, 민 밴드인 4만8440달러보다 약 3.7% 높은 수준이다. 비트코인이 일간 데이터 기준으로 민 밴드 [...]",
+   "published": "2026-12-25T10:16:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원",
+   "url": "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 엑스알피(XRP)를 매개로 미국 달러와 멕시코 페소를 교환하는 국제결제 시스템 관련 특허 출원서가 공개됐다. 리플랩스는 인공지능(AI)을 활용해 대규모 거래를 분할하고 결제 실패 위험을 줄이는 기술도 출원서에 담았다. 25일(현지시각) 디지털자산 전문매체 크립토포테이토에 따르면 미국 특허상표청(USPTO)은 리플랩스의 특허 출원서(US 2026/0414835 A1)를 공개했다. X에 게재된 특허의 명칭은 ‘원장 사용 및 원장상 자산 청산 작업의 최적화(Optimizing Ledger [...]",
+   "published": "2026-12-25T09:58:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183723?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엑스알피 가격 회복…미결제약정 하루새 8000만달러 급증",
+   "url": "https://www.blockmedia.co.kr/archives/1183723?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 디지털자산 파생상품 시장에서 엑스알피(XRP)의 미결제약정이 하루 만에 8000만달러 이상 불어났다. 장기간 포지션 축소가 이어진 뒤에 나타난 반등으로, 시장 참여가 다시 활기를 찾는 모습이다. 25일 크립토퀀트의 암르 타하(Amr Taha) 연구원은 온체인 데이터 분석을 통해 주요 추적 대상 거래소 전체의 XRP 미결제약정이 24시간 동안 8040만달러 증가했다고 밝혔다. 이는 지난 11월 3일 이후 가장 큰 [...]",
+   "published": "2026-12-25T09:46:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183718?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1183718?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 성탄절을 맞아 5만달러를 돌파했다. 양자 컴퓨팅 공포가 누그러지고 국제유가가 하락하면서 위험자산 투자심리가 개선됐다. 연말 산타 랠리에 대한 기대감도 커지고 있다. 25일 오후 6시15분 현재 비트코인은 24시간전보다 4% 오른 5만36달러에 거래되고 있다. 이달 초 4만1000달러 부근까지 추락했던 비트코인이 반등 폭을 확대하는 모습이다. 오후 5시 비트코인 옵션만기 95억달러 이상이 순조롭게 해소되면서 가격 상승에 [...]",
+   "published": "2026-12-25T09:24:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183709?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 5만달러선 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1183709?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인 가격이 5만달러선을 돌파했다. 25일 오후 5시까지 90억달러가 넘는 옵션만기가 처리된 후 매수세가 유입되는 모습이다.",
+   "published": "2026-12-25T09:01:32+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183628?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망⑤] 주식·채권·금까지 블록체인 위에 ‘모든 것을 거래하는 시장’ 온다",
+   "url": "https://www.blockmedia.co.kr/archives/1183628?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 2027년 디지털자산 시장은 코인 외에 주식과 채권, 원자재 등 모든 금융자산을 거래하는 시장으로 진화할 전망이다. 코인베이스는 ‘2027년 디지털자산 시장 전망’ 보고서에서 전통 금융자산의 토큰화와 온체인(Onchain) 금융시장 확대를 내년 시장의 핵심 성장 동력으로 꼽았다. 블록체인 기반 거래소가 전통 금융시장 투자자들을 유치하면서 다양한 금융상품을 한곳에서 거래하는 에브리싱 익스체인지(Everything Exchange) 시대가 본격화할 것이라는 분석이다. 실물자산 [...]",
+   "published": "2026-12-25T06:07:46+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
+   "url": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 코인베이스가 2027년 말 스테이블코인 시가총액이 3700억달러에 이를 것으로 전망했다. 2026년 디지털자산(가상자산) 시장 침체와 고금리의 영향으로 스테이블코인 공급량은 감소했다. 그러나 스테이블코인을 이용한 자금 이체 규모는 60% 이상 증가했다. 코인베이스는 스테이블코인이 거래소에 보관하는 대기성 자금에서 결제와 금융거래에 활용되는 운전자본으로 진화하고 있다고 분석했다. 2027년에는 미국의 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행과 인공지능(AI) 에이전트 결제가 시장 성장의 [...]",
+   "published": "2026-12-25T05:37:42+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183615?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망③] 이더리움·솔라나, 기술 혁신 숙제",
+   "url": "https://www.blockmedia.co.kr/archives/1183615?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 이더리움(ETH)과 솔라나(SOL)가 2027년 기관투자자의 자금을 유치하기 위한 경쟁을 본격화할 전망이다. 이더리움은 스테이킹 상장지수펀드(ETF)와 네트워크 확장성 개선, 양자 내성 확보에 집중하고 있다. 솔라나는 초고속 거래 확정을 기반으로 결제와 실물자산 토큰화 시장을 공략하고 있다. 코인베이스는 ‘2027년 디지털자산 시장 전망’ 보고서에서 두 블록체인의 장기적인 성장 가능성을 긍정적으로 평가했다. 다만 네트워크 이용 확대가 토큰 보유자의 실질적인 [...]",
+   "published": "2026-12-25T05:11:01+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183611?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망②] 비트코인 바닥은 어디? 금리·양자 공포 해소가 관건",
+   "url": "https://www.blockmedia.co.kr/archives/1183611?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 코인베이스는 2027년 비트코인(BTC) 시장에 대해 신중한 전망을 내놨다. 비트코인 가격은 주요 이동평균선과 투자자 평균 매입 단가를 모두 밑돌고 있다. 비트코인의 추세 회복을 위해서는 미국 실질금리 안정과 연방준비제도(Fed·연준)의 금리 인상 중단, 양자 보안 우려 해소가 필요하다는 진단이다. 비트코인 4년 주기, 여전히 유효한가 비트코인은 2026년 초 8만7500달러 부근에서 거래를 시작했다. 1월 중순 9만8000달러까지 상승했으나 [...]",
+   "published": "2026-12-25T04:33:28+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  }
+ },
+ "updated": "2026-12-26 01:54",
+ "feeds_ok": [
+  "Cointelegraph",
+  "Decrypt",
+  "The Block",
+  "CryptoPotato",
+  "Bitcoin Magazine",
+  "블록미디어"
+ ]
+}

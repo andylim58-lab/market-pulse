@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 20:09",
+ "updated": "2026-12-26 01:54",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,119 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+   "published": "2026-12-25T16:23:00+00:00",
+   "coins": [
+    "BTC",
+    "XRP"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T16:04:58+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "published": "2026-12-25T16:01:04+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+   "published": "2026-12-25T15:01:03+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
+   "url": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
+   "published": "2026-12-25T14:02:23+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+   "published": "2026-12-25T14:01:03+00:00",
+   "coins": [
+    "DOGE"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "published": "2026-12-25T14:00:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+   "url": "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/",
+   "published": "2026-12-25T13:40:24+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T13:33:38+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T13:31:41+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "코인베이스 “회사 자금 일부 탈취, 고객 자산 안전” 8000만달러 이상 거래, 시스템 해킹은 부인",
+   "url": "https://www.blockmedia.co.kr/archives/1183762?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T13:08:23+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
+   "published": "2026-12-25T11:50:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
   {
    "source": "CryptoPotato",
    "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
@@ -37,7 +150,7 @@
    "coins": [
     "ZEC"
    ],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "블록미디어",
@@ -67,7 +180,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "블록미디어",
@@ -97,7 +210,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -157,14 +270,6 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "[디지털자산 2027년 전망①] 돈 버는 코인이 살아남는다⋯시장을 지배할 핵심 테마",
-   "url": "https://www.blockmedia.co.kr/archives/1183598?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T04:13:48+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "The Block",
    "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
    "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
@@ -178,17 +283,7 @@
    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-25T01:49:00+00:00",
    "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
-   "url": "https://www.blockmedia.co.kr/archives/1183630?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T00:21:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -198,52 +293,6 @@
    "coins": [
     "ETH",
     "USDT"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "UAE, 트럼프 일가 월드리버티·디지털자산 은행 지분 모두 정리(재종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1183595?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T21:54:06+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "‘빅쇼트’ 마이클 버리, 영국 주택시장 회복에 베팅",
-   "url": "https://www.blockmedia.co.kr/archives/1183593?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T21:35:55+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "러시아 다크웹, 국제 단속에도 비트코인 4억8000만달러 거래",
-   "url": "https://www.blockmedia.co.kr/archives/1183588?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T21:21:26+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "하이퍼리퀴드 제프 얀, 디지털자산 올해의 인물",
-   "url": "https://www.blockmedia.co.kr/archives/1183582?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T20:59:45+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미국 비트코인 과세 특례 종료…매도 순서 따라 손익 달라져",
-   "url": "https://www.blockmedia.co.kr/archives/1183578?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T20:40:13+00:00",
-   "coins": [
-    "BTC"
    ],
    "coverage": 0
   },
@@ -256,49 +305,12 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "데이터로 본 2026년 디지털자산 시장의 5가지 변화",
-   "url": "https://www.blockmedia.co.kr/archives/1183574?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T20:21:32+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 4만8000달러대 하락",
-   "url": "https://www.blockmedia.co.kr/archives/1183572?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T20:05:54+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "암스트롱 “AI 불안 해법은 탈중앙화”…올트먼과 시각차",
-   "url": "https://www.blockmedia.co.kr/archives/1183568?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T20:01:41+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "The Block",
    "title": "The year in data: 5 charts that show how crypto changed in 2026",
    "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
    "published": "2026-12-24T20:01:02+00:00",
    "coins": [],
    "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프, 대중국 AI칩 규제 서명 예고…희토류 보복 우려",
-   "url": "https://www.blockmedia.co.kr/archives/1183564?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T19:47:27+00:00",
-   "coins": [],
-   "coverage": 0
   },
   {
    "source": "Bitcoin Magazine",
@@ -324,7 +336,7 @@
    "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
    "published": "2026-12-24T18:01:03+00:00",
    "coins": [],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -334,7 +346,7 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -372,14 +384,6 @@
    "title": "One Token Is a Third of Tokenized Commodities",
    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
    "published": "2026-12-24T17:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears",
-   "url": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/",
-   "published": "2026-12-24T16:58:07+00:00",
    "coins": [],
    "coverage": 0
   }
