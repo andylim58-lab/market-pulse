@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 09:51",
+ "updated": "2026-12-25 20:09",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,177 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+   "url": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
+   "published": "2026-12-25T11:03:53+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“비트코인 5만달러 뚫었다” 의미 있는 반등⋯22일 만에 민(MIN) 밴드 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1183731?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T10:16:38+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
+   "url": "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/",
+   "published": "2026-12-25T10:03:04+00:00",
+   "coins": [
+    "ZEC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원",
+   "url": "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T09:58:00+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "엑스알피 가격 회복…미결제약정 하루새 8000만달러 급증",
+   "url": "https://www.blockmedia.co.kr/archives/1183723?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T09:46:33+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T09:42:25+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1183718?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T09:24:10+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 5만달러선 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1183709?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T09:01:32+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T08:44:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
+   "url": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
+   "published": "2026-12-25T07:41:11+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망⑤] 주식·채권·금까지 블록체인 위에 ‘모든 것을 거래하는 시장’ 온다",
+   "url": "https://www.blockmedia.co.kr/archives/1183628?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T06:07:46+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+   "published": "2026-12-25T05:55:31+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
+   "url": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T05:37:42+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망③] 이더리움·솔라나, 기술 혁신 숙제",
+   "url": "https://www.blockmedia.co.kr/archives/1183615?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T05:11:01+00:00",
+   "coins": [
+    "ETH",
+    "SOL"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망②] 비트코인 바닥은 어디? 금리·양자 공포 해소가 관건",
+   "url": "https://www.blockmedia.co.kr/archives/1183611?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T04:33:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[디지털자산 2027년 전망①] 돈 버는 코인이 살아남는다⋯시장을 지배할 핵심 테마",
+   "url": "https://www.blockmedia.co.kr/archives/1183598?utm_source=general&utm_medium=rss",
+   "published": "2026-12-25T04:13:48+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+   "published": "2026-12-25T02:01:02+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "6 of the biggest crypto security questions this year",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T01:49:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
@@ -181,7 +352,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "The Block",
@@ -209,181 +380,6 @@
    "title": "Coinbase CEO Brian Armstrong Says Decentralization Can Ease AI Fears",
    "url": "https://cryptopotato.com/coinbase-ceo-brian-armstrong-says-decentralization-can-ease-ai-fears/",
    "published": "2026-12-24T16:58:07+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T16:26:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Decrypt",
-   "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-   "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-   "published": "2026-12-24T16:01:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Christmas Eve Rally Sends Bitcoin Toward $50K as Liquidations Hit $100M in an Hour",
-   "url": "https://cryptopotato.com/christmas-eve-rally-sends-bitcoin-toward-50k-as-liquidations-hit-100m-in-an-hour/",
-   "published": "2026-12-24T15:41:45+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "December Bitcoin Miner Sales Hit Highest Level Since 2018, Data Shows",
-   "url": "https://cryptopotato.com/december-bitcoin-miner-sales-hit-highest-level-since-2018-data-shows/",
-   "published": "2026-12-24T15:30:23+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 4만9000달러 돌파",
-   "url": "https://www.blockmedia.co.kr/archives/1183507?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T15:09:47+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-   "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-   "published": "2026-12-24T14:01:03+00:00",
-   "coins": [
-    "SOL"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-   "published": "2026-12-24T14:01:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "러시아 최대 은행 스베르방크, 비트코인·이더리움 거래 개시",
-   "url": "https://www.blockmedia.co.kr/archives/1183467?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T13:55:03+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "USDT"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 4만8000달러 회복…미중 휴전 연장·양자 우려 완화",
-   "url": "https://www.blockmedia.co.kr/archives/1183457?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T13:37:52+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ripple Built a Wall Street Stack While XRP Bled: Inside the Viral Milestone List",
-   "url": "https://cryptopotato.com/ripple-built-a-wall-street-stack-while-xrp-bled-inside-the-viral-milestone-list/",
-   "published": "2026-12-24T13:29:47+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T13:25:01+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Brale Launches Nx, a Post-Quantum Protocol for Stablecoin Clearing and Settlement",
-   "url": "https://cryptopotato.com/brale-launches-nx-a-post-quantum-protocol-for-stablecoin-clearing-and-settlement/",
-   "published": "2026-12-24T13:01:07+00:00",
-   "coins": [],
-   "coverage": 3
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T12:24:16+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Price Reclaims $48K Despite PCE Data as Altcoins Pick Up Speed: Market Watch",
-   "url": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/",
-   "published": "2026-12-24T11:54:02+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "미래에셋, 디지털엑스 증자 철회⋯박현주의 디지털자산 야심에 변화 생겼나",
-   "url": "https://www.blockmedia.co.kr/archives/1183432?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T11:41:14+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Whales Accumulate 80K BTC in Days as Bitcoin’s Largest Holders Change Course",
-   "url": "https://cryptopotato.com/whales-accumulate-80k-btc-in-days-as-bitcoins-largest-holders-change-course/",
-   "published": "2026-12-24T11:31:07+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인, 성탄절 90억달러 옵션 만기⋯시장 긴장",
-   "url": "https://www.blockmedia.co.kr/archives/1183425?utm_source=general&utm_medium=rss",
-   "published": "2026-12-24T11:18:08+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "US Treasury finalizes rules for state oversight of stablecoins",
-   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-24T10:56:22+00:00",
    "coins": [],
    "coverage": 0
   }

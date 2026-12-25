@@ -443,7 +443,237 @@
      "source": "매일경제"
     }
    ]
+  },
+  "삼전동": {
+   "q": "삼전동",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "[속보] 오후 4시 26분 신고 접수…\"검은 연기 솟구쳐\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225180233DmG",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "한준호 행안장관, 송파구 다세대주택 화재에 총력 대응 주문",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003192_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[속보] 서울 송파 삼전동 빌라서 불… 21명 구조, 이 중 5명 부상",
+     "url": "https://www.chosun.com/national/national_general/2026/12/25/ZKNZ4IK5URCYTKDPLQEA5VEYVA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "민생회복 소비쿠폰": {
+   "q": "민생회복 소비쿠폰",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 25 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "울산 동구, 정부 평가 2건서 재정 인센티브 2억원 확보",
+     "url": "https://www.yna.co.kr/view/AKR20261224104000057",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "강원 고유가 피해지원금 집행 우수…특교세 13억5천만원",
+     "url": "https://stock.mk.co.kr/news/view/1223362",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "보성군, 행안부 평가 3개 분야 우수...특별교부세 3억 확보",
+     "url": "https://www.newspim.com/news/view/20261224000652",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  "harry potter": {
+   "q": "harry potter",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 25 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "HBO’s Harry Potter series premieres with new cast on Christmas Day",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/25/MXSGT7PU2VCHZBCO6FPOZNCP4U/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "A New 'Harry Potter' Arrives 25 Years Later, Hogwarts Returns at Christmas",
+     "url": "https://www.news1.kr/en/entertainment/1000023774",
+     "source": "뉴스1"
+    },
+    {
+     "title": "'Harry Potter' Reborn as TV Series With Stories Missing From Films",
+     "url": "https://www.kmib.co.kr/en/article/20261224501840",
+     "source": "국민일보"
+    }
+   ]
+  },
+  "크로스2": {
+   "q": "크로스2",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 25 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "title": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
+     "source": "조선일보"
+    },
+    {
+     "title": "황정민·염정아 vs 해리 포터…크리스마스 OTT 대전 [양추리]",
+     "url": "https://www.mk.co.kr/news/hot-issues/12241552",
+     "source": "매일경제"
+    },
+    {
+     "title": "'크로스2'냐 '클리프 부스'냐, 아니면 '약한 사람들'? (넷플릭스 신상)",
+     "url": "https://kstar.kbs.co.kr/list_view.html?idx=417557",
+     "source": "KBS연예"
+    }
+   ]
+  },
+  "채소": {
+   "q": "채소",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
+     "url": "https://zdnet.co.kr/view/?no=20261225120836",
+     "source": "지디넷코리아"
+    },
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "source": "메디컬투데이"
+    },
+    {
+     "title": "\"혈압이 높다면 '이 과일' 먹어보세요\" 매일 먹었더니 8주 뒤에 혈압이 낮아졌습니다",
+     "url": "https://www.newskrw.com/news/articleView.html?idxno=55562",
+     "source": "뉴스클립"
+    }
+   ]
+  },
+  "더불어민주당": {
+   "q": "더불어민주당",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 25 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003151_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "’성찰론’ 속 잇단 설화…’집중심리’ 여론전 고삐",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261225183803cui",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "\"우리 뜻과 같다\"…'사면초가' 與, 대학생과 대화 성사에 기대감",
+     "url": "https://www.yna.co.kr/view/AKR20261225033700001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "제이크 폴": {
+   "q": "제이크 폴",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 25 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "“지면 은퇴“ 복싱 유튜버 복서 제이크 폴, 복귀전에서 KO패",
+     "url": "https://www.donga.com/news/Inter/article/all/20261225/135266245/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "턱뼈 두 곳 부러졌던 유튜버 제이크 폴, 1년 만의 복귀전서 턱 맞고 KO패",
+     "url": "https://www.chosun.com/sports/sports_general/2026/12/25/MRQWCMRVGQ3TOOBQMVSDQNLBGQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘계체서 폴 밀치자 둠베 돌진’…두바이 복싱 맞대결에 보안요원 투입",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=854762",
+     "source": "제민일보"
+    }
+   ]
+  },
+  "가요대전 라인업": {
+   "q": "가요대전 라인업",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 1부",
+     "url": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+     "url": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'가요대전' 아이브, 산타예요?..크리스마스 이브 꽉 채운 선물",
+     "url": "https://www.chosun.com/entertainments/music/2026/12/25/HFRWCNBWHE3TAMLCGU4TQMJUHE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "sbs": {
+   "q": "sbs",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "Pope Warns of AI Risks Again in Christmas Mass, Criticizes War",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909961",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "Pope Again Warns of AI Risks at Christmas Mass: “The Human Person Is the Measure of Technological Progress”",
+     "url": "https://www.mk.co.kr/en/world/12243062",
+     "source": "매일경제"
+    },
+    {
+     "title": "Pope Leo: “Wars and artificial intelligence show contempt for the human face and dignity”",
+     "url": "https://www.repubblica.it/en/world/2026/12/25/news/pope_leo_wars_and_artificial_intelligence_show_contempt_for_the_human_face_and_dignity-425825257/",
+     "source": "la Repubblica"
+    }
+   ]
+  },
+  "넷플릭스": {
+   "q": "넷플릭스",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Fri, 25 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
+     "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
+     "source": "미디어오늘"
+    },
+    {
+     "title": "공유, 송혜교 진짜 여친처럼 챙기네..추울까봐 난로도 샀다 '스윗' [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GE4TGY3DMIZWMYRUGNSTKMTEGA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "“갈데까지 가보자”…‘천강’으로 부활한 공유의 힘",
+     "url": "https://www.munhwa.com/article/11641202",
+     "source": "문화일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-25 09:51"
+ "updated": "2026-12-25 20:09"
 }
