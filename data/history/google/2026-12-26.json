@@ -411,7 +411,237 @@
      "source": "시사저널"
     }
    ]
+  },
+  "행운버거": {
+   "q": "행운버거",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 26 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "title": "한 달 놓치면 또 1년 기다려야…180만개 불티난 '이 햄버거' [권용훈의 트렌드워치]",
+     "url": "https://www.hankyung.com/article/202612241589i",
+     "source": "한국경제"
+    },
+    {
+     "title": "햄버거 하나 먹으면 100원 기부…맥도날드 ‘행운버거’ 28일 출시",
+     "url": "https://www.mk.co.kr/news/business/12242800",
+     "source": "매일경제"
+    },
+    {
+     "title": "맥도날드, '행운버거' 출시…캠페인 모델에 카리나",
+     "url": "https://www.yna.co.kr/view/AKR20261224040500030",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "주제 무리뉴": {
+   "q": "주제 무리뉴",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 26 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "'충격! 6년 재계약한지 4개월만에…' 비니시우스, 아스널 임대 이적설 급부상! 英스카이스포츠 \"레알도 제안에 열려 있다\"",
+     "url": "https://www.chosun.com/sports/world-football/2026/12/25/G42DQNBRG43WMYJWMMZTOZBRMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'비니시우스가 어쩌다 임대 매물로...' 6년 재계약 잉크도 안 말랐는데, 레알 태도 돌변! 아스날 초대형 영입 기회",
+     "url": "https://www.koreadaily.com/article/20261224234313909",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "‘스카이스포츠’ 대박 보도 “비니시우스, 1월에 아스널 올 수 있다”",
+     "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218249",
+     "source": "풋볼리스트"
+    }
+   ]
+  },
+  "sll 결승": {
+   "q": "sll 결승",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 26 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "SOOP SLL 윈터 결승, 김민교·스맵 이끄는 두 팀 우승 대결",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
+     "source": "로이슈"
+    },
+    {
+     "title": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
+     "url": "http://www.inews24.com/view/9991943",
+     "source": "아이뉴스24"
+    },
+    {
+     "title": "돌아온 너구리부터 에이밍·리헨즈까지, 'SLL 윈터' 4강",
+     "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217323",
+     "source": "게임플"
+    }
+   ]
+  },
+  "south africa vs england": {
+   "q": "south africa vs england",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 26 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+     "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Proteas fired up to show they're still world's No.1 - Bavuma | Coventry Telegraph - newspaper",
+     "url": "https://www.magzter.com/stories/newspaper/Coventry-Telegraph/PROTEAS-FIRED-UP-TO-SHOW-THEYRE-STILL-WORLDS-NO1-BAVUMA",
+     "source": "Magzter"
+    },
+    {
+     "title": "[WATCHLIVE] SA vs ENG Live Cricket – England Tour of South Africa",
+     "url": "https://steady.page/en/nflgamepass/posts/05dd015e-58ce-4dd5-8e4b-278b2ab27874",
+     "source": "Steady"
+    }
+   ]
+  },
+  "손영권": {
+   "q": "손영권",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 26 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "김자연, 25세 연상 삼성전자 고문 남편과 첫 성탄절…“더없이 감사”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12243117",
+     "source": "매일경제"
+    },
+    {
+     "title": "모델 김자연, '25살 연상 남편' 손영권 삼성전자 고문과 첫 성탄절",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01348086645682456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "‘70세 손영권과 결혼’ 김자연, 럭셔리 첫 크리스마스 근황…“사랑하는 사람과 발 맞추며”",
+     "url": "https://www.koreadaily.com/article/20261225151603045",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "강풍": {
+   "q": "강풍",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 26 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "강풍에 대설·한파까지…제주서 잇단 피해 신고(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261226035901056",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "잇단 교통사고에 차량 수십대 고립…제주 대설·한파에 피해 속출",
+     "url": "https://www.mk.co.kr/news/society/12243223",
+     "source": "매일경제"
+    },
+    {
+     "title": "한라산에 13.2㎝ 폭설…산간도로·한라산 탐방로 ‘전면통제’",
+     "url": "https://www.donga.com/news/Society/article/all/20261226/135268673/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "김성주": {
+   "q": "김성주",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 26 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+     "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "source": "조선일보"
+    },
+    {
+     "title": "대구 동구, 2차 공공기관 4개 핵심기관 중점 유치",
+     "url": "https://www.viva100.com/article/20261226500278",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "與, '세종 이전 반발' 한은 노사에 \"무엇 지키기 위해 죽창 드나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261225047800001",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "김신영": {
+   "q": "김신영",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 26 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘나 혼자 산다’ 봄동비빔국수 장면 최고 5.8%",
+     "url": "https://www.jejutwn.com/news/article.html?no=465946",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+     "url": "https://www.koreadaily.com/article/20261225074241729",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "범죄": {
+   "q": "범죄",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 26 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 尹 경호본부장, 총선 앞두고 ‘범죄와의 전쟁’ 포스터에 민주당 의원 합성 지시",
+     "url": "https://www.segye.com/newsView/20261225502778",
+     "source": "세계일보"
+    },
+    {
+     "title": "법원, 야당 비방 합성물 전파 지시한 尹 정부 경호본부장 해임에 \"적법\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003186_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "‘민주당 비방 포스터-尹 지지 영상’ 이광우 전 경호본부장, 해임 소송 1심 패소",
+     "url": "https://www.donga.com/news/Politics/article/all/20261225/135267384/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "정지소": {
+   "q": "정지소",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 26 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "정지소, 성(姓)까지 바꾼 가정사 고백..\"재혼 사실, 동생이 알게 하고 싶지 않아\"",
+     "url": "https://www.fnnews.com/news/202612261321054293",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "“동생을 위해”...정지소, 새아버지 성으로 개명한 이유",
+     "url": "https://www.mk.co.kr/news/culture/12243195",
+     "source": "매일경제"
+    },
+    {
+     "title": "'최초고백' 정지소 \"아버지가 두 분\" ..현승민에서 개명한 이유",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GNQWGNZTGJSGKNLDGRTDGNTFGM/",
+     "source": "Chosunbiz"
+    }
+   ]
   }
  },
- "updated": "2026-12-26 09:39"
+ "updated": "2026-12-26 19:40"
 }

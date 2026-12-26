@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 09:39",
+ "updated": "2026-12-26 19:40",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,103 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
+   "url": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
+   "published": "2026-12-26T09:13:02+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
+   "url": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
+   "published": "2026-12-26T07:25:08+00:00",
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
+   "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/",
+   "published": "2026-12-26T04:35:45+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
+   "url": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T04:19:26+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+   "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T01:55:42+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T01:11:39+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
+   "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T00:59:03+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
+   "url": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T00:53:44+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
+   "url": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T00:47:20+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
+   "url": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T00:40:13+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "비트코인 5만달러선 등락, ‘산타 랠리로 바닥 확인’ 찬반 의견 팽팽",
@@ -293,99 +390,6 @@
     "BTC"
    ],
    "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] 비트코인 5만달러선 돌파",
-   "url": "https://www.blockmedia.co.kr/archives/1183709?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T09:01:32+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T08:44:07+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
-   "url": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
-   "published": "2026-12-25T07:41:11+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "[디지털자산 2027년 전망⑤] 주식·채권·금까지 블록체인 위에 ‘모든 것을 거래하는 시장’ 온다",
-   "url": "https://www.blockmedia.co.kr/archives/1183628?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T06:07:46+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
-   "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
-   "published": "2026-12-25T05:55:31+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "블록미디어",
-   "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
-   "url": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T05:37:42+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[디지털자산 2027년 전망③] 이더리움·솔라나, 기술 혁신 숙제",
-   "url": "https://www.blockmedia.co.kr/archives/1183615?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T05:11:01+00:00",
-   "coins": [
-    "ETH",
-    "SOL"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[디지털자산 2027년 전망②] 비트코인 바닥은 어디? 금리·양자 공포 해소가 관건",
-   "url": "https://www.blockmedia.co.kr/archives/1183611?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T04:33:28+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
-   "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-   "published": "2026-12-25T02:01:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "6 of the biggest crypto security questions this year",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T01:49:00+00:00",
-   "coins": [],
-   "coverage": 1
   }
  ]
 }
