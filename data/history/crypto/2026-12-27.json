@@ -1,0 +1,454 @@
+{
+ "items": {
+  "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+   "published": "2026-12-26T12:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+   "published": "2026-12-25T21:50:46+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+   "published": "2026-12-25T18:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+   "published": "2026-12-25T16:04:58+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "published": "2026-12-25T13:33:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+   "published": "2026-12-25T13:31:41+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+   "published": "2026-12-25T09:42:25+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+   "published": "2026-12-25T08:44:07+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385526/every-ai-tool-you-need-2027": {
+   "source": "Decrypt",
+   "title": "Every AI Tool You Need in 2027",
+   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027.",
+   "published": "2026-12-26T15:01:03+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026": {
+   "source": "Decrypt",
+   "title": "The 10 Most-Hyped Crypto Projects of 2026",
+   "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+   "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+   "published": "2026-12-25T18:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking": {
+   "source": "Decrypt",
+   "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+   "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+   "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+   "published": "2026-12-25T16:01:04+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp": {
+   "source": "Decrypt",
+   "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+   "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+   "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel.",
+   "published": "2026-12-25T14:01:03+00:00",
+   "coverage": 1,
+   "coins": [
+    "DOGE"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061": {
+   "source": "The Block",
+   "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+   "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+   "published": "2026-12-25T19:01:02+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": {
+   "source": "The Block",
+   "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+   "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings.",
+   "published": "2026-12-25T15:01:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/": {
+   "source": "CryptoPotato",
+   "title": "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH",
+   "url": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/",
+   "summary": "The so-called \"BTC to ETH Whale\" has become extremely active in recent weeks. Here's how much they swapped and staked.",
+   "published": "2026-12-26T14:33:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch",
+   "url": "https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/",
+   "summary": "The exchange-led part of the migration has begun to slow, and most of the recent drop comes from unlabeled wallets.",
+   "published": "2026-12-26T12:45:10+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/": {
+   "source": "CryptoPotato",
+   "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch",
+   "url": "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/",
+   "summary": "DOT, ZRO, and MON are among the poorest performers today.",
+   "published": "2026-12-26T11:09:14+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/": {
+   "source": "CryptoPotato",
+   "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
+   "url": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
+   "summary": "The new rewards feature will pay eligible Pioneers for inviting friends to use ecosystem applications, with both parties receiving free token.",
+   "published": "2026-12-26T09:13:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/": {
+   "source": "CryptoPotato",
+   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
+   "url": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
+   "summary": "Although expansion plans were laid out, the XRP Ledger wasn't even mentioned as a potential destination yet.",
+   "published": "2026-12-26T07:25:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/": {
+   "source": "CryptoPotato",
+   "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
+   "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/",
+   "summary": "Binance led XRP's latest derivatives rebound with a $38.4 million increase",
+   "published": "2026-12-26T04:35:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/": {
+   "source": "CryptoPotato",
+   "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
+   "url": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
+   "summary": "Despite the breach, WalletConnect asserted that users' private keys and recovery phrases remain outside its systems and have not been compromised.",
+   "published": "2026-12-25T21:40:51+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/": {
+   "source": "CryptoPotato",
+   "title": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
+   "url": "https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/",
+   "summary": "After a massive surge, popular analyst Ali Martinez warned of a potential breakdown.",
+   "published": "2026-12-25T19:44:43+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
+   "url": "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/",
+   "summary": "Ethereum has climbed toward $1.61K after breaking above a descending trendline, extending its recovery from the $1.31K area. The move has improved the short-term structure, but buyers face critical resistance at the upper boundary of a rising channel and a major supply zone. Ethereum Price Analysis: The Daily Chart On ",
+   "published": "2026-12-25T17:56:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
+   "summary": "The Bitcoin quantum threat also eased over the past week after Anthropic published cryptography notes for its network.",
+   "published": "2026-12-25T16:23:00+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC",
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase Says ‘a Small Amount’ of Corporate Cash Was Stolen, but Data Points to $85.6M",
+   "url": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
+   "summary": "Initial reports suggested it was a whale purchase, but there's a lot more to the story.",
+   "published": "2026-12-25T14:02:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/": {
+   "source": "CryptoPotato",
+   "title": "CZ Overtakes Satoshi Nakamoto, Tether’s Devasini Takes Second Place in Crypto Wealth Rankings",
+   "url": "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/",
+   "summary": "CZ and Devasini dominate the latest crypto wealth estimates, while falling Coinbase shares and Strategy's Bitcoin losses tell another story.",
+   "published": "2026-12-25T13:40:24+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+   "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
+   "summary": "BTC just tapped a 16-day peak, but is that another dead-cat bounce?",
+   "published": "2026-12-25T11:50:29+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+   "url": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
+   "summary": "On-chain data also reveals a rather suspicious swap involving 40 wallets.",
+   "published": "2026-12-25T11:03:53+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/": {
+   "source": "CryptoPotato",
+   "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
+   "url": "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/",
+   "summary": "ZEC is already among the top performers in the past 24 hours, so how long can this rally last?",
+   "published": "2026-12-25T10:03:04+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/": {
+   "source": "CryptoPotato",
+   "title": "Did Ripple Just Patent XRP as a Bridge? The Christmas Eve Filing Tells a Different Story",
+   "url": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
+   "summary": "X is going viral with posts about this so-called new Ripple filing concerning XRP, but it's not exactly \"new.\"",
+   "published": "2026-12-25T07:41:11+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+   "summary": "Bitcoin is trading above $49K, recovering modestly after December’s collapse from $60K to nearly $41K. The rebound is now approaching the $50K resistance zone, where buyers must prove that this is more than a pause within the broader downtrend. Meanwhile, the adjusted SOPR shows that holders have been realizing their h",
+   "published": "2026-12-25T05:55:31+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin: The Fed Stole Christmas",
+   "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+   "summary": "▶ Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "published": "2026-12-25T14:00:05+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183893?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 군함 쿠바 앞바다 출현⋯연내 공습 확률 18%",
+   "url": "https://www.blockmedia.co.kr/archives/1183893?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국의 쿠바 군사 공격 가능성이 높아지고 있다. 크리스마스 연휴 쿠바 해안에서 미 해군 군함이 포착됐다. 디지털자산 기반 예측시장 폴리마켓에서는 미국의 연내 쿠바 공습 확률이 18%까지 상승했다. 25일(현지시각) 로이터에 따르면 미 해군 군함 허셜 우디 윌리엄스함이 쿠바 인근 해역에서 크루즈선 승객들에게 목격됐다. 미국과 쿠바 간 군사적 긴장이 고조되는 가운데 군함의 출현으로 쿠바 주민들의 [...]",
+   "published": "2026-12-26T10:49:06+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
+   "url": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 북한 해커들이 지난 10월 바이낸스에서 60억달러를 탈취하기 이전부터 바이낸스 임직원들의 컴퓨터에 침투했던 것으로 드러났다. 북한 해커들은 구글 제미나이와 오픈AI 챗GPT 등 미국의 인공지능(AI) 서비스를 범죄에 광범위하게 활용했다. 25일(현지시각) 월스트리트저널(WSJ)은 북한 해킹 조직의 서버 데이터를 입수해 분석한 탐사보도를 공개했다. 해당 서버에는 1400명 이상의 피해자로부터 탈취한 자료가 담겨 있었다. 북한 해커들이 1년간 이용한 인터넷 [...]",
+   "published": "2026-12-26T04:19:26+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+   "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 인공지능(AI) 서비스 기업 베니스(Venice)의 가파른 성장이 디지털자산 시장의 주목을 받고 있다. 비트코인 초기 투자자 에릭 부어히스가 설립한 베니스는 기업가치 10억달러의 유니콘으로 성장했다. 그러나 베니스의 자본 조달 구조에는 어디서 본 듯한 문제가 숨어 있다. 회사의 주식과 자체 발행 코인인 베니스토큰(VVV)이 공존한다. 기업의 성장으로 발생하는 경제적 이익을 주주와 코인 보유자가 어떻게 나눌 것인가 하는 [...]",
+   "published": "2026-12-26T01:55:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 엑스알피(XRP) 커뮤니티에서 리플랩스(Ripple Labs)가 보유한 308억개의 XRP를 강제로 소각하자는 제안이 나왔다. 리플의 동의 없이 검증인들의 투표로 블록체인 규칙을 변경해 자산을 영구적으로 없애자는 것이다. XRP의 잠재적 매도 물량을 제거하고 특정 기업에 대한 의존도를 낮추겠다는 취지다. 그러나 탈중앙화라는 명분으로 특정 기업의 재산권을 침해할 수 있느냐는 논란이 예상된다. 26일 블록미디어는 XRP 커뮤니티 개발자 엑스알피 [...]",
+   "published": "2026-12-26T01:11:39+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
+   "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 엑스알피(XRP) 소각 제안 프로그램을 깃허브에 등재한 제안자는 “이 프로그램은 클로드 페이블 5.2를 사용해 작성했다”고 밝힘. 코드 검토에는 오픈AI과 구글의 AI 모델도 활용함.",
+   "published": "2026-12-26T00:59:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
+   "url": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 엑스알피(XRP) 소각 제안에 대해 제안자 자신도 재산권 침해 논란이 있을 수 있다고 인정. 그러나 XRP 커뮤니티의 탈중앙화 전환을 위해 검증인들의 행동을 촉구. 리플랩스는 현재까지 공식 입장 없어. 지난 11월 리플의 전 최고기술책임자 데이비드 슈워치는 이번 제안과 유사한 XRP 소각 주장에 대해 “검증인을 강제할 수 있는 메커니즘은 전혀 없다”고 말함. 노드들이 새로운 [...]",
+   "published": "2026-12-26T00:53:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
+   "url": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 엑스알피(XRP) 에스크로 계좌를 관리하는 리플랩스의 동의 없이도 검증인 투표로 XRP 소각 가능. 제안자는 깃허브에 기술적 방법 구체적으로 언급, 소객 대상 XRP가 들어있는 지갑 주소 20개로 특정.",
+   "published": "2026-12-26T00:47:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
+   "url": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 지난 24일 깃허브에 에스크로번(EscrowBurn) 제안. 제안자는 XRP멤버스(@xrpmember-ship-it). 제안 이유는 “리플랩스가 XRP의 미래 유통량을 사실상 독점적으로 결정하는 구조를 영구적으로 해소하기 위해”",
+   "published": "2026-12-26T00:40:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 5만달러선 등락, ‘산타 랠리로 바닥 확인’ 찬반 의견 팽팽",
+   "url": "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 성탄절을 맞아 5만달러를 돌파한 후 등락을 거듭하고 있다. 양자 컴퓨팅 공포 완화와 온체인 지표 개선으로 시장 회복 기대감이 커졌다. 반면 과거 급락장 사례를 근거로 아직 바닥을 확인하기 이르다는 분석도 나온다. 26일 오전 8시30분 현재 비트코인은 24시간 전 대비 1.17% 오른 4만9864달러에 거래되고 있다. 비트코인은 25일 데리비트에서 95억달러 규모의 옵션 만기를 소화한 [...]",
+   "published": "2026-12-25T23:46:12+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183808?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "AI 시대, 누가 누구를 어떻게 통제하나? 2027년 새해 추천 도서 리스트",
+   "url": "https://www.blockmedia.co.kr/archives/1183808?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 인공지능(AI) 시대에 누가 통제권을 갖게 될 것인가. 인간은 AI를 통제할 수 있을까. 기업은 AI를 이용해 인간을 어디까지 통제할까. 인간은 자신의 일자리와 일상에 대한 통제권을 지킬 수 있을까. 블룸버그가 25일(현지시각) 2027년을 준비하기 위한 기술 분야 추천 도서 6권을 공개했다. 책을 관통하는 핵심 키워드는 ‘통제(Control)’다. 데이비드 리, 캐서린 소베크, 파미 올슨 등 블룸버그 [...]",
+   "published": "2026-12-25T23:30:58+00:00",
+   "coverage": 0,
+   "coins": []
+  }
+ },
+ "updated": "2026-12-27 00:56",
+ "feeds_ok": [
+  "Cointelegraph",
+  "Decrypt",
+  "The Block",
+  "CryptoPotato",
+  "Bitcoin Magazine",
+  "블록미디어"
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:40",
+ "updated": "2026-12-27 00:56",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -10,12 +10,67 @@
  ],
  "items": [
   {
+   "source": "Decrypt",
+   "title": "Every AI Tool You Need in 2027",
+   "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+   "published": "2026-12-26T15:01:03+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Massive BTC-to-ETH Rotation Continues as Mystery Whale Stakes 121,892 ETH",
+   "url": "https://cryptopotato.com/massive-btc-to-eth-rotation-continues-as-mystery-whale-stakes-121892-eth/",
+   "published": "2026-12-26T14:33:05+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch",
+   "url": "https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/",
+   "published": "2026-12-26T12:45:10+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-26T12:00:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch",
+   "url": "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/",
+   "published": "2026-12-26T11:09:14+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미 군함 쿠바 앞바다 출현⋯연내 공습 확률 18%",
+   "url": "https://www.blockmedia.co.kr/archives/1183893?utm_source=general&utm_medium=rss",
+   "published": "2026-12-26T10:49:06+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
    "source": "CryptoPotato",
    "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
    "url": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
    "published": "2026-12-26T09:13:02+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "CryptoPotato",
@@ -125,16 +180,6 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "[속보]비트코인 5만 달러 회복",
-   "url": "https://www.blockmedia.co.kr/archives/1183801?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T22:10:51+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "Cointelegraph",
    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -153,16 +198,6 @@
    "coverage": 1
   },
   {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
-   "url": "https://www.blockmedia.co.kr/archives/1183796?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T20:27:34+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Can VVV Break Its Record? Arthur Hayes Keeps Buying, but a Sell Signal Flashes",
    "url": "https://cryptopotato.com/can-vvv-break-its-record-arthur-hayes-keeps-buying-but-a-sell-signal-flashes/",
@@ -178,7 +213,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "Decrypt",
@@ -235,7 +270,7 @@
    "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
    "published": "2026-12-25T16:01:04+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "The Block",
@@ -261,7 +296,7 @@
    "coins": [
     "DOGE"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "Bitcoin Magazine",
@@ -304,14 +339,6 @@
    "coverage": 1
   },
   {
-   "source": "블록미디어",
-   "title": "코인베이스 “회사 자금 일부 탈취, 고객 자산 안전” 8000만달러 이상 거래, 시스템 해킹은 부인",
-   "url": "https://www.blockmedia.co.kr/archives/1183762?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T13:08:23+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
    "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
@@ -332,42 +359,12 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "“비트코인 5만달러 뚫었다” 의미 있는 반등⋯22일 만에 민(MIN) 밴드 돌파",
-   "url": "https://www.blockmedia.co.kr/archives/1183731?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T10:16:38+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
    "url": "https://cryptopotato.com/is-1000-next-for-zcash-zec-is-up-35-since-anthropics-research-notes/",
    "published": "2026-12-25T10:03:04+00:00",
    "coins": [
     "ZEC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원",
-   "url": "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T09:58:00+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "엑스알피 가격 회복…미결제약정 하루새 8000만달러 급증",
-   "url": "https://www.blockmedia.co.kr/archives/1183723?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T09:46:33+00:00",
-   "coins": [
-    "XRP"
    ],
    "coverage": 0
   },
@@ -382,14 +379,14 @@
    "coverage": 1
   },
   {
-   "source": "블록미디어",
-   "title": "비트코인 5만달러 돌파…옵션만기 이후 매수세 유입(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1183718?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T09:24:10+00:00",
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-25T08:44:07+00:00",
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 2
   }
  ]
 }
