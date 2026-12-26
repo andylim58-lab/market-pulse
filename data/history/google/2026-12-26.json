@@ -213,7 +213,205 @@
      "source": "KBS 뉴스"
     }
    ]
+  },
+  "신동엽": {
+   "q": "신동엽",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "신동엽♥선혜윤, 안 먹어도 배부른 서울대 딸·고1 아들..'깔끔' 러브하우스 공개",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GA4TENDBGRSTKMRXMQYTOMJVGU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'선혜윤♥' 신동엽, 서울대 딸·입양한 막내까지…행복한 다섯 가족 [스타이슈]",
+     "url": "https://news.nate.com/view/20261225n01254",
+     "source": "네이트"
+    },
+    {
+     "title": "신동엽♥선혜윤, 서울대 딸·고1 아들과 크리스마스 파티..반려견까지 '화목한 가족'",
+     "url": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100143970010791",
+     "source": "스포츠조선"
+    }
+   ]
+  },
+  "오은영": {
+   "q": "오은영",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 25 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "진짜 오은영 맞나…19㎏ 감량 후 얼굴 확 갸름해졌다",
+     "url": "https://www.donga.com/news/Culture/article/all/20261226/135268661/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "'19kg 감량' 오은영, 사자머리 탈출→네티즌 \"못 알아보겠다\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MUYDCNLFMEYWGZDGGAYWIYRRGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "마스크 써도 다 알아본다던 오은영, 19㎏ 빼고 사자머리까지 가리니 “오프라 윈프리인 줄”",
+     "url": "https://www.mk.co.kr/news/entertain/12243095",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "드라마": {
+   "q": "드라마",
+   "traffic": 10000,
+   "traffic_label": "10000+",
+   "pub": "Fri, 25 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "수지·김선호 ‘현혹’, 세월을 초월한 치명적 사랑…김선호 1인 2역 변신",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855111",
+     "source": "제민일보"
+    },
+    {
+     "title": "[오늘 이 웹툰] 20대 얼굴을 한 70대 여인, 의문의 초상화…'현혹'",
+     "url": "https://www.fnnews.com/news/202612231737593476",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "[문화연예 플러스] 수지·김선호에 홀리다‥'현혹' 예고편 48시간 만에 천만 뷰",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002844_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "루이바오": {
+   "q": "루이바오",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 15:20:00 -0800",
+   "news": []
+  },
+  "헌법": {
+   "q": "헌법",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 25 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "조희대 탄핵 가결 13일 뒤 다시 물었더니…63.1% “잘못된 결정”",
+     "url": "https://www.munhwa.com/article/11641261",
+     "source": "문화일보"
+    },
+    {
+     "title": "\"주 2~3회 집중심리\"‥본격 심리 앞두고 신경전",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003255_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "대법원장 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+     "url": "https://www.yna.co.kr/view/PYH20261225027000013",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "도널드 j. 트럼프": {
+   "q": "도널드 j. 트럼프",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 25 Dec 2026 15:10:00 -0800",
+   "news": []
+  },
+  "안유진": {
+   "q": "안유진",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 25 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "아이브 안유진, 생방송 중 눈에 ‘레이저 테러’ 의혹…팬들 분노",
+     "url": "https://www.mk.co.kr/news/hot-issues/12242829",
+     "source": "매일경제"
+    },
+    {
+     "title": "안유진 눈가에 선명한 붉은 점…축구장서도 징계받은 '레이저 테러' 의혹",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GE2TSYTGMZTDCZTCMEZTMYJRGY/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "안유진, 레이저포인터 테러 당해…생방송에 그대로 노출",
+     "url": "https://www.newsis.com/view/NISX20261225_0003923943",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "매일경제신문": {
+   "q": "매일경제신문",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 25 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224134200008",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+     "url": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "연말 증시 변동성 확대…AI 수요가 반도체 향방 가른다",
+     "url": "https://www.fnnews.com/news/202612250003188195",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "적금": {
+   "q": "적금",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 25 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
+     "url": "https://www.hankyung.com/article/202612241095i",
+     "source": "한국경제"
+    },
+    {
+     "title": "생애주기 맞춤형 상품 쉽게 찾는다…상품공시시스템 개선",
+     "url": "https://www.yna.co.kr/view/AKR20261223072200002",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "금융상품 비교공시시스템서 고령자·청년 특화상품 검색 쉬워진다",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03703126645681472",
+     "source": "마켓인"
+    }
+   ]
+  },
+  "sk하이닉스": {
+   "q": "sk하이닉스",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 25 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
+     "url": "https://www.donga.com/news/Society/article/all/20261225/135266393/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "삼성 동기·로펌 前대표의 '3900억 기술 유출' 전말…SK하닉 협력사 등록까지",
+     "url": "https://www.news1.kr/society/court-prosecution/6398466",
+     "source": "뉴스1"
+    },
+    {
+     "title": "[취재일기] 기술 털고 법망 뚫는 ‘내부자들’",
+     "url": "https://www.sisajournal.com/news/articleView.html?idxno=397805",
+     "source": "시사저널"
+    }
+   ]
   }
  },
- "updated": "2026-12-26 01:53"
+ "updated": "2026-12-26 09:39"
 }
