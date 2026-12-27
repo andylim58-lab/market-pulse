@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 09:09",
+ "updated": "2026-12-27 19:45",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,126 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "XRP 강제 소각 69% 찬성, 갈링하우스 과거 인터뷰 소환",
+   "url": "https://www.blockmedia.co.kr/archives/1184011?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T10:28:38+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch",
+   "url": "https://cryptopotato.com/viral-altcoin-explodes-by-13-as-bitcoin-btc-eyes-50k-again-weekend-watch/",
+   "published": "2026-12-27T08:51:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "바이낸스 허이 “타인 계정 사용·KYC 정보 매매 시 영구 차단”",
+   "url": "https://www.blockmedia.co.kr/archives/1184004?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T08:30:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "내년 디지털자산 거래정보 교환 본격화…OKX 창업자 “과세 투명성 높아질 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1183999?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T08:00:07+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "엔비디아, 내년 고대역폭메모리 수요 비중 43%로 하락 전망",
+   "url": "https://www.blockmedia.co.kr/archives/1183995?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T07:30:38+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "‘빅쇼트’ 버리 “닷컴버블 붕괴 재현 땐 주도주보다 하락주가 유리”",
+   "url": "https://www.blockmedia.co.kr/archives/1183992?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T07:00:08+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Did Ripple CEO Brad Garlinghouse Just Pass a Lie Detector Test on XRP? Not Exactly",
+   "url": "https://cryptopotato.com/did-ripple-ceo-brad-garlinghouse-just-pass-a-lie-detector-test-on-xrp-not-exactly/",
+   "published": "2026-12-27T06:50:57+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "부테린 “초인공지능 위험 줄이려면 AI 개발 속도 조절해야”",
+   "url": "https://www.blockmedia.co.kr/archives/1183990?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T06:30:33+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 고래, 한 달 새 이더리움 19만개로 갈아타…83% 예치",
+   "url": "https://www.blockmedia.co.kr/archives/1183986?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T06:00:17+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "창펑자오 “비트코인, 업그레이드 멈추면 AI·양자컴퓨터에 사라질 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1183982?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T05:30:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "일론 머스크 “그록 4.8, 구글 제미나이 네온 성능 앞서”",
+   "url": "https://www.blockmedia.co.kr/archives/1183979?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T05:05:29+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat",
+   "url": "https://cryptopotato.com/cz-explains-how-bitcoin-can-survive-the-quantum-and-ai-threat/",
+   "published": "2026-12-27T04:40:45+00:00",
+   "coins": [
+    "BNB",
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "한은, 내년 예금토큰 실거래 50만명으로 확대…AI 사이버공격 대응도 강화",
+   "url": "https://www.blockmedia.co.kr/archives/1183976?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T04:30:15+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "CryptoPotato",
    "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
@@ -263,131 +383,6 @@
    "published": "2026-12-26T09:13:02+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
-   "url": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
-   "published": "2026-12-26T07:25:08+00:00",
-   "coins": [
-    "ETH",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
-   "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/",
-   "published": "2026-12-26T04:35:45+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "북한 해커, 美 AI 총동원⋯바이낸스 임원도 당해, 피해자 심리분석도 했다",
-   "url": "https://www.blockmedia.co.kr/archives/1183862?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T04:19:26+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
-   "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T01:55:42+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T01:11:39+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
-   "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T00:59:03+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] XRP 탈중앙화 전환 vs 재산권 침해 논란",
-   "url": "https://www.blockmedia.co.kr/archives/1183825?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T00:53:44+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] XRP 308억개 소각, 리플 동의 없이 검증인 투표로 가능",
-   "url": "https://www.blockmedia.co.kr/archives/1183823?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T00:47:20+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[속보] “엑스알피 308억개 소각하자” 파격 제안 나왔다",
-   "url": "https://www.blockmedia.co.kr/archives/1183819?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T00:40:13+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 5만달러선 등락, ‘산타 랠리로 바닥 확인’ 찬반 의견 팽팽",
-   "url": "https://www.blockmedia.co.kr/archives/1183810?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T23:46:12+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "AI 시대, 누가 누구를 어떻게 통제하나? 2027년 새해 추천 도서 리스트",
-   "url": "https://www.blockmedia.co.kr/archives/1183808?utm_source=general&utm_medium=rss",
-   "published": "2026-12-25T23:30:58+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-25T21:50:46+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "WalletConnect Suffers Security Breach: What Happened and Should Users Be Worried?",
-   "url": "https://cryptopotato.com/walletconnect-suffers-security-breach-what-happened-and-should-users-be-worried/",
-   "published": "2026-12-25T21:40:51+00:00",
-   "coins": [],
-   "coverage": 1
   }
  ]
 }
