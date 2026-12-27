@@ -59,7 +59,7 @@
    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
    "published": "2026-12-25T13:31:41+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": []
   },
   "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -243,7 +243,7 @@
    "url": "https://cryptopotato.com/bitcoins-christmas-comeback-coinbase-security-breach-xrps-quantum-push-weekly-recap/",
    "summary": "The Bitcoin quantum threat also eased over the past week after Anthropic published cryptography notes for its network.",
    "published": "2026-12-25T16:23:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC",
     "XRP"
@@ -255,7 +255,7 @@
    "url": "https://cryptopotato.com/coinbase-says-a-small-amount-of-corporate-cash-was-stolen-but-data-points-to-85-6m/",
    "summary": "Initial reports suggested it was a whale purchase, but there's a lot more to the story.",
    "published": "2026-12-25T14:02:23+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/cz-overtakes-satoshi-nakamoto-tethers-devasini-takes-second-place-in-crypto-wealth-rankings/": {
@@ -310,7 +310,7 @@
    "url": "https://cryptopotato.com/did-ripple-just-patent-xrp-as-a-bridge-the-christmas-eve-filing-tells-a-different-story/",
    "summary": "X is going viral with posts about this so-called new Ripple filing concerning XRP, but it's not exactly \"new.\"",
    "published": "2026-12-25T07:41:11+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "XRP"
    ]
@@ -440,9 +440,221 @@
    "published": "2026-12-25T23:30:58+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+   "published": "2026-12-26T18:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": {
+   "source": "Decrypt",
+   "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+   "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+   "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
+   "published": "2026-12-26T17:01:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863": {
+   "source": "The Block",
+   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+   "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+   "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+   "published": "2026-12-26T21:23:08+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": {
+   "source": "The Block",
+   "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+   "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+   "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+   "published": "2026-12-26T19:09:56+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "USDT"
+   ]
+  },
+  "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": {
+   "source": "The Block",
+   "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+   "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+   "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+   "published": "2026-12-26T18:12:39+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/": {
+   "source": "CryptoPotato",
+   "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
+   "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
+   "summary": "Five years after Beijing's first sweeping crackdown, the country still hosts an estimated 110 EH/s of Bitcoin hash rate.",
+   "published": "2026-12-26T22:39:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/": {
+   "source": "CryptoPotato",
+   "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
+   "url": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
+   "summary": "South Korea's largest publicly listed BTC holder just outlined plans to exit the market entirely. Here's its full story.",
+   "published": "2026-12-26T20:20:12+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
+   "url": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/",
+   "summary": "The reversal started nearly three years ago after the Dencun upgrade made Layer 2 transactions cheaper.",
+   "published": "2026-12-26T18:34:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Apparent Demand Just Surged – Why Hasn’t BTC Cleared $50K?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-apparent-demand-just-surged-why-hasnt-btc-cleared-50k/",
+   "summary": "Bitcoin is trading near $49K after a Christmas Day push above $50K faded. The rebound follows an early December crash driven by quantum-security fears, ETF outflows, and leveraged liquidations. The Fed’s hike to 4%–4.25% added further pressure, though spot ETFs drew $281.7 million on December 24. Meanwhile, Apparent De",
+   "published": "2026-12-26T16:59:32+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/": {
+   "source": "CryptoPotato",
+   "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next?",
+   "url": "https://cryptopotato.com/ripple-price-analysis-xrp-breaks-free-from-3-week-cage-whats-next/",
+   "summary": "XRP is holding around $0.80 after breaking out of a three-week consolidation, retesting the structure it just escaped. The move came with a market-wide rally on December 24 and $4.44 million in spot ETF inflows, the first since December 3. However, ETF withdrawals for December still total $31.7 million, and Ripple’s ne",
+   "published": "2026-12-26T16:45:34+00:00",
+   "coverage": 1,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183965?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엔비디아, 고점 대비 41% 급락…오픈AI·앤트로픽에 도전장",
+   "url": "https://www.blockmedia.co.kr/archives/1183965?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 미국 인공지능(AI) 반도체 기업 엔비디아가 자체 AI 모델 개발을 강화하며 주요 고객사인 오픈AI와 앤트로픽(앤스로픽)에 도전장을 내밀었다. 주가가 지난 10월 고점 대비 41% 급락하고 주요 고객사들이 자체 반도체 개발과 공급망 다변화에 나선 가운데 새로운 성장 전략을 추진하고 있다. 26일(현지시각) 비인크립토에 따르면 젠슨 황 엔비디아 최고경영자(CEO)는 최근 팟캐스트 ‘노 프라이어스(No Priors)’에 출연해 세계 최첨단 AI [...]",
+   "published": "2026-12-26T22:00:53+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183963?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "EU 미카 시행 2년…등록 백서 10건 중 1건 오류",
+   "url": "https://www.blockmedia.co.kr/archives/1183963?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 유럽연합(EU)의 디지털자산(가상자산) 규제법 미카(MiCA)가 전면 시행된 지 2년 만에 공식 등록 시스템의 신뢰성 문제가 불거졌다. 등록된 백서 10건 중 1건꼴로 링크 오류가 발견됐으며 정식 인가를 받은 기업이 명단에서 누락되는 사례도 확인됐다. 26일(현지시각) 코인텔레그래프에 따르면 유럽증권시장감독청(ESMA)이 운영하는 미카 임시 등록부에서 백서 연결 오류와 사업자 중복 등록, 인가업체 누락 등 복수의 문제가 발견됐다. 미카는 디지털자산 [...]",
+   "published": "2026-12-26T21:49:17+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1183959?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 범죄 탐지 AI, 오류 수정 후 성능 66% 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1183959?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC) 범죄 연루 지갑을 탐지하는 인공지능(AI) 모델의 성능이 실제보다 크게 과대평가됐다는 연구 결과가 나왔다. 학습 데이터에 미래의 거래 정보가 포함되는 오류를 수정하자 기존 최고 성능을 기록했던 AI 모델의 평가 점수가 약 66% 급락했다. 26일(현지시각) 코인데스크에 따르면 네덜란드 암스테르담대 연구진은 지난달 발표한 논문에서 비트코인 범죄 탐지 연구에 널리 활용되는 데이터세트 ‘엘립틱++(Elliptic++)’의 구조적 결함을 발견했다. [...]",
+   "published": "2026-12-26T21:42:16+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "스트래티지, BTC 평가손실 224억달러…1월 주가 변수 3가지",
+   "url": "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 세계 최대 비트코인(BTC) 보유 상장사 스트래티지(MSTR)의 주가가 올해 들어 56% 하락한 가운데 내년 1월 변동성이 더욱 확대될 수 있다는 분석이 나왔다. 26일(현지시각) 코인게이프는 스트래티지의 내년 1월 주가를 좌우할 핵심 변수로 △신임 최고재무책임자(CFO) 취임 △우선주 일일 배당 확대 △미국 기준금리 인상 가능성에 따른 비트코인 가격 변동을 꼽았다. 신임 CFO 취임…비트코인 매입 전략 변화 주목 [...]",
+   "published": "2026-12-26T21:23:17+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
+   "url": "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 리플이 올해 미국 연방 신탁은행 인가를 획득하고 스테이블코인 사업을 확대하며 제도권 금융시장 진입에 성공했다. 반면 엑스알피(XRP)는 사상 최고가 대비 79% 하락하며 1달러선을 내줬다. 26일(현지시각) 디크립트에 따르면 엑스알피는 지난 18일 기준 0.77달러에 거래됐다. 지난해 7월 기록한 사상 최고가 3.65달러보다 약 79% 낮은 수준이다. 연초 25% 급등한 엑스알피…11월 1달러 붕괴 엑스알피는 올해 1월 첫 주에만 [...]",
+   "published": "2026-12-26T21:10:43+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183950?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황] 비트코인 5만달러 앞 주춤…현물 매수세 부진",
+   "url": "https://www.blockmedia.co.kr/archives/1183950?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 디지털자산(가상자산) 시장은 성탄절 연휴로 거래가 줄면서 보합권에 머물렀다. 비트코인은 열흘간 약 13% 반등한 뒤 5만달러 문턱에서 상승세가 둔화했다. 현물 매수세가 부진한 가운데 선물시장 중심의 반등이 이어지면서 추가 상승에 대한 기대와 조정 우려가 교차했다. 26일(현지시각) 코인마켓캡에 따르면 전체 디지털자산 시가총액은 전일 대비 0.03% 감소한 1조7900억달러를 기록했다. 거래대금은 388억6000만달러로 29.26% 줄었다. 공포·탐욕지수는 12로 ‘극단적 [...]",
+   "published": "2026-12-26T20:50:23+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183948?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
+   "url": "https://www.blockmedia.co.kr/archives/1183948?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 최근 30일간 19% 하락한 가운데 탈중앙화 파생상품 거래 플랫폼 하이퍼리퀴드의 자체 토큰 하이퍼리퀴드(HYPE)는 11% 넘게 상승하며 강세를 보였다. 26일(현지시각) 코인마켓캡에 따르면 하이퍼리퀴드는 전일 대비 1.19% 오른 69.94달러에 거래되고 있다. 시가총액은 174억7000만달러로 디지털자산(가상자산) 시장 9위를 기록했다. 24시간 거래량은 3억2855만달러로 46.4% 감소했다. 비인크립토는 내년 하이퍼리퀴드의 강세를 뒷받침할 요인으로 비상장기업 선물시장 확대와 상장지수펀드(ETF) 자금 유입, [...",
+   "published": "2026-12-26T20:15:05+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183944?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 해시레이트 14% 하락…채굴업체들 잇따라 가동 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1183944?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC) 네트워크의 연산 능력을 나타내는 해시레이트가 고점 대비 14% 넘게 하락하며 초당 1제타해시(ZH/s) 아래로 떨어졌다. 채굴 수익성 악화와 생산비용 상승, 양자컴퓨팅 위협, 인공지능(AI) 사업 전환 등이 주요 원인으로 지목됐다. 26일(현지시각) 크립토폴리탄에 따르면 다크포스트(Darkfost) 온체인 분석가는 이번 해시레이트 하락폭이 지난 8월 18% 넘게 하락했던 당시와 함께 비트코인 역사상 가장 큰 낙폭 중 하나라고 [...]",
+   "published": "2026-12-26T19:59:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183941?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "솔라나, 98달러까지 반등 가능성…52달러 지지선 사수 관건",
+   "url": "https://www.blockmedia.co.kr/archives/1183941?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 솔라나(SOL)가 60달러선에서 등락을 거듭하는 가운데 주요 지지선을 유지할 경우 98달러까지 반등할 수 있다는 기술적 분석이 나왔다. 다만 52달러 지지선이 무너지면 현재의 상승 시나리오가 전면 무효화될 수 있다는 전망이다. 26일(현지시각) 코인마켓캡에 따르면 솔라나는 전일 대비 1.44% 하락한 60.09달러에 거래되고 있다. 솔라나는 최근 24시간 동안 61.7달러 부근까지 상승했지만 이후 매도세가 유입되면서 59.6달러 부근까지 밀렸다. 이후 [...]",
+   "published": "2026-12-26T19:48:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1183939?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
+   "url": "https://www.blockmedia.co.kr/archives/1183939?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 비트코인(BTC)을 1만개 넘게 보유한 초대형 고래 투자자들이 수익권에 진입한 가운데 중형 고래들의 미실현 손실률도 2%까지 축소됐다. 과거 유사한 흐름이 시장 저점과 맞물렸다는 점에서 상승 랠리가 시작될 가능성이 제기됐다. 26일(현지시각) 크립토폴리탄에 따르면 온체인 데이터 분석업체 크립토퀀트 기고자 CW8900은 이날 비트코인 1만개 초과 보유자들이 이미 수익을 내고 있으며 1000~1만BTC 보유자들도 손익분기점에 근접했다고 분석했다. 고래 손실률 [...]",
+   "published": "2026-12-26T19:09:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
   }
  },
- "updated": "2026-12-27 00:56",
+ "updated": "2026-12-27 09:09",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
