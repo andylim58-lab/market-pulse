@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 19:45",
+ "updated": "2026-12-28 01:41",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,73 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
+   "url": "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/",
+   "published": "2026-12-27T15:48:24+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+   "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+   "published": "2026-12-27T15:01:03+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "The West is building walls. Build your plan B first",
+   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-27T14:00:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+   "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
+   "published": "2026-12-27T12:58:30+00:00",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-27T12:00:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High",
+   "url": "https://cryptopotato.com/second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high/",
+   "published": "2026-12-27T11:21:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "토스, 해킹 당했다…임직원 개인정보 유출",
+   "url": "https://www.blockmedia.co.kr/archives/1184014?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T10:53:33+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "XRP 강제 소각 69% 찬성, 갈링하우스 과거 인터뷰 소환",
@@ -27,7 +94,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "블록미디어",
@@ -122,54 +189,10 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "한은, 내년 예금토큰 실거래 50만명으로 확대…AI 사이버공격 대응도 강화",
-   "url": "https://www.blockmedia.co.kr/archives/1183976?utm_source=general&utm_medium=rss",
-   "published": "2026-12-27T04:30:15+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Is China Coming for the Entire Bitcoin Mining Supply Chain?",
    "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
    "published": "2026-12-26T22:39:35+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "엔비디아, 고점 대비 41% 급락…오픈AI·앤트로픽에 도전장",
-   "url": "https://www.blockmedia.co.kr/archives/1183965?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T22:00:53+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "EU 미카 시행 2년…등록 백서 10건 중 1건 오류",
-   "url": "https://www.blockmedia.co.kr/archives/1183963?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T21:49:17+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 범죄 탐지 AI, 오류 수정 후 성능 66% 하락",
-   "url": "https://www.blockmedia.co.kr/archives/1183959?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T21:42:16+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "스트래티지, BTC 평가손실 224억달러…1월 주가 변수 3가지",
-   "url": "https://www.blockmedia.co.kr/archives/1183955?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T21:23:17+00:00",
    "coins": [
     "BTC"
    ],
@@ -184,63 +207,12 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "리플은 은행 됐지만 XRP는 79% 폭락…엇갈린 운명",
-   "url": "https://www.blockmedia.co.kr/archives/1183953?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T21:10:43+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황] 비트코인 5만달러 앞 주춤…현물 매수세 부진",
-   "url": "https://www.blockmedia.co.kr/archives/1183950?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T20:50:23+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "From Bitcoin’s Biggest Corporate Bull to Selling at a 50% Loss: The Rise and Fall of Bitmax",
    "url": "https://cryptopotato.com/from-bitcoins-biggest-corporate-bull-to-selling-at-a-50-loss-the-rise-and-fall-of-bitmax/",
    "published": "2026-12-26T20:20:12+00:00",
    "coins": [
     "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 19%↓·하이퍼리퀴드 11%↑…내년 호재 5가지",
-   "url": "https://www.blockmedia.co.kr/archives/1183948?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T20:15:05+00:00",
-   "coins": [
-    "BTC",
-    "HYPE"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 해시레이트 14% 하락…채굴업체들 잇따라 가동 중단",
-   "url": "https://www.blockmedia.co.kr/archives/1183944?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T19:59:38+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "솔라나, 98달러까지 반등 가능성…52달러 지지선 사수 관건",
-   "url": "https://www.blockmedia.co.kr/archives/1183941?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T19:48:34+00:00",
-   "coins": [
-    "SOL"
    ],
    "coverage": 0
   },
@@ -252,16 +224,6 @@
    "coins": [
     "ETH",
     "USDT"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 큰손 수익권 진입…중형 고래 손실률 2%로 축소",
-   "url": "https://www.blockmedia.co.kr/archives/1183939?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T19:09:47+00:00",
-   "coins": [
-    "BTC"
    ],
    "coverage": 0
   },
@@ -281,7 +243,7 @@
    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
    "published": "2026-12-26T18:12:39+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "Cointelegraph",
@@ -299,7 +261,7 @@
    "coins": [
     "XRP"
    ],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -309,7 +271,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "CryptoPotato",
@@ -348,7 +310,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 0
   },
   {
    "source": "Cointelegraph",
@@ -369,19 +331,22 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "미 군함 쿠바 앞바다 출현⋯연내 공습 확률 18%",
-   "url": "https://www.blockmedia.co.kr/archives/1183893?utm_source=general&utm_medium=rss",
-   "published": "2026-12-26T10:49:06+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
    "url": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
    "published": "2026-12-26T09:13:02+00:00",
    "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
+   "url": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
+   "published": "2026-12-26T07:25:08+00:00",
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
    "coverage": 0
   }
  ]
