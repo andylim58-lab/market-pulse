@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:32",
+ "updated": "2026-12-29 05:22",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -10,14 +10,354 @@
  ],
  "items": [
   {
+   "source": "CryptoPotato",
+   "title": "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze",
+   "url": "https://cryptopotato.com/satoshis-bitcoin-could-be-at-risk-but-coinbase-exec-opposes-a-freeze/",
+   "published": "2026-12-28T19:55:26+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T19:40:06+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
    "source": "블록미디어",
-   "title": "실물 없는 비트코인 250만개…커지는 ‘페이퍼 비트코인’ 시장",
-   "url": "https://www.blockmedia.co.kr/archives/1184178?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T12:30:44+00:00",
+   "title": "미 AI 반도체 규제에 중 보복 예고…희토류·AI 부품 정조준(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1184411?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:23:30+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "잭엑스비티, 기업 협박 해킹조직 추적…피해액 1억달러",
+   "url": "https://www.blockmedia.co.kr/archives/1184401?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:17:48+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T19:17:10+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 양자 논쟁…‘사토시 후보’ 13년 전 경고 재조명",
+   "url": "https://www.blockmedia.co.kr/archives/1184388?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:15:02+00:00",
    "coins": [
     "BTC"
    ],
    "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "트럼프, 쿠바 공습 배경은…67년 공산정권 교체 겨냥",
+   "url": "https://www.blockmedia.co.kr/archives/1184383?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:12:07+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "중국 대형은행, AI 해킹에 내년 보안 예산 최대 15%↑-로이터",
+   "url": "https://www.blockmedia.co.kr/archives/1184365?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:10:40+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "베트남, 첫 코인거래소 인가…무허가 거래 6개월 뒤 처벌",
+   "url": "https://www.blockmedia.co.kr/archives/1184352?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:07:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "저스틴 선 부친, 트론 지분 2.23억달러 매각…경영권 유지",
+   "url": "https://www.blockmedia.co.kr/archives/1184337?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:05:42+00:00",
+   "coins": [
+    "TRX"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "월가도 뛰어든 스테이블코인…공급량은 8% 감소",
+   "url": "https://www.blockmedia.co.kr/archives/1184330?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:03:48+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "앤트로픽, 클로드 ‘스파이웨어’ 논란에 정보수집 기능 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1184326?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T19:01:59+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+   "published": "2026-12-28T18:56:30+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "BitMine Spends $27M on Stock Buybacks but Halts Ethereum Purchases",
+   "url": "https://cryptopotato.com/bitmine-spends-27m-on-stock-buybacks-but-halts-ethereum-purchases/",
+   "published": "2026-12-28T18:48:00+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+   "published": "2026-12-28T18:45:16+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "BTC Price Analysis: These Are the Levels to Watch If the Sell-Off Deepens",
+   "url": "https://cryptopotato.com/btc-price-analysis-these-are-the-levels-to-watch-if-the-sell-off-deepens/",
+   "published": "2026-12-28T18:29:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "마운트곡스, 16억6000만달러 BTC 이동…매도 우려",
+   "url": "https://www.blockmedia.co.kr/archives/1184399?utm_source=general&utm_medium=rss",
+   "published": "2026-12-28T18:15:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+   "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+   "published": "2026-12-28T17:50:47+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+   "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+   "published": "2026-12-28T17:36:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+   "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+   "published": "2026-12-28T17:30:23+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Decrypt",
+   "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+   "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+   "published": "2026-12-28T16:58:01+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+   "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+   "published": "2026-12-28T16:57:19+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T16:43:29+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Decrypt",
+   "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+   "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+   "published": "2026-12-28T16:22:15+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+   "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+   "published": "2026-12-28T16:03:41+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+   "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+   "published": "2026-12-28T15:58:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin 2027 Outlook: BTC Could Hit $80K, but There’s a Major Catch",
+   "url": "https://cryptopotato.com/bitcoin-2027-outlook-btc-could-hit-80k-but-theres-a-major-catch/",
+   "published": "2026-12-28T15:54:35+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+   "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+   "published": "2026-12-28T15:01:03+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+   "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+   "published": "2026-12-28T14:57:58+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+   "published": "2026-12-28T14:26:30+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First",
+   "url": "https://cryptopotato.com/bitcoin-eyes-a-20-rally-but-bulls-must-break-this-level-first/",
+   "published": "2026-12-28T14:24:22+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T14:17:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+   "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+   "published": "2026-12-28T14:04:14+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Vietnam grants first crypto exchange license to SCEX",
+   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T13:48:41+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T13:30:05+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Strive Keeps Stacking Bitcoin While Strategy Sits on the Sidelines",
+   "url": "https://cryptopotato.com/strive-keeps-stacking-bitcoin-while-strategy-sits-on-the-sidelines/",
+   "published": "2026-12-28T13:12:34+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+   "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-28T13:02:24+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -40,338 +380,6 @@
    "title": "Can crypto self-custody survive the next decade?",
    "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-28T12:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-   "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T11:56:31+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "BTC Shows Resilience Despite US Strikes on Cuba, XRP Loses Important Support: Market Watch",
-   "url": "https://cryptopotato.com/btc-shows-resilience-despite-us-strikes-on-cuba-xrp-loses-important-support-market-watch/",
-   "published": "2026-12-28T11:47:47+00:00",
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
-   "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T11:39:47+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "위기의 엑스알피, 80센트도 ‘위태’…2018년 고점까지 380% 올라야",
-   "url": "https://www.blockmedia.co.kr/archives/1184167?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T11:30:11+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "XRPL Lending Network Introduces Credit Market Infrastructure Amid Growing Institutional Activity on the XRP Ledger",
-   "url": "https://cryptopotato.com/xrpl-lending-network-introduces-credit-market-infrastructure-amid-growing-institutional-activity-on-the-xrp-ledger/",
-   "published": "2026-12-28T10:51:50+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-   "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T10:36:35+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "테라·루나 피해금 분배 또 미뤄지나⋯ 청산관리인, 법인 해산 연장 요청",
-   "url": "https://www.blockmedia.co.kr/archives/1184128?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T10:30:29+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-   "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T10:02:14+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-   "published": "2026-12-28T09:51:23+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
-   "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
-   "published": "2026-12-28T09:45:58+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "[퇴근길시황] 반도체주 급락에 코스피 2%↓…비트코인 47K 후퇴 속 쿠바 공습 변수",
-   "url": "https://www.blockmedia.co.kr/archives/1184231?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T09:06:16+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Faces One Last Test in 2026: Several Events That Could Move BTC Before the New Year",
-   "url": "https://cryptopotato.com/bitcoin-faces-one-last-test-in-2026-several-events-that-could-move-btc-before-the-new-year/",
-   "published": "2026-12-28T08:55:27+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "China warns of crypto mining malware targeting AI developers",
-   "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T08:33:45+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프 쿠바 기습 공격에 불확실성 확대…비트코인·증시 ‘확전 리스크’",
-   "url": "https://www.blockmedia.co.kr/archives/1184214?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T08:26:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프, 결국 쿠바 때렸다…“미군 정밀타격→공격용 무기 모두 파괴” [종합]",
-   "url": "https://www.blockmedia.co.kr/archives/1184207?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T07:51:21+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "BREAKING: Bitcoin Drops Again as US Launches ‘Precision Strike Against Cuba’",
-   "url": "https://cryptopotato.com/breaking-bitcoin-drops-again-as-us-launches-precision-strike-against-cuba/",
-   "published": "2026-12-28T07:24:14+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프 “미군, 쿠바 정밀 타격”…하바나 군사시설 파괴 주장",
-   "url": "https://www.blockmedia.co.kr/archives/1184196?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T07:20:53+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
-   "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
-   "published": "2026-12-28T07:01:42+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "수이 기반 디앱 줄줄이 사업 철수⋯예치자산 94% 급감 ‘터보스’ 문 닫는다",
-   "url": "https://www.blockmedia.co.kr/archives/1184133?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T07:00:06+00:00",
-   "coins": [
-    "SUI"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
-   "url": "https://cryptopotato.com/bitcoin-tanks-to-48k-as-mt-gox-moves-btc-again-and-us-cuba-tensions-escalate/",
-   "published": "2026-12-28T06:59:13+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "XRP ETFs Finally See a Glimmer of Hope, but SOL Funds Keep Bleeding",
-   "url": "https://cryptopotato.com/xrp-etfs-finally-see-a-glimmer-of-hope-but-sol-funds-keep-bleeding/",
-   "published": "2026-12-28T06:34:41+00:00",
-   "coins": [
-    "SOL",
-    "XRP"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "대출 갚으려 이더리움 대량 매도한 고래, 1800만달러 ‘폭풍 매수’",
-   "url": "https://www.blockmedia.co.kr/archives/1184145?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T06:00:55+00:00",
-   "coins": [
-    "ETH",
-    "USDC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[2026 결산] 비트코인 15만~25만달러 전망 줄줄이 빗나가⋯주요 리서치 성적표는",
-   "url": "https://www.blockmedia.co.kr/archives/1184118?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T06:00:01+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T06:00:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T04:50:19+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T03:28:24+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-   "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-   "published": "2026-12-28T02:09:09+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T01:41:23+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
-   "url": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
-   "published": "2026-12-27T22:57:32+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
-   "url": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
-   "published": "2026-12-27T22:41:05+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-   "published": "2026-12-27T21:20:35+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
-   "url": "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/",
-   "published": "2026-12-27T20:36:24+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "The Block",
-   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-   "published": "2026-12-27T18:59:19+00:00",
-   "coins": [
-    "BTC",
-    "ETH",
-    "ZEC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "A Sudden Death, a Billion-Dollar Fortune, and a Family Feud: The Ondo Story",
-   "url": "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/",
-   "published": "2026-12-27T18:44:56+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "The Year in Gaming 2026: AI Changes the Game",
-   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-   "published": "2026-12-27T18:01:03+00:00",
-   "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "The $10B question: Where is crypto safe after 2026?",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-27T18:00:00+00:00",
    "coins": [],
    "coverage": 0
   }

@@ -1,0 +1,235 @@
+{
+ "items": {
+  "전라남도": {
+   "q": "전라남도",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 07:10:00 -0800",
+   "news": [
+    {
+     "title": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
+     "url": "https://sports.donga.com/region/article/all/20261228/135276659/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "화순군보건소, 보건사업 평가 6관왕…특별교부세 5천만 원 확보",
+     "url": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122816574470163",
+     "source": "아시아경제"
+    },
+    {
+     "title": "영광군보건소, 보건의료 우수…기관 표창 5개 수상",
+     "url": "https://www.newsis.com/view/NISX20261222_0003918856",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "롯데그룹": {
+   "q": "롯데그룹",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
+     "url": "https://www.yna.co.kr/view/AKR20261228050700004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "새해 창립 60주년 롯데…‘롯데월드타워’ 카운트다운 빛으로 물든다",
+     "url": "https://www.khan.co.kr/article/202612281438001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[포토타임] 롯데월드타워서 2만8000발 불꽃쇼…‘붉은 양의 해’ 밝힌다",
+     "url": "https://www.koreadaily.com/article/20261227232318471",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "삼성": {
+   "q": "삼성",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 28 Dec 2026 06:50:00 -0800",
+   "news": [
+    {
+     "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+     "url": "https://www.hankyung.com/article/202612285925i",
+     "source": "한국경제"
+    },
+    {
+     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "url": "https://dbr.donga.com/kfocus/view/article_no/4244",
+     "source": "동아비즈니스리뷰"
+    },
+    {
+     "title": "SK하닉 \"HBM4E 8단 양산\"‥주도권 경쟁 치열",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003496_37012.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "옥주현": {
+   "q": "옥주현",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 28 Dec 2026 06:30:00 -0800",
+   "news": [
+    {
+     "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
+     "url": "https://www.munhwa.com/article/11641729",
+     "source": "문화일보"
+    }
+   ]
+  },
+  "달 착륙": {
+   "q": "달 착륙",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 28 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+     "url": "https://weekly.khan.co.kr/article/202612281611001",
+     "source": "주간경향"
+    },
+    {
+     "title": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
+     "url": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625",
+     "source": "진해신문"
+    },
+    {
+     "title": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
+     "url": "https://dosyahaber.com/post/ko-c054af3a-17537384628869",
+     "source": "Dosya Haber"
+    }
+   ]
+  },
+  "카카오": {
+   "q": "카카오",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+     "url": "https://www.yna.co.kr/view/AKR20261228037900017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "카카오T 텃밭 흔드는 티머니GO·셔클…강남 심야 자율주행택시 '3파전'",
+     "url": "https://v.daum.net/v/KO1fb7tWdM",
+     "source": "Daum"
+    },
+    {
+     "title": "티머니모빌리티, 티머니GO서 서울 자율주행택시 호출 서비스 개시",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612281146597809204ead0791_12",
+     "source": "로이슈"
+    }
+   ]
+  },
+  "화사": {
+   "q": "화사",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+     "url": "https://www.mk.co.kr/news/hot-issues/12244593",
+     "source": "매일경제"
+    },
+    {
+     "title": "화사 공연료 4억원설…젠슨 황이 좋아하는 가수 부른 대만 기업",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02574806645683112",
+     "source": "마켓인"
+    }
+   ]
+  },
+  "에이티즈": {
+   "q": "에이티즈",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228080400005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "인천 투어 앞둔 에이티즈, 악플 전쟁 돌입...소속사 \"악성게시물·루머에 선처 없다\"",
+     "url": "https://www.kyeonggi.com/article/20261228580524",
+     "source": "경기일보"
+    },
+    {
+     "title": "“에이티즈 산, 연인과 성탄절 식사” 의혹에…소속사 “법적 대응”",
+     "url": "https://www.koreadaily.com/article/20261228061611457",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "서울 이랜드 fc": {
+   "q": "서울 이랜드 fc",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Mon, 28 Dec 2026 05:40:00 -0800",
+   "news": [
+    {
+     "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
+     "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
+     "source": "조선일보"
+    },
+    {
+     "title": "K리그2 서울이랜드, 측면 수비수 김주성 영입",
+     "url": "https://www.newsis.com/view/NISX20261228_0003926662",
+     "source": "뉴시스"
+    },
+    {
+     "title": "서울 이랜드, ‘공격형 풀백’ 김주성 영입 “목표는 오직 승격뿐”",
+     "url": "https://www.sportsworldi.com/newsView/20261228511765",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  "서울 경전철 서부선": {
+   "q": "서울 경전철 서부선",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 05:30:00 -0800",
+   "news": [
+    {
+     "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
+     "url": "https://www.khan.co.kr/article/202612281828001",
+     "source": "경향신문"
+    },
+    {
+     "title": "서울 서부선 민간사업자 모집 재공고에도 유찰…\"재정사업 전환\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228155800004",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "서울 서부선 민자사업 끝내 무산…재정사업으로 전환 추진",
+     "url": "https://www.sedaily.com/article/20131854",
+     "source": "서울경제"
+    }
+   ]
+  }
+ },
+ "updated": "2026-12-29 05:22"
+}
