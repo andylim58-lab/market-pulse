@@ -427,7 +427,232 @@
      "source": "경향신문"
     }
    ]
+  },
+  "이상순": {
+   "q": "이상순",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 02:40:00 -0800",
+   "news": [
+    {
+     "title": "이상순, 미주신경 기능 저하 후유증 고백 “아직 괜찮지 않아”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "“기절 직전까지 갔다”는 이상순, 여전히 걱정되는 건강 상태…“라디오 말고는 침대에 누워 있어”",
+     "url": "https://www.sedaily.com/article/20131546",
+     "source": "서울경제"
+    },
+    {
+     "title": "'이효리♥' 이상순, 미주신경기능저하 투병 후 안타까운 근황 \"아무것도 못하고 누워있어\"",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI2GKNTFGUZGIOBQGY4DCOJYGE/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "원주 db 대 수원 kt": {
+   "q": "원주 db 대 수원 kt",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Mon, 28 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228125700009",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[단독] 한학자 ‘15억 판검사 로비’ 개입 정황…진술서에 \"긴밀한 자금 지원\"",
+     "url": "https://news.jtbc.co.kr/article/NB12334719",
+     "source": "JTBC"
+    },
+    {
+     "title": "'정교유착' 한학자 2심 징역 2년 4개월로 가중‥\"법질서 무시 의구심\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003006_36918.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "여운국": {
+   "q": "여운국",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 28 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "title": "검찰총장 후보에 이정현·박철우·여운국·성창익‥검사 2명·판사 출신 2명",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10003663_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "李정부 첫 공소청 수장 후보군 추천",
+     "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0900&key=20261229.22004009266",
+     "source": "국제신문"
+    },
+    {
+     "title": "이재명 정부 초대 공소청장 후보 4명 압축…검사·판사 출신 각 2명",
+     "url": "https://www.kyeonggi.com/article/20261228580511",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "편의점": {
+   "q": "편의점",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 28 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[단독] 고객정보 털려 128억 과징금 맞았는데…GS25, 이번엔 점주 정보 샜다",
+     "url": "https://www.mk.co.kr/news/business/12244213",
+     "source": "매일경제"
+    },
+    {
+     "title": "BGF리테일, 점포 관리 앱 'CU스쿨' 개인정보유출…점주·근무자 4만8469명",
+     "url": "https://www.etnews.com/20261228000203",
+     "source": "전자신문"
+    }
+   ]
+  },
+  "준장": {
+   "q": "준장",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 28 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+     "source": "OBS경인TV"
+    },
+    {
+     "title": "육군 장성 진급 인사 앞두고 준장 심사위원 '육사 2·비육사 3' 편성…ROTC 배출 확대 주목",
+     "url": "https://rotcnews.co.kr/View.aspx?No=4376038",
+     "source": "ROTC뉴스"
+    }
+   ]
+  },
+  "노종면": {
+   "q": "노종면",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "민주, 李 대선 마차 위해 '판사 손발 묶기'까지 거론 … 野 \"내란예비음모죄 자백한 것\"",
+     "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850365.html",
+     "source": "뉴데일리"
+    }
+   ]
+  },
+  "장동혁": {
+   "q": "장동혁",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 28 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "정점식 \"대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"‥단합 강조",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10003686_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "4박 5일 도보투쟁 마친 장동혁 \"커다란 들불 만들 때\"",
+     "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "여 ‘쓴소리 경청’·야 ‘장외 집회’…조희대 탄핵 총력 여론전",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749751",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "이스라엘": {
+   "q": "이스라엘",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 28 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "이스라엘 3주째 새정부 반대 토요시위…폭력 사태 속 100명 체포",
+     "url": "https://www.yna.co.kr/view/AKR20261227064600099",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "시위대 향해 물대포 쏘는 이스라엘 보안군",
+     "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261227_0002331886&provider_id=&cID=&type=photoMain&catg=&idx=4",
+     "source": "뉴시스"
+    },
+    {
+     "title": "이스라엘 총리, 폭력 시위에 강경 대응 예고…레바논 헤즈볼라 시위 일시 중단",
+     "url": "https://www.voakorea.com/a/8240553.html",
+     "source": "VOA 한국어 홈페이지"
+    }
+   ]
+  },
+  "강남구": {
+   "q": "강남구",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Mon, 28 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+     "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+     "url": "https://story.pay.naver.com/content/4272",
+     "source": "네이버페이 머니스토리"
+    },
+    {
+     "title": "“늙지도 젊지도 않고 어중간하면 좀”…15~20년 서울 아파트값 6주 연속 뚝",
+     "url": "https://www.mk.co.kr/news/economy/12244138",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "파라타항공": {
+   "q": "파라타항공",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+     "url": "https://www.fnnews.com/news/202612271259243664",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+     "url": "https://www.viva100.com/article/20261227500472",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "미국·중국 노선 넓히는 파라타항공…운항 신뢰성 A+ 획득",
+     "url": "https://www.econovill.com/news/articleView.html?idxno=762329",
+     "source": "ER 이코노믹리뷰"
+    }
+   ]
   }
  },
- "updated": "2026-12-28 09:20"
+ "updated": "2026-12-28 21:32"
 }
