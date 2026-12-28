@@ -17,7 +17,7 @@
    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
    "published": "2026-12-27T12:00:00+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -46,7 +46,7 @@
    "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
    "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
    "published": "2026-12-27T15:01:03+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below": {
@@ -55,7 +55,7 @@
    "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
    "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
    "published": "2026-12-26T17:01:03+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "XRP"
    ]
@@ -116,7 +116,7 @@
    "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
    "summary": "December 24 was the day that turned the whole week for the financial vehicles.",
    "published": "2026-12-27T12:58:30+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC",
     "ETH"
@@ -128,7 +128,7 @@
    "url": "https://cryptopotato.com/second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high/",
    "summary": "Although the new figure is not as low as the June bottom, it's just inches above it.",
    "published": "2026-12-27T11:21:22+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -173,7 +173,7 @@
    "url": "https://cryptopotato.com/is-china-coming-for-the-entire-bitcoin-mining-supply-chain/",
    "summary": "Five years after Beijing's first sweeping crackdown, the country still hosts an estimated 110 EH/s of Bitcoin hash rate.",
    "published": "2026-12-26T22:39:35+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -251,7 +251,7 @@
    "url": "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/",
    "summary": "DOT, ZRO, and MON are among the poorest performers today.",
    "published": "2026-12-26T11:09:14+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -375,9 +375,96 @@
    "published": "2026-12-27T05:05:29+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
+   "published": "2026-12-27T18:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game": {
+   "source": "Decrypt",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn't.",
+   "published": "2026-12-27T18:01:03+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": {
+   "source": "The Block",
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+   "published": "2026-12-27T21:20:35+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874": {
+   "source": "The Block",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
+   "published": "2026-12-27T18:59:19+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/": {
+   "source": "CryptoPotato",
+   "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+   "url": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
+   "summary": "None of the six 21Shares funds has ever held more than $10.5 million, the issuer's daily data shows.",
+   "published": "2026-12-27T22:41:05+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/": {
+   "source": "CryptoPotato",
+   "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
+   "url": "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/",
+   "summary": "The letter sent sets no rules or deadlines, but it blames fast-improving AI rather than quantum hardware. Crypto projects were quick to say they are ready.",
+   "published": "2026-12-27T20:36:24+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/": {
+   "source": "CryptoPotato",
+   "title": "A Sudden Death, a Billion-Dollar Fortune, and a Family Feud: The Ondo Story",
+   "url": "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/",
+   "summary": "The price drop seen in the project's native token is among the least of the worries.",
+   "published": "2026-12-27T18:44:56+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/": {
+   "source": "CryptoPotato",
+   "title": "How Trump’s Crypto Venture Sent $366 Million to Family-Linked Wallets: Report",
+   "url": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/",
+   "summary": "A recent investigation uncovered hundreds of millions of dollars in crypto transfers linked to President Trump and his son.",
+   "published": "2026-12-27T16:50:29+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 중국에 대한 인공지능(AI) 반도체 수출을 제한하는 법안에 서명하지 않겠다고 밝혔다. 다만 대통령 거부권을 행사하지 않고 법안이 발효되도록 허용할 방침이다. 탈중앙화 파생상품 거래소 하이퍼리퀴드에서 거래되는 SK하이닉스 무기한 선물 가격은 상승했다. 트럼프 대통령이 반도체 수출 규제에 부정적인 입장을 밝히면서 실제 규제 시행 과정에서 완화 또는 유예 가능성이 주목받고 있다. 트럼프 [...]",
+   "published": "2026-12-27T22:57:32+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-28 01:41",
+ "updated": "2026-12-28 09:20",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 01:41",
+ "updated": "2026-12-28 09:20",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,84 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "블록미디어",
+   "title": "트럼프, “반도체 수출제한법 서명 않겠다” …SK하이닉스 무기한 선물가격 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1184039?utm_source=general&utm_medium=rss",
+   "published": "2026-12-27T22:57:32+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "21Shares and ProShares to Close Eight US Crypto ETFs, Most Under $2 Million",
+   "url": "https://cryptopotato.com/21shares-and-proshares-to-close-eight-us-crypto-etfs-most-under-2-million/",
+   "published": "2026-12-27T22:41:05+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+   "published": "2026-12-27T21:20:35+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Why Are Top House Lawmakers Rushing Wall Street and Crypto Toward Post-Quantum Security?",
+   "url": "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/",
+   "published": "2026-12-27T20:36:24+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "The Block",
+   "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+   "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+   "published": "2026-12-27T18:59:19+00:00",
+   "coins": [
+    "BTC",
+    "ETH",
+    "ZEC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "A Sudden Death, a Billion-Dollar Fortune, and a Family Feud: The Ondo Story",
+   "url": "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/",
+   "published": "2026-12-27T18:44:56+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in Gaming 2026: AI Changes the Game",
+   "url": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+   "published": "2026-12-27T18:01:03+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "The $10B question: Where is crypto safe after 2026?",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-27T18:00:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "How Trump’s Crypto Venture Sent $366 Million to Family-Linked Wallets: Report",
+   "url": "https://cryptopotato.com/how-trumps-crypto-venture-sent-366-million-to-family-linked-wallets-report/",
+   "published": "2026-12-27T16:50:29+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "CryptoPotato",
    "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
@@ -25,7 +103,7 @@
    "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
    "published": "2026-12-27T15:01:03+00:00",
    "coins": [],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -46,7 +124,7 @@
     "BTC",
     "ETH"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "Cointelegraph",
@@ -56,7 +134,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -66,7 +144,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "블록미디어",
@@ -196,7 +274,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "The Block",
@@ -261,7 +339,7 @@
    "coins": [
     "XRP"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -299,53 +377,6 @@
    "coins": [
     "BTC",
     "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin’s Quantum-Exposed Supply Hits Record Low: But There’s a Catch",
-   "url": "https://cryptopotato.com/bitcoins-quantum-exposed-supply-hits-record-low-but-theres-a-catch/",
-   "published": "2026-12-26T12:45:10+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-26T12:00:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch",
-   "url": "https://cryptopotato.com/cc-defies-altcoin-correction-while-bitcoin-slides-to-49k-weekend-watch/",
-   "published": "2026-12-26T11:09:14+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Pi Network Launches 20 Million PI Rewards Initiative: Here’s How Pioneers Can Earn Free Tokens",
-   "url": "https://cryptopotato.com/pi-network-launches-20-million-pi-rewards-initiative-heres-how-pioneers-can-earn-free-tokens/",
-   "published": "2026-12-26T09:13:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Why Is Ripple’s Long-Time Partner SBI Opening Its Yen Stablecoin on Ethereum?",
-   "url": "https://cryptopotato.com/why-is-ripples-long-time-partner-sbi-opening-its-yen-stablecoin-on-ethereum/",
-   "published": "2026-12-26T07:25:08+00:00",
-   "coins": [
-    "ETH",
-    "XRP"
    ],
    "coverage": 0
   }

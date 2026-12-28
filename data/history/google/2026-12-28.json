@@ -213,7 +213,221 @@
      "source": "Open Magazine"
     }
    ]
+  },
+  "유학생": {
+   "q": "유학생",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 27 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
+     "url": "https://www.hankyung.com/article/2026122741691",
+     "source": "한국경제"
+    },
+    {
+     "title": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
+     "url": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
+     "source": "글로벌 비즈 뉴스"
+    },
+    {
+     "title": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
+     "url": "https://biz.heraldcorp.com/article/10978441",
+     "source": "헤럴드경제"
+    }
+   ]
+  },
+  "대구날씨": {
+   "q": "대구날씨",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 27 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "수도권에 최고 7cm 눈 쌓여‥서울시 비상근무 돌입",
+     "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003429_37004.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "월요일 출근길 '빙판' 조심…오늘 오후부터 중부 중심 눈",
+     "url": "https://www.yna.co.kr/view/AKR20261227026700530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이틀째 '최강 한파'…오후부터 중부지방도 눈",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911129",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  "권상우": {
+   "q": "권상우",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 27 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
+     "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "권상우♥손태영, 430억 추산 성수동 부지에 유기견 입양 행사…대관료 0원",
+     "url": "https://www.sportsseoul.com/news/read/1659011",
+     "source": "스포츠서울"
+    },
+    {
+     "title": "권상우, 430억 성수동 건물 직접 공개..\"80억 세차장→팝업 빌딩 탈바꿈\" [핫피플]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GU2DEYLEGJQWIMBWGJTGIZJSGA/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "주민등록증": {
+   "q": "주민등록증",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 27 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "유효기간 없는 '평생 신분증'…도용·위조 막을 근본 해법은 [주민등록증도 유효기간 생기나]",
+     "url": "https://www.fnnews.com/news/202612270200071488",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "타인 신분증으로 진료·경찰 조사까지… 신원인증 개선 시급",
+     "url": "https://www.fnnews.com/news/202612271827365315",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "[단독] 정부, 실물 주민등록증 유효기간 도입 검토…단계별 추진전략 마련 [주민등록증도 유효기간 생기나]",
+     "url": "https://www.fnnews.com/news/202612270119032864",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "도로시 갓 데스": {
+   "q": "도로시 갓 데스",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 27 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "title": "승리의 여신: 니케, 2027년 신년 업데이트 내용 발표",
+     "url": "https://www.thisisgame.com/articles/434782",
+     "source": "디스이즈게임"
+    },
+    {
+     "title": "니케, 27일 신년 방송 연다…새해 첫날 글로벌 일매출 313% 뛴 흥행 공식 이어갈까",
+     "url": "https://www.wikitree.co.kr/articles/1186706",
+     "source": "위키트리"
+    },
+    {
+     "title": "'승리의 여신: 니케' 홍련: 신살·라푼젤: 생츄어리, 특별한 겨울 패션으로 새해 방송 진행 확정",
+     "url": "https://gall.dcinside.com/board/view/?id=gamechosun&no=3739",
+     "source": "갤러리"
+    }
+   ]
+  },
+  "전현무": {
+   "q": "전현무",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 27 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "title": "전현무 \"대상 주기 싫으면 말하지\"…KBS 연예대상 소감에 갑론을박",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/27/LYPWAH5FTJCPPEFXRUMNU4QZPE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘대상 후보’ 전현무, 이영표 엿 선물에 “도대체 뭐하는 짓인지” [2026 KBS 연예대상]",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12243412",
+     "source": "매일경제"
+    },
+    {
+     "title": "[ET포토] 정지선, '스모키한 눈가'",
+     "url": "https://www.etnews.com/20261227000159",
+     "source": "전자신문"
+    }
+   ]
+  },
+  "치프스 대 포티나이너스": {
+   "q": "치프스 대 포티나이너스",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 27 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "title": "NFL Week 16 live scores and updates: Chiefs in control vs. 49ers, Raiders finally win at home - The Athletic",
+     "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "San Francisco 49ers kicker Eddy Piñeiro’s 41-yard FG trims Kansas City Chiefs’ lead to 13-9 in fourth quarter",
+     "url": "https://www.nfl.com/videos/eddy-pineiro-s-41-yard-fg-trims-chiefs-lead-to-13-9-in-fourth-quarter",
+     "source": "NFL.com"
+    },
+    {
+     "title": "49ers, Chiefs head to halftime tied 6-6",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-head-to-halftime-tied-6-6",
+     "source": "NBC Sports"
+    }
+   ]
+  },
+  "klasemen crystal palace vs arsenal": {
+   "q": "klasemen crystal palace vs arsenal",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sun, 27 Dec 2026 14:30:00 -0800",
+   "news": []
+  },
+  "머니투데이": {
+   "q": "머니투데이",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sun, 27 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
+     "url": "https://www.newsis.com/view/NISX20261227_0003925007",
+     "source": "뉴시스"
+    },
+    {
+     "title": "'불륜 위자료 3000만원' 숙행, 1년 만에 SNS…\"용기 내서 올려\"",
+     "url": "https://www.mt.co.kr/entertainment/2026/12/28/2026122806042231999",
+     "source": "머니투데이"
+    },
+    {
+     "title": "'상간소송 일부 패소' 숙행, 생활고 호소 3개월 만..신곡 발표 \"용기 내\"",
+     "url": "https://www.koreadaily.com/article/20261227031358711",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "캄보디아": {
+   "q": "캄보디아",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sun, 27 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "title": "계절근로자 데리러 간 경주시 공무원, 캄보디아서 '인신매매 혐의' 구금",
+     "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003500_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "[기획] 경주시, 농촌 일손 확보에만 급급했나…계절근로자 도입사업의 사각지대(중)",
+     "url": "https://m.ekn.kr/view.php?key=20261228022298544",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "계절노동자 데리러 갔다가···경주시 공무원, 캄보디아서 인신매매 혐의로 구금",
+     "url": "https://www.khan.co.kr/article/202612271611001",
+     "source": "경향신문"
+    }
+   ]
   }
  },
- "updated": "2026-12-28 01:40"
+ "updated": "2026-12-28 09:20"
 }
