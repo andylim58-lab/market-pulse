@@ -229,7 +229,237 @@
      "source": "서울경제"
     }
    ]
+  },
+  "충남교육청": {
+   "q": "충남교육청",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "충남 직업계고 학생 36명, 해외 취업 성공…3년 연속 취업률 상승 - 보도자료 | 기사",
+     "url": "https://news.tf.co.kr/read/releasecopy/2406424.htm",
+     "source": "더팩트"
+    },
+    {
+     "title": "대전시교육청, 사람을 키우는 교육으로 세계 진출 이끌어",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3460099",
+     "source": "천지일보"
+    },
+    {
+     "title": "충남교육청, 해외 취업 역량 강화 ‘호주 취업 도전 캠프’ 운영",
+     "url": "https://www.newsfire.co.kr/news/articleView.html?idxno=2047401",
+     "source": "뉴스파이어"
+    }
+   ]
+  },
+  "손범수": {
+   "q": "손범수",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "손범수, 오늘 부친상 비보…진양혜 시부상",
+     "url": "https://www.mk.co.kr/news/hot-issues/12244569",
+     "source": "매일경제"
+    },
+    {
+     "title": "손범수, 부친상…예비역 공군 준장 손호인 씨 별세",
+     "url": "https://www.newsis.com/view/NISX20261229_0003926765",
+     "source": "뉴시스"
+    },
+    {
+     "title": "손범수, 부친상…예비역 공군 준장 부친 향년 95세",
+     "url": "https://www.sportsseoul.com/news/read/1659253",
+     "source": "스포츠서울"
+    }
+   ]
+  },
+  "셀트리온": {
+   "q": "셀트리온",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
+     "url": "https://www.yna.co.kr/view/AKR20261229041600017",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "셀트리온, 자가면역질환 신약 한미 임상 1상 신청…올해 신약 5종 임상 절차 착수",
+     "url": "https://www.sedaily.com/article/20132000",
+     "source": "서울경제"
+    },
+    {
+     "title": "셀트리온, 자가면역질환 치료제 韓·美 임상 1상 신청",
+     "url": "https://biz.chosun.com/science-chosun/bio/2026/12/29/DFPUJNQVCBFRBFB3JFGM5Z6UHM/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "포스텍": {
+   "q": "포스텍",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
+     "url": "https://www.donga.com/news/It/article/all/20261227/135270983/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "김성근 POSTECH(포항공과대학교) 총장 “과학기술 인재양성 체계, 특성화대학으로 넓혀야… ‘다름과 일깨움’ 가치 선도”[파워인터뷰]",
+     "url": "https://news.unn.net/news/articleView.html?idxno=603084",
+     "source": "한국대학신문"
+    },
+    {
+     "title": "[송년특집]2027년, 포항공대 제2건학(POSTECH 2.0) 프로젝트 본격화",
+     "url": "https://www.ynenews.kr/news/articleView.html?idxno=87388",
+     "source": "영남경제"
+    }
+   ]
+  },
+  "투자 전략": {
+   "q": "투자 전략",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Mon, 28 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "[26년 12월 29일(화)] 방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다 - 비티의 오늘 주요 뉴스 요약",
+     "url": "https://contents.premium.naver.com/btnote/btpick/contents/261228205738962le",
+     "source": "네이버 프리미엄콘텐츠"
+    },
+    {
+     "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+     "url": "https://www.fnnews.com/news/202612290817361787",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "팔당대교": {
+   "q": "팔당대교",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "'팔당창우대교' 개통…팔당대교~와부 5.1㎞ 만성 정체 해소 기대",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=855964",
+     "source": "제민일보"
+    },
+    {
+     "title": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+     "url": "https://www.yna.co.kr/view/AKR20261228135900062",
+     "source": "연합뉴스"
+    }
+   ]
+  },
+  "서울시교육청": {
+   "q": "서울시교육청",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "[신년인터뷰] ① 정근식 서울교육감 \"수능 서논술평가 바람직…내신도 병행\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226043400530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[2027 경북교육 신년 구상] AI 시대, 교육의 중심은 사람…경북교육 대전환 본격 시동",
+     "url": "https://www.ekn.kr/web/view.php?key=20261229022209038",
+     "source": "에너지경제신문"
+    },
+    {
+     "title": "[신년인터뷰] ④ 강은희 대구교육감 \"마음교육 452개 학교 전 학년으로 확대\"",
+     "url": "https://stock.mk.co.kr/news/view/1224649",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  "추미애": {
+   "q": "추미애",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Mon, 28 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "title": "경기도체육상 대상에 '올림픽 2관왕' 쇼트트랙 김길리",
+     "url": "https://www.yna.co.kr/view/AKR20261228143800061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "23연패·5연패 금자탑 세운 경기체육…‘2026 경기도체육상 시상식’ 성황",
+     "url": "https://www.kyeonggi.com/article/20261228580445",
+     "source": "경기일보"
+    },
+    {
+     "title": "16년 만의 전국체전 안방 개최 앞둔 경기도…포상금 늘리고 돔구장 유치 총력",
+     "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261228010011133",
+     "source": "아시아투데이"
+    }
+   ]
+  },
+  "재산세": {
+   "q": "재산세",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Mon, 28 Dec 2026 16:40:00 -0800",
+   "news": [
+    {
+     "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+     "url": "https://www.yna.co.kr/view/AKR20261228058300060",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+     "source": "주간한국"
+    },
+    {
+     "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+     "url": "https://www.sedaily.com/article/20131452",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "방학": {
+   "q": "방학",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Mon, 28 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "강남미래교육센터, AI·천문·로봇 겨울방학 특강 놓치지 마세요",
+     "url": "https://www.yna.co.kr/view/RPR20261228000200353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "강남미래교육센터, 로봇·천문·AI 방학특강 수강생 모집",
+     "url": "https://stock.mk.co.kr/news/view/1223981",
+     "source": "매일경제 마켓"
+    },
+    {
+     "title": "광명시, 겨울방학 초·중학생 디지털·메이킹 특강 운영",
+     "url": "https://www.pressian.com/pages/articles/2026122815510244824",
+     "source": "프레시안"
+    }
+   ]
   }
  },
- "updated": "2026-12-29 05:22"
+ "updated": "2026-12-29 12:16"
 }
