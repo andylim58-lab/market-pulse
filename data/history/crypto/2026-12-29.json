@@ -514,7 +514,7 @@
    "url": "https://cryptopotato.com/why-are-top-house-lawmakers-rushing-wall-street-and-crypto-toward-post-quantum-security/",
    "summary": "The letter sent sets no rules or deadlines, but it blames fast-improving AI rather than quantum hardware. Crypto projects were quick to say they are ready.",
    "published": "2026-12-27T20:36:24+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cryptopotato.com/a-sudden-death-a-billion-dollar-fortune-and-a-family-feud-the-ondo-story/": {
@@ -564,7 +564,7 @@
    "url": "https://cryptopotato.com/second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high/",
    "summary": "Although the new figure is not as low as the June bottom, it's just inches above it.",
    "published": "2026-12-27T11:21:22+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -597,7 +597,7 @@
    "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
    "summary": "▶ Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on B",
    "published": "2026-12-28T17:30:23+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -924,9 +924,257 @@
     "BTC",
     "XRP"
    ]
+  },
+  "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+   "published": "2026-12-29T11:00:20+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto’s biggest market winners and losers of 2026",
+   "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+   "published": "2026-12-29T11:00:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "HYPE",
+    "XRP",
+    "ZEC"
+   ]
+  },
+  "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+   "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%.",
+   "published": "2026-12-29T10:35:56+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Lido plans January governance vote for post-quantum staking transition",
+   "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
+   "published": "2026-12-29T09:42:18+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+   "published": "2026-12-29T08:29:09+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
+   "published": "2026-12-29T04:57:30+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964": {
+   "source": "The Block",
+   "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+   "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+   "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
+   "published": "2026-12-29T09:17:57+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955": {
+   "source": "The Block",
+   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+   "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
+   "published": "2026-12-29T08:12:31+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944": {
+   "source": "The Block",
+   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+   "summary": "The law criminalizes illegal mining and unregistered mining infrastructure operations, with prison terms for aggravated offenses.",
+   "published": "2026-12-29T04:36:52+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/ripple-national-trust-bank-listed-as-active-by-us-banking-regulator/": {
+   "source": "CryptoPotato",
+   "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator",
+   "url": "https://cryptopotato.com/ripple-national-trust-bank-listed-as-active-by-us-banking-regulator/",
+   "summary": "An OCC listing confirms Ripple's national trust bank is active, but direct access to Federal Reserve payment services remains unconfirmed.",
+   "published": "2026-12-29T10:49:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
+   "url": "https://cryptopotato.com/vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch/",
+   "summary": "VVV, in fact, saw a new all-time high today.",
+   "published": "2026-12-29T09:09:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high/": {
+   "source": "CryptoPotato",
+   "title": "What Sell Signal? VVV Defies Bearish Warning With New All-Time High",
+   "url": "https://cryptopotato.com/what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high/",
+   "summary": "There was a daily sell signal flagged a few days ago, but it didn't really materialize.",
+   "published": "2026-12-29T07:58:52+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Gained 6%, but These Warning Signs Suggest a Bull Trap",
+   "url": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
+   "summary": "There's also a wild card lurking that could spell trouble for all financial markets.",
+   "published": "2026-12-29T06:59:18+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/": {
+   "source": "CryptoPotato",
+   "title": "Why This XRPL Validator Is Facing Calls for an Ethics Review",
+   "url": "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/",
+   "summary": "An audit cited in the proposal found recurring funder wallets linked to sniper activity across 73 of 100 token launches.",
+   "published": "2026-12-29T05:05:42+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184535?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "평단가보다 35% 낮은데…’네버 셀’ 스트래티지, 비트코인 대신 우선주 샀다",
+   "url": "https://www.blockmedia.co.kr/archives/1184535?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 스트래티지(Strategy)가 평균 매입단가보다 35%가량 낮아진 가격에서 8주 연속 이어온 비트코인 매수 행진을 멈추고 새로 조달한 자금 대부분을 우선주 재매입에 사용했다. ‘네버 셀’ 기조를 바탕으로 비트코인 가격 하락을 축적 기회로 삼아온 기존 전략과 달리 당장의 배당 부담을 줄이는 데 우선순위를 둔 모습이다. 28일(현지시각) 미국 증권거래위원회(SEC)에 제출된 공시에 따르면 스트래티지는 이달 21일부터 27일까지 비트코인(BTC)을 [...]",
+   "published": "2026-12-29T11:30:26+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184489?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "50조원 몰렸던 비트코인 ETF, 올해 10조원 빠졌다…출시 후 첫 연간 순유출",
+   "url": "https://www.blockmedia.co.kr/archives/1184489?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인 현물 상장지수펀드(ETF)가 2024년 출시 이후 처음으로 연간 순유출을 기록할 전망이다.비트코인 가격 조정과 거시경제 불확실성이 겹치면서 기관 투자심리가 크게 위축된 영향으로 풀이된다. 28일(현지시각) ETF 데이터 분석 플랫폼 파사이드 인베스터스(Farside Investors)에 따르면 지난 24일까지 미국 비트코인 현물 ETF의 올해 누적 순유출액은 약 74억4870만달러(약 9조9600억원)였다. 비트코인 현물 ETF가 출시 이후 연간 기준으로 순유출을 [...]",
+   "published": "2026-12-29T10:30:41+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184677?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 배당락 변수에도 코스피 1.93% 반등⋯비트코인 4만8000달러 회복",
+   "url": "https://www.blockmedia.co.kr/archives/1184677?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 29일 코스피는 배당락일에도 개인 매수세에 힘입어 1.93% 상승하며 5200선을 회복했다. 비트코인(BTC)은 4만8000달러 후반에서 거래됐고, 미국 비트코인 현물 상장지수펀드(ETF)에는 1억4780만달러(약 1966억원)가 순유입됐다. 국내에서는 공정거래위원회가 디지털자산 시장의 유동성 공급자(LP) 제도 도입을 추진한다고 밝혔다. 대형 거래소로의 투자자 쏠림을 완화하고 신규 상장 자산의 가격 급등락을 줄이겠다는 취지다. 금융위원회는 내년 1월부터 금융회사의 블록체인 활용을 위한 망분리 규제 [...]",
+   "published": "2026-12-29T09:02:33+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "서틱, 블록체인 78개 양자내성 전환 현황 공개⋯상장심사도 달라진다",
+   "url": "https://www.blockmedia.co.kr/archives/1184577?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 양자컴퓨터와 인공지능(AI) 기술 발전에 따른 기존 암호체계의 보안 위협이 부각되면서 주요 블록체인 프로젝트의 양자내성암호(PQC) 전환 움직임이 빨라지고 있다. 프로젝트별 암호체계 전환 현황을 비교할 수 있는 지표까지 등장한 가운데 국내 금융당국도 가상자산 상장심사에 양자 위협 대응 역량을 반영하기로 하면서 관련 기술 확보의 중요성이 더욱 커질 전망이다. 29일 업계에 따르면 블록체인 보안업체 서틱(CertiK)은 주요 [...]",
+   "published": "2026-12-29T08:30:50+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184607?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
+   "url": "https://www.blockmedia.co.kr/archives/1184607?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이더리움(ETH)이 양자내성 암호체계 전환 과정에서 발생할 수 있는 네트워크 성능 저하 문제를 해결하기 위한 대규모 실증 시험에 돌입했다. 28일(현지시각) 사회연결망서비스 엑스(X)에서 ‘테런스(Terence)’라는 아이디로 활동 중인 이더리움 재단 연구원은 양자내성 합의체계 검증을 위한 개발자 테스트넷 ‘orb-devnet-1’이 가동됐다고 밝혔다. 이번 테스트넷에는 8종의 합의계층 클라이언트와 51개 노드, 4만5216개의 검증자가 참여한다. 모의 스테이킹 규모는 2280만ETH에 달한다. [...]",
+   "published": "2026-12-29T08:00:17+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184638?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
+   "url": "https://www.blockmedia.co.kr/archives/1184638?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인 현물 상장지수펀드(ETF)에 3거래일 연속 자금이 유입됐다. 블랙록과 피델리티 등 대형 운용사 상품이 매수세를 주도하면서 연말 기관 투자심리가 일부 회복되는 모습이다. 반면 이더리움 현물 ETF에서는 자금이 빠져나가 주요 디지털자산 간 수급 차별화가 나타났다. 28일(현지시각) 소소밸류에 따르면 지난 24시간 동안 미국 비트코인 현물 ETF 시장에 약 1억4780만달러(약 1967억원)가 순유입됐다. 직전 거래일인 24일에도 [...]",
+   "published": "2026-12-29T07:48:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
+   "url": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 2026년 디지털자산 시장은 입법 지연과 대형 보안 사고, 가격 하락이 겹치며 글자 그대로 다사다난한 한해를 보냈다. 국내에서는 업권의 틀을 짤 디지털자산법이 거래소 대주주 지분 제한과 원화 스테이블코인 발행 주체 논란에 막혀 해를 넘기게 됐다. 여기에 빗썸의 비트코인 오지급 사고와 바이낸스의 역대 최대 규모 해킹, 공정위의 네이버파이낸셜과 두나무 합병 심사 지연, 인공지능(AI)·양자컴퓨팅발 보안 [...]",
+   "published": "2026-12-29T07:20:47+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
+   "url": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 탈중앙화금융(DeFi·디파이) 대출 프로토콜 에이브(AAVE)가 지난 4월 발생한 켈프다오(Kelp DAO) 해킹 사태로 인한 부실채권을 해소하기 위해 최대 3만9639개의 이더리움(ETH)을 투입한다. 외신 더블록에 따르면 에이브 다오(DAO)는 디파이 업계 공동 피해 복구 협의체인 ‘디파이 유나이티드(DeFi United)’에 이 같은 규모의 이더리움을 출연하는 안건을 찬성률 99.18%로 통과시켰다. 에이브 다오는 다른 참여 기관들의 출연금을 더해 이더리움 기반 에이브 [...]",
+   "published": "2026-12-29T07:00:55+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184621?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 개인 매수세에 5200선 회복…삼전·닉스 반등",
+   "url": "https://www.blockmedia.co.kr/archives/1184621?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 개인의 저가 매수세에 힘입어 하루 만에 5200선을 회복했다. 미국의 대중국 반도체 수출 규제 강화 우려에도 삼성전자와 SK하이닉스가 동반 반등했다. 코스닥은 바이오와 이차전지주 강세에 3% 넘게 급등했다. 29일 한국거래소에 따르면 코스피는 전 거래일보다 99.35포인트(1.93%) 오른 5238.44에 거래를 마쳤다. 지수는 전 거래일보다 42.09포인트(0.82%) 오른 5181.18에 출발해 장중 5239.77까지 상승했다. 투자자별로는 개인이 5248억원어치를 순매수하며 [...]",
+   "published": "2026-12-29T06:38:25+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184561?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움 스테이킹, 5월 이후 최대 이탈…한 달 새 24만개 ‘증발’",
+   "url": "https://www.blockmedia.co.kr/archives/1184561?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 이더리움(ETH) 스테이킹 물량이 5월 이후 가장 큰 폭으로 감소했다. 다만 스테이킹에서 빠져나온 물량이 거래소로 유입된 흔적은 아직 확인되지 않았다. 시장에서는 일시적인 물량 조정인지 장기적인 자금 이탈의 시작인지 지켜볼 필요가 있다는 분석이 나온다. 크립토퀀트 인증 기고가 가아(Gaah)는 28일(현지시각) 공개한 분석에서 “지난 27일 기준 최근 30일간 스테이킹된 이더리움 물량이 약 24만4000 ETH 순감소했다”고 밝혔다. [...]",
+   "published": "2026-12-29T06:30:08+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
   }
  },
- "updated": "2026-12-29 12:17",
+ "updated": "2026-12-29 20:44",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
