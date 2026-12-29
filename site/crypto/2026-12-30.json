@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30 06:30",
+ "market_note": "전체 코인 시가총액은 약 1.75조 달러(24시간 -0.3%), 비트코인은 약 4만 8,166달러(24시간 -0.8%)예요. 공포·탐욕 지수는 12(극도의 공포), 비트코인 점유율은 55.2%입니다(2026-12-30 02:35 기준).",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "금은 2013년 이후 최악의 해, 비트코인은 2년 연속 연간 하락을 앞두고 현물 ETF도 첫 순유출 해를 맞아요",
+   "title_en": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "summary": [
+    "올해 금이 2013년 이후 가장 나쁜 연간 성적을 낼 전망이고, 비트코인도 2년 연속 연간 손실을 앞두고 있다고 코인텔레그래프가 전했어요.",
+    "금은 중앙은행 매수와 ETF 자금 유입이 낙폭을 받쳐 줬지만, 미국 현물 비트코인 ETF는 처음으로 연간 순유출을 기록할 처지예요."
+   ],
+   "why": "안전자산과 비트코인이 함께 약했다는 점은 기관 자금의 방향이 바뀌었다는 신호일 수 있어서, 연말·연초 투자 콘텐츠에서는 ETF 자금 흐름을 핵심 지표로 다루는 편이 좋아요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+   "published": "2026-12-29T04:17:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "비트코인 반등에도 투자자 자금 이탈은 '기록적' 속도로 이어지고, 실현 시가총액은 6.6% 줄었어요",
+   "title_en": "Bitcoin capital outflows hit 'record' pace as realized cap falls 6.6%",
+   "summary": [
+    "비트코인은 12월 저점인 4만 800달러에서 25% 반등했지만, 투자자들은 이전보다 낮은 가격에 코인을 넘기며 손실을 확정하고 있다고 코인텔레그래프가 전했어요.",
+    "실현 시가총액이 6.6% 줄었다는 것은 시장에 들어온 자금보다 빠져나간 자금이 많았다는 뜻으로 읽혀요."
+   ],
+   "why": "가격 반등과 자금 유입이 따로 움직이면 반등의 힘이 약할 수 있어서, 시황 안내에서는 가격뿐 아니라 온체인 자금 지표를 함께 보여주는 게 좋아요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+   "published": "2026-12-29T20:00:00+09:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 3,
+   "title_ko": "한국 국정원이 북한의 올해 가상자산 탈취액을 사상 최대인 69.6억 달러로 추정했어요",
+   "title_en": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+   "summary": [
+    "비트코인 매거진은 한국 국가정보원이 올해 북한이 훔친 가상자산이 69억 6,000만 달러로 역대 최대라고 밝혔다고 전했어요.",
+    "국가 단위 해킹 조직의 활동이 거래소와 수탁 서비스의 보안 위험으로 이어진다는 경고예요."
+   ],
+   "why": "거래소·지갑·결제 사업자는 연말 보안 점검과 출금 모니터링 수준을 다시 확인해야 하고, 고객 안내에서도 보안 투자를 신뢰 요소로 내세울 수 있어요.",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+   "published": "2026-12-29T22:00:00+09:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "한국 공정위가 대형 거래소 쏠림을 줄이기 위해 유동성공급자 허용 방안을 밝히고, 금융기관의 블록체인 도입 규제도 완화해요",
+   "title_en": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+   "summary": [
+    "더블록에 따르면 한국 정부는 금융기관이 블록체인을 도입하기 쉽도록 규제 제한을 풀 계획이에요.",
+    "공정거래위원회는 유동성공급자가 대형 거래소 집중도를 낮추도록 허용하는 방안도 추진한다고 밝혔어요."
+   ],
+   "why": "국내 거래소 간 경쟁 구도와 금융권의 블록체인 사업 기회에 직접 영향을 주는 정책이라, 제휴·영업 제안을 준비하는 곳은 세부 시행 시기를 계속 확인해야 해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+   "published": "2026-12-29T17:12:00+09:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 5,
+   "title_ko": "카자흐스탄이 첫 전략 비트코인 채굴 사업을 시작하고 채굴한 비트코인을 국가 가상자산 비축분에 넣어요",
+   "title_en": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
+   "summary": [
+    "비트코인 매거진은 카자흐스탄 부총리가 첫 전략 채굴 사업을 시작했고, 7억 달러 규모로 소개된 국가 가상자산 비축분을 채울 계획이라고 전했어요.",
+    "코인텔레그래프는 비축분의 현재 규모가 명확하지 않다고 짚었어요."
+   ],
+   "why": "국가가 직접 채굴해 비축하는 모델이 늘면 비트코인의 장기 수요 논의가 커질 수 있어서, 디지털 자산 콘텐츠의 국가 단위 도입 사례로 눈여겨볼 만해요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Bitcoin Magazine",
+   "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+   "published": "2026-12-29T22:15:00+09:00",
+   "coverage": 4,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  }
+ ]
+}
