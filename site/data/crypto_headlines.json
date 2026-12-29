@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:44",
+ "updated": "2026-12-30 02:35",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,284 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "Decrypt",
+   "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+   "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+   "published": "2026-12-29T17:30:20+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "스페이스X, 엔비디아 반도체 특혜 논란에도 주가 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1184832?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T17:15:42+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: ETH Active Addresses Just Hit a 2026 Low – Is the Rebound at Risk?",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low-is-the-rebound-at-risk/",
+   "published": "2026-12-29T17:09:12+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming?",
+   "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-hold-its-rising-trendline-or-is-another-leg-lower-coming/",
+   "published": "2026-12-29T16:57:46+00:00",
+   "coins": [
+    "ETH",
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T16:52:31+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "지캐시, 양자내성 기술 ‘히노키’ 공개…11% 상승해 870달러 돌파",
+   "url": "https://www.blockmedia.co.kr/archives/1184815?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T16:43:40+00:00",
+   "coins": [
+    "ZEC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+   "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+   "published": "2026-12-29T16:34:37+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "The Block",
+   "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+   "published": "2026-12-29T16:17:58+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
+   "url": "https://cryptopotato.com/bitcoin-faces-a-major-civil-war-altcoins-could-surge-haseeb-qureshi-warns-of-a-chaotic-2027/",
+   "published": "2026-12-29T16:03:03+00:00",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+   "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T15:00:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
+   "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
+   "published": "2026-12-29T14:30:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Peter Schiff Warns Bitcoin Investors to Prepare for a Drop Below $40K",
+   "url": "https://cryptopotato.com/peter-schiff-warns-bitcoin-investors-to-prepare-for-a-drop-below-40k/",
+   "published": "2026-12-29T14:25:46+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline",
+   "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
+   "published": "2026-12-29T14:15:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+   "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:46:45+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Putin Signs Law Making Illegal Crypto Mining in Russia a Crime, With Prison Terms of Up to Five Years",
+   "url": "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
+   "published": "2026-12-29T13:45:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "푸틴, 코인 원천징수법 서명…테더 부가세 면제",
+   "url": "https://www.blockmedia.co.kr/archives/1184740?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T13:44:52+00:00",
+   "coins": [
+    "USDT"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "메타플래닛, 비트코인 적립 신용카드 사전등록 개시",
+   "url": "https://www.blockmedia.co.kr/archives/1184738?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T13:31:07+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T13:28:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Kazakhstan Launches First Strategic Bitcoin Mining Project to Feed $700 Million State Crypto Reserve",
+   "url": "https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin",
+   "published": "2026-12-29T13:15:00+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 4
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 클래리티법 좌초…민주당 의회 장악에 규제 전환점",
+   "url": "https://www.blockmedia.co.kr/archives/1184730?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T13:14:28+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Death Cross Looms, But Is Bitcoin Ready For A Comeback?",
+   "url": "https://cryptopotato.com/death-cross-looms-but-is-bitcoin-ready-for-a-comeback/",
+   "published": "2026-12-29T13:01:21+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "North Korea Steals Record $6.96 Billion in Crypto in 2026, South Korean Intelligence Warns",
+   "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
+   "published": "2026-12-29T13:00:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 3
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Minotaurus Outlines MTAUR Tokenomics and Supply Distribution",
+   "url": "https://cryptopotato.com/minotaurus-outlines-mtaur-tokenomics-and-supply-distribution/",
+   "published": "2026-12-29T12:55:51+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T12:51:46+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Nomura (NMR) Agrees to Sell Laser Digital to Marex (MRX) as Both Firms Seek a Partnership",
+   "url": "https://bitcoinmagazine.com/news/nomura-nmr-agrees-to-sell-laser-digital",
+   "published": "2026-12-29T12:39:25+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 10년물, 26년 만에 5%대로 연말 마감하나…비트코인도 시험대",
+   "url": "https://www.blockmedia.co.kr/archives/1184668?utm_source=general&utm_medium=rss",
+   "published": "2026-12-29T12:30:47+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+   "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-29T12:11:54+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Decrypt",
+   "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+   "url": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+   "published": "2026-12-29T12:01:46+00:00",
+   "coins": [],
+   "coverage": 2
+  },
+  {
+   "source": "Decrypt",
+   "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+   "url": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+   "published": "2026-12-29T12:01:04+00:00",
+   "coins": [],
+   "coverage": 1
+  },
   {
    "source": "블록미디어",
    "title": "평단가보다 35% 낮은데…’네버 셀’ 스트래티지, 비트코인 대신 우선주 샀다",
@@ -58,7 +336,7 @@
    "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T10:35:56+00:00",
    "coins": [],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -76,7 +354,7 @@
    "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-29T09:42:18+00:00",
    "coins": [],
-   "coverage": 2
+   "coverage": 1
   },
   {
    "source": "The Block",
@@ -113,270 +391,6 @@
    "published": "2026-12-29T08:30:50+00:00",
    "coins": [],
    "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-   "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T08:29:09+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "The Block",
-   "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-   "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-   "published": "2026-12-29T08:12:31+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "이더리움, 양자내성 합의체계 대규모 실증 돌입",
-   "url": "https://www.blockmedia.co.kr/archives/1184607?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T08:00:17+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "What Sell Signal? VVV Defies Bearish Warning With New All-Time High",
-   "url": "https://cryptopotato.com/what-sell-signal-vvv-defies-bearish-warning-with-new-all-time-high/",
-   "published": "2026-12-29T07:58:52+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미국 비트코인 ETF, 3거래일 연속 순유입…블랙록·피델리티가 쌍끌이",
-   "url": "https://www.blockmedia.co.kr/archives/1184638?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T07:48:00+00:00",
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[2026 결산] 입법 표류에 역대급 해킹까지…디지털자산 시장의 혹독한 한 해",
-   "url": "https://www.blockmedia.co.kr/archives/1184575?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T07:20:47+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "에이브, 켈프다오 해킹 수습에 4만ETH 투입…8개월 만에 부실채권 해소 추진",
-   "url": "https://www.blockmedia.co.kr/archives/1184600?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T07:00:55+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Gained 6%, but These Warning Signs Suggest a Bull Trap",
-   "url": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
-   "published": "2026-12-29T06:59:18+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[마감시황] 코스피, 개인 매수세에 5200선 회복…삼전·닉스 반등",
-   "url": "https://www.blockmedia.co.kr/archives/1184621?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T06:38:25+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "이더리움 스테이킹, 5월 이후 최대 이탈…한 달 새 24만개 ‘증발’",
-   "url": "https://www.blockmedia.co.kr/archives/1184561?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T06:30:08+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Why This XRPL Validator Is Facing Calls for an Ethics Review",
-   "url": "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/",
-   "published": "2026-12-29T05:05:42+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-   "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T04:57:30+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
-   "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
-   "published": "2026-12-29T04:36:52+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "금도 비트코인도 안전자산 아니었다…2026년 깨진 투자 공식",
-   "url": "https://www.blockmedia.co.kr/archives/1184507?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T02:01:14+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-29T00:20:45+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[개장시황] 코스피, 저가 매수세에 1%대 반등…5200선 눈앞",
-   "url": "https://www.blockmedia.co.kr/archives/1184467?utm_source=general&utm_medium=rss",
-   "published": "2026-12-29T00:14:31+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[코인시황] 비트코인, 美 반도체 수출 규제·쿠바 공습에 4.8만달러대로 밀려",
-   "url": "https://www.blockmedia.co.kr/archives/1184455?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T23:19:15+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Turbos Finance Calls It Quits: Is Sui’s DeFi Ecosystem Running Out of Steam?",
-   "url": "https://cryptopotato.com/turbos-finance-calls-it-quits-is-suis-defi-ecosystem-running-out-of-steam/",
-   "published": "2026-12-28T23:00:37+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[개장 전 시그널] SK하이닉스, 29일 무기한 선물 0.95% 상승…시초가 방향 적중률 84%",
-   "url": "https://www.blockmedia.co.kr/archives/1184438?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T22:52:41+00:00",
-   "coins": [
-    "HYPE"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[개장 전 시그널] 삼성전자, 29일 무기한 선물 1.31% 하락…시초가 방향 적중률 86%",
-   "url": "https://www.blockmedia.co.kr/archives/1184439?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T22:51:58+00:00",
-   "coins": [
-    "HYPE"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-   "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-   "published": "2026-12-28T22:12:01+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "미 SEC, 증권계좌서 비트코인·토큰화 주식 거래 확대 추진",
-   "url": "https://www.blockmedia.co.kr/archives/1184430?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T21:49:13+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 금·채권·달러] 美 쿠바 공습에 달러 강세…금 3600달러 하회",
-   "url": "https://www.blockmedia.co.kr/archives/1184428?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T21:39:57+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "AI Cyberattacks Spread Across Asia as Banks, Payment Firms, and Crypto Platforms Face Security Breaches",
-   "url": "https://cryptopotato.com/ai-cyberattacks-spread-across-asia-as-banks-payment-firms-and-crypto-platforms-face-security-breaches/",
-   "published": "2026-12-28T21:20:19+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T21:14:45+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕증시 마감] 트럼프 대중 반도체 규제에 기술주 약세…나스닥 0.38%↓",
-   "url": "https://www.blockmedia.co.kr/archives/1184423?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T21:13:19+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-28T20:56:12+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황/마감] 美 쿠바 공습에 비트코인 4만8500달러대…XRP 5.56%↓",
-   "url": "https://www.blockmedia.co.kr/archives/1184420?utm_source=general&utm_medium=rss",
-   "published": "2026-12-28T20:49:14+00:00",
-   "coins": [
-    "BTC",
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-   "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
-   "published": "2026-12-28T20:29:52+00:00",
-   "coins": [],
-   "coverage": 1
   }
  ]
 }
