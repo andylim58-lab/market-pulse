@@ -122,7 +122,7 @@
    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins.",
    "published": "2026-12-29T04:57:30+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -371,7 +371,7 @@
    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
    "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
    "published": "2026-12-28T16:58:01+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -469,7 +469,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
    "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
    "published": "2026-12-28T09:51:23+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905": {
@@ -544,7 +544,7 @@
    "url": "https://cryptopotato.com/death-cross-looms-but-is-bitcoin-ready-for-a-comeback/",
    "summary": "Bitcoin may be preparing for a turnaround, but losing the $40,000 support zone could seriously challenge hopes of an early recovery.",
    "published": "2026-12-29T13:01:21+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -595,7 +595,7 @@
    "url": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
    "summary": "There's also a wild card lurking that could spell trouble for all financial markets.",
    "published": "2026-12-29T06:59:18+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -644,7 +644,7 @@
    "url": "https://cryptopotato.com/bitmine-spends-27m-on-stock-buybacks-but-halts-ethereum-purchases/",
    "summary": "BitMine's last update without an ETH purchase figure came in May, when Tom Lee said the company was slowing a pace of more than 100,000 tokens a week.",
    "published": "2026-12-28T18:48:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ETH"
    ]
@@ -677,7 +677,7 @@
    "url": "https://cryptopotato.com/bitcoin-eyes-a-20-rally-but-bulls-must-break-this-level-first/",
    "summary": "Bulls are eyeing $60,500, but Bitcoin must first overcome stubborn resistance at $50,600.",
    "published": "2026-12-28T14:24:22+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -833,7 +833,7 @@
    "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
    "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January. This post Bitcoin Mining Difficult",
    "published": "2026-12-28T17:36:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -866,7 +866,7 @@
    "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
    "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 ",
    "published": "2026-12-28T16:03:41+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -974,9 +974,318 @@
    "published": "2026-12-29T08:30:50+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "21Shares to shutter 9 US crypto ETFs in January",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+   "published": "2026-12-29T23:02:40+00:00",
+   "coverage": 0,
+   "coins": [
+    "DOGE",
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+   "published": "2026-12-29T22:12:43+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue.",
+   "published": "2026-12-29T22:09:54+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+   "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+   "published": "2026-12-29T21:59:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+   "published": "2026-12-29T21:25:13+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum to pause attester slashing amid AI security concerns",
+   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+   "published": "2026-12-29T20:35:54+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+   "published": "2026-12-29T19:07:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+   "published": "2026-12-29T17:41:49+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss": {
+   "source": "Decrypt",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+   "published": "2026-12-29T21:36:03+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model": {
+   "source": "Decrypt",
+   "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+   "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+   "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
+   "published": "2026-12-29T20:34:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase": {
+   "source": "Decrypt",
+   "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
+   "published": "2026-12-29T20:08:10+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve": {
+   "source": "Decrypt",
+   "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+   "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+   "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+   "published": "2026-12-29T19:16:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade": {
+   "source": "Decrypt",
+   "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
+   "url": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
+   "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.",
+   "published": "2026-12-29T18:31:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013": {
+   "source": "The Block",
+   "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
+   "summary": "A judge denied Kalshi’s motion to dismiss the state’s complaint, which alleges the platform illegally offered sports betting.",
+   "published": "2026-12-30T01:07:39+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": {
+   "source": "The Block",
+   "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+   "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
+   "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency.",
+   "published": "2026-12-29T18:54:26+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://cryptopotato.com/from-catfi-to-kimchi-crypto-influencer-etherfather-faces-another-fraud-indictment/": {
+   "source": "CryptoPotato",
+   "title": "From CATFI to KIMCHI: Crypto Influencer ‘Etherfather’ Faces Another Fraud Indictment",
+   "url": "https://cryptopotato.com/from-catfi-to-kimchi-crypto-influencer-etherfather-faces-another-fraud-indictment/",
+   "summary": "\"Etherfather\" is facing another courtroom battle, this time over KIMCHI coin, following his four-year prison sentence in the CATFI case.",
+   "published": "2026-12-29T22:50:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/free-chatgpt-on-x-read-this-before-you-click-unlock/": {
+   "source": "CryptoPotato",
+   "title": "Free ChatGPT on X? Read This Before You Click Unlock",
+   "url": "https://cryptopotato.com/free-chatgpt-on-x-read-this-before-you-click-unlock/",
+   "summary": "Referral links reportedly send visitors to crypto exchanges, crypto cards, and trading bots, while other posts push casino sign-ups directly.",
+   "published": "2026-12-29T21:01:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/": {
+   "source": "CryptoPotato",
+   "title": "STRC vs. Credit ETFs: Michael Saylor Shares One-Year Performance Data",
+   "url": "https://cryptopotato.com/strc-vs-credit-etfs-michael-saylor-shares-one-year-performance-data/",
+   "summary": "Treasury bills, often treated as the place to park cash, beat every other fund on the list during a year that left most of them in the red.",
+   "published": "2026-12-29T19:28:57+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cryptopotato.com/zcash-unveils-hinoki-to-shield-4-4m-zec-pool-from-quantum-attackers/": {
+   "source": "CryptoPotato",
+   "title": "Zcash Unveils Hinoki to Shield 4.4M ZEC Pool From Quantum Attackers",
+   "url": "https://cryptopotato.com/zcash-unveils-hinoki-to-shield-4-4m-zec-pool-from-quantum-attackers/",
+   "summary": "Hinoki swaps out the proofs, but Zakura's own technical page says the notes inside Ironwood would keep elliptic curve key agreement for now.",
+   "published": "2026-12-29T18:18:33+00:00",
+   "coverage": 1,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax": {
+   "source": "Bitcoin Magazine",
+   "title": "India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax",
+   "url": "https://bitcoinmagazine.com/news/indias-parliamentary-finance-committee-says-country-is-not-ready-for-comprehensive-crypto-regulation-urges-review-of-30-tax",
+   "summary": "Bitcoin Magazine India’s Parliamentary Finance Committee Says Country Is Not Ready for Comprehensive Crypto Regulation, Urges Review of 30% Tax India's Standing Committee on Finance presented its report on virtual digital assets to Parliament on Tuesday and asked the tax board to assess the 30% tax and 1% TDS. This pos",
+   "published": "2026-12-29T19:50:17+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase": {
+   "source": "Bitcoin Magazine",
+   "title": "Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks",
+   "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
+   "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion. This post Judge Halts Single-St",
+   "published": "2026-12-29T19:43:55+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184948?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 연방법원, ‘주식 무기한 선물’ 승인 효력 정지…CFTC “항소할 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1184948?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 연방법원이 개별 주식 기반 무기한 선물 거래에 제동을 걸자 미국 상품선물거래위원회(CFTC)가 즉각 항소 방침을 밝혔다. 29일(현지시각) 코인데스크와 더블록 등에 따르면 미국 뉴욕 남부연방지방법원의 로나 스코필드 판사는 CFTC가 칼시(Kalshi), 코인베이스(Coinbase), 비트노미얼(Bitnomial)에 내준 개별 주식 기반 무기한 선물 거래 승인의 효력을 잠정 정지했다. 별도의 집행정지 결정이 내려지지 않을 경우 이들 플랫폼은 내년 1월5일까지 [...]",
+   "published": "2026-12-30T01:15:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184945?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[종합] 구글 ‘제미나이’ 핵심 코드 해커에 넘어가…AI 안전장치 우회 우려",
+   "url": "https://www.blockmedia.co.kr/archives/1184945?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 구글의 인공지능(AI) 모델 제미나이의 핵심 코드가 해커에게 넘어갔다. 코드에 모델의 내부 작동 방식과 안전 통제 구조를 파악할 정보가 담겼다면 악의적인 공격자가 이를 분석해 AI 안전장치 우회를 시도할 가능성도 배제할 수 없다는 우려다 구글은 29일(현지시각) 공식 보안 블로그를 통해 지난 24~25일 독립형 클라우드 테스트 환경에서 사이버 침입이 발생했다고 밝혔다. 구글에 띠르면 공격자는 직원 [...]",
+   "published": "2026-12-30T01:05:58+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184922?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[개장시황] 폐장일 코스피, 美 반도체주 약세에 5200선 내줘…하이닉스 3%대 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1184922?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 올해 마지막 거래일인 30일 미국 국채금리 상승과 반도체주 약세에 5100선으로 밀려났다. D램 가격 상승세가 둔화할 것이라는 전망에 삼성전자와 SK하이닉스가 동반 하락하며 지수를 끌어내리고 있다. 이날 한국거래소에 따르면 오전 9시5분 기준 코스피는 전 거래일보다 80.85포인트(1.54%) 내린 5157.59를 기록했다. 지수는 전 거래일보다 77.82포인트(1.49%) 하락한 5160.62에 출발했다. 투자자별로는 개인과 외국인이 각각 757억원, 60억원어치를 순매수했다. [...]",
+   "published": "2026-12-30T00:11:45+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184910?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 美 국채금리 급등에 4.8만달러대 약세…추가 하락 가능성도",
+   "url": "https://www.blockmedia.co.kr/archives/1184910?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 미국 국채금리 상승 여파로 4만8000달러대에서 횡보하고 있다. 미국의 쿠바 공습에 따른 지정학적 불확실성과 연방준비제도(Fed·연준)의 추가 긴축 우려가 겹치면서 비트코인이 4만5000달러까지 하락할 수 있다는 분석도 나왔다. 30일 오전 8시4분 기준 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 1.52% 하락한 6506만6000원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 대비 0.86% 내린 4만8216.01달러를 [...]",
+   "published": "2026-12-29T23:18:30+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184898?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 미 국채금리 5.1% 상승…강달러에도 달러·원 1331원대",
+   "url": "https://www.blockmedia.co.kr/archives/1184898?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 29일(현지시각) 뉴욕 금융시장에서 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC) 의사록 공개를 하루 앞두고 달러 가치가 유로화 대비 22개월 만에 최고치를 기록했다. 미국 국채 10년물 금리는 장중 5.1%를 넘어섰고 달러 강세와 금리 상승이 맞물리면서 국제 금값은 온스당 3540달러 선까지 밀렸다. 반면 원화는 달러 대비 강세를 나타내며 달러·원 환율이 1331원대로 하락했다. 미 국채 10년물 5.068%…1월 금리 인상 [...]",
+   "published": "2026-12-29T21:55:46+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184893?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
+   "url": "https://www.blockmedia.co.kr/archives/1184893?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 29일(현지시각) 뉴욕증시 3대 지수가 이틀 연속 하락했다. 미국 장기 국채금리 상승과 구글의 인공지능(AI) 모델 코드 유출 소식에 기술주를 중심으로 매도세가 이어지면서 나스닥지수는 2만5000선을 내줬다. 장 막판 상승 전환했던 다우지수도 마감을 앞두고 다시 하락세로 돌아섰다. CNBC에 따르면 이날 뉴욕증시에서 다우존스30산업평균지수는 전 거래일보다 25.98포인트(0.05%) 하락한 5만455.9로 거래를 마쳤다. 스탠더드앤드푸어스(S&P)500지수는 25.57포인트(0.34%) 내린 7393.40, 나스닥종합지수는 154.30포인트(",
+   "published": "2026-12-29T21:15:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184888?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황/마감] 미 국채금리 상승에…비트코인 1.4%↓·4만7000달러대",
+   "url": "https://www.blockmedia.co.kr/archives/1184888?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 디지털자산(가상자산) 시장이 약세를 나타냈다. 미국의 쿠바 공습에 따른 지정학적 불확실성과 연방준비제도(Fed·연준)의 추가 긴축 우려로 주요국 장기 국채금리가 상승하면서 위험자산 투자심리가 위축됐다. 비트코인은 장중 4만9000달러를 넘어섰다가 4만8000달러 아래로 밀렸다. 29일(현지시각) 코인마켓캡에 따르면 전체 디지털자산 시가총액은 전일 대비 1.04% 감소한 1조7400억달러를 기록했다. 거래대금은 4.15% 줄어든 479억4000만달러였다. 공포·탐욕지수는 12로 ‘극단적 공포’에 머물렀고 알트코인 시즌 지수는 [...]",
+   "published": "2026-12-29T20:59:45+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "젠슨 황 리스크에 엔비디아 지배력 약화…구글·AMD 부상",
+   "url": "https://www.blockmedia.co.kr/archives/1184877?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 젠슨 황 엔비디아 최고경영자(CEO)가 사임과 복귀를 거친 지 한 달 만에 인공지능(AI) 반도체 시장에서 엔비디아의 지배력이 흔들리고 있다. 미국 정치권의 조사와 경영진을 둘러싼 논란이 이어지는 가운데 주요 고객사들이 구글과 AMD 등 경쟁사 제품 도입을 적극 검토하고 있다. 29일(현지시각) 로이터통신이 기업 경영진과 정치 전략가 등 12명을 인터뷰한 결과에 따르면 엔비디아의 주요 고객사인 구글은 [...]",
+   "published": "2026-12-29T20:24:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184873?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 법원, 코인베이스·칼시 주식 무기한선물 제동",
+   "url": "https://www.blockmedia.co.kr/archives/1184873?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 미국 연방법원이 코인베이스와 칼시 등에서 개별주식의 가격 변동에 24시간 투자할 수 있는 무기한선물 상품의 거래 승인에 제동을 걸었다. 미국 상품선물거래위원회(CFTC)가 법적 권한을 넘어섰을 가능성이 크다는 판단이다. 29일(현지시각) 코인데스크에 따르면 미국 뉴욕 맨해튼 연방법원의 로나 스코필드 판사는 CFTC가 지난달 3일 칼시와 코인베이스 데리버티브스, 크라켄 계열 비트노미얼에 내준 개별주식 무기한선물 상품의 승인 효력을 잠정 정지하는 [...]",
+   "published": "2026-12-29T19:41:49+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1184869?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "엔비디아 vs 앤트로픽…2027년 AI 주식 승자는?",
+   "url": "https://www.blockmedia.co.kr/archives/1184869?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 내년 글로벌 인공지능(AI) 투자 규모가 1조8000억달러에 달할 것으로 전망되는 가운데 엔비디아와 앤트로픽(앤스로픽)의 주가 향방에 관심이 쏠리고 있다. 엔비디아는 대규모 자사주 매입과 매출 성장이, 앤트로픽은 기업공개(IPO) 이후 첫 실적 발표와 보호예수 해제가 주요 변수로 꼽힌다. 29일(현지시각) 코인게이프에 따르면 골드만삭스는 글로벌 AI 투자 규모가 올해 1조1000억달러에서 내년 1조8000억달러로 약 64% 증가할 것으로 전망했다. 현재 엔비디아의 [...]",
+   "published": "2026-12-29T19:25:00+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-30 02:35",
+ "updated": "2026-12-30 10:40",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

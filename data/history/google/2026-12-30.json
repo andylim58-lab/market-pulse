@@ -229,7 +229,237 @@
      "source": "메트로신문"
     }
    ]
+  },
+  "대동기어": {
+   "q": "대동기어",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 29 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "대동, 외국계 자본에 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+     "url": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+     "source": "영남일보"
+    },
+    {
+     "title": "[특징주] 대동 회생 신청에 계열사 어음 부도까지…대동기어·대동금속 약세",
+     "url": "https://biz.chosun.com/stock/stock_general/2026/12/29/I4IMQSM7NZE6FPDTK6X2DM6VLE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "대동 회생 신청에 농식품부 TF 가동…농기계 생산·수리 자금 3890억 조기 집행",
+     "url": "https://www.etnews.com/20261229000162",
+     "source": "전자신문"
+    }
+   ]
+  },
+  "이란": {
+   "q": "이란",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+     "url": "https://www.khan.co.kr/article/202612300821001",
+     "source": "경향신문"
+    },
+    {
+     "title": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
+     "url": "https://www.yna.co.kr/view/AKR20261229178100504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230080137yXT",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  "대장-홍대선": {
+   "q": "대장-홍대선",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
+     "url": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
+     "source": "마켓인"
+    }
+   ]
+  },
+  "총학생회": {
+   "q": "총학생회",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+     "url": "https://www.khan.co.kr/article/202612301000001",
+     "source": "경향신문"
+    },
+    {
+     "title": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
+     "url": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "source": "연합뉴스TV"
+    }
+   ]
+  },
+  "동구": {
+   "q": "동구",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
+     "url": "https://www.yna.co.kr/view/AKR20261229148000061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "\"새해 첫 해 어디서 볼까\" 전국 해돋이 명소와 일출시간 정리",
+     "url": "https://bravo.etoday.co.kr/view/atc_view/20867",
+     "source": "이투데이"
+    },
+    {
+     "title": "하남시, 내년 1월 1일 유니온타워 전망대 조기 개방…‘2027 신년 해맞이’ 진행",
+     "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340393",
+     "source": "인천일보"
+    }
+   ]
+  },
+  "anthony davis": {
+   "q": "anthony davis",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Tue, 29 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Golden State Trades 'Dynasty Core' Green for Davis in Blockbuster Deal",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915793",
+     "source": "news.sbs.co.kr"
+    },
+    {
+     "title": "Washington Agrees to Trade Anthony Davis to Warriors for Draymond Green",
+     "url": "https://www.mk.co.kr/en/sports/12245654",
+     "source": "매일경제"
+    },
+    {
+     "title": "After trading Anthony Davis, Wizards now must find out who and what they really are",
+     "url": "https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  "김대호": {
+   "q": "김대호",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "'2026 MBC 연기대상' 30일 밤 8시 50분 생방송…김성주·이세영 MC, 지성·공효진 거론",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856145",
+     "source": "제민일보"
+    },
+    {
+     "title": "기안84, '태도 논란' 전현무에 \"대상 가능성? NO\" [순간포착]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/MEYTMNRRGEZGGOJWMU3DSMZYME/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[영상] \"시상자로 참석\" 허키 시바세키-김간지-김민경, '허간민' 완전체 공중파 시상식 진출(MBC방송연예대상)",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529882",
+     "source": "iMBC 연예"
+    }
+   ]
+  },
+  "김정은": {
+   "q": "김정은",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Tue, 29 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+     "url": "https://news.jtbc.co.kr/article/NB12335415",
+     "source": "JTBC"
+    },
+    {
+     "title": "'험악한 시대'라는 김정은 정세인식…핵보유·중러와 밀착 선택",
+     "url": "https://www.yna.co.kr/view/AKR20261230049000504",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
+     "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "나영석": {
+   "q": "나영석",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
+     "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "나영석 PD, 번아웃 고백… \"심각하게 병원 갈 생각 중\"",
+     "url": "https://www.hankookilbo.com/news/article/A2026123008590000402",
+     "source": "한국일보"
+    },
+    {
+     "title": "나영석 PD, 우울증·번아웃 고백…“심각하게 병원 고민 중”",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12245542",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "박승수": {
+   "q": "박승수",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Tue, 29 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
+     "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "'전역모 세리머니' 뉴캐슬 박승수, 겨울 임대 가능성…英 하부리그행 거론",
+     "url": "https://www.newspim.com/news/view/20261229000566",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "전역모 후폭풍에 경기력도 흔들? 박승수, 출전 시간 '반토막'... \"1월 임대 가능성\" 英 2·3부리그 임대설",
+     "url": "https://www.mt.co.kr/sports/2026/12/28/2026122816503079954",
+     "source": "머니투데이"
+    }
+   ]
   }
  },
- "updated": "2026-12-30 02:35"
+ "updated": "2026-12-30 10:40"
 }
