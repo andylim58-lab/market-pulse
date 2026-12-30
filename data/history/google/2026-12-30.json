@@ -459,7 +459,221 @@
      "source": "머니투데이"
     }
    ]
+  },
+  "미스터트롯4": {
+   "q": "미스터트롯4",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Wed, 30 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "'미스터트롯4' 진선미 누가 될까…김용빈 눈물 속 마스터 예심 대장정 마무리",
+     "url": "https://biz.chosun.com/entertainment/tv/2026/12/30/MM3DMYJRGFQWIZRTMRSDKNZQMU/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "url": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
+     "source": "스포츠동아"
+    },
+    {
+     "title": "[강일홍의 클로즈업] \"오디션 넘치는데 한방이 없다\" 트로트 가요계 '역설'",
+     "url": "https://news.tf.co.kr/read/column/2405740.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  "노무현": {
+   "q": "노무현",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 30 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "김상욱 \"노무현 대통령 만든 것은 국민, 이게 진짜 민주주의\"",
+     "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298416",
+     "source": "OhmyNews"
+    },
+    {
+     "title": "김상욱 울산시장, 봉하마을 참배",
+     "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065592504654744",
+     "source": "울산종합일보"
+    },
+    {
+     "title": "'부끄러움을 알고 살겠습니다' 봉하마을서 김상욱이 정치권에 건넨 당부",
+     "url": "https://www.pressian.com/pages/articles/2026122916534265939",
+     "source": "프레시안"
+    }
+   ]
+  },
+  "울산 현대모비스 대 대구 한국가스공사": {
+   "q": "울산 현대모비스 대 대구 한국가스공사",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 30 Dec 2026 01:50:00 -0800",
+   "news": []
+  },
+  "스포츠": {
+   "q": "스포츠",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 30 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "스포츠토토, '슛포베러' 기부금 4천만원 K리그어시스트에 전달",
+     "url": "https://www.yna.co.kr/view/AKR20261230085600007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "'골로 이어지지않은 슈팅, 새로운 도전의 희망으로'…한국스포츠레저, 슛포베러 기부금 4000만원 전달",
+     "url": "https://www.chosun.com/sports/football/2026/12/30/ME4WINZUMQYGEMTFGBSTONZUMY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "빗나간 슈팅 5166번이 밤하늘의 별이 되다…한국스포츠레저, ‘슛포베러’로 4000만원 전달",
+     "url": "https://www.mk.co.kr/news/sports/12245923",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "노태문": {
+   "q": "노태문",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 30 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "\"삼성전자 급락하자 6억어치 사더니\"...자사주 올해만 144억원어치 불어난 '갤럭시맨'",
+     "url": "https://www.fnnews.com/news/202612301032416450",
+     "source": "파이낸셜뉴스"
+    },
+    {
+     "title": "삼성 노태문 144억·SK 곽노정 91억…전문경영인 자사주 1·2위",
+     "url": "https://www.yna.co.kr/view/AKR20261229147000003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘부동의 1위’ 최태원 회장, 9440억어치 팔고도 6조…자사주 보유 경영인 순위는?",
+     "url": "https://www.munhwa.com/article/11642347",
+     "source": "문화일보"
+    }
+   ]
+  },
+  "이정현 검찰 총장": {
+   "q": "이정현 검찰 총장",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 30 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "이정현, '공소취소 포석' 논란에 \"국민 눈높이 맞게 판단할 것\"",
+     "url": "https://imnews.imbc.com/news/2026/society/article/10004281_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "李대통령, 연말정국 '정면돌파' 기조 계속…檢총장 인선도 매듭",
+     "url": "https://www.yna.co.kr/view/AKR20261230154400001",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
+     "url": "https://stock.mk.co.kr/news/view/1225907",
+     "source": "매일경제 마켓"
+    }
+   ]
+  },
+  "김태희": {
+   "q": "김태희",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 30 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "비·김태희 부부도 당한 '청담동 50억 깡통전세'…\"65억이라던 집값은 33억으로 폭락\"",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/29/2026122900833.html",
+     "source": "땅집고"
+    },
+    {
+     "title": "65억→52억→41억에도 안 팔렸다…비·김태희 살던 청담동 아파트 결국 `반값 경매`",
+     "url": "https://www.imaeil.com/page/view/2026122807442884504",
+     "source": "매일신문"
+    },
+    {
+     "title": "비·김태희 살던 청담동 빌라 경매 3회 유찰…최저가 33억원",
+     "url": "https://news.jkn.co.kr/post/1212638",
+     "source": "재경일보"
+    }
+   ]
+  },
+  "보스턴 다이내믹스": {
+   "q": "보스턴 다이내믹스",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 30 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
+     "url": "https://www.hankyung.com/article/202612301460i",
+     "source": "한국경제"
+    },
+    {
+     "title": "북미 로봇용 영구자석 수주에 관절 부품까지 주목…매수자금 부족하다면",
+     "url": "https://view.asiae.co.kr/article/2026122815570975937",
+     "source": "아시아경제"
+    },
+    {
+     "title": "아틀라스 '로봇 손' 양산 채비… 韓 공급망 접점 넓어지나",
+     "url": "https://www.fnnews.com/news/202612281735203358",
+     "source": "파이낸셜뉴스"
+    }
+   ]
+  },
+  "김경화": {
+   "q": "김경화",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 30 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "title": "자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄줄이 합격",
+     "url": "https://www.mk.co.kr/news/hot-issues/12245721",
+     "source": "매일경제"
+    },
+    {
+     "title": "김경화, 둘째 딸 대입 경사…서울대 포함 명문대 4곳서 합격증 6장",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856289",
+     "source": "제민일보"
+    },
+    {
+     "title": "김경화 둘째딸 SKY 다 뚫었다..서울대까지 ‘수시 6관왕’ 경사",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GZQTQMBZGQ2GMMTGHEYTAODBMI/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "이태석": {
+   "q": "이태석",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 30 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
+     "url": "https://www.yna.co.kr/view/AKR20261230162900007",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752054",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "K리그1 수원 삼성, 측면 수비 보강 박차…강준혁 이어 심상민 영입",
+     "url": "https://www.kyeonggi.com/article/20261230580214",
+     "source": "경기일보"
+    }
+   ]
   }
  },
- "updated": "2026-12-30 10:40"
+ "updated": "2026-12-30 20:20"
 }

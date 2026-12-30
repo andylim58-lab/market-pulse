@@ -68,7 +68,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
    "published": "2026-12-29T11:00:20+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -331,7 +331,7 @@
    "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
    "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
    "published": "2026-12-28T22:12:01+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://decrypt.co/385708/china-ai-law-safety-liability-rules": {
@@ -498,7 +498,7 @@
    "url": "https://cryptopotato.com/ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low-is-the-rebound-at-risk/",
    "summary": "Ethereum is trading around $1.55K after failing to hold above $1.6K, and the recovery from its December low is now under pressure. US strikes on Havana weighed on risk assets on Monday, while traders see an 83% chance of another Fed hike in January. Meanwhile, active addresses have fallen to their lowest level of 2026,",
    "published": "2026-12-29T17:09:12+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH"
    ]
@@ -1283,9 +1283,254 @@
    "published": "2026-12-29T19:25:00+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+   "published": "2026-12-30T11:00:00+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
+   "published": "2026-12-30T10:25:56+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
+   "published": "2026-12-30T10:01:06+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals.",
+   "published": "2026-12-30T08:09:35+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
+   "published": "2026-12-30T07:44:17+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+   "published": "2026-12-30T03:58:16+00:00",
+   "coverage": 2,
+   "coins": [
+    "SOL"
+   ]
+  },
+  "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+   "published": "2026-12-30T01:54:18+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits": {
+   "source": "Decrypt",
+   "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+   "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+   "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+   "published": "2026-12-30T11:01:03+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701": {
+   "source": "The Block",
+   "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs.",
+   "published": "2026-12-30T09:01:02+00:00",
+   "coverage": 4,
+   "coins": []
+  },
+  "https://cryptopotato.com/5-deep-xrp-crashes-how-todays-slump-compares/": {
+   "source": "CryptoPotato",
+   "title": "5 Deep XRP Crashes: How Today’s Slump Compares",
+   "url": "https://cryptopotato.com/5-deep-xrp-crashes-how-todays-slump-compares/",
+   "summary": "XRP's earlier recoveries often followed long periods of sideways trading, with higher lows forming before the next major price advance.",
+   "published": "2026-12-30T09:46:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/anthropic-stock-rally-meets-a-wave-of-lock-up-expirations-analyst-warns/": {
+   "source": "CryptoPotato",
+   "title": "Anthropic Stock Rally Meets a Wave of Lock-Up Expirations, Analyst Warns",
+   "url": "https://cryptopotato.com/anthropic-stock-rally-meets-a-wave-of-lock-up-expirations-analyst-warns/",
+   "summary": "The next scheduled release could make up to 303 million more shares available in just a week.",
+   "published": "2026-12-30T08:24:07+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/": {
+   "source": "CryptoPotato",
+   "title": "Bittensor Hack Reports Send TAO and WTAO Crashing by Double Digits",
+   "url": "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/",
+   "summary": "TAO just went rom over $180 to $161 within minutes.",
+   "published": "2026-12-30T07:16:27+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/": {
+   "source": "CryptoPotato",
+   "title": "Google’s Gemini AI Hacked Over Christmas: What Did the Attacker Steal?",
+   "url": "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/",
+   "summary": "Bad actors exploited an employee credential vulnerability to obtain code from two of Google's newest AI models.",
+   "published": "2026-12-30T06:51:58+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/": {
+   "source": "CryptoPotato",
+   "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+   "url": "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
+   "summary": "[PRESS RELEASE – Singapore, Singapore, December 30th, 2026] The self-custodial wallet surpassed 1.5 million global installations within 90 days and is introducing more features and benefits for everyday use. Changer+, a self-custodial stablecoin wallet built for everyday use, has surpassed 1.5 million global app instal",
+   "published": "2026-12-30T06:39:14+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/": {
+   "source": "CryptoPotato",
+   "title": "Russia Turns Up the Heat on Crypto Miners With New Criminal Penalties",
+   "url": "https://cryptopotato.com/russia-turns-up-the-heat-on-crypto-miners-with-new-criminal-penalties/",
+   "summary": "Illegal crypto miners in Russia could soon pay millions in fines or face prison as Putin introduces tougher industry regulations.",
+   "published": "2026-12-30T05:12:37+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185061?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 급등락은 월가에 달렸다?…블랙록 ETF 옵션, 거래소 4곳 맞먹어",
+   "url": "https://www.blockmedia.co.kr/archives/1185061?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 블랙록의 비트코인 현물 상장지수펀드(ETF) 옵션 시장이 급성장하면서 비트코인 가격 변동성을 완충할 새로운 축으로 떠올랐다. 온체인 분석업체 글래스노드는 29일(현지시각) 공개한 주간 보고서에서 블랙록의 비트코인 현물 ETF인 아이셰어즈 비트코인 트러스트(iShares Bitcoin Trust·IBIT) 옵션 미결제약정이 데리빗(Deribit)·오케이엑스(OKX)·바이비트(Bybit)·바이낸스(Binance) 등 주요 디지털자산 거래소 4곳의 합산 규모에 육박했다고 밝혔다. 전체 비트코인 옵션 미결제약정의 약 절반에 해당하는 규모다. IBI",
+   "published": "2026-12-30T10:30:57+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185225?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 코스피, 5177로 올해 거래 마무리⋯비트코인 4만8600달러 보합",
+   "url": "https://www.blockmedia.co.kr/archives/1185225?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 30일 코스피는 외국인과 기관의 동반 매도세에 1.16% 하락하며 5100선에서 올해 거래를 마쳤다. 비트코인(BTC)은 4만8600달러대에서 보합 흐름을 보였고, 미국 비트코인·이더리움 현물 상장지수펀드(ETF)에서는 자금이 동반 유출됐다. 국내에서는 공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다. 국내 온라인 간편결제와 디지털자산거래소 등 8개 관련 시장에서 경쟁을 실질적으로 제한할 우려가 크다는 판단이다. 특히 양사가 원화 스테이블코인 발행·유통·결제 시장에서 지배력을 확보할 [...]",
+   "published": "2026-12-30T09:20:52+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185210?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비텐서, 520억원 규모 TAO 이동⋯해킹 의혹에 거래소 4곳 입출금 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1185210?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 분산형 인공지능(AI) 네트워크 비텐서(Bittensor)의 5개 계정에서 약 22만9000TAO가 외부 지갑으로 이동한 정황이 포착됐다. 당시 시세로 약 3900만달러(약 520억원) 규모다. 해킹 여부는 확인되지 않았지만, 관련 지갑의 매도와 네트워크 블록 생성 중단이 이어지면서 거래소 4곳이 TAO 입출금을 중단했다. 30일(현지시각) 사이버보안 매체 사이버식스트(CyberSIXT)에 따르면 비텐서 네트워크의 5개 계정에서 약 22만9000TAO가 다섯 차례에 걸쳐 외부 지갑으로 [...]",
+   "published": "2026-12-30T08:30:23+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "21셰어즈, 美 ETF 15개 중 9개 청산⋯도지·이더리움·솔라나도 포함",
+   "url": "https://www.blockmedia.co.kr/archives/1185154?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 21셰어즈(21Shares)가 미국 시장에 상장한 디지털자산(가상자산) 상장지수펀드(ETF) 3종을 추가로 폐쇄·청산한다. 앞서 발표한 6종에 이어 이더리움과 솔라나, 도지코인 ETF까지 대상에 포함했다. 이번 조치로 21셰어즈의 미국 상장 ETF 15개 가운데 9개가 청산 절차를 밟게 된다. 21셰어즈는 29일(현지시각) 미국 상장 상품군에 대한 정기 검토를 마치고 이더리움 스테이킹 ETF(TETH), 솔라나 스테이킹 ETF(TSOL), 도지코인 ETF(TDOG)의 폐쇄와 청산을 결정했다고 [...]",
+   "published": "2026-12-30T07:30:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185166?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[마감시황] 코스피, 5100선에서 한 해 마무리…삼전·닉스 2%대 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1185166?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 코스피가 올해 마지막 거래일에 반도체주 약세와 외국인·기관의 동반 매도에 1% 넘게 하락하며 5100선에서 거래를 마쳤다. 반면 코스닥은 이차전지와 바이오주 강세에 힘입어 2% 넘게 상승했다. 30일 한국거래소에 따르면 코스피는 전 거래일보다 60.64포인트(1.16%) 내린 5177.80에 마감했다. 지수는 전 거래일보다 77.82포인트(1.49%) 내린 5160.62에 출발해 장중 5137.86까지 밀렸다. 투자자별로는 외국인과 기관이 각각 2444억원, 9194억원어치를 순매도했다. 개인은 [...]",
+   "published": "2026-12-30T06:40:51+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185109?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이더리움, 내달 7일부터 슬래싱 일시 중단…AI발 대규모 검증자 공격 차단",
+   "url": "https://www.blockmedia.co.kr/archives/1185109?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이더리움이 인공지능(AI)과 양자컴퓨터 등 암호 해독 기술의 발전에 따른 대규모 검증자 피해를 방지하기 위해 일부 슬래싱(Slashing·규칙에 어긋낸 행위를 한 검증자에 대한 스테이킹 자산 삭감 등의 제재) 기능을 일시 중단한다. 기존 암호체계의 취약점이 현실화할 경우 네트워크를 보호하기 위해 설계된 슬래싱 기능이 오히려 네트워크를 공격하는 수단으로 악용될 수 있다는 판단에서다. 30일 이더리움 재단은 내년 [...]",
+   "published": "2026-12-30T06:00:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "유에스디에이아이, 1억1300만달러 GPU 담보대출 에스크로 예치⋯기관 대출기관 2곳 추가 참여",
+   "url": "https://www.blockmedia.co.kr/archives/1185123?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 황효준 에디터] 온체인 기반 그래픽처리장치(GPU) 담보대출 인프라를 구축하는 유에스디에이아이(USD.AI)가 클라우드넥스젠(CloudNexgen)에 대한 선순위 담보대출 규모를 기존 1억600만달러에서 1억1300만달러로 확대했다. 대출금은 에스크로에 예치됐다. 유에스디에이아이는 X(옛 트위터)를 통해 이번 대출에 GLX를 통한 신규 기관 대출기관 2곳이 참여했다고 밝혔다. 신규 참여 기관의 명칭은 공개되지 않았다. 기존 대출기관인 △유에스디에이아이 △실버포인트캐피털(Silver Point Capital) △빅토리파크캐피털(Victory Park Cap",
+   "published": "2026-12-30T05:40:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185120?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "두나무, 네이버와 기업결합 불허에 장중 한때 30% 급락…관련주도 약세",
+   "url": "https://www.blockmedia.co.kr/archives/1185120?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 공정거래위원회가 네이버파이낸셜과 국내 디지털자산(가상자산) 거래소 업비트 운영사 두나무의 기업결합을 불허하면서 두나무 장외주가가 장중 한때 30% 급락했다. 네이버를 비롯해 두나무의 주요 주주인 우리기술투자와 한화투자증권 등도 동반 하락했다. 30일 오후 1시59분 기준 네이버페이 비상장에서 두나무는 전 거래일 대비 24.84%(3만8000원) 하락한 11만5000원을 기록했다. 장중 한때 10만7100원까지 떨어지며 52주 최저가를 경신했다. 두나무는 전날 19.53% 급등한 15만3000원에 [...]",
+   "published": "2026-12-30T05:32:39+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185098?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미국 상원 은행위에 엘사예드 합류⋯’크립토 회의론자’ 브라운도 복귀",
+   "url": "https://www.blockmedia.co.kr/archives/1185098?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 미국 디지털자산 시장구조법(클래리티법)을 관할하는 상원 은행위원회에 압둘 엘사예드 미시간주 연방 상원의원 당선인이 합류한다. 과거 디지털자산 거래 금지 가능성까지 거론했던 셰러드 브라운 오하이오주 상원의원도 은행위에 복귀하면서 내년 미국의 디지털자산 규제 논의에 관심이 쏠린다. 29일(현지시각) 미국 상원 민주당이 공개한 제120대 의회 상임위원회 배정 명단에 따르면 엘사예드 당선인과 브라운 의원은 내년 1월 출범하는 새 의회에서 [...]",
+   "published": "2026-12-30T05:00:14+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185050?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프 글 17초 먼저 보는 데 월 1억…美 법원 “위헌 소지” 판단",
+   "url": "https://www.blockmedia.co.kr/archives/1185050?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 트럼프 대통령의 트루스소셜(Truth Social) 게시물을 월 최대 10만달러(약 1억3341만원)에 먼저 받아보는 유료 서비스에 정부가 관여한 행위가 미국 헌법에 위배될 가능성이 크다는 법원 판단이 나왔다. 미 뉴욕 남부연방지방법원의 J. 폴 오트켄 판사는 29일(현지시각) 관련 소송에서 유료 가입자가 일반 언론보다 먼저 내용을 확인하고 보도할 수 있는 점을 들어 “원고 측이 본안에서 승소할 가능성이 높다”며 [...]",
+   "published": "2026-12-30T04:52:14+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-30 10:40",
+ "updated": "2026-12-30 20:20",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
