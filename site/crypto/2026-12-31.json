@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31 06:30",
+ "market_note": "비트코인은 4.86만 달러 안팎에서 거래되고 있고, 코인마켓캡 공포·탐욕 지수는 13(극도의 공포)이에요. 전체 시가총액은 약 1.77조 달러, 비트코인 점유율은 55.4%입니다.",
+ "items": [
+  {
+   "rank": 1,
+   "title_ko": "연준 의사록 앞두고 4.9만 달러 시험하는 비트코인",
+   "title_en": "Bitcoin price tests $49K as markets brace for Fed minutes",
+   "summary": [
+    "비트코인은 30일 4.9만 달러 선을 시험하며 올랐고, 투자자들은 2027년 초 통화 긴축이 어느 정도일지 가늠하며 연준 의사록 공개를 기다리고 있어요.",
+    "다른 보도에 따르면 12월 저점인 4만 800달러에서 25% 반등했지만, 이전에 산 코인이 더 낮은 가격에 팔리면서 실현 시가총액은 6.6% 줄어 자금 유출은 이어지고 있어요."
+   ],
+   "why": "금리와 달러 방향이 위험자산 심리를 좌우하는 국면이라, 거래소 거래량과 코인 업계 광고·마케팅 집행 규모를 가늠할 때 먼저 볼 지표예요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+   "published": "2026-12-30T15:59:01+00:00",
+   "coverage": 2,
+   "cmc_url": "https://coinmarketcap.com/currencies/bitcoin/"
+  },
+  {
+   "rank": 2,
+   "title_ko": "美 법원, 주식 영구선물 승인 효력 정지… Coinbase·Kalshi 상품 영향",
+   "title_en": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
+   "summary": [
+    "로나 스코필드 판사는 상품선물거래위원회(CFTC)가 만기 없는 개별 주식 선물을 승인한 것이 권한을 넘었을 가능성이 크고, 이 상품이 증권거래위원회(SEC) 관할의 증권기반 스왑에 해당할 수 있다고 보고 승인 효력을 멈췄어요.",
+    "코인베이스·비트노미얼·칼시의 상품이 영향을 받고, CFTC 위원장은 항소하겠다고 밝혔어요. 조치는 CFTC에 7일의 준수 기간을 준 형태로 보도됐어요."
+   ],
+   "why": "파생상품 규제 관할이 CFTC와 SEC 중 어디인지에 따라 거래소의 신상품 출시 전략과 마케팅 계획이 달라질 수 있어요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "Decrypt",
+   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
+   "published": "2026-12-29T20:08:10+00:00",
+   "coverage": 3,
+   "cmc_url": ""
+  },
+  {
+   "rank": 3,
+   "title_ko": "Coinbase, 크리스마스 솔라나 입금 버그로 8,750만 달러 손실 확인",
+   "title_en": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "summary": [
+    "코인베이스는 솔라나 입금 처리 소프트웨어의 결함을 노린 공격으로 8,750만 달러를 잃었다고 밝혔고, 가짜 입금을 8분 안에 감지했다고 설명했어요.",
+    "회사는 자동 안전장치를 도입해 솔라나 처리를 멈출 수 있게 했고, 보안 책임자는 고객이 잃은 자산은 없다고 했어요."
+   ],
+   "why": "대형 거래소도 입금 처리 같은 기본 구조에서 손실을 볼 수 있다는 사례라, 거래소와 제휴하거나 광고를 집행하는 기업은 보안 대응 공지를 신뢰도 판단에 참고할 만해요.",
+   "coins": [
+    "SOL"
+   ],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+   "published": "2026-12-30T03:58:16+00:00",
+   "coverage": 3,
+   "cmc_url": "https://coinmarketcap.com/currencies/solana/"
+  },
+  {
+   "rank": 4,
+   "title_ko": "2026년 암호화폐 해킹 손실 90억 달러로 역대 최대",
+   "title_en": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+   "summary": [
+    "디파이라마 집계로 올해 암호화폐 해킹 손실은 약 90억 달러로 역대 최대이고, 2025년의 세 배를 넘었어요.",
+    "큰 손실은 스마트 계약 버그보다 키 관리·인프라·운영 절차의 실패에서 주로 나왔고, 국정원은 북한이 올해 약 9.3조 원어치를 해외 코인 기업에서 탈취했다고 밝혔어요."
+   ],
+   "why": "거래소·지갑 선택과 내부 자산 보관 정책에서 기술 취약점보다 운영 통제와 키 관리를 먼저 점검해야 한다는 신호예요.",
+   "coins": [
+    "BTC"
+   ],
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+   "published": "2026-12-30T09:01:02+00:00",
+   "coverage": 4,
+   "cmc_url": ""
+  },
+  {
+   "rank": 5,
+   "title_ko": "공정위, 네이버파이낸셜의 업비트 운영사 두나무 인수 제동",
+   "title_en": "South Korea blocks Naver Financial's bid for Upbit operator Dunamu",
+   "summary": [
+    "공정거래위원회가 네이버파이낸셜의 두나무 인수에 제동을 걸었고, 코인 거래·온라인 결제·원화 스테이블코인 발행 등 8개 시장에서 경쟁이 제한될 수 있다고 봤어요.",
+    "두나무는 국내 대형 거래소 업비트를 운영하는 회사라, 결제·금융 플랫폼과 거래소의 결합 구도가 당분간 불투명해졌어요."
+   ],
+   "why": "국내 간편결제와 거래소 결합이 어려워지면 플랫폼 기업의 가상자산 연계 서비스와 제휴 마케팅 계획도 조정될 수 있어요.",
+   "coins": [],
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu",
+   "published": "2026-12-30T07:44:17+00:00",
+   "coverage": 1,
+   "cmc_url": ""
+  }
+ ]
+}
