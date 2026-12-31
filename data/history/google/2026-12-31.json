@@ -427,7 +427,221 @@
    "traffic_label": "100+",
    "pub": "Wed, 30 Dec 2026 15:10:00 -0800",
    "news": []
+  },
+  "mbc": {
+   "q": "mbc",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 31 Dec 2026 02:30:00 -0800",
+   "news": [
+    {
+     "title": "Winners Of The 2026 MBC Drama Awards",
+     "url": "https://www.soompi.com/article/1901672wpp/winners-of-the-2026-mbc-drama-awards",
+     "source": "Soompi"
+    },
+    {
+     "title": "Jisung wins grand prize as Perfect Crown takes drama of the year",
+     "url": "https://biz.chosun.com/en/en-entertainment/2026/12/31/CIXNP57ZDVE6VMQU7D2RIZA5PE/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "The Story Behind PD Lee Dae-yong Standing Alone on Stage at the MBC Drama Awards",
+     "url": "https://news.jkn.co.kr/editions/english/post/1216397",
+     "source": "재경일보"
+    }
+   ]
+  },
+  "nhk": {
+   "q": "nhk",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 02:30:00 -0800",
+   "news": [
+    {
+     "title": "大みそかの出番に備え、秋田のナマハゲ準備着々「伝統を絶やさぬよう今年も頑張る」",
+     "url": "https://www.yomiuri.co.jp/culture/dentou/20261227-GYT1T00220/",
+     "source": "読売新聞"
+    },
+    {
+     "title": "「市職員によるなまはげ行事」に「不祥事かと思った」とSNSざわつく 秋田・男鹿市のお堅すぎる公式X告知に140万表示の反響",
+     "url": "https://www.zakzak.co.jp/article/20261231-LR6EVYXIQ5A73IOBOMFECCFV6U/",
+     "source": "zakⅡ"
+    },
+    {
+     "title": "地域の「ナマハゲ文化」を守る 男鹿市職員によるナマハゲ行事 今回は職員以外の参加も 秋田",
+     "url": "https://www.aab-tv.co.jp/news/aabnews-26123116190051/",
+     "source": "AAB秋田朝日放送"
+    }
+   ]
+  },
+  "연기대상": {
+   "q": "연기대상",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 02:10:00 -0800",
+   "news": [
+    {
+     "title": "“체포하겠어” 안은진, 안 시켰으면 어쩔 뻔했어요~ [O! STAR 숏폼]",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/HEYGINJTMY3DOMRYGUYTGM3BHA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "주종혁·경수진, 단막극상 수상…“42년 전통 이어가 기뻐” [2026 KBS 연기대상]",
+     "url": "https://www.mk.co.kr/news/broadcasting-service/12247447",
+     "source": "매일경제"
+    },
+    {
+     "title": "조아람, 순백의 미녀",
+     "url": "https://www.newspim.com/news/view/20261231000930",
+     "source": "뉴스핌"
+    }
+   ]
+  },
+  "2026년": {
+   "q": "2026년",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 02:10:00 -0800",
+   "news": [
+    {
+     "title": "서산시, 올해 '열심히 일한 공무원' 6명 선정…종무식서 표창",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/31/2026123150010.html",
+     "source": "뉴데일리 충청세종"
+    },
+    {
+     "title": "[초대석] 서산 철도시대 ’청신호’…세계자연유산 등재 성과도",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229174641wyZ",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "‘연공보다 역량’…서산시 정기 인사, 적극 행정 공직자 우대",
+     "url": "http://www.daejeontoday.com/news/articleView.html?idxno=760994",
+     "source": "대전투데이"
+    }
+   ]
+  },
+  "삼성물산": {
+   "q": "삼성물산",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "광주 신가동, 3년 만에 삼성물산으로 시공사 교체…공사비 부담은 숙제",
+     "url": "https://www.greened.kr/news/articleView.html?idxno=359105",
+     "source": "녹색경제신문"
+    },
+    {
+     "title": "삼성물산, 광주 신가동 재개발 사업 수주…4천718가구 건설",
+     "url": "https://www.yna.co.kr/view/AKR20261230033000003",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "“광주에 드디어 래미안 온다”…2조원대 4718가구 ‘매머드 단지’ 탄생",
+     "url": "https://www.mk.co.kr/news/realestate/12245949",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "새해 카운트다운": {
+   "q": "새해 카운트다운",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "강남구, 18기 미디어폴로 새해 희망 쓴다…2027 새해 카운트다운 영상 송출",
+     "url": "https://www.yna.co.kr/view/RPR20261231001400353",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "33번 타종·K팝·16분 불꽃쇼…서울 도심 5곳서 새해 카운트다운",
+     "url": "https://www.news1.kr/local/moi/6403887",
+     "source": "뉴스1"
+    },
+    {
+     "title": "광화문 빛의 축제, 명동 페스티벌, 잠실 불꽃쇼…오늘은 ‘축제의 밤’",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135296473/1",
+     "source": "동아일보"
+    }
+   ]
+  },
+  "수원 kt 대 고양 소노": {
+   "q": "수원 kt 대 고양 소노",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Thu, 31 Dec 2026 01:50:00 -0800",
+   "news": []
+  },
+  "중대범죄수사청": {
+   "q": "중대범죄수사청",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 31 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "중수청 내부 갈등…\"보고 납품 속도 느려, 응분 대가 치를 것\"",
+     "url": "https://www.chosun.com/national/court_law/2026/12/31/E57JH7LYSVHDNJSPNRBTKFLUP4/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[단독] \"납품 느려, 응분의 대가\"…중수청 과장 메시지에 수사관들 '부글'",
+     "url": "https://www.nocutnews.co.kr/news/6629597",
+     "source": "노컷뉴스"
+    },
+    {
+     "title": "출범 석 달 중수청, 정원 66.1% 충원…중간 간부·주거 문제 과제",
+     "url": "https://knpp.co.kr/news/640818",
+     "source": "한국공공정책신문"
+    }
+   ]
+  },
+  "김흥국": {
+   "q": "김흥국",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 31 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
+     "url": "https://www.mk.co.kr/news/culture/12247017",
+     "source": "매일경제"
+    },
+    {
+     "title": "'내란나비 오명' 김흥국, 극심한 탈모에 부은 얼굴 안타까운 근황..\"일자리 잃어\" [핫피플]",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GBQTIYJYGYZGINRUMZSTOMJQMI/",
+     "source": "조선일보"
+    },
+    {
+     "title": "'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"",
+     "url": "https://www.newsis.com/view/NISX20261231_0003931465",
+     "source": "뉴시스"
+    }
+   ]
+  },
+  "sbs 연기대상": {
+   "q": "sbs 연기대상",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 31 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "title": "베스티, 사랑스러운 매력이 돋보이는 축하무대 ♬",
+     "url": "https://programs.sbs.co.kr/enter/2026entertainment/clip/91170/OC485452094?div=live_end",
+     "source": "programs.sbs.co.kr"
+    },
+    {
+     "title": "[사진]신동엽-전소영-표지훈,'연기대상 MC를 맡았어요'",
+     "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GEZWCNZRGAZGEM3GGNTDEMBYGA/",
+     "source": "조선일보"
+    },
+    {
+     "title": "최대훈-소지섭-윤경호, 민지는 우리가 지킨다!",
+     "url": "https://www.newspim.com/news/view/20261231001026",
+     "source": "뉴스핌"
+    }
+   ]
   }
  },
- "updated": "2026-12-31 10:21"
+ "updated": "2026-12-31 20:39"
 }

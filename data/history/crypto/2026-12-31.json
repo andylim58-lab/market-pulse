@@ -298,7 +298,7 @@
    "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
    "published": "2026-12-29T11:00:00+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC",
     "HYPE",
@@ -662,7 +662,7 @@
    "url": "https://cryptopotato.com/ethereum-price-analysis-eth-active-addresses-just-hit-a-2026-low-is-the-rebound-at-risk/",
    "summary": "Ethereum is trading around $1.55K after failing to hold above $1.6K, and the recovery from its December low is now under pressure. US strikes on Havana weighed on risk assets on Monday, while traders see an 83% chance of another Fed hike in January. Meanwhile, active addresses have fallen to their lowest level of 2026,",
    "published": "2026-12-29T17:09:12+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -1162,7 +1162,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
    "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Ral",
    "published": "2026-12-30T22:36:25+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "BTC"
    ]
@@ -1173,7 +1173,7 @@
    "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
    "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs",
    "published": "2026-12-30T22:34:33+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1184,7 +1184,7 @@
    "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
    "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updat",
    "published": "2026-12-30T22:32:39+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -1288,9 +1288,219 @@
    "published": "2026-12-30T19:12:25+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+   "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+   "published": "2026-12-31T10:25:50+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+   "published": "2026-12-31T08:38:29+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+   "published": "2026-12-31T05:09:07+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+   "published": "2026-12-31T02:14:05+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079": {
+   "source": "The Block",
+   "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
+   "url": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
+   "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
+   "published": "2026-12-31T09:13:35+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072": {
+   "source": "The Block",
+   "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+   "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+   "summary": "The agencies again called for expeditious migration to PQC with \"an increased sense of urgency and prioritization.\"",
+   "published": "2026-12-31T07:42:59+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/btc-hits-4-week-high-as-quantum-fud-fades-zec-explodes-past-1k-market-watch/": {
+   "source": "CryptoPotato",
+   "title": "BTC Hits 4-Week High as Quantum FUD Fades, ZEC Explodes Past $1K: Market Watch",
+   "url": "https://cryptopotato.com/btc-hits-4-week-high-as-quantum-fud-fades-zec-explodes-past-1k-market-watch/",
+   "summary": "The last Market Watch of the year appears a lot more positive than many of the previous ones in December.",
+   "published": "2026-12-31T09:30:31+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/pi-network-reveals-its-biggest-2026-milestones-whats-next-for-pioneers-in-2027/": {
+   "source": "CryptoPotato",
+   "title": "Pi Network Reveals Its Biggest 2026 Milestones: What’s Next for Pioneers in 2027?",
+   "url": "https://cryptopotato.com/pi-network-reveals-its-biggest-2026-milestones-whats-next-for-pioneers-in-2027/",
+   "summary": "Despite the numerous announcements, many of the highly anticipated features are still awaiting their Mainnet debut.",
+   "published": "2026-12-31T08:45:24+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+   "url": "https://cryptopotato.com/bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over/",
+   "summary": "The three BIPs are unmerged drafts with no deployment parameters, and the authors still recommend against relying on standalone secp256k1.",
+   "published": "2026-12-31T07:02:05+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/": {
+   "source": "CryptoPotato",
+   "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
+   "url": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
+   "summary": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close.",
+   "published": "2026-12-31T04:56:21+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185491?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 “내년 최대 9만9000달러 전망”",
+   "url": "https://www.blockmedia.co.kr/archives/1185491?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비트코인(BTC)이 올해 약세장 저점을 찍고 내년 7만4000~9만9000달러까지 오를 수 있다는 전망이 나왔다. 향후 상승 폭을 결정할 변수로는 주요 기술적 저항선과 금리 정책, 양자내성 기술 도입 여부가 꼽혔다. 크립토퀀트는 30일(현지시각) 주간 보고서에서 “비트코인이 전날 4만9000달러에 마감했다”며 “네트워크 전체의 평균 매입 단가인 실현 가격 4만9400달러를 0.9% 밑돌았다”고 밝혔다. 이어 “지난 5일 MVRV Z-스코어가 2018년과 [...]",
+   "published": "2026-12-31T11:30:49+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미국 신규 알트코인 ETF도 ‘양극화’⋯지캐시 한 종목이 92% 독식",
+   "url": "https://www.blockmedia.co.kr/archives/1185536?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 알트코인 현물 상장지수펀드(ETF) 시장에서 올해 신규 출시된 11개 상품의 12월 거래대금 가운데 97.1%를 지캐시와 니어프로토콜 관련 ETF가 차지한 것으로 나타났다. 31일(현지시각) 크립토슬레이트에 따르면 지난 1일부터 29일까지 20거래일 동안 미국 시장에 상장된 신규 알트코인 현물 ETF 11개의 추정 거래대금은 총 8억3800만달러(약 1조1186억원)로 집계됐다. 이 가운데 그레이스케일의 지캐시 ETF(ZCSH)와 비트와이즈의 니어프로토콜 ETF(NRR)가 8억1400만달러(약 [...]",
+   "published": "2026-12-31T10:30:56+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185657?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[퇴근길시황] 롤러코스터 같았던 2026년…코스피 23% 상승, 비트코인 42% 하락",
+   "url": "https://www.blockmedia.co.kr/archives/1185657?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 31일 국내 증시가 연말 휴장한 가운데 비트코인은 5만1000달러선을 회복하며 5%대 반등했다. 코스피는 한 해 동안 22.9% 상승했지만 코스닥은 15.8% 하락했다. 비트코인도 연간 약 42% 떨어져 자산별 성적이 엇갈렸다. 국내에서는 국가데이터처가 이날 발표한 2026년 연간 소비자물가 상승률이 2.7%로 집계됐다. 12월 물가는 전년 동월 대비 2.9% 상승했다. 1~11월 국세수입은 453조9000억원으로 전년 동기보다 100조3000억원 늘었다. [...]",
+   "published": "2026-12-31T09:28:10+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185621?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 1만2888개 움직였다…캄보디아서 붙잡힌 25세 남성 정체",
+   "url": "https://www.blockmedia.co.kr/archives/1185621?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 캄보디아 법원이 온라인 사기와 자금세탁, 위조 여권 사용 혐의를 받는 북한 국적 25세 남성에게 재판 전 구금을 명령했다. 수사 과정에서 확인된 비트코인 거래는 1154건, 누적 거래 평가액은 12억1096만달러(약 1조6144억원)에 달했다. 31일(현지시각) 캄보디아 현지 매체 보도에 따르면 프놈펜 지방법원은 30일 북한 국적자 동강력(Tong Kang Ryok·25)에 대해 재판 전 구금을 명령했다. 이번 조치는 온라인 [...]",
+   "published": "2026-12-31T08:30:34+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185608?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인, 선물 매수세 부진 속 4만~5만달러대 ‘버티기’…과거와 차이점은",
+   "url": "https://www.blockmedia.co.kr/archives/1185608?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 바이낸스에서 비트코인(BTC) 무기한 선물 가격이 현물보다 낮은 수준을 이어가는 가운데 현물 가격이 추가 하락을 피하고 있다. 선물시장의 매수세가 강하지 않은 상황에서도 현물시장에서 나오는 매도 물량을 받아내고 있다는 분석이다. 30일(현지시각) 크립토퀀트(CryptoQuant)에 따르면 바이낸스 내 비트코인 현물이 4만3000~5만달러 구간에서 움직이는 가운데 무기한 선물 가격과 현물의 차이는 최근 25~30달러까지 좁혀졌다. 지난해 4월부터 올해 12월까지 바이낸스 [...]",
+   "published": "2026-12-31T08:00:38+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "24억원 오송금에 ‘덜미’⋯비텐서 해커, 신퓨처스 사건 해커와 동일인 의혹",
+   "url": "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 비텐서(Bittensor), 신퓨처스(SynFutures) 등 최소 6건의 디파이(DeFi) 해킹 사건과 연결된 것으로 보이는 지갑이 온체인 업체에 의해 발견됐다. 공격자가 탈취한 토큰을 다른 블록체인으로 옮기는 과정에서 첫 번째 물량을 과거 해킹에 연루된 지갑으로 잘못 보낸 거래가 결정적 단서가 됐다. 블록체인 분석업체 체이널리시스(Chainalysis)는 31일(현지시각) X를 통해 비텐서 해킹과 관련한 온체인 추적 결과를 공개했다. 분석에 따르면 공격자는 [...]",
+   "published": "2026-12-31T07:30:31+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185603?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "기관 자금 돌아왔다…비트코인·이더리움 ETF 나란히 ‘순유입’",
+   "url": "https://www.blockmedia.co.kr/archives/1185603?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 미국 비트코인·이더리움 현물 상장지수펀드(ETF)에 자금이 동반 유입됐다. 전날 나란히 순유출을 기록했던 두 상품군이 하루 만에 순유입으로 돌아섰다. 비트코인 ETF는 최근 5거래일 누적 순유입이 4억달러를 넘어섰지만 이더리움 ETF는 상대적으로 적은 자금이 들어왔다. 31일 파사이드 인베스터스(Farside Investors)에 따르면 미국 비트코인 현물 ETF는 30일(현지시각) 5320만달러(약 709억원)의 순유입을 기록했다. 이더리움 현물 ETF에도 2190만달러(약 292억원)가 들어왔다. 두 [...]",
+   "published": "2026-12-31T07:00:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185581?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“세계 경제, 내년 온체인으로 이동⋯비트코인은 단순 투자자산 아냐”",
+   "url": "https://www.blockmedia.co.kr/archives/1185581?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 양원모 기자] 2027년 세계 경제가 블록체인 기반의 온체인(On-chain) 경제로 이동할 것이라는 전망이 나왔다. 비트코인(BTC)을 단순한 투자자산이 아닌 인터넷 프로토콜이자 차세대 금융 정산 인프라로 바라봐야 한다는 주장이다. 제임스 E. 손 웰링턴-알투스(Wellington-Altus) 최고시장전략가는 29일(현지시각) 자신의 X를 통해 “비트코인은 주식이 아니다. 인터넷 프로토콜이다”라며 “2027년 세계 경제는 온체인으로 이동한다”고 밝혔다. 그는 인터넷 통신 규약인 TCP/IP의 주식을 살 수 [...]",
+   "published": "2026-12-31T06:30:48+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185565?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "이란, 거래소 허가제 도입…디지털자산 규제 권한 중앙은행에 일임",
+   "url": "https://www.blockmedia.co.kr/archives/1185565?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 이란 정부가 디지털자산(가상자산) 거래에 대한 규제·감독 권한을 중앙은행으로 일원화하고 모든 거래소를 대상으로 영업 허가제를 도입한다. 30일(현지시각) 이란 국영 IRNA통신에 따르면 이란 중앙은행은 내각 결의에 따라 디지털자산 거래에 대한 독점적인 규제·감독 권한을 부여받았다고 밝혔다. 이에 따라 이란 내 모든 디지털자산 거래소는 국가 인허가 시스템을 통해 중앙은행에 영업 허가를 신청해야 한다. 기존에 운영 중인 [...]",
+   "published": "2026-12-31T06:00:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185560?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "지캐시 공동창업자 벤사손 “지캐시 기존 암호체계 언제든 뚫릴 수 있어”",
+   "url": "https://www.blockmedia.co.kr/archives/1185560?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 함지현 기자] 프라이버시 특화 디지털자산 지캐시(ZEC)의 공동창업자인 엘리 벤사손(Eli Ben-Sasson) 스타크웨어 최고경영자(CEO)가 지캐시의 기존 타원곡선 기반 암호체계가 언제든 무너질 수 있다”며 자산 이전과 기존 비공개 거래 시스템의 폐쇄를 촉구했다. 그가 지캐시의 핵심 암호기술 개발에 참여했던 인물이자 현재 스타크넷(STRK)의 양자내성 전환을 주도하고 있다는 점에서 이번발언은 시장의 관심을 끌고 있다. 30일(현지시각) 벤사손은 엑스(X)를 통해 “기존 타원곡선 [...]",
+   "published": "2026-12-31T05:20:20+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
   }
  },
- "updated": "2026-12-31 10:22",
+ "updated": "2026-12-31 20:40",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
