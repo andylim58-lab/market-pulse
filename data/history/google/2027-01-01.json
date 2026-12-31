@@ -1,0 +1,219 @@
+{
+ "items": {
+  "new year's day": {
+   "q": "new year's day",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 31 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
+     "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php",
+     "source": "CT Insider"
+    },
+    {
+     "title": "Are Big Y, Stew Leonard's open on New Year's Day in CT?",
+     "url": "https://www.norwichbulletin.com/story/grocery/stores/2026/12/31/connecticut-grocery-store-hours-for-new-years-eve-2026-new-years-day-2027/93426698007/",
+     "source": "Norwich Bulletin"
+    },
+    {
+     "title": "Connecticut Sets New Year Holiday Hours for Businesses and Services",
+     "url": "https://beritajejaring.co.id/en/connecticut-new-year-holiday-hours",
+     "source": "BeritaJejaring.co.id"
+    }
+   ]
+  },
+  "새해 첫날": {
+   "q": "새해 첫날",
+   "traffic": 200000,
+   "traffic_label": "200000+",
+   "pub": "Thu, 31 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+     "url": "https://www.yna.co.kr/view/AKR20261231096700061",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[날씨] 새해 첫날부터 한파 기승…강추위 속 서쪽 폭설",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101015321A3y",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "서울 체감 '영하 23도'로 곤두박질…서해안에는 또 폭설",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918703",
+     "source": "SBS 뉴스"
+    }
+   ]
+  },
+  "주가": {
+   "q": "주가",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 31 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+     "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+     "source": "YTN 사이언스"
+    },
+    {
+     "title": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "스페이스X, 램리서치, 크라우드스트라이크 外",
+     "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
+     "source": "마켓인"
+    }
+   ]
+  },
+  "멜론": {
+   "q": "멜론",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 31 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+     "url": "https://www.mk.co.kr/news/hot-issues/12246671",
+     "source": "매일경제"
+    },
+    {
+     "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+     "source": "제민일보"
+    },
+    {
+     "title": "김설현 \"아직도 민희에서 벗어나지 못해\"..명장면은 '군부대 공연신'",
+     "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYDGYJZGUZWMYJRMJTGGMLBME/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "이상미": {
+   "q": "이상미",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Thu, 31 Dec 2026 07:20:00 -0800",
+   "news": []
+  },
+  "이찬원": {
+   "q": "이찬원",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Thu, 31 Dec 2026 07:20:00 -0800",
+   "news": [
+    {
+     "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+     "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+     "url": "https://www.mk.co.kr/news/entertain/12247555",
+     "source": "매일경제"
+    },
+    {
+     "title": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "url": "https://www.etoday.co.kr/news/view/2667350",
+     "source": "이투데이"
+    }
+   ]
+  },
+  "디스패치": {
+   "q": "디스패치",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "news": [
+    {
+     "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+     "url": "https://www.mk.co.kr/news/entertain/12246832",
+     "source": "매일경제"
+    },
+    {
+     "title": "2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니",
+     "url": "https://www.ajunews.com/view/20261229151851100",
+     "source": "아주경제"
+    },
+    {
+     "title": "디스패치 2027년 신년 열애 보도, 공식 예고 없어",
+     "url": "https://www.jejutwn.com/news/article.html?no=466252",
+     "source": "제주교통복지신문"
+    }
+   ]
+  },
+  "오늘": {
+   "q": "오늘",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "news": [
+    {
+     "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933500",
+     "source": "남도일보"
+    },
+    {
+     "title": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
+     "url": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
+     "source": "부산일보"
+    }
+   ]
+  },
+  "이도현": {
+   "q": "이도현",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Thu, 31 Dec 2026 07:10:00 -0800",
+   "news": [
+    {
+     "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+     "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+     "source": "YTN"
+    },
+    {
+     "title": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
+     "url": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+     "source": "조선일보"
+    },
+    {
+     "title": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
+     "url": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
+     "source": "스포츠동아"
+    }
+   ]
+  },
+  "황정음": {
+   "q": "황정음",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 31 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+     "url": "https://www.sedaily.com/article/20133108",
+     "source": "서울경제"
+    },
+    {
+     "title": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/HFSGEMZZGQ3WIY3GHA4TANJVMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
+     "url": "https://www.mk.co.kr/news/entertain/12246625",
+     "source": "매일경제"
+    }
+   ]
+  }
+ },
+ "updated": "2027-01-01 02:33"
+}
