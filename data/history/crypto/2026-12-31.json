@@ -92,7 +92,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
    "published": "2026-12-30T10:25:56+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -121,7 +121,7 @@
    "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance.",
    "published": "2026-12-30T07:44:17+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -150,7 +150,7 @@
    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
    "published": "2026-12-29T23:02:40+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "DOGE",
     "ETH",
@@ -267,7 +267,7 @@
    "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
    "published": "2026-12-29T12:51:46+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
@@ -321,7 +321,7 @@
    "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
    "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
    "published": "2026-12-30T17:01:02+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "DOGE",
     "ETH",
@@ -445,7 +445,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
    "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
    "published": "2026-12-30T15:40:48+00:00",
-   "coverage": 0,
+   "coverage": 2,
    "coins": [
     "ETH"
    ]
@@ -514,7 +514,7 @@
    "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
    "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
    "published": "2026-12-29T08:12:31+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": []
   },
   "https://cryptopotato.com/230000-tao-stolen-91000-recovered-bittensor-co-founder-pledges-to-make-victims-whole/": {
@@ -554,7 +554,7 @@
    "url": "https://cryptopotato.com/6-altcoins-post-double-digit-gains-as-bitcoin-btc-eyes-49k-again-market-watch/",
    "summary": "STRK and ZEC lead the pack today.",
    "published": "2026-12-30T11:58:52+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "ZEC"
@@ -586,7 +586,7 @@
    "url": "https://cryptopotato.com/bittensor-hack-reports-send-tao-and-wtao-crashing-by-double-digits/",
    "summary": "TAO just went rom over $180 to $161 within minutes.",
    "published": "2026-12-30T07:16:27+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": []
   },
   "https://cryptopotato.com/googles-gemini-ai-hacked-over-christmas-what-did-the-attacker-steal/": {
@@ -685,7 +685,7 @@
    "url": "https://cryptopotato.com/bitcoin-faces-a-major-civil-war-altcoins-could-surge-haseeb-qureshi-warns-of-a-chaotic-2027/",
    "summary": "Bitcoin could face its biggest internal conflict in years, while Zcash and Parallel emerge as potential outperformers against BTC.",
    "published": "2026-12-29T16:03:03+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC",
     "ZEC"
@@ -759,7 +759,7 @@
    "url": "https://cryptopotato.com/bitcoin-gained-6-but-these-warning-signs-suggest-a-bull-trap/",
    "summary": "There's also a wild card lurking that could spell trouble for all financial markets.",
    "published": "2026-12-29T06:59:18+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -793,7 +793,7 @@
    "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
    "summary": "Bitcoin Magazine South Korea’s Fair Trade Commission Blocks Naver’s $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner’s recommendation for conditional approval, warning that combining Naver’s payment business with Upbit could give one group control of th",
    "published": "2026-12-30T14:25:00+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -978,9 +978,319 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "US agencies name cryptographic algorithms at risk from AI advances",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Five agencies urged faster migration away from vulnerable cryptography after mathematical discoveries by AI labs.",
+   "published": "2026-12-30T23:26:58+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+   "published": "2026-12-30T22:11:27+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Fed officials float larger rate hikes as inflation progress stalls",
+   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+   "published": "2026-12-30T21:46:13+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+   "published": "2026-12-30T20:04:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+   "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers.",
+   "published": "2026-12-30T19:38:27+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+   "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+   "published": "2026-12-30T19:09:45+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bittensor co-founder pledges to repay users after $39M hack",
+   "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.",
+   "published": "2026-12-30T18:25:50+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals": {
+   "source": "Decrypt",
+   "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+   "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+   "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+   "published": "2026-12-30T20:56:52+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude": {
+   "source": "Decrypt",
+   "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+   "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+   "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+   "published": "2026-12-30T18:46:04+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok": {
+   "source": "Decrypt",
+   "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+   "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+   "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+   "published": "2026-12-30T17:46:32+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360": {
+   "source": "The Block",
+   "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+   "published": "2026-12-30T22:31:02+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064": {
+   "source": "The Block",
+   "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+   "published": "2026-12-30T22:00:42+00:00",
+   "coverage": 0,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058": {
+   "source": "The Block",
+   "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+   "published": "2026-12-30T19:13:50+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572": {
+   "source": "The Block",
+   "title": "The Trillion-Dollar Haircut",
+   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centralized exchange (CEX) activity also decl",
+   "published": "2026-12-30T17:35:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052": {
+   "source": "The Block",
+   "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+   "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+   "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year.",
+   "published": "2026-12-30T17:22:18+00:00",
+   "coverage": 1,
+   "coins": []
+  },
+  "https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/": {
+   "source": "CryptoPotato",
+   "title": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
+   "url": "https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/",
+   "summary": "The parties involved expressed disappointment and said the decision could weaken their abilitity to compete with international digital finance companies.",
+   "published": "2026-12-30T22:25:52+00:00",
+   "coverage": 3,
+   "coins": []
+  },
+  "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/": {
+   "source": "CryptoPotato",
+   "title": "21Shares Pulls the Plug on Three More Crypto ETFs With Combined $16.14 Million AUM",
+   "url": "https://cryptopotato.com/21shares-pulls-the-plug-on-three-more-crypto-etfs-with-combined-16-14-million-aum/",
+   "summary": "21Shares is scaling back its US crypto ETF lineup, as nine of its 15 funds are now set for closure.",
+   "published": "2026-12-30T20:57:03+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-price-analysis-panic-selling-has-dried-up-so-why-cant-btc-break-50k/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-panic-selling-has-dried-up-so-why-cant-btc-break-50k/",
+   "summary": "Bitcoin is trading around $48.6K after its recovery from the December crash stalled at $50K. A surge in the 10-year Treasury yield to 5.10% has pressured risk assets, just weeks after a Fed hike and projections of further tightening in 2027. Meanwhile, exchange reserves have retraced their entire crash-driven spike, su",
+   "published": "2026-12-30T18:26:35+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000": {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
+   "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Ral",
+   "published": "2026-12-30T22:36:25+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade": {
+   "source": "Bitcoin Magazine",
+   "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+   "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+   "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum upgrade remains a set of draft BIPs",
+   "published": "2026-12-30T22:34:33+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration": {
+   "source": "Bitcoin Magazine",
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
+   "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin's signatures. This post NSA Issues Updat",
+   "published": "2026-12-30T22:32:39+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185446?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[코인시황] 비트코인, 美 연준 매파 기조에도 반등…5만달러 근접",
+   "url": "https://www.blockmedia.co.kr/archives/1185446?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 오수환 기자] 비트코인(BTC)이 미국 연방준비제도(Fed·연준)의 추가 기준금리 인상 우려에도 3% 넘게 오르며 5만달러선에 근접했다. 미국의 쿠바 공습으로 지정학적 긴장이 이어지고 있지만 위험자산 시장에 미치는 영향은 제한적이라는 분석이 나온다. 31일 오전 8시17분 기준 국내 디지털자산 거래소 업비트에서 비트코인은 전날 오전 9시 대비 3.45% 상승한 6709만원에 거래됐다. 글로벌 거래소 바이낸스에서는 24시간 전 대비 3.50% 오른 4만9875달러를 기록했다. [...]",
+   "published": "2026-12-30T23:29:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185430?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 연준 추가 인상 시사…달러 22개월 최고·금 5주 최저",
+   "url": "https://www.blockmedia.co.kr/archives/1185430?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 미국 연방준비제도(Fed·연준)가 내년에도 추가 금리 인상에 나설 가능성을 시사하면서 30일(현지시각) 뉴욕 외환시장에서 달러화가 유로화 대비 22개월 만에 최고 수준을 유지했다. 미국 10년물 국채금리는 장중 상승분을 반납했지만 5.06%대에 머물렀다. 달러·원 환율은 1335원대로 올랐고 국제 금값은 장중 5주 만에 최저치를 기록했다. 미 10년물 국채금리 5.062%…연준 일부 “25bp 넘는 인상도 고려” 이날 트레이딩뷰에 따르면 미국 10년물 [...]",
+   "published": "2026-12-30T21:50:31+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185424?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕증시 마감] 연준 긴축 경고에 나스닥 0.83%↓…다우 5만선 하회",
+   "url": "https://www.blockmedia.co.kr/archives/1185424?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕증시 3대 지수가 사흘 연속 하락했다. 스페이스X와 엔비디아 등 대형 기술주의 약세에 미국 연방준비제도(Fed·연준)의 추가 금리 인상 가능성까지 부각되면서 투자심리가 위축됐다. 다우지수는 590포인트 가까이 급락하며 5만선을 내줬다. CNBC에 따르면, 30일(현지시각) 뉴욕증시에서 다우존스30산업평균지수는 전 거래일보다 493.43포인트(0.98%) 하락한 4만9962.5로 거래를 마쳤다. 스탠더드앤드푸어스(S&P)500지수는 61.96포인트(0.84%) 내린 7331.44, 기술주 중심의 나스닥종합지수는 206.51포인트(0.83%)",
+   "published": "2026-12-30T21:40:51+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185417?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황/마감] 연준 추가 긴축 신호에도 비트코인 반등…지캐시 12%↑",
+   "url": "https://www.blockmedia.co.kr/archives/1185417?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 뉴욕 디지털자산(가상자산) 시장에서 비트코인과 이더리움이 동반 상승했다. 러시아와 우크라이나의 종전 기대감에 반등한 비트코인은 미국 연방준비제도(Fed·연준)의 추가 금리 인상 가능성을 시사한 의사록 공개 이후에도 4만8000달러선을 유지했다. 30일(현지시각) 코인마켓캡에 따르면 전체 디지털자산 시가총액은 전일 대비 0.88% 증가한 1조7600억달러를 기록했다. 거래대금은 4.24% 늘어난 502억4000만달러였다. 공포·탐욕지수는 13으로 ‘극단적 공포’에 머물렀고 알트코인 시즌 지수는 39를 나타냈다. 비트코인 1% [...]",
+   "published": "2026-12-30T20:46:07+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185405?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "익명의 깃허브 이용자, 60년 수학 난제 해결 주장…클로드 활용설",
+   "url": "https://www.blockmedia.co.kr/archives/1185405?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 약 60년간 세계적인 수학자들이 도전해 온 현대 수학의 핵심 난제를 해결했다는 익명의 연구 결과가 공개됐다. 미국 매사추세츠공과대학교(MIT) 수학자의 초기 검증에서 오류가 발견되지 않은 가운데 앤트로픽의 인공지능(AI) 모델 클로드가 증명 과정에 관여했을 가능성이 제기됐다. 30일(현지시각) 디크립트에 따르면 ‘콘스턴트텀(constantterm)’이라는 계정을 사용하는 익명의 깃허브 이용자는 이번 주 랭글랜즈 프로그램(Langlands Program)의 핵심 과제와 여러 수학적 난제를 증명했다고 [...]",
+   "published": "2026-12-30T19:47:36+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185401?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프 대통령, 전쟁·암살 베팅 금지법 서명",
+   "url": "https://www.blockmedia.co.kr/archives/1185401?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 트럼프 대통령이 연방 규제를 받는 예측시장 플랫폼에서 전쟁과 암살 등 인명 피해와 연관된 계약을 전면 금지하는 법안에 공식 서명했다. 이번에 제정된 이른바 ‘사망 베팅 방지법(DEATH BETS Act)’은 국가 안보를 위협하고 비극을 상품화하는 행위를 차단하기 위한 초당적 조치로 추진됐다. 전쟁·테러·사망 관련 계약 전면 차단 정식 명칭이 ‘이벤트 거래 시스템 내 착취적 암살·비극·해악 베팅 저지법’인 [...]",
+   "published": "2026-12-30T19:24:15+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 뉴욕주, 스테이블코인 규제 정비…지니어스법 시행 대비",
+   "url": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 뉴욕주가 내년 1월 연방 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 관련 규정을 개편했다. 준비자산 관리와 위험관리 기준을 강화하는 한편 일정 요건을 충족하는 스테이블코인의 상장 절차는 간소화했다. 30일(현지시각) 더블록에 따르면 뉴욕주 금융서비스국(NYDFS)은 이날 기존 스테이블코인 규제 체계를 연방 지니어스법에 맞춰 정비하는 새로운 규정을 채택했다. 지난해 도널드 트럼프 미국 대통령의 서명으로 제정된 지니어스법은 [...]",
+   "published": "2026-12-30T19:17:26+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185397?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[연준 의사록] 미 연준 추가 긴축 시사…다우 5만 하회·비트코인 4.8만달러",
+   "url": "https://www.blockmedia.co.kr/archives/1185397?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 미국 연방준비제도(Fed·연준)가 내년 추가 기준금리 인상에 강한 공감대를 형성한 것으로 나타났다. 인플레이션 둔화가 정체된 가운데 일부 위원은 빅스텝(기준금리 0.5%포인트 인상) 가능성까지 열어뒀다. 뉴욕증시는 장중 일제히 하락했고 비트코인은 4만8000달러선에서 등락했다. 30일(현지시각) 연준이 공개한 12월 8~9일 연방공개시장위원회(FOMC) 의사록에 따르면 거의 모든 참석자는 기본 경제 전망을 전제로 추가 금리 인상이 적절할 것으로 판단했다. 연준은 당시 기준금리를 [...]",
+   "published": "2026-12-30T19:15:44+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185381?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "하이퍼리퀴드 고래, 비트코인 매수 포지션 6500만달러로 확대",
+   "url": "https://www.blockmedia.co.kr/archives/1185381?utm_source=general&utm_medium=rss",
+   "summary": "탈중앙화 파생상품 플랫폼 하이퍼리퀴드(Hyperliquid)에서 활동하는 대형 투자자(고래)가 단기간에 비트코인 매수(롱) 포지션을 대거 늘리며 공격적인 베팅에 나섰다. 온체인 분석 플랫폼 온체인렌즈(Onchain Lens)에 따르면 고래 계정 ‘nmtd.hl’은 10분이 채 안 되는 시간 동안 비트코인 매수 포지션에 1862만달러를 추가로 투입했다. 40배 레버리지 활용해 비트코인 1363개 보유 해당 고래 계정은 현재 평균 진입가 4만8537달러 선에서 40배의 높은 레버리지를 적용해 [...]",
+   "published": "2026-12-30T19:15:28+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC",
+    "HYPE"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185359?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "스페이스X, 그록에 클로드 무단 학습…적발 후 중단",
+   "url": "https://www.blockmedia.co.kr/archives/1185359?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 일론 머스크가 이끄는 스페이스X(SPCX)가 경쟁사 앤트로픽(앤스로픽)의 인공지능(AI) 모델 클로드를 이용해 자체 AI 챗봇 그록(Grok)을 몰래 학습시키다 적발돼 관련 프로젝트를 중단한 것으로 알려졌다. 30일(현지시각) 야후파이낸스가 뉴욕타임스(NYT)를 인용한 보도에 따르면 앤트로픽은 지난달 스페이스X 직원들이 자사 AI 모델을 비밀리에 활용해 그록을 학습시켜온 사실을 발견했다. 앤트로픽 경영진이 문제를 제기하자 스페이스X는 수백명의 직원이 참여한 그록 학습 프로젝트를 [...]",
+   "published": "2026-12-30T19:12:25+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2026-12-31 02:20",
+ "updated": "2026-12-31 10:22",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",

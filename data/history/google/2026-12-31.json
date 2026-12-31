@@ -213,7 +213,221 @@
      "source": "한국경제"
     }
    ]
+  },
+  "학생": {
+   "q": "학생",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 30 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+     "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+     "source": "조선일보"
+    },
+    {
+     "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261231001051055",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "36년 만에 열린 수원대 학생총회, 반대는 단 1명…조희대 탄핵소추 규탄 가결",
+     "url": "https://www.kyeonggi.com/article/20261231580004",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "총학생회": {
+   "q": "총학생회",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Wed, 30 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+     "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+     "source": "조선일보"
+    },
+    {
+     "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+     "url": "https://www.khan.co.kr/article/202612301000001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
+     "url": "https://app.ihalla.com/article.php?aid=1798619368794554121",
+     "source": "한라일보"
+    }
+   ]
+  },
+  "오정태": {
+   "q": "오정태",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 30 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
+     "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
+     "source": "조선일보"
+    },
+    {
+     "title": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
+     "url": "https://www.sportsseoul.com/news/read/1659711",
+     "source": "스포츠서울"
+    },
+    {
+     "title": "'아침마당' 김인석 \"29세 때 갑상선암, 개그맨이라 병도 못 알렸다\"",
+     "url": "https://www.joynews24.com/view/9993338",
+     "source": "조이뉴스24"
+    }
+   ]
+  },
+  "12월 31일 휴장": {
+   "q": "12월 31일 휴장",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 30 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "두산로보틱스·레인보우로보틱스 나란히 상승…로봇주 혼조, 제우스 1% 미만 내림",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640260",
+     "source": "CBC뉴스"
+    },
+    {
+     "title": "두산로보틱스 5만9,500원…3분기 매출 59.1% 증가",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248467",
+     "source": "잡포스트"
+    },
+    {
+     "title": "두산로보틱스 12월 31일 휴장…주가 흐름 없어",
+     "url": "https://news.jkn.co.kr/post/1214152",
+     "source": "재경일보"
+    }
+   ]
+  },
+  "국가유공자": {
+   "q": "국가유공자",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Wed, 30 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
+     "source": "충청매일"
+    },
+    {
+     "title": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3461112",
+     "source": "천지일보"
+    },
+    {
+     "title": "신천지자원봉사단, 국가유공자 보훈봉사 ‘영웅담’진행…총 100여 차례 봉사",
+     "url": "https://www.metroseoul.co.kr/article/20261230500278",
+     "source": "메트로신문"
+    }
+   ]
+  },
+  "이현이": {
+   "q": "이현이",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 30 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "[사진]이지혜-문재완 부부, '연예대상 하트'",
+     "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/MU2TMMDFGMZTAY3BGQYTMYZUGA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "[포토] 유재석, '올해의 예능인상' 수상(2026 SBS 연예대상)",
+     "url": "https://www.ajunews.com/view/20261230231912593",
+     "source": "아주경제"
+    },
+    {
+     "title": "린 '우아한 손인사' [포토] - 포토 | 기사",
+     "url": "https://news.tf.co.kr/read/photomovie/2407391.htm",
+     "source": "더팩트"
+    }
+   ]
+  },
+  "광명시": {
+   "q": "광명시",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Wed, 30 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "title": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
+     "url": "https://www.viva100.com/article/20261231500127",
+     "source": "브릿지경제"
+    },
+    {
+     "title": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
+     "url": "https://www.metroseoul.co.kr/article/20261229501166",
+     "source": "메트로신문"
+    },
+    {
+     "title": "이천시, ‘제19회 대한민국 지방재정대상’ 행안부장관상",
+     "url": "https://www.kyeonggi.com/article/20261229580472",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "kbo 리그": {
+   "q": "kbo 리그",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 30 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "김도영·힐리어드·최원준도 아니었다…美매체가 줄 세운 KBO타자 1위는→4년차에 OPS 1.062 리그 1위",
+     "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177490013168",
+     "source": "스포츠조선"
+    },
+    {
+     "title": "KBO리그 2026 판타지 최고 타자는 오스틴 딘",
+     "url": "https://news.jkn.co.kr/post/1214068",
+     "source": "재경일보"
+    },
+    {
+     "title": "떠나는 별들 속 한결같은 얼굴들… ‘원클럽맨’이 써 내려갈 새 역사",
+     "url": "https://www.sportsworldi.com/newsView/20261230509531",
+     "source": "스포츠월드"
+    }
+   ]
+  },
+  "aston villa vs liverpool f.c. standings": {
+   "q": "aston villa vs liverpool f.c. standings",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Wed, 30 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+     "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+     "source": "Liverpool FC"
+    },
+    {
+     "title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
+     "url": "https://steady.page/en/epltvofficials/posts/b27f8ca1-33f9-4e5d-b468-7e8e932e6f53?",
+     "source": "Steady"
+    },
+    {
+     "title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
+     "url": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df",
+     "source": "Steady"
+    }
+   ]
+  },
+  "영양군": {
+   "q": "영양군",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Wed, 30 Dec 2026 15:10:00 -0800",
+   "news": []
   }
  },
- "updated": "2026-12-31 02:20"
+ "updated": "2026-12-31 10:21"
 }
