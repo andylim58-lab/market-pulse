@@ -173,7 +173,7 @@
    "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
    "published": "2026-12-30T15:59:01+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -417,7 +417,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
    "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
    "published": "2026-12-30T22:00:42+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH"
    ]
@@ -457,7 +457,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
    "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development.",
    "published": "2026-12-30T15:40:48+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "ETH"
    ]
@@ -468,7 +468,7 @@
    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
    "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data.",
    "published": "2026-12-30T14:46:11+00:00",
-   "coverage": 1,
+   "coverage": 2,
    "coins": [
     "BTC"
    ]
@@ -488,7 +488,7 @@
    "url": "https://cryptopotato.com/68600-93000-100k-the-bitcoin-price-levels-bulls-need-to-watch/",
    "summary": "The first battle for Bitcoin has just been cleared. But the road to $100K isn't straightforward as several major resistance levels still stand.",
    "published": "2026-12-31T16:43:17+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -690,7 +690,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
    "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Ral",
    "published": "2026-12-30T22:36:25+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -757,7 +757,7 @@
    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
    "summary": "Bitcoin Magazine Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom The bitcoin price traded near $48,600 Wednesday morning after an overnight bounce from $47,640.41, leaving bitcoin 44.5% lower for 2026 after a December sell-off driven by cryptography fears. This post Bitcoin Pric",
    "published": "2026-12-30T13:57:01+00:00",
-   "coverage": 2,
+   "coverage": 3,
    "coins": [
     "BTC"
    ]
@@ -869,9 +869,214 @@
    "coins": [
     "BTC"
    ]
+  },
+  "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
+   "published": "2026-12-31T18:00:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": {
+   "source": "Cointelegraph",
+   "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+   "published": "2026-12-31T17:32:01+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers": {
+   "source": "Decrypt",
+   "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+   "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+   "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+   "published": "2026-12-31T18:01:03+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": {
+   "source": "The Block",
+   "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+   "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+   "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+   "published": "2026-12-31T22:32:13+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332": {
+   "source": "The Block",
+   "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+   "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+   "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+   "published": "2026-12-31T19:31:02+00:00",
+   "coverage": 2,
+   "coins": []
+  },
+  "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": {
+   "source": "The Block",
+   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+   "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+   "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+   "published": "2026-12-31T19:01:38+00:00",
+   "coverage": 4,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102": {
+   "source": "The Block",
+   "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+   "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+   "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+   "published": "2026-12-31T17:41:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/": {
+   "source": "CryptoPotato",
+   "title": "Exchanges in Iran Now Face Mandatory Central Bank Licensing",
+   "url": "https://cryptopotato.com/exchanges-in-iran-now-face-mandatory-central-bank-licensing/",
+   "summary": "Following months of regulatory interventions, Iran is moving ahead with mandatory licensing for crypto exchanges operating within its borders.",
+   "published": "2026-12-31T22:42:28+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/": {
+   "source": "CryptoPotato",
+   "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
+   "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
+   "summary": "The switch turns off a wallet's old key for good, but on one chain only. EIP-8141's current text says that key still controls the same address on other chains.",
+   "published": "2026-12-31T21:05:57+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://cryptopotato.com/zec-trader-loses-millions-as-zcash-price-crosses-1000-further-pump-incoming/": {
+   "source": "CryptoPotato",
+   "title": "ZEC Trader Loses Millions as Zcash Price Crosses $1,000: Further Pump Incoming?",
+   "url": "https://cryptopotato.com/zec-trader-loses-millions-as-zcash-price-crosses-1000-further-pump-incoming/",
+   "summary": "Despite the rally, one analyst believes ZEC could eventually crash to as low as $200.",
+   "published": "2026-12-31T19:37:09+00:00",
+   "coverage": 0,
+   "coins": [
+    "ZEC"
+   ]
+  },
+  "https://cryptopotato.com/coinbase-bitcoin-premium-stays-negative-for-99-straight-days-but-theres-a-catch/": {
+   "source": "CryptoPotato",
+   "title": "Coinbase Bitcoin Premium Stays Negative for 99 Straight Days, but There’s a Catch",
+   "url": "https://cryptopotato.com/coinbase-bitcoin-premium-stays-negative-for-99-straight-days-but-theres-a-catch/",
+   "summary": "American investors remain on the sidelines on the BTC landscape. Or, do they?",
+   "published": "2026-12-31T18:15:03+00:00",
+   "coverage": 2,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185884?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“침체와 과열 공존하는 2027년… ‘상방 블랙스완’과 채권 ‘숨구멍’으로 생존하라”",
+   "url": "https://www.blockmedia.co.kr/archives/1185884?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 2027년 글로벌 경제와 금융시장은 경기 침체와 과열이라는 정반대의 시나리오가 동시에 거론될 만큼 극심한 불확실성에 직면해 있다는 진단이 나왔다. 다만 이미 주가가 고점 대비 절반 가까이 하락한 현 국면에서는 비관론에 매몰되기보다 유동성 공급에 따른 ‘상방 블랙스완’ 가능성과 함께 채권을 활용한 보수적 자산 배분으로 생존력을 높여야 한다는 조언이다. 1일 유튜브 채널 더존TV ‘유재수의 [...]",
+   "published": "2027-01-01T00:55:05+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185864?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "2027년 시장을 놀라게 할 10가지 사건",
+   "url": "https://www.blockmedia.co.kr/archives/1185864?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 전망은 원래 틀리려고 하는 것이다. 2027년 새해 금융투자시장에서는 어떤 일이 일어날까? 니르 카이사르 블룸버그 오피니언 칼럼니스트는 시장의 통념을 뒤집을 2027년 시나리오 10가지를 제시했다. 월가 전략가 바이런 빈이 매년 발표했던 ‘10가지 깜짝 시나리오’의 형식을 빌렸다. 미국 증시가 조정을 겪고도 두 자릿수 상승률을 기록하는 사이 비트코인은 3년 연속 하락할 수 있다는 시나리오가 눈에 띈다. [...]",
+   "published": "2027-01-01T00:19:37+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185861?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "“캐나다 정부, 비상 현금 챙겨라” 은행으로 달려간 사람들",
+   "url": "https://www.blockmedia.co.kr/archives/1185861?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 캐나다 정부가 인공지능(AI)을 악용한 사이버 공격에 대비해 비상용 현금을 보관하라고 권고했다가 곤욕을 치르고 있다. 캐나다의 유통 지폐 잔액은 한 주 새 33억캐나다달러 넘게 늘었다. 1980년 통계 집계 이후 가장 큰 주간 증가폭이다. 월스트리트저널(WSJ)은 지난해 12월31일(현지시각) 캐나다중앙은행 자료를 분석해 이같이 보도했다. 12월23일로 끝난 주의 유통 지폐 잔액은 1308억캐나다달러(120조3000억원)에 달했다. 성탄절 앞두고 일부 ATM [...]",
+   "published": "2026-12-31T23:41:20+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 금·채권·달러] 미 국채금리 5.2% 급등…달러 11년 만에 최대 상승",
+   "url": "https://www.blockmedia.co.kr/archives/1185852?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕 금융시장에서 미국 국채금리와 달러화, 국제 금값이 동반 상승했다. 미국의 이란 추가 공습 가능성으로 국제유가가 급등하면서 인플레이션 재확산 우려가 커졌다. 미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망이 이어지는 가운데 달러화는 2015년 이후 최대 연간 상승률을 기록했다. 반면 달러·원 환율은 글로벌 달러 강세에도 1331원대로 하락했다. 미 10년물 국채금리 5.2% 돌파…올해 103bp [...]",
+   "published": "2026-12-31T21:51:34+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
+   "url": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다. 인공지능(AI) 투자 열풍의 지속 가능성과 고금리 장기화 우려가 겹치면서 연말 산타랠리에 대한 기대감도 크게 약화됐다. 다만 주요 3대 지수는 연간 기준으로 4년 연속 상승을 눈앞에 뒀다. 다우 441포인트 하락…장 후반 낙폭 일부 만회 CNBC에 따르면, 이날 [...]",
+   "published": "2026-12-31T21:13:05+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
+   "url": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 2026년 마지막 날인 31일(현지시각) 뉴욕 디지털자산(가상자산) 시장이 상승세를 나타냈다. 미국의 이란 추가 공습 가능성과 연방준비제도(Fed·연준)의 긴축 우려로 뉴욕증시가 하락한 가운데 비트코인은 장중 5만1000달러를 돌파하며 상대적 강세를 보였다. 양자컴퓨터 위협에 대한 대응 방안 공개와 대규모 숏 포지션 청산이 상승을 견인했다는 분석이 나왔다. 디지털자산 시총 1조7800억달러…청산 규모 285% 급증 이날 코인마켓캡에 따르면 뉴욕시간 오후 4시 [...]",
+   "published": "2026-12-31T21:06:39+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
+   "url": "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 연방통신위원회(FCC)가 엔비디아의 투자를 받은 우주 기술 스타트업 스타클라우드(Starcloud)의 우주 데이터센터 구축 계획을 승인했다. 스페이스X에 이어 두 번째로 우주 궤도에 데이터센터 네트워크를 구축할 수 있도록 허가하면서 인공지능(AI) 연산 인프라 확보 경쟁이 우주로 확대되고 있다. 31일(현지시각) 블룸버그통신에 따르면 FCC는 스타클라우드가 우주 데이터센터 네트워크 구축을 위해 최대 8만8000기의 위성을 운용할 수 있도록 승인했다. 앞서 [...]",
+   "published": "2026-12-31T20:22:38+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185830?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "2027 디지털자산 업계 5대 과제…실생활 활용·양자 보안 강화",
+   "url": "https://www.blockmedia.co.kr/archives/1185830?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 글로벌 디지털자산(가상자산) 기업 경영진들이 내년 핵심 과제로 스테이블코인의 일상화와 토큰화 자산의 활용 확대, 기관투자 환경 개선, 양자컴퓨팅 대응, 공동 보안체계 구축을 꼽았다. 31일(현지시각) 코인텔레그래프가 주요 디지털자산 기업 경영진과 창업자들을 대상으로 진행한 인터뷰에 따르면 이들은 블록체인 기술의 가능성을 입증하는 단계에서 벗어나 실물경제의 문제를 해결하는 데 집중해야 한다고 강조했다. 스테이블코인 일상화…토큰화 자산 활용 확대 지난 [...]",
+   "published": "2026-12-31T20:09:31+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185828?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
+   "url": "https://www.blockmedia.co.kr/archives/1185828?utm_source=general&utm_medium=rss",
+   "summary": "[멕시코=심영재 특파원] 인공지능(AI) 챗봇 클로드 개발사 앤트로픽(앤스로픽)이 미국 대형 기업공개(IPO) 시장에서 지난 27년간 가장 높은 상장 초기 수익률을 기록했다. 다만 높은 기업가치와 대규모 보호예수 물량 해제가 향후 주가에 부담으로 작용할 가능성이 제기됐다. 31일(현지시각) 야후파이낸스에 따르면 앤트로픽 주가는 상장 28거래일째인 전날까지 최초 거래 가격 대비 약 37% 상승했다. 1999년 이후 미국 증시에 상장한 기업 가운데 첫 [...]",
+   "published": "2026-12-31T19:38:41+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
+   "url": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 수입 정제구리에 대해 신규 관세 부과를 결정하면서 국제 구리 가격이 급등했다. 인공지능(AI) 데이터센터와 전력망 구축에 필수적인 구리의 미국 내 공급 확대에 상당한 시간이 걸릴 것으로 예상되는 가운데 주요 광산주도 일제히 강세를 보였다. 31일(현지시각) 야후파이낸스에 따르면 트럼프 대통령은 전날 수입 정제구리에 대해 내년 1월1일부터 15%의 관세를 부과하고 2028년에는 관세율을 [...]",
+   "published": "2026-12-31T19:22:06+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2027-01-01 02:33",
+ "updated": "2027-01-01 10:43",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
