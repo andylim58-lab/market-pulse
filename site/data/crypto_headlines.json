@@ -1,20 +1,173 @@
 {
- "updated": "2027-01-01 20:54",
+ "updated": "2027-01-02 02:47",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
   "The Block",
+  "CryptoPotato",
   "Bitcoin Magazine",
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure",
+   "url": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/",
+   "published": "2027-01-01T17:33:46+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Where crypto’s biggest predictions went wrong in 2026",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T17:13:39+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T16:14:13+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Makes Negative History, Quantum Fears Fade, Strategy Stays Quiet: Weekly Crypto Recap",
+   "url": "https://cryptopotato.com/bitcoin-makes-negative-history-quantum-fears-fade-strategy-stays-quiet-weekly-crypto-recap/",
+   "published": "2027-01-01T16:03:11+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "Decrypt",
+   "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+   "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+   "published": "2027-01-01T16:01:04+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
+   "source": "The Block",
+   "title": "Prediction market mania: Where do they go from here?",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+   "published": "2027-01-01T15:01:02+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "From $35B in Inflows to $7.3B in Outflows: Bitcoin ETFs’ First Negative Year",
+   "url": "https://cryptopotato.com/from-35b-in-inflows-to-7-3b-in-outflows-bitcoin-etfs-first-negative-year/",
+   "published": "2027-01-01T14:25:42+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Decrypt",
+   "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+   "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+   "published": "2027-01-01T14:01:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+   "url": "https://cryptopotato.com/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels-creator-challenge/",
+   "published": "2027-01-01T13:39:28+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T13:33:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Here’s what happened in crypto today",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T13:31:03+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "“비트코인 4월을 기대하라” MVRV가 가리키는 가격은?",
+   "url": "https://www.blockmedia.co.kr/archives/1185989?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T13:24:28+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Anthropic Engineering Chief Apologizes, Says Company Was ‘Too Slow’ to Tell Users",
+   "url": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/",
+   "published": "2027-01-01T12:35:11+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
+   "url": "https://www.blockmedia.co.kr/archives/1185979?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T12:21:34+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T12:20:41+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
   {
    "source": "Cointelegraph",
    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2027-01-01T11:43:13+00:00",
    "coins": [],
-   "coverage": 0
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
+   "url": "https://cryptopotato.com/bitcoin-btc-price-predictions-for-2027-range-from-10000-to-140000/",
+   "published": "2027-01-01T11:22:46+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
   },
   {
    "source": "블록미디어",
@@ -27,12 +180,52 @@
    "coverage": 0
   },
   {
+   "source": "CryptoPotato",
+   "title": "Top Ripple (XRP) Price Predictions for 2027",
+   "url": "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/",
+   "published": "2027-01-01T10:01:29+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ethereum Price Analysis: ETH Faces a Crucial Test Between $1.55K and $1.7K",
+   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/",
+   "published": "2027-01-01T08:50:07+00:00",
+   "coins": [
+    "ETH"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026",
+   "url": "https://cryptopotato.com/bitcoin-breaks-its-historical-cycle-with-a-painful-43-6-drop-in-2026/",
+   "published": "2027-01-01T07:44:44+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
+  {
    "source": "블록미디어",
    "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
    "url": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
    "published": "2027-01-01T06:53:20+00:00",
    "coins": [
     "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
+   "url": "https://cryptopotato.com/wlds-price-disconnect-binance-lifes-telegram-frenzy-and-arbitrums-dormant-tokens-cryptos-latest-red-flags/",
+   "published": "2027-01-01T04:55:30+00:00",
+   "coins": [
+    "ZEC"
    ],
    "coverage": 0
   },
@@ -103,24 +296,6 @@
    "coverage": 0
   },
   {
-   "source": "블록미디어",
-   "title": "[뉴욕증시 마감] 이란 공습 우려에 나흘째 하락…S&P500 연간 6% 하회",
-   "url": "https://www.blockmedia.co.kr/archives/1185845?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T21:13:05+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "[뉴욕 코인시황/마감] 비트코인 5만달러 돌파 후 반락…양자 대책에 숏스퀴즈",
-   "url": "https://www.blockmedia.co.kr/archives/1185842?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T21:06:39+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
    "source": "CryptoPotato",
    "title": "Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-Safe Keys in One Transaction",
    "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/",
@@ -128,30 +303,6 @@
    "coins": [
     "ETH"
    ],
-   "coverage": 1
-  },
-  {
-   "source": "블록미디어",
-   "title": "미 FCC, 스페이스X 이어 스타클라우드 우주 데이터센터 승인",
-   "url": "https://www.blockmedia.co.kr/archives/1185835?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T20:22:38+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "2027 디지털자산 업계 5대 과제…실생활 활용·양자 보안 강화",
-   "url": "https://www.blockmedia.co.kr/archives/1185830?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T20:09:31+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "앤트로픽, 상장 28일 만에 37%↑…미 대형 IPO 최고 기록",
-   "url": "https://www.blockmedia.co.kr/archives/1185828?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T19:38:41+00:00",
-   "coins": [],
    "coverage": 0
   },
   {
@@ -170,15 +321,7 @@
    "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
    "published": "2026-12-31T19:31:02+00:00",
    "coins": [],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "트럼프, 정제구리 15% 관세…구리 선물 18% 폭등",
-   "url": "https://www.blockmedia.co.kr/archives/1185818?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T19:22:06+00:00",
-   "coins": [],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "The Block",
@@ -188,7 +331,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 4
+   "coverage": 3
   },
   {
    "source": "CryptoPotato",
@@ -198,7 +341,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 2
+   "coverage": 0
   },
   {
    "source": "Decrypt",
@@ -231,138 +374,6 @@
    "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
    "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
    "published": "2026-12-31T17:32:01+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "블록미디어",
-   "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
-   "url": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T17:26:53+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-   "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-   "published": "2026-12-31T17:00:00+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T16:59:29+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "$68,600, $93,000, $100K: The Bitcoin Price Levels Bulls Need to Watch",
-   "url": "https://cryptopotato.com/68600-93000-100k-the-bitcoin-price-levels-bulls-need-to-watch/",
-   "published": "2026-12-31T16:43:17+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "Decrypt",
-   "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-   "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-   "published": "2026-12-31T16:01:03+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 3
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "1,800% Weekly Surge: Why Is This Altcoin Exploding and What Are Traders Doing?",
-   "url": "https://cryptopotato.com/1800-weekly-surge-why-is-this-altcoin-exploding-and-what-are-traders-doing/",
-   "published": "2026-12-31T15:09:52+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
-   "published": "2026-12-31T14:54:45+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "The Block",
-   "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-   "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-   "published": "2026-12-31T14:37:52+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Here’s what happened in crypto today",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T14:10:18+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 5만달러 회복에도 활성 주소 8년 만에 최저",
-   "url": "https://www.blockmedia.co.kr/archives/1185731?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T14:09:14+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Decrypt",
-   "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-   "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-   "published": "2026-12-31T14:01:02+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인, 미 이란 공습 검토에도 5만달러선 유지(종합)",
-   "url": "https://www.blockmedia.co.kr/archives/1185724?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T13:57:57+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 거래 순서 따라 양도차익 ‘4배’ 차이",
-   "url": "https://www.blockmedia.co.kr/archives/1185720?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T13:41:19+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Almost All Fed Officials Saw More Rate Hikes in 2027: What Does It Mean for Bitcoin?",
-   "url": "https://cryptopotato.com/almost-all-fed-officials-saw-more-rate-hikes-in-2027-what-does-it-mean-for-bitcoin/",
-   "published": "2026-12-31T13:16:01+00:00",
    "coins": [
     "BTC"
    ],
