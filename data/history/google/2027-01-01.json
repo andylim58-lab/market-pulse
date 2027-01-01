@@ -438,7 +438,205 @@
      "source": "뉴스핌"
     }
    ]
+  },
+  "김정은": {
+   "q": "김정은",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 02:50:00 -0800",
+   "news": [
+    {
+     "title": "김정은, 새해 첫날 ’탄도미사일 요격’ 이례적 주장",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "김정은, 중요 군수 공장 시찰‥\"탄도미사일 요격 성공\" 공개",
+     "url": "https://imnews.imbc.com/news/2027/politics/article/10004642_36911.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "정장 차림의 김정은 총비서",
+     "url": "https://www.news1.kr/photos/8291579",
+     "source": "뉴스1"
+    }
+   ]
+  },
+  "전력": {
+   "q": "전력",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 1 Jan 2027 02:30:00 -0800",
+   "news": [
+    {
+     "title": "‘2027 K-에너지 리부트’…수출 1조 달러 너머, 전력이 경쟁력이다",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376615",
+     "source": "전기신문"
+    },
+    {
+     "title": "[신년사] 김성환 \"재생에너지·원전 조화…신차 30% 전기차 전환\"",
+     "url": "https://www.yna.co.kr/view/AKR20261231123900530",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "[2027 신년사] 기후부 장관 “기후위기 대응은 국가적 전환이자 도약의 기회”",
+     "url": "https://biz.chosun.com/policy/policy_sub/2027/01/01/64OF6ME4YZAHREPFPFABZ4NC4A/",
+     "source": "Chosunbiz"
+    }
+   ]
+  },
+  "송가인": {
+   "q": "송가인",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 02:10:00 -0800",
+   "news": [
+    {
+     "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
+     "url": "https://www.etnews.com/20270101000066",
+     "source": "전자신문"
+    },
+    {
+     "title": "“행복하고 웃을 일만 가득하길” 임창정·송가인·코요태 등 신년 인사",
+     "url": "https://www.mk.co.kr/news/musics/12247755",
+     "source": "매일경제"
+    },
+    {
+     "title": "큐브엔터 아티스트들, 2027년 새해 인사…새로운 도약 예고",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798732",
+     "source": "국제뉴스"
+    }
+   ]
+  },
+  "음악회": {
+   "q": "음악회",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 00:50:00 -0800",
+   "news": [
+    {
+     "title": "정미년, 1월 인천 문화나들이",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
+     "source": "기호일보"
+    },
+    {
+     "title": "대전시향, 희망과 설렘의 새해 첫 무대 7일 신년음악회…",
+     "url": "http://breaknews.com/1266301",
+     "source": "브레이크뉴스"
+    },
+    {
+     "title": "대전시립교향악단, ‘신년음악회’ 개최",
+     "url": "https://newsmeter.co.kr/article/1011316",
+     "source": "뉴스미터"
+    }
+   ]
+  },
+  "최주환": {
+   "q": "최주환",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 00:40:00 -0800",
+   "news": [
+    {
+     "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
+     "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006",
+     "source": "SPOTV NEWS"
+    },
+    {
+     "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+     "url": "https://www.newspim.com/news/view/20270101000191",
+     "source": "뉴스핌"
+    },
+    {
+     "title": "“다가올 2027년에는 또 어떤 시간들이 기다리고 있을지 모르겠지만…” 8월 이후 1군에서 사라진 최주환의 먹먹한 연말 인사",
+     "url": "https://www.koreadaily.com/article/20261230141033749",
+     "source": "미주중앙일보"
+    }
+   ]
+  },
+  "이투데이": {
+   "q": "이투데이",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 00:10:00 -0800",
+   "news": []
+  },
+  "광주광역시": {
+   "q": "광주광역시",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 00:00:00 -0800",
+   "news": [
+    {
+     "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
+     "url": "https://www.yna.co.kr/view/AKR20261231073800062",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "예천군, 2027년 예천사랑상품권 할인율 13%로 확대",
+     "url": "https://www.y-cnews.com/news/articleView.html?idxno=29166",
+     "source": "예천연합뉴스"
+    }
+   ]
+  },
+  "레알 마드리드 cf": {
+   "q": "레알 마드리드 cf",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 00:00:00 -0800",
+   "news": [
+    {
+     "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=856726",
+     "source": "제민일보"
+    },
+    {
+     "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257",
+     "source": "이데일리"
+    },
+    {
+     "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
+     "url": "https://sports.khan.co.kr/article/202701010835003",
+     "source": "스포츠경향"
+    }
+   ]
+  },
+  "아버지": {
+   "q": "아버지",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Thu, 31 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
+     "url": "https://www.mk.co.kr/news/economy/12247683",
+     "source": "매일경제"
+    },
+    {
+     "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431",
+     "source": "KBS 뉴스"
+    },
+    {
+     "title": "월급 350만원인데 은퇴하면 月520만원?…“세 가지만 하면 됩니다”",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02374726645683112&mediaCodeNo=257",
+     "source": "이데일리"
+    }
+   ]
+  },
+  "대한민국의 국회의장": {
+   "q": "대한민국의 국회의장",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Thu, 31 Dec 2026 23:50:00 -0800",
+   "news": []
   }
  },
- "updated": "2027-01-01 10:42"
+ "updated": "2027-01-01 20:54"
 }

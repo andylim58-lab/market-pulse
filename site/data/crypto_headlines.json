@@ -1,14 +1,57 @@
 {
- "updated": "2027-01-01 10:43",
+ "updated": "2027-01-01 20:54",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
   "The Block",
-  "CryptoPotato",
   "Bitcoin Magazine",
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "Cointelegraph",
+   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-01T11:43:13+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
+   "url": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T10:37:33+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
+   "url": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T06:53:20+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
+   "url": "https://www.blockmedia.co.kr/archives/1185898?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T03:38:53+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "미국 경제 견조하지만 위험 상존…인플레가 최대 변수",
+   "url": "https://www.blockmedia.co.kr/archives/1185896?utm_source=general&utm_medium=rss",
+   "published": "2027-01-01T02:21:06+00:00",
+   "coins": [],
+   "coverage": 0
+  },
   {
    "source": "블록미디어",
    "title": "“침체와 과열 공존하는 2027년… ‘상방 블랙스완’과 채권 ‘숨구멍’으로 생존하라”",
@@ -324,52 +367,6 @@
     "BTC"
    ],
    "coverage": 3
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T12:40:29+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-   "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2026-12-31T12:30:00+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "2026년 디지털자산 승자는 ‘바이백·프라이버시’⋯펀더멘털이 갈랐다",
-   "url": "https://www.blockmedia.co.kr/archives/1185499?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T12:30:00+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Can Ripple (XRP) End 2026 With a Bang, or Will Bears Strike Again?",
-   "url": "https://cryptopotato.com/can-ripple-xrp-end-2026-with-a-bang-or-will-bears-strike-again/",
-   "published": "2026-12-31T11:54:29+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인, 올해는 진짜 바닥?⋯크립토퀀트 “내년 최대 9만9000달러 전망”",
-   "url": "https://www.blockmedia.co.kr/archives/1185491?utm_source=general&utm_medium=rss",
-   "published": "2026-12-31T11:30:49+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
   }
  ]
 }
