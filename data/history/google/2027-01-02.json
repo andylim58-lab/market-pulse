@@ -229,7 +229,237 @@
      "source": "Chosunbiz"
     }
    ]
+  },
+  "위대한": {
+   "q": "위대한",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "title": "예지원 “면역력이 떨어지는 시작점은 '골수'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250170",
+     "source": "bnt뉴스"
+    },
+    {
+     "title": "예지원 “골수야말로 우리 건강을 철통같이 지켜주는 존재” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612250165",
+     "source": "bnt뉴스"
+    },
+    {
+     "title": "예지원 “가장 고생하고 고마운 존재는 '심장'” (이토록 위대한 몸)",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612240249",
+     "source": "bnt뉴스"
+    }
+   ]
+  },
+  "오천읍": {
+   "q": "오천읍",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "title": "불법 현수막 철거에 한 달?…포항 오천읍 특정 인사 특혜 의혹",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=566590",
+     "source": "대경일보"
+    },
+    {
+     "title": "예천 양계장서 불, 닭 4만마리 폐사…재산피해 15.5억",
+     "url": "https://www.donga.com/news/Society/article/all/20261231/135296623/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "경북서 화재 잇따라…1명 부상, 15억 5500만 원 재산피해",
+     "url": "https://www.inews24.com/view/9993931",
+     "source": "아이뉴스24"
+    }
+   ]
+  },
+  "동아일보": {
+   "q": "동아일보",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 1 Jan 2027 16:10:00 -0800",
+   "news": [
+    {
+     "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+     "url": "https://weekly.khan.co.kr/article/202701011351001",
+     "source": "주간경향"
+    },
+    {
+     "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+     "url": "https://www.imaeil.com/page/view/2027010112052788874",
+     "source": "매일신문"
+    },
+    {
+     "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+     "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "구해줘! 홈즈": {
+   "q": "구해줘! 홈즈",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 1 Jan 2027 16:00:00 -0800",
+   "news": [
+    {
+     "title": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
+     "url": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+     "source": "주간조선"
+    },
+    {
+     "title": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
+     "url": "https://www.donga.com/news/Society/article/all/20261230/135293611/1",
+     "source": "동아일보"
+    },
+    {
+     "title": "‘방송 출연’ 공인중개사 전세사기 의혹…특별법 보호도 못 받아",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8752094",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "농협은행": {
+   "q": "농협은행",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Fri, 1 Jan 2027 16:00:00 -0800",
+   "news": [
+    {
+     "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+     "url": "https://www.mk.co.kr/news/society/12246939",
+     "source": "매일경제"
+    },
+    {
+     "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+     "url": "https://biz.sbs.co.kr/article/20000355919",
+     "source": "SBS Biz"
+    },
+    {
+     "title": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
+     "url": "https://www.sedaily.com/article/20133315",
+     "source": "서울경제"
+    }
+   ]
+  },
+  "비발디 파크": {
+   "q": "비발디 파크",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Fri, 1 Jan 2027 15:40:00 -0800",
+   "news": [
+    {
+     "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+     "url": "https://www.hankyung.com/article/202612298560i",
+     "source": "한국경제"
+    },
+    {
+     "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+     "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+     "source": "뉴시스"
+    },
+    {
+     "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+     "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+     "source": "https://www.diarypoint.com/"
+    }
+   ]
+  },
+  "우주소녀": {
+   "q": "우주소녀",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 15:30:00 -0800",
+   "news": [
+    {
+     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+     "url": "https://www.koreadaily.com/article/20261231223546067",
+     "source": "미주중앙일보"
+    },
+    {
+     "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+     "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+     "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
+     "source": "제민일보"
+    }
+   ]
+  },
+  "드레스": {
+   "q": "드레스",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 15:30:00 -0800",
+   "news": [
+    {
+     "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+     "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+     "source": "W Korea"
+    },
+    {
+     "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+     "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
+     "source": "전남일보|진일보"
+    }
+   ]
+  },
+  "전기 자동차": {
+   "q": "전기 자동차",
+   "traffic": 2000,
+   "traffic_label": "2000+",
+   "pub": "Fri, 1 Jan 2027 15:20:00 -0800",
+   "news": [
+    {
+     "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+     "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+     "source": "Naver Blog"
+    },
+    {
+     "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+     "url": "https://v.daum.net/v/0Q0HhP9UOy",
+     "source": "Daum"
+    },
+    {
+     "title": "브랜드는 한국차, 뼈대·배터리는 중국산… 부품도 ‘메이드 인 차이나’ 의존 높아져",
+     "url": "https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/",
+     "source": "조선일보"
+    }
+   ]
+  },
+  "사기": {
+   "q": "사기",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 15:20:00 -0800",
+   "news": [
+    {
+     "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+     "url": "https://www.munhwa.com/article/11642743",
+     "source": "문화일보"
+    },
+    {
+     "title": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
+     "url": "https://www.kyeonggi.com/article/20261231580011",
+     "source": "경기일보"
+    },
+    {
+     "title": "’온라인 사기’ 북한 국적 20대 구속…“비트코인 1.6조 원 거래“",
+     "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231131613AD3",
+     "source": "연합뉴스TV"
+    }
+   ]
   }
  },
- "updated": "2027-01-02 02:47"
+ "updated": "2027-01-02 10:43"
 }

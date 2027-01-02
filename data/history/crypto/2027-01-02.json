@@ -239,7 +239,7 @@
    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
    "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, Treasuries peaked in ",
    "published": "2026-12-31T17:00:00+00:00",
-   "coverage": 0,
+   "coverage": 1,
    "coins": [
     "ETH"
    ]
@@ -603,9 +603,185 @@
    "published": "2026-12-31T21:51:34+00:00",
    "coverage": 0,
    "coins": []
+  },
+  "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026": {
+   "source": "Decrypt",
+   "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+   "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+   "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+   "published": "2027-01-01T18:01:03+00:00",
+   "coverage": 3,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": {
+   "source": "The Block",
+   "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+   "published": "2027-01-01T23:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": {
+   "source": "The Block",
+   "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+   "published": "2027-01-01T20:04:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986": {
+   "source": "The Block",
+   "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+   "published": "2027-01-01T18:01:02+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/": {
+   "source": "CryptoPotato",
+   "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+   "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+   "summary": "From Resolv and Drift to Ledger and Coldcard, 2026 delivered a harsh reminder that crypto security failures come in many forms.",
+   "published": "2027-01-01T22:23:11+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/": {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
+   "url": "https://cryptopotato.com/bitcoin-crashes-below-48k-wiping-out-150m-in-longs-as-us-iran-tensions-escalate/",
+   "summary": "The New Year is not off to a good start.",
+   "published": "2027-01-01T21:52:52+00:00",
+   "coverage": 1,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/": {
+   "source": "CryptoPotato",
+   "title": "XRP Ledger Gets Busier, But the Market Is Not Showing the Same Enthusiasm",
+   "url": "https://cryptopotato.com/xrp-ledger-gets-busier-but-the-market-is-not-showing-the-same-enthusiasm/",
+   "summary": "XRP transactions jumped over 6% in late December, yet spot volume barely moved.",
+   "published": "2027-01-01T20:48:11+00:00",
+   "coverage": 0,
+   "coins": [
+    "XRP"
+   ]
+  },
+  "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/": {
+   "source": "CryptoPotato",
+   "title": "Ethereum (ETH) to $900 or $18,000? Analysts Share Wildly Different 2027 ETH Targets",
+   "url": "https://cryptopotato.com/ethereum-eth-to-900-or-18000-analysts-share-wildly-different-2027-eth-targets/",
+   "summary": "Can ETH finally change its trend, or is $900 in its 2027 future?",
+   "published": "2027-01-01T19:02:01+00:00",
+   "coverage": 1,
+   "coins": [
+    "ETH"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1186111?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”(종합)",
+   "url": "https://www.blockmedia.co.kr/archives/1186111?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 4만7000달러선 아래로 떨어졌다. 미국과 이스라엘이 이란 공습을 재개한 데 이어 이란군이 보복에 착수했다고 발표하면서 중동 확전 우려가 커졌다. 비트코인은 낙폭이 커지고 있으며, 미국 정규 원유 선물시장이 휴장한 사이 원유 무기한 선물 가격은 6% 넘게 올랐다. 비트코인 4만6684달러⋯급락 초반 롱 1억5900만달러 청산 2일 오전 9시13분 비트코인은 4만6971달러에 거래됐다. 24시간 전보다 4.97% 하락한 [...]",
+   "published": "2027-01-02T01:23:00+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1186109?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 비트코인 47K 밑으로, CNN “이란 공습 3~7일 지속될 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1186109?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국의 이란 공습 이후 비트코인이 4만7000달러선 밑으로 떨어졌다. CNN은 이스라엘 소식통을 인용, “이번 공습이 3~7일 정도 지속될 것으로 예상된다”고 보도했다. 이란은 이스라엘과 중동내 미군 기지에 대해 보복 미사일 공격으로 맞서고 있다. 미국과 이스라엘은 이란 최고지도자를 포함한 3인의 고위 관료들을 타깃에 포함한 것으로 블룸버그 통신 등 외신들이 보도했다.",
+   "published": "2027-01-02T01:05:43+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1186103?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 美 민주당 일각, “트럼프 탄핵해야” 슈머 상원의원 “전쟁 즉시 끝내야, 헌법적 수단 총동원”",
+   "url": "https://www.blockmedia.co.kr/archives/1186103?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 대선 후보 중 한 명인 캘리포니아주 민주당 하원 의원 로 칸나(Ro Khanna)는 1일(현지시각) 소셜 미디어에 “이란과의 전쟁은 불법이다. 새 의회가 개원하는 일요일(3일)에 트럼프 대통령에 대한 탄핵 소추안을 제출하기 위해 곤잘레스-토레스 하원의원과 협력하고 있다”고 말했다. 칸나 의원은 “새로운 전쟁을 위한 자금 지원도 완전히 차단해야 한다”고 주장했다. 민주당 상원의원이자 차기 상원 의장이 될 [...]",
+   "published": "2027-01-02T00:57:54+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186077?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美·이스라엘 이란 공습 재개⋯비트코인 4만7000달러선 위태",
+   "url": "https://www.blockmedia.co.kr/archives/1186077?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 James Jung 기자] 미국과 이스라엘이 이란 공습을 재개하면서 비트코인(BTC)이 4만7000달러선이 위태로운 상황이다. 이란 재공습 소식이 전해진 뒤 한 때 4만7100달러대까지 밀렸다. 도널드 트럼프 미국 대통령은 이란이 중동 지역의 에너지 시설을 공격하면 이란의 에너지 시설과 기반시설을 타격하겠다고 경고했다. 하이퍼리퀴드에서 거래되고 있는 원유 무기한 선물은 한 때 6% 이상 급등했다. 트럼프 대통령이 쿠바에 이어 이란에 폭격을 [...]",
+   "published": "2027-01-01T23:59:19+00:00",
+   "coverage": 0,
+   "coins": [
+    "BTC"
+   ]
+  },
+  "https://www.blockmedia.co.kr/archives/1186075?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 이란, 이스라엘 향해 미사일 발사",
+   "url": "https://www.blockmedia.co.kr/archives/1186075?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 블룸버그 통신, 이스라엘 군 인용 보도. 이란이 이스라엘을 향해 미사일을 발사. 이스라엘 방공망은 미사일 요격 준비. 텔아비스에 폭발음 들렸으나, 미사일 요격 때문인지, 타격 때문인지 불분명.",
+   "published": "2027-01-01T23:47:58+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186073?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 민주당 원내대표, “이란 전쟁 종식 위한 ‘구속력 있는 법안’ 낼 것”",
+   "url": "https://www.blockmedia.co.kr/archives/1186073?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국 민주당 원내대표 하킴 제프리스 의원은 소셜 미디어 게시물을 통해 “이란에서 벌어지고 있는 무모하고 비용이 많이 드는 전쟁을 끝내기 위한 구속력 있는 법안을 민주당이 발의할 것”이라고 밝혔다.",
+   "published": "2027-01-01T23:43:44+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186069?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 美, 이란 최고지도자 겨냥–NYT",
+   "url": "https://www.blockmedia.co.kr/archives/1186069?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 뉴욕타임스는 이란 고위 관리를 인용, 미국의 이번 공습 목표가 된 마슈하드 지역은 이란 최고 지도자 무즈타바 하메네이가 은신하고 있는 곳으로 추정되는 곳이라고 보도했다. 이란은 지난 이틀 동안 미국의 폭격 가능성에 대한 우려가 커지면서 군대에 최고 수준의 경계 태세를 발령하고 고위 관리들을 벙커로 대피시켰다. 최고 지도자나 다른 고위 지도부 구성원들을 보호할 수 있었는지는 [...]",
+   "published": "2027-01-01T23:40:00+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186066?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "[속보] 트럼프, “이란 핵 막기 위해 폭격…역내 에너지 시설 공격 땐 보복”",
+   "url": "https://www.blockmedia.co.kr/archives/1186066?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 1일(현지시각) 이란에 대한 공습을 공식 확인했다. 트럼프 대통령은 이란이 중동 지역의 에너지 시설을 공격하면 이란의 에너지 시설과 주요 기반시설을 타격하겠다고 경고했다. 트럼프 대통령은 공습 직후 트루스소셜에 올린 성명에서 미군이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔다. 미국과 이스라엘 당국자를 인용한 뉴욕타임스(NYT) 등의 공습 재개 보도에 이어 트럼프 대통령이 [...]",
+   "published": "2027-01-01T23:36:19+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186062?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "美·이스라엘, 이란 공습 재개⋯테헤란·마슈하드서 폭발(상보)",
+   "url": "https://www.blockmedia.co.kr/archives/1186062?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국과 이스라엘이 이란에 대한 공습을 재개했다. 이란 현지시각으로 2일 새벽 수도 테헤란과 제2도시 마슈하드 등에서 폭발이 보고됐다. 뉴욕타임스(NYT)는 미국과 이스라엘 당국자를 인용해 이번 공격이 도널드 트럼프 미국 대통령이 승인한 대규모 전투 작전의 재개라고 보도했다. 이란 국영매체 “마슈하드서 세 차례 폭발” 이란 관영 IRNA통신은 자정을 넘긴 시각 마슈하드에서 세 차례 폭발음이 들렸다고 전했다. 이란 [...]",
+   "published": "2027-01-01T23:23:05+00:00",
+   "coverage": 0,
+   "coins": []
+  },
+  "https://www.blockmedia.co.kr/archives/1186060?utm_source=general&utm_medium=rss": {
+   "source": "블록미디어",
+   "title": "미국·이스라엘, 이란 공습 재개-악시오스(상보)",
+   "url": "https://www.blockmedia.co.kr/archives/1186060?utm_source=general&utm_medium=rss",
+   "summary": "[블록미디어 이정화 기자] 미국과 이스라엘이 1일(현지시각) 이란 내 여러 곳을 공습했다고 미국 정치매체 악시오스가 보도했다. 경제 압박과 외교 협상이 수개월간 이어졌으나 전쟁 종식 합의에 이르지 못하면서 대규모 군사작전이 재개됐다. 트럼프, 국가안보팀 회의 뒤 공습⋯새 의회 출범 직전 악시오스는 미국과 이스라엘 당국자를 인용해 양국 군이 이날 이란 내 복수의 목표물을 공격했다고 보도했다. 한 미국 당국자에 따르면 [...]",
+   "published": "2027-01-01T23:11:10+00:00",
+   "coverage": 0,
+   "coins": []
   }
  },
- "updated": "2027-01-02 02:47",
+ "updated": "2027-01-02 10:43",
  "feeds_ok": [
   "Cointelegraph",
   "Decrypt",
