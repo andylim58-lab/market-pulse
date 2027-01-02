@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 10:43",
+ "updated": "2027-01-02 19:54",
  "feeds": [
   "Cointelegraph",
   "Decrypt",
@@ -9,6 +9,99 @@
   "블록미디어"
  ],
  "items": [
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin (BTC) Plunges by $5K in 2 Days, Zcash (ZEC) Tanks by Double Digits: Weekend Watch",
+   "url": "https://cryptopotato.com/bitcoin-btc-plunges-by-5k-in-2-days-zcash-zec-tanks-by-double-digits-weekend-watch/",
+   "published": "2027-01-02T09:37:02+00:00",
+   "coins": [
+    "BTC",
+    "ZEC"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+   "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-02T08:51:00+00:00",
+   "coins": [],
+   "coverage": 1
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "What We Know About New US-Iran Attacks: ‘Mother of All Bombs’ Used, Oil Surges, Bitcoin Slides",
+   "url": "https://cryptopotato.com/what-we-know-about-new-us-iran-attacks-mother-of-all-bombs-used-oil-surges-bitcoin-slides/",
+   "published": "2027-01-02T08:48:58+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "헤이즈, 이란전에 HYPE VVV 등 알트코인 매각⋯“미 단기국채로 대기”",
+   "url": "https://www.blockmedia.co.kr/archives/1186149?utm_source=general&utm_medium=rss",
+   "published": "2027-01-02T07:52:40+00:00",
+   "coins": [
+    "HYPE"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Ripple Price Analysis: XRP Bulls Lose Momentum – How Bad Could It Get?",
+   "url": "https://cryptopotato.com/ripple-price-analysis-xrp-bulls-lose-momentum-how-bad-could-it-get/",
+   "published": "2027-01-02T07:46:16+00:00",
+   "coins": [
+    "XRP"
+   ],
+   "coverage": 0
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "China proposes AI law requiring companies to keep systems under control",
+   "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "published": "2027-01-02T07:31:00+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "CryptoPotato",
+   "title": "Bitcoin Price Analysis: Is $40K Next for BTC as US-Iran Tensions Explode?",
+   "url": "https://cryptopotato.com/bitcoin-price-analysis-is-40k-next-for-btc-as-us-iran-tensions-explode/",
+   "published": "2027-01-02T07:10:45+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 1
+  },
+  {
+   "source": "블록미디어",
+   "title": "이란 공습 재개, 유가 다시 100달러 우려⋯증시 전망도 불투명",
+   "url": "https://www.blockmedia.co.kr/archives/1186138?utm_source=general&utm_medium=rss",
+   "published": "2027-01-02T05:17:51+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "블록미디어",
+   "title": "이란 전쟁 재개, 폴리마켓 62개 계정 44만달러 수익",
+   "url": "https://www.blockmedia.co.kr/archives/1186132?utm_source=general&utm_medium=rss",
+   "published": "2027-01-02T04:57:15+00:00",
+   "coins": [],
+   "coverage": 0
+  },
+  {
+   "source": "Bitcoin Magazine",
+   "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+   "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+   "published": "2027-01-02T01:56:51+00:00",
+   "coins": [
+    "BTC"
+   ],
+   "coverage": 2
+  },
   {
    "source": "블록미디어",
    "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”(종합)",
@@ -109,7 +202,7 @@
    "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
    "published": "2027-01-01T22:23:11+00:00",
    "coins": [],
-   "coverage": 0
+   "coverage": 1
   },
   {
    "source": "CryptoPotato",
@@ -119,7 +212,7 @@
    "coins": [
     "BTC"
    ],
-   "coverage": 1
+   "coverage": 2
   },
   {
    "source": "CryptoPotato",
@@ -276,102 +369,6 @@
    "title": "“비트코인 4월을 기대하라” MVRV가 가리키는 가격은?",
    "url": "https://www.blockmedia.co.kr/archives/1185989?utm_source=general&utm_medium=rss",
    "published": "2027-01-01T13:24:28+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Anthropic Engineering Chief Apologizes, Says Company Was ‘Too Slow’ to Tell Users",
-   "url": "https://cryptopotato.com/anthropic-engineering-chief-apologizes-says-company-was-too-slow-to-tell-users/",
-   "published": "2027-01-01T12:35:11+00:00",
-   "coins": [],
-   "coverage": 0
-  },
-  {
-   "source": "블록미디어",
-   "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
-   "url": "https://www.blockmedia.co.kr/archives/1185979?utm_source=general&utm_medium=rss",
-   "published": "2027-01-01T12:21:34+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2027-01-01T12:20:41+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "Cointelegraph",
-   "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-   "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "published": "2027-01-01T11:43:13+00:00",
-   "coins": [],
-   "coverage": 1
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
-   "url": "https://cryptopotato.com/bitcoin-btc-price-predictions-for-2027-range-from-10000-to-140000/",
-   "published": "2027-01-01T11:22:46+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "엑스알피 2027년 전망 1.20~21.50달러, 전문가 편차 여전히 커",
-   "url": "https://www.blockmedia.co.kr/archives/1185957?utm_source=general&utm_medium=rss",
-   "published": "2027-01-01T10:37:33+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Top Ripple (XRP) Price Predictions for 2027",
-   "url": "https://cryptopotato.com/top-ripple-xrp-price-predictions-for-2027/",
-   "published": "2027-01-01T10:01:29+00:00",
-   "coins": [
-    "XRP"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Ethereum Price Analysis: ETH Faces a Crucial Test Between $1.55K and $1.7K",
-   "url": "https://cryptopotato.com/ethereum-price-analysis-eth-faces-a-crucial-test-between-1-55k-and-1-7k/",
-   "published": "2027-01-01T08:50:07+00:00",
-   "coins": [
-    "ETH"
-   ],
-   "coverage": 0
-  },
-  {
-   "source": "CryptoPotato",
-   "title": "Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026",
-   "url": "https://cryptopotato.com/bitcoin-breaks-its-historical-cycle-with-a-painful-43-6-drop-in-2026/",
-   "published": "2027-01-01T07:44:44+00:00",
-   "coins": [
-    "BTC"
-   ],
-   "coverage": 2
-  },
-  {
-   "source": "블록미디어",
-   "title": "템플턴의 14가지 예측, “사토시 정체 밝혀진다”",
-   "url": "https://www.blockmedia.co.kr/archives/1185941?utm_source=general&utm_medium=rss",
-   "published": "2027-01-01T06:53:20+00:00",
    "coins": [
     "BTC"
    ],

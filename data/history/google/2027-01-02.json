@@ -459,7 +459,200 @@
      "source": "연합뉴스TV"
     }
    ]
+  },
+  "보험": {
+   "q": "보험",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 2 Jan 2027 01:50:00 -0800",
+   "news": [
+    {
+     "title": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+     "source": "대한민국 정책브리핑"
+    },
+    {
+     "title": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+     "url": "https://www.khan.co.kr/article/202701011100001",
+     "source": "경향신문"
+    },
+    {
+     "title": "[영상] “연차 이틀 쓰고 9일 쉰다”…2027년 직장인이 알아야 할 변화들",
+     "url": "https://www.kyeonggi.com/article/20261231580163",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "부산광역시": {
+   "q": "부산광역시",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 2 Jan 2027 01:40:00 -0800",
+   "news": []
+  },
+  "한동훈": {
+   "q": "한동훈",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 2 Jan 2027 01:30:00 -0800",
+   "news": [
+    {
+     "title": "장동혁 “당 살만하니 나가라 하는것, 韓 복당해도 재징계”",
+     "url": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
+     "source": "동아일보"
+    },
+    {
+     "title": "“장동혁의 194㎞ 행진, 한동훈을 죽이러 가는 길이었다”",
+     "url": "https://weekly.khan.co.kr/article/202701021747001",
+     "source": "주간경향"
+    },
+    {
+     "title": "윤상현 \"국민의힘, '계엄 사과' 청년 요구에 분명히 답해야\"",
+     "url": "https://imnews.imbc.com/news/2027/politics/article/10004698_36911.html",
+     "source": "MBC 뉴스"
+    }
+   ]
+  },
+  "채종협": {
+   "q": "채종협",
+   "traffic": 100,
+   "traffic_label": "100+",
+   "pub": "Sat, 2 Jan 2027 01:00:00 -0800",
+   "news": []
+  },
+  "무역수지": {
+   "q": "무역수지",
+   "traffic": 200,
+   "traffic_label": "200+",
+   "pub": "Sat, 2 Jan 2027 00:50:00 -0800",
+   "news": [
+    {
+     "title": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+     "url": "https://news.jtbc.co.kr/article/NB12335882",
+     "source": "JTBC"
+    },
+    {
+     "title": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+     "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "새해 첫날도 이곳은 ‘풀가동’…“반도체가 수출 버팀목”",
+     "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754123",
+     "source": "KBS 뉴스"
+    }
+   ]
+  },
+  "ตรวจหวย": {
+   "q": "ตรวจหวย",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Sat, 2 Jan 2027 00:40:00 -0800",
+   "news": [
+    {
+     "title": "สถิติหวยงวดปีใหม่ 2 มกราคม และ 30 ธันวาคม ย้อนหลัง 20 ปี ก่อนหวยออก 2/1/70",
+     "url": "https://www.sanook.com/news/9916686/",
+     "source": "Sanook"
+    },
+    {
+     "title": "ลอตเตอรี่พลัส แตกอีก 54 ล้าน! ผู้โชคดีถูกรางวัลที่ 1 ทั้งหมดมีจำนวน 7 คน รวม 9 ใบ",
+     "url": "https://today.line.me/th/v3/article/LXoYylM",
+     "source": "LINE TODAY"
+    },
+    {
+     "title": "ตรวจหวย-สลากกินแบ่งรัฐบาล งวดประจำวันที่ 2 ม.ค.70",
+     "url": "https://ejan.co/en/lotto/news-2-70",
+     "source": "อีจัน"
+    }
+   ]
+  },
+  "정동원": {
+   "q": "정동원",
+   "traffic": 5000,
+   "traffic_label": "5000+",
+   "pub": "Sat, 2 Jan 2027 00:30:00 -0800",
+   "news": [
+    {
+     "title": "군 복무 중인 정동원, 새해 팬들에게 인사…\"제 자리에서 건강하게 잘 지낼게요\"",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+     "source": "전남일보|진일보"
+    },
+    {
+     "title": "'해병대 입대' 정동원 맞아? 176cm 늠름한 캡틴 코리아..전역까지 단 7개월",
+     "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MI2TMOJUMZSDKYRSMVSGGZJRHA/",
+     "source": "Chosunbiz"
+    },
+    {
+     "title": "‘해병대 상병’ 정동원, 군복 셀카 공개…한층 늠름해진 모습",
+     "url": "https://www.mk.co.kr/news/hot-issues/12248023",
+     "source": "매일경제"
+    }
+   ]
+  },
+  "영종도": {
+   "q": "영종도",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Sat, 2 Jan 2027 00:30:00 -0800",
+   "news": [
+    {
+     "title": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
+     "url": "https://www.yna.co.kr/view/AKR20270102011800065",
+     "source": "연합뉴스"
+    },
+    {
+     "title": "한밤중 인천 영종도 복합리조트서 불‥다친 사람 없어",
+     "url": "https://imnews.imbc.com/news/2027/society/article/10004788_36918.html",
+     "source": "MBC 뉴스"
+    },
+    {
+     "title": "인천 영종 복합리조트 전시시설 화재…외벽 그을리고 분전함 불타",
+     "url": "https://www.kyeonggi.com/article/20270102580020",
+     "source": "경기일보"
+    }
+   ]
+  },
+  "ces": {
+   "q": "ces",
+   "traffic": 1000,
+   "traffic_label": "1000+",
+   "pub": "Fri, 1 Jan 2027 23:50:00 -0800",
+   "news": [
+    {
+     "title": "What to expect at CES 2027",
+     "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "source": "The Verge"
+    },
+    {
+     "title": "2027 will be the year of the AI gadget",
+     "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
+     "source": "Financial Times"
+    },
+    {
+     "title": "Humanoid Robots Will Take Over CES 2027. The 1 Stock I'd Buy Before the Show -- and the 1 I'd Avoid.",
+     "url": "https://www.fool.com/investing/2027/01/01/humanoid-robots-will-take-over-ces-2027-the-1-stock-id-buy-before-the-show-and-the-1-id-avoid/",
+     "source": "The Motley Fool"
+    }
+   ]
+  },
+  "10월 1일": {
+   "q": "10월 1일",
+   "traffic": 500,
+   "traffic_label": "500+",
+   "pub": "Fri, 1 Jan 2027 23:20:00 -0800",
+   "news": [
+    {
+     "title": "2027년 국군의 날 임시공휴일 지정 여부 아직 미정",
+     "url": "https://www.jejutwn.com/news/article.html?no=466379",
+     "source": "제주교통복지신문"
+    },
+    {
+     "title": "2027년 10월 1일 국군의 날, 임시공휴일 지정될까?",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798949",
+     "source": "국제뉴스"
+    }
+   ]
   }
  },
- "updated": "2027-01-02 10:43"
+ "updated": "2027-01-02 19:54"
 }
